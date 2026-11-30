@@ -4008,6 +4008,122 @@
     }
   },
   {
+    "name": "Sakalava Bay",
+    "country": "Madagascar",
+    "windguruUrl": "https://www.windguru.cz/55902",
+    "windfinderUrl": "https://www.windfinder.com/forecast/sakalava_bay",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-12.2717,49.3911",
+    "spotInfo": {
+      "type": "Bay, flat water",
+      "bestWind": "SE, ESE, E",
+      "waterTemp": "25-29°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy Beach",
+      "hazards": "Shallow water and sandbars at low tide, sea urchins, fishing pirogues, remote location with limited rescue",
+      "season": "April-November",
+      "description": "Famous bay near Diego Suarez (Antsiranana) at the northern tip of Madagascar, with a long sandy beach and shallow flat water. The Varatraz trade wind blows strongly and reliably through the dry season.",
+      "llmComment": "From April to November the ESE/SE Varatraz trade wind blows strong and steady here, often 20-25 knots and side-on to the beach, and the bay tends to blow above what the gridded GFS forecast shows. Treat the forecast as a floor in season, and expect lighter, less reliable wind from December to March."
+    },
+    "spotInfoPL": {
+      "type": "Zatoka, płaska woda",
+      "bestWind": "SE, ESE, E",
+      "waterTemp": "25-29°C",
+      "experience": "Początkujący do zaawansowanych",
+      "launch": "Piaszczysta plaża",
+      "hazards": "Płycizna i mielizny przy odpływie, jeżowce, łodzie rybackie (pirogi), odludzie i ograniczona pomoc w razie wypadku",
+      "season": "Kwiecień-Listopad",
+      "description": "Słynna zatoka koło Diego Suarez (Antsiranana) na północnym krańcu Madagaskaru, z długą piaszczystą plażą i płytką, płaską wodą. Pasat Varatraz wieje mocno i stabilnie przez całą porę suchą.",
+      "llmComment": "Od kwietnia do listopada pasat ESE/SE (Varatraz) wieje tu mocno i stabilnie, często 20-25 węzłów i bocznie do plaży, a w zatoce zwykle wieje mocniej, niż pokazuje siatkowa prognoza GFS. W sezonie traktuj prognozę jako dolną granicę, a od grudnia do marca spodziewaj się słabszego i mniej pewnego wiatru."
+    }
+  },
+  {
+    "name": "Emerald Sea (Mer d'Émeraude)",
+    "country": "Madagascar",
+    "windguruUrl": "https://www.windguru.cz/75831",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-12.1722,49.3795",
+    "spotInfo": {
+      "type": "Lagoon, flat water, downwinder",
+      "bestWind": "SE, ESE, E",
+      "waterTemp": "25-29°C",
+      "experience": "Advanced",
+      "launch": "Sandy Beach / Sandbar",
+      "hazards": "Shallow water and sandbars, reefs and tidal currents, boat transfer needed, remote with limited rescue",
+      "season": "April-November",
+      "description": "Large turquoise lagoon just north of Sakalava Bay, reached only by boat from Ramena or Diego Suarez. Usually ridden as a guided downwinder from the lagoon entrance to Îlot Suarez, with flat water inside and waves off the islet. More technical than Sakalava Bay, so for experienced riders only.",
+      "llmComment": "Windguru station used here is named Mer d'Emeraude - Babaomby. The shallow, flat lagoon works best with the dry-season ESE/SE Varatraz (April-November), which is often stronger on the water than the gridded forecast suggests."
+    },
+    "spotInfoPL": {
+      "type": "Laguna, płaska woda, downwinder",
+      "bestWind": "SE, ESE, E",
+      "waterTemp": "25-29°C",
+      "experience": "Zaawansowani",
+      "launch": "Piaszczysta plaża / łacha piasku",
+      "hazards": "Płycizna i mielizny, rafy i prądy pływowe, dojazd łodzią, odludzie i ograniczona pomoc w razie wypadku",
+      "season": "Kwiecień-Listopad",
+      "description": "Duża turkusowa laguna tuż na północ od zatoki Sakalava, dostępna tylko łodzią z Ramena lub Diego Suarez. Zwykle pływa się tu downwinder z przewodnikiem, od wejścia do laguny do Îlot Suarez, po płaskiej wodzie, z falą przy wysepce. Trudniejsza technicznie niż Sakalava, więc tylko dla doświadczonych.",
+      "llmComment": "Użyta stacja Windguru nazywa się Mer d'Emeraude - Babaomby. Płytka, płaska laguna działa najlepiej przy suchosezonowym wietrze ESE/SE (Varatraz, kwiecień-listopad), który na wodzie bywa mocniejszy, niż pokazuje siatkowa prognoza."
+    }
+  },
+  {
+    "name": "Anakao",
+    "country": "Madagascar",
+    "windguruUrl": "https://www.windguru.cz/207047",
+    "windfinderUrl": "https://www.windfinder.com/forecast/anakao",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-23.6717,43.646",
+    "spotInfo": {
+      "type": "Lagoon, flat water, waves on the reef",
+      "bestWind": "SE, S",
+      "waterTemp": "24-28°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy Beach",
+      "hazards": "Coral reef edge, shallow lagoon, boats and pirogues, remote with limited rescue",
+      "season": "June-October",
+      "description": "Fishing village south of Tulear (Toliara) on the southwest coast, about an hour by boat from Tulear. Flat water in the lagoon inside the reef for beginners and freestyle, reef waves outside it for advanced riders, and the islands of Nosy Ve and Nosy Satrana a short boat ride away. Check the tide, as the reef shows at low water."
+    },
+    "spotInfoPL": {
+      "type": "Laguna, płaska woda, fala na rafie",
+      "bestWind": "SE, S",
+      "waterTemp": "24-28°C",
+      "experience": "Początkujący do zaawansowanych",
+      "launch": "Piaszczysta plaża",
+      "hazards": "Krawędź rafy koralowej, płytka laguna, łodzie i pirogi, odludzie i ograniczona pomoc w razie wypadku",
+      "season": "Czerwiec-Październik",
+      "description": "Wioska rybacka na południe od Tulear (Toliara) na południowo-zachodnim wybrzeżu, około godziny łodzią z Tulear. Płaska woda w lagunie za rafą dla początkujących i freestyle'u, fala na rafie dla zaawansowanych, a wyspy Nosy Ve i Nosy Satrana są blisko łodzią. Sprawdzaj pływy, bo przy niskiej wodzie rafa wychodzi na powierzchnię."
+    }
+  },
+  {
+    "name": "Lavanono",
+    "country": "Madagascar",
+    "windguruUrl": "https://www.windguru.cz/208373",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-25.42,44.93",
+    "spotInfo": {
+      "type": "Reef point break, waves",
+      "bestWind": "SE, E",
+      "waterTemp": "22-27°C",
+      "experience": "Advanced",
+      "launch": "Sandy beach in the bay",
+      "hazards": "Very remote with no rescue or medical help, big swell, side-offshore wind, reef, currents",
+      "season": "June-November",
+      "description": "One of the world's best and most remote wave-kiting spots, near Cap Sainte Marie at the far south of Madagascar. Side-offshore SE trade wind of 15-30 knots over Indian Ocean swell on a reef point, with a gentler beach break in the bay. A 7-9 hour 4x4 drive from Fort Dauphin, so expect no infrastructure."
+    },
+    "spotInfoPL": {
+      "type": "Rafowy point break, fala",
+      "bestWind": "SE, E",
+      "waterTemp": "22-27°C",
+      "experience": "Zaawansowani",
+      "launch": "Piaszczysta plaża w zatoce",
+      "hazards": "Bardzo odludne miejsce bez ratownictwa i pomocy medycznej, duża fala, wiatr boczno-odlądowy, rafa, prądy",
+      "season": "Czerwiec-Listopad",
+      "description": "Jeden z najlepszych i najbardziej odludnych spotów do pływania na fali na świecie, koło Cap Sainte Marie na samym południu Madagaskaru. Boczno-odlądowy pasat SE 15-30 węzłów i fala z Oceanu Indyjskiego na rafowym poincie, a w zatoce łagodniejszy beach break. Dojazd 7-9 godzin terenówką z Fort Dauphin, bez żadnej infrastruktury."
+    }
+  },
+  {
     "name": "Sal (Kite Beach)",
     "country": "Cape Verde",
     "windguruUrl": "https://www.windguru.cz/896357",
