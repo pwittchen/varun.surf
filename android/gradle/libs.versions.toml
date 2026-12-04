@@ -1,8 +1,8 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 agp = "9.5.3"
-ksp = "2.3.14"
-hilt = "2.60.1"
+ksp = "2.3.15"
+hilt = "2.61"
 versionsPlugin = "0.67.0"
 
 compileSdk = "37"
@@ -11,7 +11,7 @@ compileSdkMinor = "1"
 minSdk = "28"
 targetSdk = "36"
 
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 activityCompose = "1.13.0"
 coreKtx = "1.19.1"
 lifecycle = "2.11.1"
@@ -100,6 +100,9 @@ androidx-compose-material3-adaptive-navigation-suite = { module = "androidx.comp
 # DI
 hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
 hilt-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hilt" }
+# Hilt bundles a kotlin-metadata-jvm that cannot read metadata from a newer Kotlin;
+# put the one matching our compiler on its processor path
+kotlin-metadata-jvm = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", version.ref = "kotlin" }
 
 # Network / images / maps
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
