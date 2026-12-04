@@ -124,7 +124,7 @@ A: Yes, completely free. No ads, no registration, no payments, no tracking.
 A: Uses Windguru data (based on ECMWF, GFS models). Generally reliable for 1-3 days ahead.
 
 **Q: Can I suggest new kite spots?**
-A: Yes! Form available at: https://pwittchen.notion.site/28a649d2871780368191c6ce5a64029e
+A: Yes! Email your suggestion to: hello@varun.surf
 
 **Q: Is there a mobile app?**
 A: No native app, but website is fully responsive and works great on mobile.

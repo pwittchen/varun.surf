@@ -236,7 +236,7 @@ const MODALS_HTML = `
             </div>
             <div class="modal-section">
                 <h3 id="appInfoNewSpotTitle">Suggest a new kite spot</h3>
-                <p id="appInfoNewSpotText">If you want to suggest a new kite spot, <a href="https://pwittchen.notion.site/28a649d2871780368191c6ce5a64029e" class="modal-link">fill in the form</a>.</p>
+                <p id="appInfoNewSpotText">Know a kite spot we are missing? Send your suggestion to <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
             </div>
             <div class="modal-section">
                 <h3 id="appInfoCollaborationTitle">Collaboration</h3>

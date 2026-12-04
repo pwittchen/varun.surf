@@ -244,7 +244,7 @@ Q: How accurate are the forecasts?
 A: Forecasts come from Windguru (based on ECMWF, GFS models). Accuracy varies but generally reliable for 1-3 days ahead.
 
 Q: Can I suggest a new kite spot?
-A: Yes, fill out the form at: https://pwittchen.notion.site/28a649d2871780368191c6ce5a64029e
+A: Yes, email your suggestion to: hello@varun.surf
 
 Q: Is there a mobile app?
 A: No native app, but the website is mobile-responsive and works well on smartphones.
