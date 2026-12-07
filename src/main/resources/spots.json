@@ -4432,6 +4432,62 @@
     }
   },
   {
+    "name": "Macapá",
+    "country": "Brazil",
+    "windguruUrl": "https://www.windguru.cz/974103",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-2.905325,-41.450214",
+    "spotInfo": {
+      "type": "Sea, flat to choppy water with tidal pools and a lagoon at low tide",
+      "bestWind": "E, NE",
+      "waterTemp": "27-30°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Wide sandy beach with natural pools at low tide; kite centres and a beach lounge on the sand",
+      "hazards": "Tidal changes, crowded beach in high season, river current and mangroves towards the Camurupim estuary",
+      "season": "July-January",
+      "description": "Praia do Macapá is a kite beach in Luís Correia on the Piauí coast, separated from Barra Grande only by the Camurupim river. Steady E to NE trade winds of 18-28 knots blow from July to January. At low tide the beach opens into warm, shallow pools that suit learners, and the open sea gives waves for experienced riders. It hosts the Macapá Big Air event and is a stop on downwinders along the Piauí coast."
+    },
+    "spotInfoPL": {
+      "type": "Morze, od płaskiej do zafalowanej wody z basenami pływowymi i laguną przy odpływie",
+      "bestWind": "E, NE",
+      "waterTemp": "27-30°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Szeroka piaszczysta plaża z naturalnymi basenami przy odpływie; na piasku szkoły kite i beach lounge",
+      "hazards": "Zmiany pływów, tłok na plaży w wysokim sezonie, prąd rzeki i namorzyny w stronę ujścia Camurupim",
+      "season": "Lipiec-Styczeń",
+      "description": "Praia do Macapá to plaża kite w Luís Correia na wybrzeżu Piauí, oddzielona od Barra Grande tylko rzeką Camurupim. Od lipca do stycznia wieją tu stabilne pasaty z E-NE o sile 18-28 węzłów. Przy odpływie plaża zamienia się w ciepłe, płytkie baseny, dobre do nauki, a otwarte morze daje fale dla zaawansowanych. Odbywa się tu zawody Macapá Big Air, a miejsce jest przystankiem na downwindach wzdłuż wybrzeża Piauí."
+    }
+  },
+  {
+    "name": "Delta do Parnaíba",
+    "country": "Brazil",
+    "windguruUrl": "https://www.windguru.cz/1256575",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-2.7182,-41.9952",
+    "spotInfo": {
+      "type": "River delta channels, flat water between islands",
+      "bestWind": "E, NE",
+      "waterTemp": "27-30°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy shore and sandbanks on Ilha dos Canários, reached by boat from Porto dos Tatus",
+      "hazards": "Remote area with no safety boats, mangrove margins, tidal currents in the channels, boat transfer needed",
+      "season": "July-January",
+      "description": "The Parnaíba River Delta on the Piauí and Maranhão border is a maze of islands, dunes and mangroves with flat, clean channels. Kiters usually ride from Ilha dos Canários, reached by speedboat from Porto dos Tatus near Parnaíba. Steady E to NE trade winds of 18-30 knots blow from July to January, most reliably from July to October. Going with a local kite school is recommended."
+    },
+    "spotInfoPL": {
+      "type": "Kanały delty rzeki, płaska woda między wyspami",
+      "bestWind": "E, NE",
+      "waterTemp": "27-30°C",
+      "experience": "Od średnio zaawansowanego do zaawansowanego",
+      "launch": "Piaszczysty brzeg i mielizny na wyspie Ilha dos Canários, dojazd łodzią z Porto dos Tatus",
+      "hazards": "Odludny rejon bez łodzi asekuracyjnych, namorzyny przy brzegach, prądy pływowe w kanałach, konieczny transfer łodzią",
+      "season": "Lipiec-Styczeń",
+      "description": "Delta rzeki Parnaíba na granicy stanów Piauí i Maranhão to labirynt wysp, wydm i namorzyn z płaskimi, czystymi kanałami. Kitesurferzy zwykle pływają przy wyspie Ilha dos Canários, do której płynie się motorówką z Porto dos Tatus koło Parnaíby. Od lipca do stycznia wieją tu stabilne pasaty z E-NE o sile 18-30 węzłów, najpewniej od lipca do października. Warto jechać z lokalną szkołą kite."
+    }
+  },
+  {
     "name": "Atins",
     "country": "Brazil",
     "windguruUrl": "https://www.windguru.cz/882255",
@@ -4598,6 +4654,34 @@
       "hazards": "Łodzie, płycizny, szkwały przy wzgórzach, kąpiący się",
       "season": "Wrzesień-Marzec (NE); zimą fronty chłodne z S",
       "description": "Lagoa da Conceição to duża laguna o słonawej wodzie w środku wyspy Santa Catarina we Florianópolis. W letnie popołudnia nad płaską wodą wieje bryza z NE, a zimą fronty chłodne z południa przynoszą silniejszy wiatr. To główny spot kite na południu Brazylii."
+    }
+  },
+  {
+    "name": "Lagoa do Jegue",
+    "country": "Brazil",
+    "windguruUrl": "https://www.windguru.cz/206864",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=-3.3293,-39.1661",
+    "spotInfo": {
+      "type": "Lagoon, flat water",
+      "bestWind": "E, ESE, SE",
+      "waterTemp": "26-30°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Wide sandy area around the lagoon among the dunes, reached by 4x4 or buggy along the beach at low tide",
+      "hazards": "Small lagoon (about 170 m), crowded with more than 5 kiters, best at high tide, access across the beach depends on the tide",
+      "season": "August-December",
+      "description": "Lagoa do Jegue is a small, shallow, flat water lagoon among the dunes near Lagoinha (Paraipaba) on the Ceará coast, about 100 km from Fortaleza. Steady E to SE trade winds of 15-30 knots blow from August to December, which makes it popular with beginners and freestylers. Lagoa do Jegue is also a stop on the Lagoinha to Guajiru downwinder."
+    },
+    "spotInfoPL": {
+      "type": "Laguna, płaska woda",
+      "bestWind": "E, ESE, SE",
+      "waterTemp": "26-30°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Szeroki piaszczysty teren wokół laguny wśród wydm, dojazd 4x4 lub buggy plażą podczas odpływu",
+      "hazards": "Mała laguna (około 170 m), tłoczno przy więcej niż 5 kiterach, najlepsza przy przypływie, dojazd plażą zależy od pływów",
+      "season": "Sierpień-Grudzień",
+      "description": "Lagoa do Jegue to mała, płytka laguna z płaską wodą wśród wydm koło Lagoinha (Paraipaba) na wybrzeżu Ceará, około 100 km od Fortalezy. Od sierpnia do grudnia wieją tu stabilne pasaty z E-SE o sile 15-30 węzłów, więc to miejsce lubiane przez początkujących i freestylerów. Laguna jest też przystankiem na downwinderze z Lagoinha do Guajiru."
     }
   },
   {
