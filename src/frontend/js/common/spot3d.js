@@ -140,20 +140,123 @@ async function stitchTiles(template, zoom, box, pixels, smooth) {
 }
 
 /**
- * Decode a Terrarium canvas into metres. The canvas is drawn without smoothing:
- * interpolating the encoded bytes would produce nonsense heights.
+ * Load the Terrarium tiles covering a box and return its heights in metres on a
+ * `size` x `size` grid, cropped exactly to the box.
+ *
+ * The encoded bytes must never be blended: a mix of two encoded pixels decodes
+ * to a height hundreds of metres off, which the terrain shows as a lone cone.
+ * Drawing a tile at a fractional offset does exactly that - the canvas
+ * anti-aliases the tile's edges even with smoothing off. So the tiles are laid
+ * out whole, at integer offsets, decoded, and only the decoded heights are
+ * resampled onto the box.
  */
-function decodeHeights(ctx, size) {
-    const data = ctx.getImageData(0, 0, size, size).data;
-    const heights = new Float32Array(size * size);
-    for (let i = 0; i < heights.length; i++) {
-        const r = data[i * 4];
-        const g = data[i * 4 + 1];
-        const b = data[i * 4 + 2];
-        const a = data[i * 4 + 3];
-        heights[i] = a === 0 ? 0 : (r * 256 + g + b / 256) - 32768;
+async function loadHeights(template, zoom, box, size) {
+    const max = 2 ** zoom;
+    const minTx = Math.floor(box.minX);
+    const minTy = Math.floor(box.minY);
+    const maxTx = Math.floor(box.maxX - 1e-9);
+    const maxTy = Math.floor(box.maxY - 1e-9);
+    const columns = maxTx - minTx + 1;
+    const rows = maxTy - minTy + 1;
+
+    const tiles = [];
+    for (let ty = minTy; ty <= maxTy; ty++) {
+        for (let tx = minTx; tx <= maxTx; tx++) {
+            if (ty < 0 || ty >= max) {
+                continue;
+            }
+            const wrappedX = ((tx % max) + max) % max;
+            const url = template.replace('{z}', zoom).replace('{x}', wrappedX).replace('{y}', ty);
+            tiles.push(loadImage(url).then(image => ({ image, tx, ty })));
+        }
     }
-    return heights;
+
+    const width = columns * TILE_SIZE;
+    const height = rows * TILE_SIZE;
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    ctx.imageSmoothingEnabled = false;
+
+    let drawn = 0;
+    for (const { image, tx, ty } of await Promise.all(tiles)) {
+        if (!image) {
+            continue;
+        }
+        drawn++;
+        ctx.drawImage(image, (tx - minTx) * TILE_SIZE, (ty - minTy) * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+    }
+    if (drawn === 0) {
+        return { heights: new Float32Array(size * size), drawn };
+    }
+
+    const data = ctx.getImageData(0, 0, width, height).data;
+    const mosaic = new Float32Array(width * height);
+    for (let i = 0; i < mosaic.length; i++) {
+        const a = data[i * 4 + 3];
+        mosaic[i] = a < 255 ? 0 : (data[i * 4] * 256 + data[i * 4 + 1] + data[i * 4 + 2] / 256) - 32768;
+    }
+    despike(mosaic, width, height);
+
+    // Bilinear resample of the decoded heights onto the box
+    const heights = new Float32Array(size * size);
+    const originX = (box.minX - minTx) * TILE_SIZE;
+    const originY = (box.minY - minTy) * TILE_SIZE;
+    const step = (box.maxX - box.minX) * TILE_SIZE / size;
+    for (let py = 0; py < size; py++) {
+        const v = Math.min(Math.max(originY + (py + 0.5) * step - 0.5, 0), height - 1);
+        const y0 = Math.floor(v);
+        const y1 = Math.min(y0 + 1, height - 1);
+        const fy = v - y0;
+        for (let px = 0; px < size; px++) {
+            const u = Math.min(Math.max(originX + (px + 0.5) * step - 0.5, 0), width - 1);
+            const x0 = Math.floor(u);
+            const x1 = Math.min(x0 + 1, width - 1);
+            const fx = u - x0;
+            const top = mosaic[y0 * width + x0] * (1 - fx) + mosaic[y0 * width + x1] * fx;
+            const bottom = mosaic[y1 * width + x0] * (1 - fx) + mosaic[y1 * width + x1] * fx;
+            heights[py * size + px] = top * (1 - fy) + bottom * fy;
+        }
+    }
+    return { heights, drawn };
+}
+
+// A pixel standing this far above (or sinking this far below) every one of its
+// neighbours is a data artefact, not terrain: at ~10 m a pixel it would be a
+// needle steeper than any real slope.
+const SPIKE_THRESHOLD_METRES = 20;
+
+/**
+ * Flatten single-pixel spikes and pits - the source DEMs carry a few, and a
+ * spike in the heights is a cone in the scene. Each one is replaced with the
+ * mean of its neighbours.
+ */
+function despike(heights, width, height) {
+    const source = heights.slice();
+    for (let y = 1; y < height - 1; y++) {
+        for (let x = 1; x < width - 1; x++) {
+            const i = y * width + x;
+            let min = Infinity;
+            let max = -Infinity;
+            let sum = 0;
+            for (let dy = -1; dy <= 1; dy++) {
+                for (let dx = -1; dx <= 1; dx++) {
+                    if (dx === 0 && dy === 0) {
+                        continue;
+                    }
+                    const h = source[i + dy * width + dx];
+                    min = Math.min(min, h);
+                    max = Math.max(max, h);
+                    sum += h;
+                }
+            }
+            const h = source[i];
+            if (h > max + SPIKE_THRESHOLD_METRES || h < min - SPIKE_THRESHOLD_METRES) {
+                heights[i] = sum / 8;
+            }
+        }
+    }
 }
 
 function createHeightSampler(heights, size, sceneSize) {
@@ -634,16 +737,13 @@ async function buildScene(THREE, container, spot, initialWind) {
 
     const [imagery, elevation] = await Promise.all([
         stitchTiles(IMAGERY_URL, IMAGERY_ZOOM, imageryBox, TILE_SIZE * AREA_TILES, true),
-        stitchTiles(ELEVATION_URL, ELEVATION_ZOOM, elevationBox, elevationPixels, false)
+        loadHeights(ELEVATION_URL, ELEVATION_ZOOM, elevationBox, elevationPixels)
     ]);
     if (imagery.drawn === 0) {
         throw new Error('No imagery tiles');
     }
 
-    const heights = elevation.drawn > 0
-        ? decodeHeights(elevation.ctx, elevationPixels)
-        : new Float32Array(elevationPixels * elevationPixels);
-    const heightAt = createHeightSampler(heights, elevationPixels, sceneSize);
+    const heightAt = createHeightSampler(elevation.heights, elevationPixels, sceneSize);
     const level = findWaterLevel(heightAt);
     const waterMask = bakeWaterMask(imagery.canvas, heightAt, sceneSize, level);
 
