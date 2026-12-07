@@ -3398,13 +3398,7 @@ body.forecasts-loading .skeleton-text {
 
 .spot-3d-wind-arrow {
     display: inline-block;
-    font-size: 1rem;
     line-height: 1;
-}
-
-.spot-3d-wind-speed {
-    font-size: 1.15rem;
-    font-weight: 700;
 }
 
 .spot-3d-wind-unit {
