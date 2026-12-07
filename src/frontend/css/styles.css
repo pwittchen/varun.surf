@@ -3332,6 +3332,125 @@ body.forecasts-loading .skeleton-text {
     border-radius: var(--radius-lg);
 }
 
+/* Spot 3D view (three.js scene, desktop only) */
+.spot-3d-frame {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: #9fb6cc;
+}
+
+.spot-3d-view {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    cursor: grab;
+    user-select: none;
+}
+
+.spot-3d-view.dragging {
+    cursor: grabbing;
+}
+
+.spot-3d-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.spot-3d-loading {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 0.9rem;
+    background: linear-gradient(180deg, #2c5b8f 0%, #8fb0cf 100%);
+}
+
+.spot-3d-loading.error {
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+}
+
+.spot-3d-wind,
+.spot-3d-hint,
+.spot-3d-reset,
+.spot-3d-credits {
+    position: absolute;
+    color: #fff;
+    background: rgba(10, 18, 28, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border-radius: 8px;
+    pointer-events: none;
+}
+
+.spot-3d-wind {
+    top: 10px;
+    left: 10px;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+}
+
+.spot-3d-wind-arrow {
+    display: inline-block;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.spot-3d-wind-speed {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.spot-3d-wind-unit {
+    opacity: 0.9;
+}
+
+.spot-3d-wind-source {
+    margin-left: 4px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.spot-3d-hint {
+    bottom: 10px;
+    left: 10px;
+    padding: 4px 8px;
+    font-size: 0.72rem;
+    opacity: 0.85;
+}
+
+.spot-3d-reset {
+    top: 10px;
+    right: 10px;
+    padding: 6px 10px;
+    border: none;
+    font-size: 0.75rem;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.spot-3d-reset:hover {
+    background: rgba(10, 18, 28, 0.75);
+}
+
+.spot-3d-credits {
+    bottom: 10px;
+    right: 10px;
+    padding: 2px 6px;
+    font-size: 0.62rem;
+    opacity: 0.75;
+}
+
 /* Spot Media Switcher */
 .spot-media-switcher {
     background: var(--bg-secondary);

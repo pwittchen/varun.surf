@@ -14,6 +14,7 @@ import * as sideMenu from '../common/sideMenu.js';
 import * as androidApp from '../common/androidApp.js';
 import * as calculator from '../common/calculator.js';
 import * as spotSearch from '../common/spotSearch.js';
+import * as spot3d from '../common/spot3d.js';
 
 // ============================================================================
 // GLOBAL STATE MANAGEMENT
@@ -74,6 +75,7 @@ let selectedDataSource = 'forecast';
 // ============================================================================
 const OSM_MAP_TAB_ICON = `<svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m9.553,14.397c.675.66,1.561.99,2.447.99s1.772-.33,2.447-.99l2.502-2.448c1.322-1.322,2.051-3.08,2.051-4.95s-.729-3.627-2.051-4.95c-1.321-1.322-3.079-2.05-4.949-2.05s-3.628.728-4.95,2.05c-2.729,2.729-2.729,7.17.008,9.907l2.495,2.44Zm-1.089-10.933c.944-.944,2.2-1.464,3.536-1.464s2.591.52,3.535,1.464,1.465,2.2,1.465,3.536-.521,2.591-1.457,3.528l-2.494,2.44c-.578.564-1.52.564-2.098,0l-2.487-2.432c-1.949-1.95-1.949-5.122,0-7.071Zm.536,3.526c0-1.657,1.343-3,3-3s3,1.343,3,3-1.343,3-3,3-3-1.343-3-3Zm15,9.777c0,.352-.185.677-.485.857l-9.861,5.917c-.51.306-1.082.459-1.653.459s-1.144-.153-1.653-.459L.485,17.625c-.301-.181-.485-.506-.485-.857s.185-.677.485-.857l4.229-2.537c.475-.285,1.089-.131,1.372.343.284.474.131,1.088-.343,1.372l-2.8,1.68,8.433,5.06c.385.23.863.23,1.248,0l8.433-5.06-2.8-1.68c-.474-.284-.627-.898-.343-1.372s.897-.628,1.372-.343l4.229,2.537c.301.181.485.506.485.857Z"/></svg>`;
 const PHOTO_TAB_ICON = `<svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19,0H5A5.006,5.006,0,0,0,0,5V19a5.006,5.006,0,0,0,5,5H19a5.006,5.006,0,0,0,5-5V5A5.006,5.006,0,0,0,19,0ZM5,2H19a3,3,0,0,1,3,3V19a2.951,2.951,0,0,1-.3,1.285l-9.163-9.163a5,5,0,0,0-7.072,0L2,14.586V5A3,3,0,0,1,5,2ZM5,22a3,3,0,0,1-3-3V17.414l4.878-4.878a3,3,0,0,1,4.244,0L20.285,21.7A2.951,2.951,0,0,1,19,22Z"/><path fill="currentColor" d="M16,10.5A3.5,3.5,0,1,0,12.5,7,3.5,3.5,0,0,0,16,10.5Zm0-5A1.5,1.5,0,1,1,14.5,7,1.5,1.5,0,0,1,16,5.5Z"/></svg>`;
+const VIEW_3D_TAB_ICON = `<svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2.5 3 7.25v9.5l9 4.75 9-4.75v-9.5L12 2.5Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7.25 12 12l9-4.75M12 12v9.5"/></svg>`;
 const WIND_MAP_TAB_ICON = `<svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.5,13h-5a1.5,1.5,0,0,1,0-3h5A1.5,1.5,0,0,1,6.5,13Z"/><path fill="currentColor" d="M18.5,13h-7a1.5,1.5,0,0,1,0-3h7A2.5,2.5,0,0,0,21,7.468a2.031,2.031,0,0,0-1.656-1.941A2,2,0,0,0,17,7.5,1.5,1.5,0,0,1,15.5,9c-2.767-.318-1.178-4.225.26-5.308A5,5,0,0,1,24,7.431,5.5,5.5,0,0,1,18.5,13Z"/><path fill="currentColor" d="M7,8H1.5a1.5,1.5,0,0,1,0-3H7a1.069,1.069,0,0,0,1.075-.777.982.982,0,0,0-.208-.818,1.158,1.158,0,0,0-1.681.088A1.5,1.5,0,1,1,3.859,1.6a4.125,4.125,0,0,1,6.307-.116,3.989,3.989,0,0,1,.858,3.275A4.031,4.031,0,0,1,7,8Z"/><path fill="currentColor" d="M15.585,24.008a4.832,4.832,0,0,1-3.709-1.752,1.5,1.5,0,0,1,2.323-1.9,1.736,1.736,0,0,0,2.542.11,1.508,1.508,0,0,0,.322-1.256A1.606,1.606,0,0,0,15.438,18H1.5a1.5,1.5,0,0,1,0-3H15.438a4.577,4.577,0,0,1,4.577,3.678,4.506,4.506,0,0,1-4.43,5.33Z"/></svg>`;
 
 // ============================================================================
@@ -1989,7 +1991,31 @@ function getWindMapConditions(spot) {
 let selectedMediaTab = 'osm';
 
 // Frames whose live Leaflet node survives a card rebuild (see displaySpot)
-const PRESERVED_MAP_FRAMES = ['.spot-embedded-map-frame', '.spot-wind-map-frame'];
+const PRESERVED_MAP_FRAMES = ['.spot-embedded-map-frame', '.spot-wind-map-frame', '.spot-3d-frame'];
+
+// ============================================================================
+// 3D VIEW
+// Terrain, water and wind in three.js (common/spot3d.js), desktop only. Built
+// lazily on first view of its tab, like the maps, and carried over card
+// rebuilds the same way, so the scene is not reloaded once a minute.
+// ============================================================================
+
+let spot3dView = null;
+
+function initSpot3dView() {
+    const container = document.getElementById('spot-3d-view');
+    if (!container || !currentSpot || !currentSpot.coordinates || spot3dView) {
+        return;
+    }
+    spot3dView = spot3d.create(container, currentSpot);
+}
+
+function releaseDetachedSpot3dView() {
+    if (spot3dView && !spot3dView.isConnected()) {
+        spot3dView.dispose();
+        spot3dView = null;
+    }
+}
 
 // Neighbouring spots, fetched once the wind tab is first opened. The field
 // interpolates between spots, so the current spot alone would only ever paint a
@@ -2250,7 +2276,7 @@ function setupSpotMediaTabs() {
 
     const osmPanel = document.querySelector('.spot-media-panel-osm');
     const windPanel = document.querySelector('.spot-media-panel-wind');
-    const photoPanel = document.querySelector('.spot-media-panel-photo');
+    const panels = Array.from(document.querySelectorAll('.spot-media-panel'));
 
     // At minimum we need the OSM and wind map panels
     if (!osmPanel || !windPanel) {
@@ -2274,6 +2300,12 @@ function setupSpotMediaTabs() {
             } else {
                 setTimeout(() => initSpotWindMap(), 100);
             }
+        } else if (media === '3d') {
+            if (spot3dView) {
+                spot3dView.resize();
+            } else {
+                setTimeout(() => initSpot3dView(), 100);
+            }
         }
     };
 
@@ -2293,11 +2325,9 @@ function setupSpotMediaTabs() {
             selectedMediaTab = targetMedia;
             tabButtons.forEach(tab => tab.classList.toggle('active', tab === button));
 
-            osmPanel.classList.toggle('active', targetMedia === 'osm');
-            windPanel.classList.toggle('active', targetMedia === 'wind');
-            if (photoPanel) {
-                photoPanel.classList.toggle('active', targetMedia === 'photo');
-            }
+            panels.forEach(panel => {
+                panel.classList.toggle('active', panel.classList.contains(`spot-media-panel-${targetMedia}`));
+            });
 
             activateMedia(targetMedia);
         });
@@ -2749,6 +2779,16 @@ function createSpotCard(spot) {
             }
         ];
 
+        // three.js needs WebGL 2; without it the tab is not offered at all
+        if (spot3d.isSupported()) {
+            mediaTabs.push({
+                media: '3d',
+                icon: VIEW_3D_TAB_ICON,
+                label: translations.t('view3dTabLabel'),
+                panel: `<div class="spot-3d-frame"><div id="spot-3d-view" class="spot-3d-view"></div></div>`
+            });
+        }
+
         if (hasSpotPhoto) {
             mediaTabs.push({
                 media: 'photo',
@@ -3043,6 +3083,12 @@ function displaySpot(spot) {
         // The rebuilt card may carry brand new (or no) map containers
         releaseDetachedSpotMap();
         releaseDetachedWindMap();
+        releaseDetachedSpot3dView();
+        // A preserved scene keeps its terrain, but the wind (and the HUD's
+        // language) follow the fresh data
+        if (spot3dView) {
+            spot3dView.update(spot);
+        }
 
         document.title = `${spot.name} - VARUN.SURF`;
 
