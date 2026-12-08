@@ -34,7 +34,7 @@ serialization = "1.13.0"
 immutableCollections = "0.5.2"
 retrofit = "3.0.0"
 okhttp = "5.5.1"
-coil = "3.6.3"
+coil = "3.7.0"
 maplibre = "13.8.0"
 timber = "5.0.1"
 
