@@ -27,6 +27,7 @@
     <string name="contact_email">hello@varun.surf</string>
     <string name="github">Source code on GitHub</string>
     <string name="suggest_spot">Suggest a new kite spot</string>
+    <string name="suggest_spot_subject">New kite spot suggestion</string>
     <string name="website">varun.surf on the web</string>
     <string name="section_privacy">Privacy</string>
     <string name="privacy_policy">Privacy policy</string>

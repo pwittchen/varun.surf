@@ -27,6 +27,7 @@
     <string name="contact_email">hello@varun.surf</string>
     <string name="github">Kod źródłowy na GitHubie</string>
     <string name="suggest_spot">Zaproponuj nowy kite spot</string>
+    <string name="suggest_spot_subject">Propozycja nowego kite spotu</string>
     <string name="website">varun.surf w przeglądarce</string>
     <string name="section_privacy">Prywatność</string>
     <string name="privacy_policy">Polityka prywatności</string>

@@ -145,8 +145,9 @@ fun AboutScreen(viewModel: AboutViewModel) {
                 }
                 item { ActionRow(Icons.Rounded.Language, stringResource(R.string.website)) { Intents.openUrl(context, Intents.WEB_BASE) } }
                 item {
+                    val subject = stringResource(R.string.suggest_spot_subject)
                     ActionRow(Icons.Rounded.AddLocationAlt, stringResource(R.string.suggest_spot)) {
-                        Intents.openUrl(context, "https://pwittchen.notion.site/28a649d2871780368191c6ce5a64029e")
+                        Intents.email(context, subject, "")
                     }
                 }
                 item { ActionRow(Icons.Rounded.Code, stringResource(R.string.github)) { Intents.openUrl(context, "https://github.com/pwittchen/varun.surf") } }
