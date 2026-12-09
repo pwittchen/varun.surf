@@ -26,7 +26,7 @@
 
 ## tech stack overview
 
-- **infra**: Docker, Docker Compose, Nginx, GitHub, GitHub Actions, GHCR, Cloudflare, SeoHost, Mikrus
+- **infra**: Docker, Docker Compose, Nginx, GitHub, GitHub Actions, GHCR, Cloudflare, SeoHost, mikr.us VPS
 - **backend**: Java, Spring Boot, Gradle
 - **frontend** (bundled with the backend app): Vanilla JS, HTML, CSS, Bun
 - **mobile**: Android, Kotlin
