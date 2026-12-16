@@ -140,14 +140,142 @@ async function stitchTiles(template, zoom, box, pixels, smooth) {
 }
 
 /**
+ * Load a tile's exact RGB(A) bytes. Terrarium encodes a height in the colour of
+ * a pixel (R * 256 + G + B / 256), so one unit off in red is 256 m off in height.
+ * Reading the bytes back through a canvas is not safe: browsers with
+ * fingerprinting protection (Brave, Helium, ungoogled-chromium, Firefox with
+ * resistFingerprinting) add noise to getImageData, which turned every scene into
+ * a field of spikes. So the PNG is decoded here, and no canvas ever sees it.
+ * Falls back to the canvas for a PNG this decoder does not handle.
+ */
+async function loadPixels(url) {
+    let bytes;
+    try {
+        const response = await fetch(url, { mode: 'cors' });
+        if (!response.ok) {
+            return null;
+        }
+        bytes = new Uint8Array(await response.arrayBuffer());
+    } catch {
+        return null;
+    }
+    try {
+        const decoded = await decodePng(bytes);
+        if (decoded) {
+            return decoded;
+        }
+    } catch (error) {
+        console.warn('3D view: PNG decode failed, falling back to canvas', error);
+    }
+    return pixelsFromCanvas(bytes);
+}
+
+async function pixelsFromCanvas(bytes) {
+    try {
+        const bitmap = await createImageBitmap(new Blob([bytes], { type: 'image/png' }), {
+            colorSpaceConversion: 'none',
+            premultiplyAlpha: 'none'
+        });
+        const canvas = document.createElement('canvas');
+        canvas.width = bitmap.width;
+        canvas.height = bitmap.height;
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+        ctx.drawImage(bitmap, 0, 0);
+        const data = ctx.getImageData(0, 0, bitmap.width, bitmap.height).data;
+        return { width: bitmap.width, height: bitmap.height, channels: 4, data };
+    } catch {
+        return null;
+    }
+}
+
+/**
+ * A minimal PNG decoder: 8-bit truecolour (RGB or RGBA), not interlaced - which
+ * is what Terrarium tiles are. Anything else returns null.
+ */
+async function decodePng(bytes) {
+    const signature = [137, 80, 78, 71, 13, 10, 26, 10];
+    if (bytes.length < 8 || signature.some((b, i) => bytes[i] !== b)) {
+        return null;
+    }
+    const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+    let width = 0;
+    let height = 0;
+    let channels = 0;
+    const idat = [];
+    for (let offset = 8; offset + 8 <= bytes.length;) {
+        const length = view.getUint32(offset);
+        const type = String.fromCharCode(...bytes.subarray(offset + 4, offset + 8));
+        const body = bytes.subarray(offset + 8, offset + 8 + length);
+        if (type === 'IHDR') {
+            width = view.getUint32(offset + 8);
+            height = view.getUint32(offset + 12);
+            const bitDepth = body[8];
+            const colourType = body[9];
+            const interlace = body[12];
+            channels = colourType === 2 ? 3 : colourType === 6 ? 4 : 0;
+            if (bitDepth !== 8 || channels === 0 || interlace !== 0) {
+                return null;
+            }
+        } else if (type === 'IDAT') {
+            idat.push(body);
+        } else if (type === 'IEND') {
+            break;
+        }
+        offset += 12 + length;
+    }
+    if (!width || !height || idat.length === 0) {
+        return null;
+    }
+
+    const stream = new Blob(idat).stream().pipeThrough(new DecompressionStream('deflate'));
+    const raw = new Uint8Array(await new Response(stream).arrayBuffer());
+    const stride = width * channels;
+    if (raw.length < (stride + 1) * height) {
+        return null;
+    }
+
+    // Undo the per-row filters
+    const data = new Uint8Array(stride * height);
+    for (let y = 0; y < height; y++) {
+        const filter = raw[y * (stride + 1)];
+        const source = y * (stride + 1) + 1;
+        const row = y * stride;
+        const previous = row - stride;
+        for (let x = 0; x < stride; x++) {
+            const value = raw[source + x];
+            const left = x >= channels ? data[row + x - channels] : 0;
+            const up = y > 0 ? data[previous + x] : 0;
+            const upLeft = y > 0 && x >= channels ? data[previous + x - channels] : 0;
+            let predicted;
+            switch (filter) {
+                case 0: predicted = 0; break;
+                case 1: predicted = left; break;
+                case 2: predicted = up; break;
+                case 3: predicted = (left + up) >> 1; break;
+                case 4: {
+                    const p = left + up - upLeft;
+                    const pa = Math.abs(p - left);
+                    const pb = Math.abs(p - up);
+                    const pc = Math.abs(p - upLeft);
+                    predicted = pa <= pb && pa <= pc ? left : pb <= pc ? up : upLeft;
+                    break;
+                }
+                default: return null;
+            }
+            data[row + x] = (value + predicted) & 0xff;
+        }
+    }
+    return { width, height, channels, data };
+}
+
+/**
  * Load the Terrarium tiles covering a box and return its heights in metres on a
  * `size` x `size` grid, cropped exactly to the box.
  *
- * The encoded bytes must never be blended: a mix of two encoded pixels decodes
- * to a height hundreds of metres off, which the terrain shows as a lone cone.
- * Drawing a tile at a fractional offset does exactly that - the canvas
- * anti-aliases the tile's edges even with smoothing off. So the tiles are laid
- * out whole, at integer offsets, decoded, and only the decoded heights are
+ * The encoded bytes must never be blended or touched: a mix of two encoded
+ * pixels decodes to a height hundreds of metres off, which the terrain shows as
+ * a cone. So each tile is decoded whole from its own bytes (`loadPixels`, no
+ * canvas), laid out at integer offsets, and only the decoded heights are
  * resampled onto the box.
  */
 async function loadHeights(template, zoom, box, size) {
@@ -167,36 +295,37 @@ async function loadHeights(template, zoom, box, size) {
             }
             const wrappedX = ((tx % max) + max) % max;
             const url = template.replace('{z}', zoom).replace('{x}', wrappedX).replace('{y}', ty);
-            tiles.push(loadImage(url).then(image => ({ image, tx, ty })));
+            tiles.push(loadPixels(url).then(pixels => ({ pixels, tx, ty })));
         }
     }
 
     const width = columns * TILE_SIZE;
     const height = rows * TILE_SIZE;
-    const canvas = document.createElement('canvas');
-    canvas.width = width;
-    canvas.height = height;
-    const ctx = canvas.getContext('2d', { willReadFrequently: true });
-    ctx.imageSmoothingEnabled = false;
-
+    // A missing tile reads as sea level rather than failing the whole scene
+    const mosaic = new Float32Array(width * height);
     let drawn = 0;
-    for (const { image, tx, ty } of await Promise.all(tiles)) {
-        if (!image) {
+    for (const { pixels, tx, ty } of await Promise.all(tiles)) {
+        if (!pixels || pixels.width !== TILE_SIZE || pixels.height !== TILE_SIZE) {
             continue;
         }
         drawn++;
-        ctx.drawImage(image, (tx - minTx) * TILE_SIZE, (ty - minTy) * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+        const { data, channels } = pixels;
+        const offsetX = (tx - minTx) * TILE_SIZE;
+        const offsetY = (ty - minTy) * TILE_SIZE;
+        for (let y = 0; y < TILE_SIZE; y++) {
+            for (let x = 0; x < TILE_SIZE; x++) {
+                const p = (y * TILE_SIZE + x) * channels;
+                const opaque = channels < 4 || data[p + 3] === 255;
+                mosaic[(offsetY + y) * width + offsetX + x] = opaque
+                    ? (data[p] * 256 + data[p + 1] + data[p + 2] / 256) - 32768
+                    : 0;
+            }
+        }
     }
     if (drawn === 0) {
         return { heights: new Float32Array(size * size), drawn };
     }
 
-    const data = ctx.getImageData(0, 0, width, height).data;
-    const mosaic = new Float32Array(width * height);
-    for (let i = 0; i < mosaic.length; i++) {
-        const a = data[i * 4 + 3];
-        mosaic[i] = a < 255 ? 0 : (data[i * 4] * 256 + data[i * 4 + 1] + data[i * 4 + 2] / 256) - 32768;
-    }
     despike(mosaic, width, height);
 
     // Bilinear resample of the decoded heights onto the box
