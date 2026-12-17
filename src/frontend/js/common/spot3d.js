@@ -708,8 +708,8 @@ function directionToDegrees(direction) {
     return key in CARDINAL_DEGREES ? CARDINAL_DEGREES[key] : null;
 }
 
-function readWind(spot) {
-    const conditions = weather.getWindConditions(spot);
+function readWind(spot, getConditions = weather.getWindConditions) {
+    const conditions = spot ? getConditions(spot) : null;
     if (!conditions) {
         return null;
     }
@@ -720,7 +720,9 @@ function readWind(spot) {
     const rad = fromDeg * Math.PI / 180;
     return {
         kt: conditions.wind,
-        gusts: conditions.gusts,
+        // A forecast hour can come without gusts; the streaks and the HUD then
+        // fall back to the mean wind rather than carrying a NaN around
+        gusts: Number.isFinite(conditions.gusts) ? conditions.gusts : conditions.wind,
         direction: conditions.direction,
         fromDeg,
         isCurrent: conditions.isCurrent,
@@ -788,22 +790,36 @@ function renderWindHud(hud, wind) {
  * Build the 3D view of a spot inside `container`.
  * @param {HTMLElement} container - Element the canvas and HUD go into
  * @param {object} spot - Spot carrying coordinates and conditions
- * @returns {{update: function(object), resize: function(), dispose: function(), isConnected: function(): boolean}}
+ * @param {object} [options]
+ * @param {function(object): object|null} [options.getConditions] - Conditions the
+ *   scene shows for a spot; the page passes one that follows its forecast slider.
+ *   Defaults to the spot's live (or current forecast) reading
+ * @returns {{update: function(object), refresh: function(), resize: function(), dispose: function(), isConnected: function(): boolean}}
  */
-export function create(container, spot) {
+export function create(container, spot, options = {}) {
+    const getConditions = typeof options.getConditions === 'function'
+        ? options.getConditions
+        : weather.getWindConditions;
     let disposed = false;
-    let wind = readWind(spot);
+    let currentSpot = spot;
+    let wind = readWind(spot, getConditions);
     let scene = null;
 
     const hud = buildHud(container, () => scene && scene.resetView());
 
     const view = {
         update(nextSpot) {
-            wind = readWind(nextSpot);
+            currentSpot = nextSpot;
+            wind = readWind(nextSpot, getConditions);
             renderWindHud(hud, wind);
             if (scene) {
                 scene.setWind(wind);
             }
+        },
+        // Re-read the wind for the spot already shown - the forecast slider
+        // moved, the spot did not
+        refresh() {
+            view.update(currentSpot);
         },
         resize() {
             if (scene) {

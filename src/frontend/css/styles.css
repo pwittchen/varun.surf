@@ -3333,16 +3333,24 @@ body.forecasts-loading .skeleton-text {
 }
 
 /* Spot 3D view (three.js scene, desktop only) */
+/* No background on the frame itself: its rounded corners also clip the
+   forecast slider under the scene, and a light fill bleeds through there */
 .spot-3d-frame {
     border-radius: var(--radius-lg);
     overflow: hidden;
-    background: #9fb6cc;
+}
+
+/* Holds the scene and the forecast slider under it as one preserved unit */
+.spot-3d-wrapper {
+    display: flex;
+    flex-direction: column;
 }
 
 .spot-3d-view {
     position: relative;
     width: 100%;
     height: 360px;
+    background: #9fb6cc;
     cursor: grab;
     user-select: none;
 }

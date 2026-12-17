@@ -1976,7 +1976,12 @@ let currentWindMapLayer = 'satellite';
 // by hour, off the shared grid served by /api/v1/wind.
 let windMapTimeline = null;
 let windMapTimelineIndex = null;
+// The hour the wind map and the 3D view show. One step for both sliders, so
+// switching tabs keeps the hour you were looking at.
 let windMapForecastStep = 0;
+// Step the wind map was last painted for. The map is hidden while the 3D
+// slider moves, so it is repainted once its tab is shown again, not per step.
+let windMapRenderedStep = 0;
 // Repaints the field and the neighbour markers for the selected hour; set once
 // the neighbouring spots have arrived.
 let renderWindMapLayers = null;
@@ -2002,18 +2007,89 @@ const PRESERVED_MAP_FRAMES = ['.spot-embedded-map-frame', '.spot-wind-map-frame'
 
 let spot3dView = null;
 
+// Hourly slider under the 3D view, the same one the wind map carries: 0 is now,
+// later steps put the forecast wind for that hour on the water and the streaks.
+// Both sliders share windMapForecastStep.
+let spot3dTimeline = null;
+
+function getSpot3dConditions(spot) {
+    return weather.getWindConditionsAtStep(spot, windMapForecastStep, windMapTimelineIndex);
+}
+
+/**
+ * Bring the wind map up to the shared hour when its tab is shown - the 3D
+ * slider may have moved it while the map was hidden.
+ */
+function syncWindMapToSharedStep() {
+    if (windMapTimeline) {
+        windMapTimeline.setStep(windMapForecastStep);
+    }
+    if (renderWindMapLayers && windMapRenderedStep !== windMapForecastStep) {
+        renderWindMapLayers();
+    }
+}
+
+/**
+ * Bring the 3D view up to the shared hour when its tab is shown - the wind map
+ * slider may have moved it while the scene was hidden.
+ */
+function syncSpot3dToSharedStep() {
+    if (spot3dTimeline) {
+        spot3dTimeline.setStep(windMapForecastStep);
+    }
+    if (spot3dView) {
+        spot3dView.refresh();
+    }
+}
+
+function destroySpot3dTimeline() {
+    if (spot3dTimeline) {
+        spot3dTimeline.destroy();
+        spot3dTimeline = null;
+    }
+}
+
 function initSpot3dView() {
     const container = document.getElementById('spot-3d-view');
     if (!container || !currentSpot || !currentSpot.coordinates || spot3dView) {
         return;
     }
-    spot3dView = spot3d.create(container, currentSpot);
+    const view = spot3d.create(container, currentSpot, { getConditions: getSpot3dConditions });
+    spot3dView = view;
+    destroySpot3dTimeline();
+
+    // The slider goes under the scene, inside the wrapper that survives a card
+    // rebuild, so the chosen hour outlives the once-a-minute refresh. It shares
+    // the hourly grid with the wind map - fetched once for both.
+    const wrapper = container.closest('.spot-3d-wrapper') || container.parentElement;
+
+    loadWindMapTimeline()
+        .then(timelineIndex => {
+            // The tab may have been rebuilt (or the spot changed) while we waited.
+            if (spot3dView !== view) {
+                return;
+            }
+            windMapTimelineIndex = timelineIndex;
+            // A step carried over from an earlier scene is only resolvable now
+            view.refresh();
+            spot3dTimeline = map.createForecastTimeline({
+                container: wrapper,
+                hours: timelineIndex.hours,
+                initialStep: windMapForecastStep,
+                onChange: (step) => {
+                    windMapForecastStep = step;
+                    view.refresh();
+                }
+            });
+        })
+        .catch(error => console.error('Failed to load the 3D view forecast timeline:', error));
 }
 
 function releaseDetachedSpot3dView() {
     if (spot3dView && !spot3dView.isConnected()) {
         spot3dView.dispose();
         spot3dView = null;
+        destroySpot3dTimeline();
     }
 }
 
@@ -2242,6 +2318,7 @@ function initSpotWindMap() {
 
         renderField();
         renderNeighbours();
+        windMapRenderedStep = windMapForecastStep;
         // The grid may have arrived after the popup was first written, and a step
         // carried over from an earlier map is only resolvable now.
         refreshSpotPopup();
@@ -2253,6 +2330,7 @@ function initSpotWindMap() {
             renderField();
             renderNeighbours();
             refreshSpotPopup();
+            windMapRenderedStep = windMapForecastStep;
         };
 
         windMapTimeline = map.createForecastTimeline({
@@ -2297,12 +2375,14 @@ function setupSpotMediaTabs() {
         } else if (media === 'wind') {
             if (spotWindMap) {
                 spotWindMap.invalidateSize();
+                syncWindMapToSharedStep();
             } else {
                 setTimeout(() => initSpotWindMap(), 100);
             }
         } else if (media === '3d') {
             if (spot3dView) {
                 spot3dView.resize();
+                syncSpot3dToSharedStep();
             } else {
                 setTimeout(() => initSpot3dView(), 100);
             }
@@ -2785,7 +2865,9 @@ function createSpotCard(spot) {
                 media: '3d',
                 icon: VIEW_3D_TAB_ICON,
                 label: translations.t('view3dTabLabel'),
-                panel: `<div class="spot-3d-frame"><div id="spot-3d-view" class="spot-3d-view"></div></div>`
+                // The wrapper is what survives a card rebuild, so the forecast
+                // slider appended into it rides along with the scene
+                panel: `<div class="spot-3d-frame"><div class="spot-3d-wrapper"><div id="spot-3d-view" class="spot-3d-view"></div></div></div>`
             });
         }
 

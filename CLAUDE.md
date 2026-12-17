@@ -631,8 +631,11 @@ src/main/java/com/github/pwittchen/varun/
 - [x] 3D view tab on the spot page (desktop only, WebGL 2): real terrain (AWS
       Terrain Tiles) draped with Esri satellite imagery, an animated water surface
       (waves, sun glint, whitecaps above ~15 kts) and wind streaks following the
-      spot's live or forecast wind. three.js is loaded from unpkg on first use
-      (`common/spot3d.js`), and the scene survives the once-a-minute card rebuild
+      spot's live or forecast wind. Under it sits the wind map's hourly forecast
+      slider (the same `/api/v1/wind` grid), so the scene can show any forecast
+      hour. Both sliders share one step: switching between the tabs keeps the
+      hour. three.js is loaded from unpkg on first use (`common/spot3d.js`),
+      and the scene survives the once-a-minute card rebuild
 - [x] Wind map popups carrying wind, gusts and direction for the hour the
       forecast slider stands on, rewritten in place as it steps
 - [x] Spot side peek on the main map (desktop only): a panel over the right edge

@@ -1941,6 +1941,12 @@ export function createForecastTimeline(options) {
     const timeline = {
         element,
         refreshLabels,
+        // Move the slider to a step chosen elsewhere (another slider sharing
+        // its hour) without calling onChange - the caller repaints for it
+        setStep: (nextStep) => {
+            showStep(nextStep);
+            appliedStep = step;
+        },
         destroy: () => {
             mountedTimelines.delete(timeline);
             element.remove();
