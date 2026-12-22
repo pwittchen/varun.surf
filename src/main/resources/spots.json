@@ -14875,6 +14875,36 @@
     }
   },
   {
+    "name": "Cannobio (Lago Maggiore)",
+    "country": "Italy",
+    "windguruUrl": "https://www.windguru.cz/764095",
+    "windfinderUrl": "https://www.windfinder.com/forecast/cannobio",
+    "webcamUrl": "https://lakeview.eu/en/webcam-cannobio/",
+    "locationUrl": "https://www.google.com/maps?q=46.067951,8.700205",
+    "spotInfo": {
+      "type": "Lake at 193 m, flat to choppy water",
+      "bestWind": "Inverna (S, afternoon thermal), Tramontana (N, NNW, mornings)",
+      "waterTemp": "8-25°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Lido beach in Cannobio, with a windsurf centre and a restaurant on site and municipal parking nearby (paid in season)",
+      "hazards": "Crowds of bathers in summer; ferries that do not give way; short, steep chop in sustained wind; wind that can drop suddenly in the evening; very gusty and strong north foehn. Regional rules: minimum age 16, daylight only, buoyancy aid required, no kiting within 200 m of ferry landings and harbour entrances or within 50 m of bathing zones, and launching near bathers only through authorised corridors",
+      "season": "March-September",
+      "description": "The Lido beach in Cannobio, on the Piedmont shore of upper Lake Maggiore, a few kilometres from the Swiss border. On sunny, stable days the Tramontana blows from the north in the early morning and the Inverna from the south in the afternoon, usually best between 1 pm and 5 pm. The thermal alone is often light, so bring a large kite or a foil; it gets properly good when a southerly flow supports it. In summer the beach fills with bathers, so leave the launch area quickly and keep about 150 m from the shore.",
+      "llmComment": "This is a thermal spot between mountains, so time of day matters more than the daily average, and a gridded forecast may miss or understate the local thermals. On sunny, stable days the Tramontana (N) starts around 6:30 and fades by about 10:00-10:30, and the Inverna (S) blows from about 12:30, usually best between 13:00 and 17:00. The Inverna alone often brings only 3-4 Bft, so large kites and foils are the norm; it is stronger when a southerly gradient supports it. Strong north wind in clear weather can be foehn, which is very gusty and dangerous here, so do not recommend it to kiters. Only winds along the lake axis (N, NNW, S) work; easterly and westerly directions do not."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro na 193 m, woda płaska do lekko wzburzonej",
+      "bestWind": "Inverna (S, termika popołudniowa), Tramontana (N, NNW, rano)",
+      "waterTemp": "8-25°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża Lido w Cannobio, na miejscu centrum windsurfingowe i restauracja, w pobliżu parking miejski (płatny w sezonie)",
+      "hazards": "Latem tłum kąpiących się; promy, które nie ustępują drogi; krótka, stroma fala przy dłużej wiejącym wietrze; wiatr potrafi nagle zgasnąć wieczorem; bardzo porywisty i silny fen z północy. Przepisy regionalne: minimum 16 lat, pływanie tylko za dnia, obowiązkowa kamizelka, zakaz pływania bliżej niż 200 m od przystani promowych i wejść do portów oraz 50 m od kąpielisk, a w pobliżu kąpiących się start tylko z wyznaczonych korytarzy",
+      "season": "Marzec-Wrzesień",
+      "description": "Plaża Lido w Cannobio, na piemonckim brzegu górnej części Lago Maggiore, kilka kilometrów od granicy ze Szwajcarią. W słoneczne, stabilne dni wczesnym rankiem wieje z północy Tramontana, a po południu z południa Inverna, zwykle najlepsza między 13:00 a 17:00. Sama termika bywa słaba, więc warto zabrać duży latawiec albo foil; naprawdę dobrze robi się wtedy, gdy wspiera ją napływ z południa. Latem plaża zapełnia się ludźmi, dlatego trzeba szybko opuścić strefę startu i trzymać się około 150 m od brzegu.",
+      "llmComment": "To spot termiczny między górami, więc pora dnia ma większe znaczenie niż średnia dobowa, a prognoza z modelu może pomijać lub zaniżać lokalną termikę. W słoneczne, stabilne dni Tramontana (N) zaczyna wiać około 6:30 i słabnie do 10:00-10:30, a Inverna (S) wieje od około 12:30, zwykle najlepiej między 13:00 a 17:00. Sama Inverna często daje tylko 3-4 Bft, więc normą są duże latawce i foil; mocniej wieje, gdy wspiera ją gradient z południa. Silny wiatr z północy przy czystym niebie może być fenem, który jest tu bardzo porywisty i niebezpieczny, więc nie polecaj go kitesurferom. Działają tylko wiatry wzdłuż osi jeziora (N, NNW, S), kierunki wschodnie i zachodnie nie."
+    }
+  },
+  {
     "name": "Lago di Viverone",
     "country": "Italy",
     "windguruUrl": "https://www.windguru.cz/104272",
