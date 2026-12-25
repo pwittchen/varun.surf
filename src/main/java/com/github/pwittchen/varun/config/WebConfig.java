@@ -21,6 +21,8 @@ public class WebConfig implements WebFluxConfigurer {
 
     static final URI ANDROID_APP_URL =
             URI.create("https://play.google.com/store/apps/details?id=surf.varun.app");
+    static final URI MCP_SECTION_URL = URI.create("/tools#mcp");
+    static final URI CLI_SECTION_URL = URI.create("/tools#cli");
 
     // NOTE: GET /spot/{id} is handled by SeoController, which injects per-spot
     // SEO metadata into the spot.html template before serving it.
@@ -126,35 +128,32 @@ public class WebConfig implements WebFluxConfigurer {
         );
     }
 
-    // NOTE: only the exact /mcp path serves this page; the MCP server itself is
-    // exposed under /mcp/sse and /mcp/message by Spring AI.
     @Bean
-    public RouterFunction<ServerResponse> mcpPageRouter() {
+    public RouterFunction<ServerResponse> toolsRouter() {
         return RouterFunctions.route(
-                GET("/mcp"),
+                GET("/tools"),
                 _ -> {
-                    Resource mcpHtml = new ClassPathResource("static/mcp.html");
+                    Resource toolsHtml = new ClassPathResource("static/tools.html");
                     return ServerResponse
                             .ok()
                             .contentType(MediaType.TEXT_HTML)
-                            .bodyValue(mcpHtml);
+                            .bodyValue(toolsHtml);
                 }
         );
     }
 
-    // NOTE: only the exact /cli path serves this page; the installer it points to
-    // lives at /cli/install.sh (see cliInstallScriptRouter).
+    // The MCP server and the CLI used to have a page each; both addresses are linked
+    // from outside, so they lead to their sections of the tools page. Only the exact
+    // paths redirect: the MCP server itself is exposed under /mcp/sse and /mcp/message
+    // by Spring AI, and the installer lives at /cli/install.sh (cliInstallScriptRouter).
     @Bean
-    public RouterFunction<ServerResponse> cliPageRouter() {
+    public RouterFunction<ServerResponse> toolsRedirectRouter() {
         return RouterFunctions.route(
-                GET("/cli"),
-                _ -> {
-                    Resource cliHtml = new ClassPathResource("static/cli.html");
-                    return ServerResponse
-                            .ok()
-                            .contentType(MediaType.TEXT_HTML)
-                            .bodyValue(cliHtml);
-                }
+                GET("/mcp").or(HEAD("/mcp")),
+                _ -> ServerResponse.temporaryRedirect(MCP_SECTION_URL).build()
+        ).andRoute(
+                GET("/cli").or(HEAD("/cli")),
+                _ -> ServerResponse.temporaryRedirect(CLI_SECTION_URL).build()
         );
     }
 

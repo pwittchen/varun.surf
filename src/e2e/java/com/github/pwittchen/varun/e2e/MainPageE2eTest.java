@@ -421,13 +421,7 @@ class MainPageE2eTest extends BaseE2eTest {
 
         assertThat(page.locator("#statusLink").getAttribute("href")).isEqualTo("/status");
         assertThat(page.locator("#sourcesLink").getAttribute("href")).isEqualTo("/sources");
-        assertThat(page.locator("#mcpLink").getAttribute("href")).isEqualTo("/mcp");
-        assertThat(page.locator("#cliLink").getAttribute("href")).isEqualTo("/cli");
-        assertThat(page.locator("#metricsLink").getAttribute("href")).isEqualTo("/metrics");
-
-        Locator githubLink = page.locator("#githubLink");
-        assertThat(githubLink.getAttribute("href")).isEqualTo("https://github.com/pwittchen/varun.surf");
-        assertThat(githubLink.getAttribute("target")).isEqualTo("_blank");
+        assertThat(page.locator("#toolsLink").getAttribute("href")).isEqualTo("/tools");
 
         page.locator("#statusLink").click();
         page.waitForLoadState();

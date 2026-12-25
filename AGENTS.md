@@ -774,10 +774,11 @@ Implemented features (complete):
 - AI forecast analysis (experimental, disabled by default, supports EN/PL)
 - Prometheus metrics export (/actuator/prometheus)
 - Custom metrics dashboard (/api/v1/metrics)
-- Status page with uptime and stats
+- Status page with uptime and stats, linking to the metrics page and the GitHub repository
 - Sources page (/sources) with spots, forecast and live station data sources
-- MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command and JSON config
-- CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
+- Tools page (/tools, "Tools" in the sidebar) with the MCP endpoint, install command, JSON config
+  and llms.txt, and the CLI install command and examples; the old /mcp and /cli addresses
+  redirect to its sections
 - Short link /android redirecting to the app's Google Play listing (`WebConfig`)
 - Health check history (90 data points, 1-minute intervals)
 - Session cookie authentication (API access gated behind SESSION cookie)
@@ -786,7 +787,7 @@ Implemented features (complete):
   bringing it back
 - Dynamic multi-model forecast support (40+ Windguru models)
 - Automatic language detection from browser settings
-- EN/PL translations across every page, the status, sources, MCP, CLI and
+- EN/PL translations across every page, the status, sources, tools and
   metrics pages included (markup copy via `data-i18n`, rendered copy via
   the `toolsPage.setup({onLanguageChange})` callback)
 - Stale live conditions indicators (yellow for outdated data, >=1 hour old)

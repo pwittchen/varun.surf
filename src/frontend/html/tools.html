@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
-    <title data-i18n="mcpPageTitle">MCP Server - VARUN.SURF</title>
+    <title data-i18n="toolsPageTitle">Tools - VARUN.SURF</title>
     <meta name="description"
-          content="Model Context Protocol server configuration for VARUN.SURF - kite spots, forecasts and live wind conditions as AI assistant tools">
+          content="MCP server and command-line client for VARUN.SURF - kite spots, forecasts and live wind conditions in AI assistants and in a terminal">
     <meta name="robots" content="noindex, nofollow">
 
     <link rel="icon" type="image/png" href="/favicon.png">
@@ -26,7 +26,16 @@
         <main class="status-page">
             <div class="status-container">
                 <div class="status-card">
-                    <h3 data-i18n="mcpOverviewTitle">Overview</h3>
+                    <h3 data-i18n="toolsTitle">Tools</h3>
+                    <p class="mcp-description tools-intro" data-i18n-html="toolsDescription">
+                        Use VARUN.SURF outside the browser: from an AI assistant through the
+                        <a href="#mcp">MCP server</a> or <a href="#llms">llms.txt</a>, or from
+                        a terminal with the <a href="#cli">command-line client (CLI)</a>.
+                    </p>
+                </div>
+
+                <div class="status-card" id="mcp">
+                    <h3 data-i18n="mcpOverviewTitle">MCP server</h3>
                     <p class="mcp-description" data-i18n-html="mcpOverviewDescription">
                         VARUN.SURF exposes a
                         <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener noreferrer">
@@ -55,7 +64,7 @@
                 </div>
 
                 <div class="status-card">
-                    <h3 data-i18n="mcpConfigurationTitle">Configuration</h3>
+                    <h3 data-i18n="mcpConfigurationTitle">MCP configuration</h3>
                     <p class="mcp-description" data-i18n-html="mcpConfigurationDescription">
                         For MCP clients configured through a JSON file, add the following
                         entry to the <code>mcpServers</code> section.
@@ -72,7 +81,7 @@
                 </div>
 
                 <div class="status-card" id="mcp-tools-card">
-                    <h3 data-i18n="mcpToolsTitle">Available Tools</h3>
+                    <h3 data-i18n="mcpToolsTitle">MCP tools</h3>
                     <div class="mcp-tools-list">
                         <div class="mcp-tool">
                             <code class="mcp-tool-name">list_spots</code>
@@ -134,7 +143,7 @@
                     </div>
                 </div>
 
-                <div class="status-card" id="mcp-llms-card">
+                <div class="status-card" id="llms">
                     <h3 data-i18n="mcpLlmsTitle">llms.txt</h3>
                     <p class="mcp-description" data-i18n-html="mcpLlmsDescription">
                         If your AI assistant cannot speak MCP, the same data is available as
@@ -211,10 +220,58 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="status-card" id="cli">
+                    <h3 data-i18n="cliTitle">Command-line client (CLI)</h3>
+                    <p class="mcp-description" data-i18n-html="cliDescription">
+                        The same answers in a terminal: <code>varun</code> tells you when it
+                        will blow at a spot and where to go, with live conditions, favourites
+                        and output for scripts (<code>--json</code>) or LLM pipelines
+                        (<code>--format md</code>). It runs on Linux (x86_64, arm64) and macOS
+                        on Apple Silicon; the installer checks the download's checksum and
+                        needs no sudo.
+                    </p>
+                    <div class="mcp-info-grid">
+                        <div class="mcp-info-row">
+                            <div class="mcp-info-label" data-i18n="cliInstallLabel">Install</div>
+                            <div class="mcp-code">
+                                <code id="cli-install-cmd">-</code>
+                                <button class="mcp-copy-btn" data-copy-target="cli-install-cmd" type="button" data-i18n="mcpCopyButton">Copy</button>
+                            </div>
+                        </div>
+                        <div class="mcp-info-row">
+                            <div class="mcp-info-label" data-i18n="cliExamplesLabel">Examples</div>
+                            <div class="mcp-code mcp-code-block">
+                                <pre><code id="cli-examples">varun wind jastarnia                  # hour-by-hour wind at one spot
+varun wind puck --min-wind 15         # only the hours reaching 15 kts
+varun wind jastarnia --all            # with temperature, rain, cloud and waves
+varun wind jastarnia --units ms       # wind in m/s
+varun windy --country poland          # where it will blow in the next 24 h
+varun windy --min-wind 20 --hours 48  # spots reaching 20 kts within two days
+varun now                             # live conditions at your favourites
+varun now jastarnia puck              # live conditions at the spots you name
+varun now --watch                     # the same, redrawn every minute
+varun spot jastarnia --model ifs      # everything about one spot
+varun spot jastarnia --models         # forecast models available at a spot
+varun search hel                      # spots whose name contains a word
+varun fav add jastarnia --as home     # save a favourite under a short name
+varun wind home --json | jq .summary  # JSON for scripts
+varun windy | cut -f1,7               # plain columns in a pipe: spot and peak
+varun spot jastarnia --format md      # Markdown for LLM pipelines</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mcp-description" data-i18n-html="cliMoreInfo">
+                        All commands and options are described in the
+                        <a href="https://github.com/pwittchen/varun.surf/blob/master/cli/README.md" target="_blank" rel="noopener noreferrer">CLI README</a>;
+                        binaries for a manual install are on
+                        <a href="https://github.com/pwittchen/varun.surf/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>.
+                    </p>
+                </div>
             </div>
         </main>
     </div>
 </div>
-<script type="module" src="../js/page/mcp.js"></script>
+<script type="module" src="../js/page/tools.js"></script>
 </body>
 </html>

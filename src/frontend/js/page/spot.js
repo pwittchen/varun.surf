@@ -3383,26 +3383,6 @@ function updateUITranslations() {
         appInfoContactText.innerHTML = translations.t('appInfoContactText');
     }
 
-    const appInfoNewSpotTitle = document.getElementById('appInfoNewSpotTitle');
-    if (appInfoNewSpotTitle) {
-        appInfoNewSpotTitle.textContent = translations.t('appInfoNewSpotTitle');
-    }
-
-    const appInfoNewSpotText = document.getElementById('appInfoNewSpotText');
-    if (appInfoNewSpotText) {
-        appInfoNewSpotText.innerHTML = translations.t('appInfoNewSpotText');
-    }
-
-    const appInfoCollaborationTitle = document.getElementById('appInfoCollaborationTitle');
-    if (appInfoCollaborationTitle) {
-        appInfoCollaborationTitle.textContent = translations.t('appInfoCollaborationTitle');
-    }
-
-    const appInfoCollaborationText = document.getElementById('appInfoCollaborationText');
-    if (appInfoCollaborationText) {
-        appInfoCollaborationText.innerHTML = translations.t('appInfoCollaborationText');
-    }
-
     const appInfoDevTitle = document.getElementById('appInfoDevTitle');
     if (appInfoDevTitle) {
         appInfoDevTitle.textContent = translations.t('appInfoDevTitle');

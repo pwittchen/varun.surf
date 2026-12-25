@@ -168,13 +168,6 @@ const SIDEBAR_HTML = `
             </svg>
             <span class="sidebar-label" id="statusLinkSidebarLabel">Status</span>
         </a>
-        <a class="theme-toggle sidebar-link" id="metricsLink" href="/metrics" title="Application metrics">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <path d="M12,2A10,10,0,1,0,22,12H12Z"/>
-                <path d="M13.5,.5A10,10,0,0,1,23.5,10.5H13.5Z"/>
-            </svg>
-            <span class="sidebar-label" id="metricsLinkSidebarLabel">Metrics</span>
-        </a>
         <a class="theme-toggle sidebar-link" id="sourcesLink" href="/sources" title="Data sources">
             <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                 <path d="M12,2,22,7,12,12,2,7Z"/>
@@ -183,27 +176,11 @@ const SIDEBAR_HTML = `
             </svg>
             <span class="sidebar-label" id="sourcesLinkSidebarLabel">Sources</span>
         </a>
-        <a class="theme-toggle sidebar-link" id="mcpLink" href="/mcp" title="MCP server for AI assistants">
+        <a class="theme-toggle sidebar-link" id="toolsLink" href="/tools" title="MCP server and command-line client">
             <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <rect x="8" y="1" width="2.5" height="6" rx="1.25"/>
-                <rect x="13.5" y="1" width="2.5" height="6" rx="1.25"/>
-                <path d="M5,7h14v2a7,7,0,0,1-14,0Z"/>
-                <rect x="10.5" y="15.5" width="3" height="7.5" rx="1.5"/>
+                <path d="M22.7,19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9,6,6,9,1.6,4.7C.4,7.1.9,10.1,2.9,12.1c1.9,1.9,4.6,2.4,6.9,1.5l9.1,9.1c.4.4,1,.4,1.4,0l2.3-2.3c.5-.4.5-1.1.1-1.4Z"/>
             </svg>
-            <span class="sidebar-label" id="mcpLinkSidebarLabel">MCP</span>
-        </a>
-        <a class="theme-toggle sidebar-link" id="cliLink" href="/cli" title="Command-line client">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <path d="M3.3,5.3a1.25,1.25,0,0,1,1.77,0l5.5,5.5a1.25,1.25,0,0,1,0,1.77l-5.5,5.5a1.25,1.25,0,0,1-1.77-1.77L7.92,11.7,3.3,7.07A1.25,1.25,0,0,1,3.3,5.3Z"/>
-                <rect x="11" y="17" width="10" height="2.5" rx="1.25"/>
-            </svg>
-            <span class="sidebar-label" id="cliLinkSidebarLabel">CLI</span>
-        </a>
-        <a class="theme-toggle sidebar-link" id="githubLink" href="https://github.com/pwittchen/varun.surf" target="_blank" rel="noopener" title="Source code on GitHub">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <path d="M12,.3A12,12,0,0,0,8.2,23.7c.6.1.8-.3.8-.6s0-.9,0-2c-3.3.7-4-1.6-4-1.6a3.2,3.2,0,0,0-1.3-1.7c-1.1-.8.1-.8.1-.8a2.5,2.5,0,0,1,1.8,1.2,2.6,2.6,0,0,0,3.5,1,2.6,2.6,0,0,1,.8-1.6c-2.7-.3-5.5-1.3-5.5-5.9a4.6,4.6,0,0,1,1.2-3.2,4.3,4.3,0,0,1,.1-3.2s1-.3,3.3,1.2a11.3,11.3,0,0,1,6,0C17.3,5.1,18.3,5.4,18.3,5.4a4.3,4.3,0,0,1,.1,3.2,4.6,4.6,0,0,1,1.2,3.2c0,4.6-2.8,5.6-5.5,5.9a2.9,2.9,0,0,1,.8,2.2c0,1.6,0,2.9,0,3.3s.2.7.8.6A12,12,0,0,0,12,.3Z"/>
-            </svg>
-            <span class="sidebar-label" id="githubLinkSidebarLabel">GitHub</span>
+            <span class="sidebar-label" id="toolsLinkSidebarLabel">Tools</span>
         </a>
     </div>
 </nav>
@@ -229,26 +206,18 @@ const MODALS_HTML = `
             <button class="modal-close" id="appInfoModalClose">&times;</button>
         </div>
         <div class="modal-content">
-            <p class="modal-intro" id="appInfoDescription">VARUN.SURF aggregates weather forecasts and live wind data for kitesurfers worldwide.</p>
+            <p class="modal-intro" id="appInfoDescription">Kite spots, forecasts and live wind for kitesurfers worldwide, made to promote watersports and help you discover new places.</p>
             <div class="modal-section">
                 <h3 id="appInfoContactTitle">Contact</h3>
-                <p id="appInfoContactText">Questions or ideas? Email <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
+                <p id="appInfoContactText">Questions, a missing kite spot, or an idea for collaboration or advertising? Email <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
             </div>
             <div class="modal-section">
-                <h3 id="appInfoNewSpotTitle">Suggest a new kite spot</h3>
-                <p id="appInfoNewSpotText">Know a kite spot we are missing? Send your suggestion to <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
-            </div>
-            <div class="modal-section">
-                <h3 id="appInfoCollaborationTitle">Collaboration</h3>
-                <p id="appInfoCollaborationText">Want to collaborate or supply new data sources? Reach out and let's talk about ideas for kitesurfers.</p>
-            </div>
-            <div class="modal-section">
-                <h3 id="appInfoDevTitle">Developers and AI assistants</h3>
-                <p id="appInfoDevText">Kite spots, forecasts and live conditions are available to AI assistants through the <a href="/mcp" class="modal-link">MCP server</a> and the <a href="/llms.txt" class="modal-link">llms.txt</a> file with LLM-friendly Markdown endpoints. The <a href="/cli" class="modal-link">varun command-line client (CLI)</a> brings the same data to your terminal. Service statistics and uptime are on the <a href="/status" class="modal-link">status page</a>, and what changed in each version is in the <a href="https://github.com/pwittchen/varun.surf/releases" class="modal-link" target="_blank" rel="noopener">changelog</a>.</p>
+                <h3 id="appInfoDevTitle">Developers</h3>
+                <p id="appInfoDevText">Use the data in AI assistants or a terminal with our <a href="/tools" class="modal-link">tools</a>. The code is on <a href="https://github.com/pwittchen/varun.surf" class="modal-link" target="_blank" rel="noopener">GitHub</a>, along with the <a href="https://github.com/pwittchen/varun.surf/releases" class="modal-link" target="_blank" rel="noopener">changelog</a>.</p>
             </div>
             <div class="modal-section">
                 <h3 id="appInfoPrivacyTitle">Privacy</h3>
-                <p id="appInfoPrivacyText">Read how we handle your data in the <a href="/privacy" class="modal-link">privacy policy</a>.</p>
+                <p id="appInfoPrivacyText">See the <a href="/privacy" class="modal-link">privacy policy</a>.</p>
             </div>
             <div class="modal-section">
                 <h3 id="appInfoAuthorTitle">Author</h3>

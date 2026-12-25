@@ -42,8 +42,8 @@ public class SessionAuthenticationFilter implements WebFilter {
 
     /**
      * The MCP server ({@code /mcp/sse}, {@code /mcp/message}) is public, but the exact
-     * {@code /mcp} path is the HTML page describing it and gets a cookie like any other
-     * page visit - otherwise the about modal's version lookup answers it with a 401.
+     * {@code /mcp} path redirects to the HTML page describing it ({@code /tools}) and is
+     * treated like any other page visit.
      */
     private static final String MCP_SERVER_PATH_PREFIX = "/mcp/";
 

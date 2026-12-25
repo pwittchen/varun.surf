@@ -1,6 +1,6 @@
 // ============================================================================
 // TOOLS PAGES
-// The status / sources / MCP / CLI / metrics pages share one controller: they
+// The status / sources / tools / metrics pages share one controller: they
 // all show the same sidebar as the rest of the app (appShell), a header holding
 // nothing but the language switch, and the same modals. The menu entries that
 // need the spots list hand their mode over and navigate back to it
@@ -26,8 +26,6 @@ const MODAL_TEXT_IDS = [
     'appInfoModalTitle',
     'appInfoDescription',
     'appInfoContactTitle',
-    'appInfoNewSpotTitle',
-    'appInfoCollaborationTitle',
     'appInfoDevTitle',
     'appInfoAuthorTitle',
     'appInfoPrivacyTitle'
@@ -35,8 +33,6 @@ const MODAL_TEXT_IDS = [
 
 const MODAL_HTML_IDS = [
     'appInfoContactText',
-    'appInfoNewSpotText',
-    'appInfoCollaborationText',
     'appInfoDevText',
     'appInfoAuthorText',
     'appInfoPrivacyText'

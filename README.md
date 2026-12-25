@@ -19,8 +19,8 @@
 |----------|------|
 | web | **[https://varun.surf](https://varun.surf)** |
 | android | **[https://varun.surf/android](https://varun.surf/android)** |
-| mcp | **[https://varun.surf/mcp](https://varun.surf/mcp)** |
-| cli | **[https://varun.surf/cli](https://varun.surf/cli)** |
+| mcp | **[https://varun.surf/tools#mcp](https://varun.surf/tools#mcp)** |
+| cli | **[https://varun.surf/tools#cli](https://varun.surf/tools#cli)** |
 
 </div>
 
@@ -244,7 +244,7 @@ The exit IP changes per connection, not per request: a pooled connection is kept
 
 The endpoint defaults to `pr.oxylabs.io:7777` (`app.proxy.oxylabs.host` / `port`). A target
 switched on without credentials goes direct and logs a warning. Requests to OpenAI never go
-through the proxy. The [/metrics](https://varun.surf/metrics) page shows which targets are proxied.
+through the proxy. The [/metrics](https://varun.surf/metrics) page (linked at the bottom of the status page) shows which targets are proxied.
 
 ## monitoring
 
@@ -476,7 +476,7 @@ claude mcp list
 
 You can now ask Claude things like *"what's the wind forecast for Jastarnia tomorrow?"* or *"list all kite spots in Spain"*, and it will call the relevant tool on the varun.surf MCP server.
 
-The [/mcp](https://varun.surf/mcp) page displays the live MCP endpoint URL, a ready-to-use JSON config
+The [/tools](https://varun.surf/tools#mcp) page displays the live MCP endpoint URL, a ready-to-use JSON config
 and a one-click copy of the install command, along with the list of available tools.
 
 ### configuration
@@ -551,7 +551,7 @@ Output is a table on a terminal, tab-separated text in a pipe, `--json` for scri
 workflow, `.github/workflows/cli.yml`, and `cli-vX.Y.Z` tags publish the binaries as a GitHub
 Release; the product and technical spec is [`cli/SPEC.md`](cli/SPEC.md).
 
-The [/cli](https://varun.surf/cli) page shows the install command with a one-click copy, a few
+The [/tools](https://varun.surf/tools#cli) page shows the install command with a one-click copy, a few
 example commands and links to the CLI README and GitHub Releases.
 
 ## data sources

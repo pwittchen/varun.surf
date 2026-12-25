@@ -595,11 +595,11 @@ src/main/java/com/github/pwittchen/varun/
       state of each shown on the /metrics page
 - [x] Prometheus metrics export (/actuator/prometheus)
 - [x] Custom metrics dashboard (/api/v1/metrics)
-- [x] Status page with uptime and stats
+- [x] Status page with uptime and stats, linking to the metrics page and the GitHub repository
 - [x] Sources page (/sources) with spots, forecast and live station data sources
-- [x] MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command and
-      JSON config
-- [x] CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
+- [x] Tools page (/tools, "Tools" in the sidebar) with the MCP endpoint, install command, JSON config
+      and llms.txt, and the CLI install command and examples; the old /mcp and /cli addresses
+      redirect to its sections
 - [x] Privacy policy page (/privacy, EN/PL) covering the website and the Android app,
       linked from the info modal, the app's About screen and the Play listing
 - [x] Short link /android redirecting to the app's Google Play listing (`WebConfig`)
@@ -610,7 +610,7 @@ src/main/java/com/github/pwittchen/varun/
       sidebar button bringing it back
 - [x] Dynamic multi-model forecast support (40+ Windguru models)
 - [x] Automatic language detection from browser settings
-- [x] EN/PL translations across every page, the status, sources, MCP, CLI and
+- [x] EN/PL translations across every page, the status, sources, tools and
       metrics pages included (markup copy via `data-i18n`, rendered copy via
       the `toolsPage.setup({onLanguageChange})` callback)
 - [x] Stale live conditions indicators (yellow for outdated data)

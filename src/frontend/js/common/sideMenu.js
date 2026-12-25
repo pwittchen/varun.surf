@@ -6,7 +6,7 @@
 // At mobile widths (<=929px) the sidebar steps aside. Where the page has a
 // drawer (main page, single spot page) its entries move into #headerIcons
 // (inside .header-controls) and the brand into the header; on the pages with no
-// drawer (status / sources / MCP / metrics) only the brand moves, and the
+// drawer (status / sources / tools / metrics) only the brand moves, and the
 // header — wordmark plus language switch — is the whole chrome.
 // ============================================================================
 
@@ -38,10 +38,7 @@ const TOOLTIP_KEYS = {
     gridViewBtn: 'gridViewTooltip',
     statusLink: 'statusLinkTooltip',
     sourcesLink: 'sourcesLinkTooltip',
-    mcpLink: 'mcpLinkTooltip',
-    cliLink: 'cliLinkTooltip',
-    githubLink: 'githubLinkTooltip',
-    metricsLink: 'metricsLinkTooltip'
+    toolsLink: 'toolsLinkTooltip'
 };
 
 // Row labels next to the icons, plus the section headings above them. Short by
@@ -62,10 +59,7 @@ const SIDEBAR_LABEL_KEYS = {
     randomSpotToggleSidebarLabel: 'sidebarRandomSpot',
     statusLinkSidebarLabel: 'sidebarStatus',
     sourcesLinkSidebarLabel: 'sidebarSources',
-    mcpLinkSidebarLabel: 'sidebarMcp',
-    cliLinkSidebarLabel: 'sidebarCli',
-    githubLinkSidebarLabel: 'sidebarGithub',
-    metricsLinkSidebarLabel: 'sidebarMetrics',
+    toolsLinkSidebarLabel: 'sidebarTools',
     sidebarSectionAppearance: 'sidebarSectionAppearance',
     sidebarSectionView: 'sidebarSectionView',
     sidebarSectionFilters: 'sidebarSectionFilters',
@@ -312,7 +306,7 @@ export function setup() {
         return;
     }
 
-    // Pages without a drawer (status / sources / MCP / metrics) hand over
+    // Pages without a drawer (status / sources / tools / metrics) hand over
     // the wordmark only: at mobile widths their header is the whole chrome.
     const headerIcons = document.getElementById('headerIcons');
     const brand = document.getElementById('sidebarBrand');

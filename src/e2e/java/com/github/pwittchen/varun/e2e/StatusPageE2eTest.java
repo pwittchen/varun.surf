@@ -105,12 +105,25 @@ class StatusPageE2eTest extends BaseE2eTest {
 
         assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
             .isEqualTo(List.of("https://play.google.com/store/apps/details?id=surf.varun.app",
-                "/status", "/metrics", "/sources", "/mcp", "/cli",
-                "https://github.com/pwittchen/varun.surf"));
+                "/status", "/sources", "/tools"));
 
         Locator active = page.locator("#sideMenu [aria-current='page']");
         assertThat(active.count()).isEqualTo(1);
         assertThat(active.getAttribute("href")).isEqualTo("/status");
+    }
+
+    @Test
+    @DisplayName("Should link to the metrics and the source code at the bottom")
+    void shouldLinkToTheMetricsAndTheSourceCodeAtTheBottom() {
+        navigateToStatusPage();
+
+        Locator links = page.locator(".status-card:last-child #status-links a");
+        links.first().waitFor(new Locator.WaitForOptions()
+            .setState(WaitForSelectorState.VISIBLE)
+            .setTimeout(DEFAULT_TIMEOUT));
+
+        assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
+            .isEqualTo(List.of("/metrics", "https://github.com/pwittchen/varun.surf"));
     }
 
     @Test
@@ -166,56 +179,38 @@ class StatusPageE2eTest extends BaseE2eTest {
     }
 
     @Test
-    @DisplayName("Should navigate to mcp page from the sidebar")
-    void shouldNavigateToMcpPageFromTheSidebar() {
+    @DisplayName("Should navigate to tools page from the sidebar")
+    void shouldNavigateToToolsPageFromTheSidebar() {
         navigateToStatusPage();
 
-        Locator mcpLink = page.locator("#mcpLink");
-        mcpLink.waitFor(new Locator.WaitForOptions()
+        Locator toolsLink = page.locator("#toolsLink");
+        toolsLink.waitFor(new Locator.WaitForOptions()
             .setState(WaitForSelectorState.VISIBLE)
             .setTimeout(DEFAULT_TIMEOUT));
 
-        mcpLink.click();
+        toolsLink.click();
 
-        page.waitForURL(BASE_URL + "/mcp",
+        page.waitForURL(BASE_URL + "/tools",
             new Page.WaitForURLOptions().setTimeout(NAVIGATION_TIMEOUT));
 
-        assertThat(page.title()).contains("MCP Server");
+        assertThat(page.title()).contains("Tools");
     }
 
     @Test
-    @DisplayName("Should navigate to cli page from the sidebar")
-    void shouldNavigateToCliPageFromTheSidebar() {
-        navigateToStatusPage();
-
-        Locator cliLink = page.locator("#cliLink");
-        cliLink.waitFor(new Locator.WaitForOptions()
-            .setState(WaitForSelectorState.VISIBLE)
-            .setTimeout(DEFAULT_TIMEOUT));
-
-        cliLink.click();
-
-        page.waitForURL(BASE_URL + "/cli",
-            new Page.WaitForURLOptions().setTimeout(NAVIGATION_TIMEOUT));
-
-        assertThat(page.title()).contains("Command-line Client");
-    }
-
-    @Test
-    @DisplayName("Should have author, cli and privacy links in the info modal")
-    void shouldHaveAuthorCliAndPrivacyLinksInTheInfoModal() {
+    @DisplayName("Should have author, tools and privacy links in the info modal")
+    void shouldHaveAuthorToolsAndPrivacyLinksInTheInfoModal() {
         navigateToStatusPage();
 
         page.locator("#infoToggle").click();
 
-        Locator cliLink = page.locator("#appInfoDevText a[href='/cli']");
+        Locator toolsLink = page.locator("#appInfoDevText a[href='/tools']");
         Locator authorLink = page.locator("#appInfoAuthorText a[href='https://wittchen.io']");
         Locator privacyLink = page.locator("#appInfoPrivacyText a[href='/privacy']");
-        cliLink.waitFor(new Locator.WaitForOptions()
+        toolsLink.waitFor(new Locator.WaitForOptions()
             .setState(WaitForSelectorState.VISIBLE)
             .setTimeout(DEFAULT_TIMEOUT));
 
-        assertThat(cliLink.isVisible()).isTrue();
+        assertThat(toolsLink.isVisible()).isTrue();
         assertThat(authorLink.isVisible()).isTrue();
         assertThat(privacyLink.isVisible()).isTrue();
     }

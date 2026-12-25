@@ -2,7 +2,7 @@ import { t } from './translations.js';
 
 // ============================================================================
 // COPY BUTTONS
-// The MCP and CLI pages put a "Copy" button next to every command and URL; the
+// The tools page puts a "Copy" button next to every command and URL; the
 // button names the element to copy in its data-copy-target attribute.
 // ============================================================================
 

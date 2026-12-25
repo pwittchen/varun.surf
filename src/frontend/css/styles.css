@@ -5338,6 +5338,19 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     font-size: 0.875rem;
 }
 
+.status-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+
+.status-links a {
+    color: var(--text-primary);
+    font-size: 0.9375rem;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 .source-link {
     color: var(--accent-primary);
     text-decoration: none;
@@ -5382,12 +5395,21 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     text-underline-offset: 2px;
 }
 
-/* MCP Server Card */
+/* Tools Page: MCP Server and CLI Cards */
 .mcp-description {
     color: var(--text-secondary);
     font-size: 0.9375rem;
     line-height: 1.5;
     margin: 0 0 20px 0;
+}
+
+/* Jump links and /tools#... addresses stop below the sticky header */
+.status-card[id] {
+    scroll-margin-top: 95px;
+}
+
+.mcp-description.tools-intro {
+    margin-bottom: 0;
 }
 
 .mcp-description a {

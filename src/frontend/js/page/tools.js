@@ -26,8 +26,15 @@ function initMcpConfig() {
     if (installEl) installEl.textContent = installCmd;
     if (jsonEl) jsonEl.textContent = jsonConfig;
     if (llmsEl) llmsEl.textContent = `${origin}/llms.txt`;
+}
 
-    copyButtons.setupCopyButtons();
+// ============================================================================
+// COMMAND-LINE CLIENT
+// ============================================================================
+
+function initCliInstall() {
+    const installEl = document.getElementById('cli-install-cmd');
+    if (installEl) installEl.textContent = `curl -fsSL ${window.location.origin}/cli/install.sh | sh`;
 }
 
 // ============================================================================
@@ -38,4 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
     toolsPage.setup();
 
     initMcpConfig();
+    initCliInstall();
+    copyButtons.setupCopyButtons();
 });
