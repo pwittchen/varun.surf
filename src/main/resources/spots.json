@@ -24849,5 +24849,2917 @@
       "season": "Maj-Wrzesień",
       "description": "Jezioro Tarnobrzeskie (Machów) to zalana dawna kopalnia siarki o powierzchni 455 ha, na południowych obrzeżach Tarnobrzega i znany spot kite i windsurfingowy w południowo-wschodniej Polsce. Ma bardzo długą piaszczystą plażę, dużo miejsca i dość stały wiatr. Regulamin jeziora dopuszcza kitesurfing; przy wietrze z W i NW kitesurferzy zwykle startują z przeciwległego brzegu."
     }
+  },
+  {
+    "name": "Arild",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47954",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.271700,12.592400",
+    "spotInfo": {
+      "type": "Rocky point break, chop and waves",
+      "bestWind": "NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Advanced",
+      "launch": "Grass and stones",
+      "hazards": "Rocks and boulders on the way out, very limited parking",
+      "season": "March-November",
+      "description": "A point break on the Kullen peninsula where waves can reach a couple of metres in strong wind. You rig on the meadow but enter over stones and rock, so it is for experienced riders only."
+    },
+    "spotInfoPL": {
+      "type": "Skalisty point break, chop i fale",
+      "bestWind": "NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Trawa i kamienie",
+      "hazards": "Skały i głazy przy wejściu do wody, bardzo mało miejsc parkingowych",
+      "season": "Marzec-Listopad",
+      "description": "Point break na półwyspie Kullen, gdzie przy silnym wietrze fale sięgają kilku metrów. Sprzęt rozkłada się na łące, ale do wody wchodzi się po kamieniach i skałach, więc to miejsce tylko dla doświadczonych."
+    }
+  },
+  {
+    "name": "Borrby strand",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47969",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.433300,14.236200",
+    "spotInfo": {
+      "type": "Open Baltic beach with two sandbars, chop and waves",
+      "bestWind": "NE, E, SE, S",
+      "waterTemp": "1-20°C",
+      "experience": "Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Strong current",
+      "season": "April-November",
+      "description": "Waves break over two bars: bigger and softer on the outer one, faster on the inner one. A good starting point for a downwinder along the coast to Sandhammaren."
+    },
+    "spotInfoPL": {
+      "type": "Otwarta plaża Bałtyku z dwiema łachami, chop i fale",
+      "bestWind": "NE, E, SE, S",
+      "waterTemp": "1-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Silny prąd",
+      "season": "Kwiecień-Listopad",
+      "description": "Fale łamią się na dwóch łachach: na zewnętrznej są większe i łagodniejsze, na wewnętrznej szybsze. Dobry punkt startu na downwind wzdłuż brzegu do Sandhammaren."
+    }
+  },
+  {
+    "name": "Franks udde",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47965",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.387200,13.575800",
+    "spotInfo": {
+      "type": "Small south-coast beach, chop and waves",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones, sharp shells",
+      "season": "April-November",
+      "description": "A small sandy beach between Trelleborg and Ystad with chop in light wind and good waves once it picks up."
+    },
+    "spotInfoPL": {
+      "type": "Mała plaża na południowym wybrzeżu, chop i fale",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie, ostre muszle",
+      "season": "Kwiecień-Listopad",
+      "description": "Mała piaszczysta plaża między Trelleborgiem a Ystad, z chopem przy słabszym wietrze i dobrą falą, gdy się rozwieje."
+    }
+  },
+  {
+    "name": "Fortuna strand (Rydebäck)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/767691",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.963200,12.757600",
+    "spotInfo": {
+      "type": "Shallow Öresund beach, chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Small stones, stone pier, crowds",
+      "season": "March-November",
+      "description": "A small, clean beach south of Råå near Helsingborg, best in NW. It gets very crowded on good days."
+    },
+    "spotInfoPL": {
+      "type": "Płytka plaża nad Sundem, chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Małe kamienie, kamienny pirs, tłok",
+      "season": "Marzec-Listopad",
+      "description": "Mała, czysta plaża na południe od Råå koło Helsingborga, najlepsza przy NW. W dobre dni robi się tu bardzo tłoczno."
+    }
+  },
+  {
+    "name": "Rydebäck kitestrand",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/99988",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.973100,12.756100",
+    "spotInfo": {
+      "type": "Shallow Öresund beach, chop and small waves",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stay inside the kite zone",
+      "season": "March-November",
+      "description": "A dedicated kite-only zone south of Råå, shallow for about 100 m out. Best in NW and SW, while onshore W is good for cruising along the coast."
+    },
+    "spotInfoPL": {
+      "type": "Płytka plaża nad Sundem, chop i małe fale",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Trzymaj się strefy kite",
+      "season": "Marzec-Listopad",
+      "description": "Wydzielona strefa tylko dla kitesurferów na południe od Råå, płytka na około 100 m od brzegu. Najlepsza przy NW i SW, a dopychający W nadaje się do pływania wzdłuż brzegu."
+    }
+  },
+  {
+    "name": "Gislövshammar",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47970",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.486500,14.316100",
+    "spotInfo": {
+      "type": "Rocky Baltic shore, chop and waves",
+      "bestWind": "N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass and stones",
+      "hazards": "Many stones, fewest in the northern part",
+      "season": "April-November",
+      "description": "One of the best NE wave spots in Österlen, especially after a strong easterly. The northern part is shallower with fewer stones, and there is a large meadow for rigging."
+    },
+    "spotInfoPL": {
+      "type": "Kamienisty brzeg Bałtyku, chop i fale",
+      "bestWind": "N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa i kamienie",
+      "hazards": "Dużo kamieni, najmniej w północnej części",
+      "season": "Kwiecień-Listopad",
+      "description": "Jeden z najlepszych spotów na fale przy NE w Österlen, zwłaszcza po mocnym wschodnim wietrze. Północna część jest płytsza i mniej kamienista, a do rozkładania sprzętu służy duża łąka."
+    }
+  },
+  {
+    "name": "Habo Ljung (Lomma)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500731",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.689200,13.055500",
+    "spotInfo": {
+      "type": "Very shallow Öresund flats, flat water",
+      "bestWind": "S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Pier, kite zones and restricted times",
+      "season": "March-November",
+      "description": "A huge, very shallow area well suited to beginners, with play waves further out in SW and a small flat lagoon to the south. Rig on the grass; daytime parking is paid."
+    },
+    "spotInfoPL": {
+      "type": "Bardzo płytkie mielizny Sundu, płaska woda",
+      "bestWind": "S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Pomost, strefy kite i ograniczenia godzinowe",
+      "season": "Marzec-Listopad",
+      "description": "Ogromny, bardzo płytki obszar dobry dla początkujących, z falą do zabawy dalej od brzegu przy SW i małą płaską laguną na południu. Sprzęt rozkłada się na trawie, parking w dzień jest płatny."
+    }
+  },
+  {
+    "name": "Saxtorp (Hålan)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500737",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.821500,12.922500",
+    "spotInfo": {
+      "type": "Shallow Öresund bay, flat water",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Shifting sandbars",
+      "season": "March-November",
+      "description": "One of the best beginner spots in Sweden, shallow for roughly a kilometre out. The beach is short, but there is a big field behind it for rigging."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka Sundu, płaska woda",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Łachy piasku",
+      "season": "Marzec-Listopad",
+      "description": "Jedno z najlepszych miejsc do nauki w Szwecji, płytkie na mniej więcej kilometr od brzegu. Plaża jest krótka, ale za nią leży duże pole do rozkładania sprzętu."
+    }
+  },
+  {
+    "name": "Kåseberga",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/736606",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.385600,14.073800",
+    "spotInfo": {
+      "type": "Open Baltic beach, chop and waves",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Strong current, deep cold water",
+      "season": "April-November",
+      "description": "A south-facing Österlen beach below the village known for Ales stenar. Current and deep, cold water make it a place for experienced wave riders, and parking is scarce in midsummer."
+    },
+    "spotInfoPL": {
+      "type": "Otwarta plaża Bałtyku, chop i fale",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Silny prąd, głęboka zimna woda",
+      "season": "Kwiecień-Listopad",
+      "description": "Zwrócona na południe plaża Österlen poniżej wsi znanej z Ales stenar. Prąd oraz głęboka, zimna woda sprawiają, że to miejsce dla doświadczonych na fali, a w środku lata brakuje parkingu."
+    }
+  },
+  {
+    "name": "Ljunghusen",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47963",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.388700,12.930200",
+    "spotInfo": {
+      "type": "Shallow sandy beach, chop and waves",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer, pier",
+      "season": "March-November",
+      "description": "A long, narrow beach backed by heath and dunes on the Falsterbo peninsula, with clear water, steady wind and fun waves. Best outside the summer bathing season."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta plaża, chop i fale",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem, pomost",
+      "season": "Marzec-Listopad",
+      "description": "Długa, wąska plaża z wrzosowiskiem i wydmami na półwyspie Falsterbo, z czystą wodą, równym wiatrem i przyjemną falą. Najlepsza poza letnim sezonem kąpielowym."
+    }
+  },
+  {
+    "name": "Lundåkrahamnen (Landskrona)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/155131",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.856600,12.853600",
+    "spotInfo": {
+      "type": "Shallow Öresund bay, flat to chop",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Wind turbines, too shallow at low water",
+      "season": "March-November",
+      "description": "A shallow bay at Landskrona, reached through the marina, whose gate is only open at certain hours. Keep well clear of the wind turbines."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka Sundu, od płaskiej do chopu",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Turbiny wiatrowe, przy niskiej wodzie za płytko",
+      "season": "Marzec-Listopad",
+      "description": "Płytka zatoka przy Landskronie, do której dojeżdża się przez marinę z bramą otwartą tylko w określonych godzinach. Trzymaj się z dala od turbin wiatrowych."
+    }
+  },
+  {
+    "name": "Ribersborg (Malmö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/315977",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.601400,12.961000",
+    "spotInfo": {
+      "type": "Shallow city beach, flat to chop",
+      "bestWind": "W, NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Piers, year-round swimmers by the bathhouse, harbour entrance to the east",
+      "season": "March-November",
+      "description": "Malmö's city beach, with grass for rigging and many piers along the shore. The wind is slightly gusty because of the buildings, and the beach is too busy in summer."
+    },
+    "spotInfoPL": {
+      "type": "Płytka plaża miejska, od płaskiej do chopu",
+      "bestWind": "W, NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Pomosty, kąpiący się przez cały rok przy łaźni, wejście do portu na wschodzie",
+      "season": "Marzec-Listopad",
+      "description": "Miejska plaża Malmö z trawą do rozkładania sprzętu i wieloma pomostami wzdłuż brzegu. Przez zabudowę wiatr bywa lekko szkwalisty, a latem plaża jest zbyt zatłoczona."
+    }
+  },
+  {
+    "name": "Yngsjö havsbad",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/520013",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=55.881900,14.255700",
+    "spotInfo": {
+      "type": "Long sandy Baltic beach, chop and small waves",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Crowded with bathers in summer",
+      "season": "April-November",
+      "description": "A long, narrow beach south of Åhus that works in easterly winds. Busy in summer, quiet the rest of the year."
+    },
+    "spotInfoPL": {
+      "type": "Długa piaszczysta plaża Bałtyku, chop i małe fale",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Latem dużo plażowiczów",
+      "season": "Kwiecień-Listopad",
+      "description": "Długa, wąska plaża na południe od Åhus, działająca przy wschodnich wiatrach. Latem pełna ludzi, poza sezonem spokojna."
+    }
+  },
+  {
+    "name": "Bromölla (Ivösjön)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/1340859",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.067800,14.454200",
+    "spotInfo": {
+      "type": "Shallow freshwater lake, flat to chop",
+      "bestWind": "SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, tight rigging space at high water",
+      "season": "April-November",
+      "description": "A shallow campsite beach on lake Ivösjön, handy for lessons. The rigging area is large at low water and cramped when the level is high."
+    },
+    "spotInfoPL": {
+      "type": "Płytkie jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, mało miejsca przy wysokiej wodzie",
+      "season": "Kwiecień-Listopad",
+      "description": "Płytka plaża przy kempingu nad jeziorem Ivösjön, wygodna do nauki. Przy niskiej wodzie miejsca na sprzęt jest dużo, przy wysokiej robi się ciasno."
+    }
+  },
+  {
+    "name": "Hörvik",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/1068022",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.042400,14.773400",
+    "spotInfo": {
+      "type": "Small sandy beach by a harbour, flat to chop",
+      "bestWind": "NW, N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones on the eastern side, gusty in westerlies",
+      "season": "April-November",
+      "description": "A curved beach just outside Hörvik harbour in Blekinge, best in NNE. The bottom is sandy but not shallow, and bathers have priority in summer."
+    },
+    "spotInfoPL": {
+      "type": "Mała piaszczysta plaża przy porcie, od płaskiej do chopu",
+      "bestWind": "NW, N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie po wschodniej stronie, szkwały przy zachodnim wietrze",
+      "season": "Kwiecień-Listopad",
+      "description": "Zakrzywiona plaża tuż za portem Hörvik w Blekinge, najlepsza przy NNE. Dno jest piaszczyste, ale nie płytkie, a latem pierwszeństwo mają kąpiący się."
+    }
+  },
+  {
+    "name": "Västra Torsö (Sölvesborg)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/929739",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.005300,14.637300",
+    "spotInfo": {
+      "type": "Shallow sandy beach, chop and small waves",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones at the beach ends, swimmers, trees",
+      "season": "April-November",
+      "description": "A large sandy beach with shallow water that suits lessons, best in SSW. It is the summer alternative to nearby Sandviken, where kiting is banned from May to September."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta plaża, chop i małe fale",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie na końcach plaży, kąpiący się, drzewa",
+      "season": "Kwiecień-Listopad",
+      "description": "Duża piaszczysta plaża z płytką wodą, dobra do nauki, najlepsza przy SSW. Latem zastępuje pobliskie Sandviken, gdzie od maja do września pływanie jest zakazane."
+    }
+  },
+  {
+    "name": "Björkäng",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47947",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.007500,12.348500",
+    "spotInfo": {
+      "type": "Large shallow area, flat to chop",
+      "bestWind": "SE, S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, bird reserve north of the campsite",
+      "season": "March-November",
+      "description": "A big shallow area between Varberg and Falkenberg that is very good for beginners. Stay south of the campsite beach: north of it kiting within 200 m of land is banned all year."
+    },
+    "spotInfoPL": {
+      "type": "Duży płytki obszar, od płaskiej do chopu",
+      "bestWind": "SE, S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, rezerwat ptaków na północ od kempingu",
+      "season": "Marzec-Listopad",
+      "description": "Duży płytki obszar między Varbergiem a Falkenbergiem, bardzo dobry dla początkujących. Trzymaj się na południe od plaży kempingu: na północ od niej kite bliżej niż 200 m od lądu jest zakazany przez cały rok."
+    }
+  },
+  {
+    "name": "Rågelund",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/499950",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.332200,12.152900",
+    "spotInfo": {
+      "type": "Shallow sandy beach, flat to chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Stones in the shallows, pier",
+      "season": "March-November",
+      "description": "The home spot of Gothenburg's kiters: a long, wide beach with standing depth and grass for rigging. Pay for parking at the campsite kiosk, which helps keep the spot open."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta plaża, od płaskiej do chopu",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kamienie na płyciźnie, pomost",
+      "season": "Marzec-Listopad",
+      "description": "Domowy spot kiterów z Göteborga: długa, szeroka plaża ze stojącą wodą i trawą do rozkładania sprzętu. Za parking płaci się w kiosku kempingu, co pomaga utrzymać spot otwartym."
+    }
+  },
+  {
+    "name": "Åsa Stenudden",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47943",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.337300,12.086900",
+    "spotInfo": {
+      "type": "Reef break, down-the-line waves",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Fist-sized stones under water, reef",
+      "season": "March-November",
+      "description": "A wave spot over a reef, best in WSW after a night of strong wind and most reliable in autumn. Do not drive down the private marina road, or the spot may be closed; many kiters choose Rågelund instead."
+    },
+    "spotInfoPL": {
+      "type": "Fala na rafie, jazda down the line",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Kamienie i skały",
+      "hazards": "Kamienie wielkości pięści pod wodą, rafa",
+      "season": "Marzec-Listopad",
+      "description": "Spot falowy na rafie, najlepszy przy WSW po nocy z silnym wiatrem, najpewniejszy jesienią. Nie zjeżdżaj prywatną drogą do mariny, bo spot może zostać zamknięty; wielu kiterów wybiera zamiast niego Rågelund."
+    }
+  },
+  {
+    "name": "Vilshärad",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47949",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.699300,12.685500",
+    "spotInfo": {
+      "type": "Shallow open beach, chop and waves",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones",
+      "season": "March-November",
+      "description": "Waves of around 2 m often break on the sandbar here, more after a strong westerly, and it tends to be the windiest beach near Halmstad. Launch further north in summer."
+    },
+    "spotInfoPL": {
+      "type": "Płytka otwarta plaża, chop i fale",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie",
+      "season": "Marzec-Listopad",
+      "description": "Na łasze często łamią się tu fale około 2 m, a po mocnym zachodnim wietrze większe; to zwykle najbardziej wietrzna plaża koło Halmstad. Latem startuj dalej na północ."
+    }
+  },
+  {
+    "name": "Mellbystrand",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/851935",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.504700,12.940200",
+    "spotInfo": {
+      "type": "Long shallow sandy beach, flat to chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, cars on the beach, summer kite zone",
+      "season": "March-November",
+      "description": "A long beach on Laholm Bay, shallow for about 100 m out. A special surf zone applies in summer; the rest of the year there is plenty of room, and autumn to spring is windiest."
+    },
+    "spotInfoPL": {
+      "type": "Długa płytka piaszczysta plaża, od płaskiej do chopu",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, samochody na plaży, letnia strefa kite",
+      "season": "Marzec-Listopad",
+      "description": "Długa plaża nad zatoką Laholm, płytka na około 100 m od brzegu. Latem obowiązuje wydzielona strefa, przez resztę roku miejsca jest dużo, a najmocniej wieje od jesieni do wiosny."
+    }
+  },
+  {
+    "name": "Lagans mynning",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/87517",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.551300,12.946300",
+    "spotInfo": {
+      "type": "River mouth, flat water and small waves",
+      "bestWind": "S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "River current",
+      "season": "March-November",
+      "description": "The mouth of the river Lagan, where you choose between flat water in the river and waves where it meets the sea. A clean beach by a nature reserve, with lots of room."
+    },
+    "spotInfoPL": {
+      "type": "Ujście rzeki, płaska woda i małe fale",
+      "bestWind": "S, SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Prąd rzeczny",
+      "season": "Marzec-Listopad",
+      "description": "Ujście rzeki Lagan, gdzie do wyboru jest płaska woda w rzece i fale tam, gdzie wpada do morza. Czysta plaża przy rezerwacie przyrody, z dużą ilością miejsca."
+    }
+  },
+  {
+    "name": "Getskär (Stenungsund)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/320197",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.016300,11.802200",
+    "spotInfo": {
+      "type": "Sheltered shallow bay, flat water",
+      "bestWind": "SW",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Rocky edge at the waterline",
+      "season": "April-October",
+      "description": "Rock formations further out keep the water very flat here. There is a big lawn for rigging, but only SW is clean and other directions are gusty."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięta płytka zatoka, płaska woda",
+      "bestWind": "SW",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Skalisty brzeg przy wodzie",
+      "season": "Kwiecień-Październik",
+      "description": "Formacje skalne dalej od brzegu sprawiają, że woda jest tu bardzo płaska. Do rozkładania sprzętu jest duży trawnik, ale czysto wieje tylko z SW, inne kierunki są szkwaliste."
+    }
+  },
+  {
+    "name": "Anrås (Stenungsund)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/269190",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.001700,11.808600",
+    "spotInfo": {
+      "type": "Sheltered coast, flat to chop",
+      "bestWind": "SW",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Stones",
+      "season": "April-October",
+      "description": "A small grass launch near Stenungsund, a couple of kilometres south of Getskär, that works in south-westerly wind."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięte wybrzeże, od płaskiej do chopu",
+      "bestWind": "SW",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Kamienie",
+      "season": "Kwiecień-Październik",
+      "description": "Mały start z trawy koło Stenungsund, parę kilometrów na południe od Getskär, działający przy południowo-zachodnim wietrze."
+    }
+  },
+  {
+    "name": "Hönö brofästet",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47939",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.678300,11.667700",
+    "spotInfo": {
+      "type": "Rocky archipelago coast, chop and waves",
+      "bestWind": "E, SE, S",
+      "waterTemp": "2-20°C",
+      "experience": "Advanced",
+      "launch": "Flat rocks",
+      "hazards": "Rocks, noticeable current between the islands",
+      "season": "April-October",
+      "description": "A play wave breaks over a sandbank just before the bridge to Fotö. It is the alternative on Hönö when the wind is not westerly."
+    },
+    "spotInfoPL": {
+      "type": "Skaliste wybrzeże archipelagu, chop i fale",
+      "bestWind": "E, SE, S",
+      "waterTemp": "2-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Płaskie skały",
+      "hazards": "Skały, wyczuwalny prąd między wyspami",
+      "season": "Kwiecień-Październik",
+      "description": "Fala do zabawy łamie się na łasze tuż przed mostem na Fotö. To alternatywa na Hönö, gdy nie wieje z zachodu."
+    }
+  },
+  {
+    "name": "Hönö Lappösund",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47938",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.695000,11.626400",
+    "spotInfo": {
+      "type": "Sheltered coves with outer reefs, flat to waves",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Advanced",
+      "launch": "Sand and rocks",
+      "hazards": "Reefs, rocks",
+      "season": "April-October",
+      "description": "A small beach among rocks in the Gothenburg archipelago, with reliable wind in summer and autumn. Freeride in the bay below the rocks; in strong SW waves break over the reefs."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięte zatoczki z rafami, od płaskiej do fal",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "2-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Piasek i skały",
+      "hazards": "Rafy, skały",
+      "season": "Kwiecień-Październik",
+      "description": "Mała plaża wśród skał w archipelagu Göteborga, z pewnym wiatrem latem i jesienią. W zatoce pod skałami pływa się freeride, a przy mocnym SW fale łamią się na rafach."
+    }
+  },
+  {
+    "name": "Björlanda Kile (Göteborg)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47936",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.760000,11.810000",
+    "spotInfo": {
+      "type": "Shallow bay, flat water",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Boat traffic, abrupt edge into the marina channel, stones",
+      "season": "April-October",
+      "description": "A shallow bay on Hisingen that works all year when the sea breeze strengthens a westerly. The launch is only a few metres of sand and is shared with sunbathers in summer."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka, płaska woda",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Ruch łodzi, nagły uskok do toru mariny, kamienie",
+      "season": "Kwiecień-Październik",
+      "description": "Płytka zatoka na Hisingen, działająca cały rok, gdy bryza wzmacnia zachodni wiatr. Start to tylko kilka metrów piasku, latem dzielone z plażowiczami."
+    }
+  },
+  {
+    "name": "Åminne (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47980",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.615000,18.764900",
+    "spotInfo": {
+      "type": "Shallow sandy bay, chop and small waves",
+      "bestWind": "NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "May-October",
+      "description": "A wide east-coast beach with plenty of room and a shallow start, good in easterlies that the sea breeze often strengthens. The quieter Vitsand beach is right next door."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta zatoka, chop i małe fale",
+      "bestWind": "NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Maj-Październik",
+      "description": "Szeroka plaża na wschodnim wybrzeżu z dużą ilością miejsca i płytkim wejściem, dobra przy wschodnich wiatrach, często wzmacnianych bryzą. Tuż obok leży spokojniejsza plaża Vitsand."
+    }
+  },
+  {
+    "name": "Gnisvärd (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47972",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.500300,18.115100",
+    "spotInfo": {
+      "type": "Shallow water inside a reef, flat",
+      "bestWind": "W",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Large stones to the south, kite zones",
+      "season": "May-October",
+      "description": "Shallow and very flat inside the reef in westerly wind. Space is limited, so with more than five to seven riders move south towards Tofta; enter just south of the harbour."
+    },
+    "spotInfoPL": {
+      "type": "Płytka woda za rafą, płasko",
+      "bestWind": "W",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Duże kamienie na południu, strefy kite",
+      "season": "Maj-Październik",
+      "description": "Przy zachodnim wietrze płytko i bardzo płasko za rafą. Miejsca jest mało, więc powyżej 5-7 osób lepiej przenieść się na południe w stronę Tofty; do wody wchodzi się tuż na południe od portu."
+    }
+  },
+  {
+    "name": "Holmhällar (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47976",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.929600,18.271600",
+    "spotInfo": {
+      "type": "Shallow sandy beach, flat to chop",
+      "bestWind": "E, SE, S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Sea stack rocks near the shore",
+      "season": "May-October",
+      "description": "A long beach with clear water at the southern end of Gotland, rideable in every southerly direction. There are waves to jump and flat water in the lee of the island Heligholmen."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta plaża, od płaskiej do chopu",
+      "bestWind": "E, SE, S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Skalne ostańce przy brzegu",
+      "season": "Maj-Październik",
+      "description": "Długa plaża z czystą wodą na południowym krańcu Gotlandii, działająca przy wszystkich południowych kierunkach. Są fale do skakania i płaska woda w osłonie wyspy Heligholmen."
+    }
+  },
+  {
+    "name": "Ireviken (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47985",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.841500,18.598700",
+    "spotInfo": {
+      "type": "Beach break, chop and small waves",
+      "bestWind": "NW, N",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Deep water close to shore, gusty near land",
+      "season": "May-October",
+      "description": "A beach break halfway between Visby and Fårö that comes alive in strong NW. The onshore wind is gusty by the beach but steadier further out; park at the harbour and walk north."
+    },
+    "spotInfoPL": {
+      "type": "Beach break, chop i małe fale",
+      "bestWind": "NW, N",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Głęboko tuż przy brzegu, szkwały przy lądzie",
+      "season": "Maj-Październik",
+      "description": "Beach break w połowie drogi między Visby a Fårö, który ożywa przy mocnym NW. Dopychający wiatr przy plaży jest szkwalisty, dalej równiejszy; zaparkuj w porcie i idź na północ."
+    }
+  },
+  {
+    "name": "Kovik (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500743",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.407600,18.157100",
+    "spotInfo": {
+      "type": "Shallow bay, flat water",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Large stones to the north, seaweed further out",
+      "season": "May-October",
+      "description": "A shallow bay with very flat water for all levels, by an old fishing village museum run by volunteers: keep it tidy and use the marked car park. More than five to seven riders is a crowd."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka, płaska woda",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Duże kamienie na północy, dalej wodorosty",
+      "season": "Maj-Październik",
+      "description": "Płytka zatoka z bardzo płaską wodą dla każdego poziomu, przy skansenie rybackim prowadzonym przez wolontariuszy: zachowaj porządek i parkuj w wyznaczonym miejscu. Powyżej 5-7 osób robi się tłoczno."
+    }
+  },
+  {
+    "name": "Lausvik (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47977",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.292000,18.663800",
+    "spotInfo": {
+      "type": "Large shallow bay, flat to chop",
+      "bestWind": "NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass",
+      "hazards": "Small shore waves in strong onshore wind",
+      "season": "May-October",
+      "description": "A big bay south of Ljugarn, popular with kiters because every easterly blows cross-shore to onshore. Standing depth and land downwind add a margin of safety."
+    },
+    "spotInfoPL": {
+      "type": "Duża płytka zatoka, od płaskiej do chopu",
+      "bestWind": "NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Małe fale przy brzegu przy mocnym dopychającym wietrze",
+      "season": "Maj-Październik",
+      "description": "Duża zatoka na południe od Ljugarn, lubiana przez kiterów, bo każdy wschodni wiatr wieje tu bocznie lub dopychająco. Stojąca woda i ląd po zawietrznej dają margines bezpieczeństwa."
+    }
+  },
+  {
+    "name": "Sandviken (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/138800",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.399000,18.869200",
+    "spotInfo": {
+      "type": "Sandy bay with a beach break, flat to chop",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "May-October",
+      "description": "A roomy sandy beach near Katthammarsvik with both a standing-depth area and a normal beach break. It sees fewer summer visitors than you might expect."
+    },
+    "spotInfoPL": {
+      "type": "Piaszczysta zatoka z beach breakiem, od płaskiej do chopu",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Maj-Październik",
+      "description": "Przestronna piaszczysta plaża koło Katthammarsvik, z obszarem stojącej wody i zwykłym beach breakiem. Latem jest tu mniej ludzi, niż można by się spodziewać."
+    }
+  },
+  {
+    "name": "Tjurudden, Vivesholm (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500744",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.395500,18.169600",
+    "spotInfo": {
+      "type": "Low headland, flat water",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass and pebbles",
+      "hazards": "Large stones to the north and east, offshore wind on the flat side",
+      "season": "May-October",
+      "description": "A low headland that gives flat water in offshore wind. There is no beach, you rig on the grass, and it holds around 15 riders."
+    },
+    "spotInfoPL": {
+      "type": "Niski cypel, płaska woda",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa i żwir",
+      "hazards": "Duże kamienie na północy i wschodzie, odbrzegowy wiatr po płaskiej stronie",
+      "season": "Maj-Październik",
+      "description": "Niski cypel dający płaską wodę przy odbrzegowym wietrze. Nie ma plaży, sprzęt rozkłada się na trawie, a mieści się tu około 15 osób."
+    }
+  },
+  {
+    "name": "Västergarn (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/810034",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.436700,18.142700",
+    "spotInfo": {
+      "type": "Shallow bay by a harbour, flat to chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Harbour pier",
+      "season": "May-October",
+      "description": "A shallow launch by the small harbour at Västergarn on Gotland's west coast, working in southerly to westerly wind."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka przy porcie, od płaskiej do chopu",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Pirs portowy",
+      "season": "Maj-Październik",
+      "description": "Płytki start przy małym porcie Västergarn na zachodnim wybrzeżu Gotlandii, działający przy wiatrach od południowego do zachodniego."
+    }
+  },
+  {
+    "name": "Visby Kallbadhuset (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47971",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.645000,18.290000",
+    "spotInfo": {
+      "type": "Town seafront, chop and swell",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "1-20°C",
+      "experience": "Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Rocks, concrete jetty, pier",
+      "season": "May-October",
+      "description": "A launch in front of Visby old town, just north of the harbour, best when a strong NW builds swell. You start from a concrete jetty or between the stones, which takes experience."
+    },
+    "spotInfoPL": {
+      "type": "Nabrzeże miejskie, chop i rozkołys",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "1-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Kamienie i skały",
+      "hazards": "Skały, betonowy pomost, pirs",
+      "season": "Maj-Październik",
+      "description": "Start przed starówką Visby, tuż na północ od portu, najlepszy, gdy mocny NW buduje rozkołys. Startuje się z betonowego pomostu albo spomiędzy kamieni, co wymaga doświadczenia."
+    }
+  },
+  {
+    "name": "Faludden (Gotland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500742",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.032200,18.343300",
+    "spotInfo": {
+      "type": "Sheltered shallow bay, flat water",
+      "bestWind": "N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Breakwater, reef further out",
+      "season": "May-October",
+      "description": "A remote east-coast spot with flat, standing-depth water inside the bay, good for beginners in easterlies. In S to SW small waves break over a reef further out."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięta płytka zatoka, płaska woda",
+      "bestWind": "N, NE, E",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Falochron, rafa dalej od brzegu",
+      "season": "Maj-Październik",
+      "description": "Odludny spot na wschodnim wybrzeżu z płaską, stojącą wodą w zatoce, dobry dla początkujących przy wschodnich wiatrach. Przy S i SW małe fale łamią się na rafie dalej od brzegu."
+    }
+  },
+  {
+    "name": "Ekeviken (Fårö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47983",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.973200,19.251300",
+    "spotInfo": {
+      "type": "Shallow sandy bay, chop and small waves",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "May-October",
+      "description": "A kilometre of sand on the north side of Fårö, shallow near land and with waves in northerlies. The natural counterpart to Sudersand, which faces south."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta zatoka, chop i małe fale",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Maj-Październik",
+      "description": "Kilometr piasku po północnej stronie Fårö, płytko przy brzegu i z falą przy północnych wiatrach. Naturalne uzupełnienie Sudersand, które jest zwrócone na południe."
+    }
+  },
+  {
+    "name": "Skalasand (Fårö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/380972",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.957700,19.332200",
+    "spotInfo": {
+      "type": "Sandy beach by a point, chop and waves",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Heavier waves than at Sudersand",
+      "season": "May-October",
+      "description": "The beach on the way to the Fårö lighthouse, a well-known surf break where swell wraps around the point. Wind sports work in SE to SW only."
+    },
+    "spotInfoPL": {
+      "type": "Piaszczysta plaża przy cyplu, chop i fale",
+      "bestWind": "SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Mocniejsza fala niż w Sudersand",
+      "season": "Maj-Październik",
+      "description": "Plaża w drodze do latarni na Fårö, znany surfingowy break, gdzie fala zawija wokół cypla. Sporty wiatrowe działają tu tylko przy SE-SW."
+    }
+  },
+  {
+    "name": "Broa (Fårösund)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/559395",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.870100,19.079800",
+    "spotInfo": {
+      "type": "Strait between Gotland and Fårö, chop",
+      "bestWind": "N",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Car ferry, breakwater",
+      "season": "May-October",
+      "description": "A beach just north of the ferry landing on the Fårö side of the strait, for northerly wind. Keep well clear of the ferry."
+    },
+    "spotInfoPL": {
+      "type": "Cieśnina między Gotlandią a Fårö, chop",
+      "bestWind": "N",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Prom samochodowy, falochron",
+      "season": "Maj-Październik",
+      "description": "Plaża tuż na północ od przystani promowej po stronie Fårö, na północny wiatr. Trzymaj się z dala od promu."
+    }
+  },
+  {
+    "name": "Ängjärnsudden (Öland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47991",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.312500,17.146600",
+    "spotInfo": {
+      "type": "Long sandy beach, chop and waves",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and pebbles",
+      "hazards": "Exposed coast, cold water",
+      "season": "May-October",
+      "description": "A long beach at the northern tip of Öland with fun waves in easterly wind. Summers are light; autumn is the windiest time."
+    },
+    "spotInfoPL": {
+      "type": "Długa piaszczysta plaża, chop i fale",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i żwir",
+      "hazards": "Odsłonięte wybrzeże, zimna woda",
+      "season": "Maj-Październik",
+      "description": "Długa plaża na północnym krańcu Olandii z przyjemną falą przy wschodnim wietrze. Latem wieje słabo, najmocniej jesienią."
+    }
+  },
+  {
+    "name": "Haga Park / Sandbergen (Öland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47986",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.575300,16.404100",
+    "spotInfo": {
+      "type": "Wide shallow strait, flat to chop",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass and pebbles",
+      "hazards": "Pine trees by the shore, do not self-launch or self-land",
+      "season": "May-October",
+      "description": "The Kalmar Strait side of Öland, shallow for hundreds of metres over sand and home to a large windsurfing club. Kiters keep to Sandbergen, about 700 m south of the campsite, and launch out in the shallows away from the trees."
+    },
+    "spotInfoPL": {
+      "type": "Szeroka płytka cieśnina, od płaskiej do chopu",
+      "bestWind": "S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa i żwir",
+      "hazards": "Sosny przy brzegu, nie startuj i nie ląduj sam",
+      "season": "Maj-Październik",
+      "description": "Strona Olandii nad cieśniną Kalmarską, płytka na setki metrów nad piaskiem, siedziba dużego klubu windsurfingowego. Kiterzy trzymają się Sandbergen, około 700 m na południe od kempingu, i startują na płyciźnie z dala od drzew."
+    }
+  },
+  {
+    "name": "Högby fyr (Öland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/658575",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.147300,17.046300",
+    "spotInfo": {
+      "type": "Shallow sandy bay, flat water",
+      "bestWind": "NE, E, SE, S",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "May-October",
+      "description": "A shallow beach by the Högby lighthouse on Öland's east coast, with very flat water in north-easterly wind."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta zatoka, płaska woda",
+      "bestWind": "NE, E, SE, S",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Maj-Październik",
+      "description": "Płytka plaża przy latarni Högby na wschodnim wybrzeżu Olandii, z bardzo płaską wodą przy północno-wschodnim wietrze."
+    }
+  },
+  {
+    "name": "Köpingsvik, Klinta (Öland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500739",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.882900,16.719500",
+    "spotInfo": {
+      "type": "Large very shallow bay, flat water",
+      "bestWind": "NW, N",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, gusty outside the right direction",
+      "season": "May-October",
+      "description": "A big shallow bay a few kilometres north of Borgholm, lively with campsites and restaurants. In strong N to NW, ramps of 1 to 1.5 m build for experienced riders."
+    },
+    "spotInfoPL": {
+      "type": "Duża, bardzo płytka zatoka, płaska woda",
+      "bestWind": "NW, N",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, szkwały przy innych kierunkach",
+      "season": "Maj-Październik",
+      "description": "Duża płytka zatoka kilka kilometrów na północ od Borgholmu, pełna kempingów i restauracji. Przy mocnym N-NW tworzą się rampy 1-1,5 m dla doświadczonych."
+    }
+  },
+  {
+    "name": "Nedre Ålebäck (Öland)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47989",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.605300,16.701500",
+    "spotInfo": {
+      "type": "Narrow beach with a reef, chop and small waves",
+      "bestWind": "N, NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones just under the surface, reef, jetty",
+      "season": "May-October",
+      "description": "About 700 m of narrow beach on Öland's east coast that works on easterly days, with a reef break good for jumping. The easy launch hides submerged stones, so it is not for beginners."
+    },
+    "spotInfoPL": {
+      "type": "Wąska plaża z rafą, chop i małe fale",
+      "bestWind": "N, NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie tuż pod powierzchnią, rafa, pomost",
+      "season": "Maj-Październik",
+      "description": "Około 700 m wąskiej plaży na wschodnim wybrzeżu Olandii, działającej przy wschodnim wietrze, z falą na rafie dobrą do skoków. Wygodny start jest mylący: kamienie pod wodą wykluczają początkujących."
+    }
+  },
+  {
+    "name": "Bergkvara",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/198665",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.378100,16.092100",
+    "spotInfo": {
+      "type": "Narrow Baltic bay, flat water",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Rocks far out, deep outside the inner bay",
+      "season": "April-November",
+      "description": "A narrow bay on the Kalmar Strait with flat water, shallow only in its innermost part. There is a toilet and shower by the rigging area in summer."
+    },
+    "spotInfoPL": {
+      "type": "Wąska zatoka Bałtyku, płaska woda",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Skały daleko od brzegu, głęboko poza wewnętrzną zatoką",
+      "season": "Kwiecień-Listopad",
+      "description": "Wąska zatoka nad cieśniną Kalmarską z płaską wodą, płytka tylko w najgłębszej części. Latem przy miejscu na sprzęt działa toaleta i prysznic."
+    }
+  },
+  {
+    "name": "Gisslevik (Torhamn)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/173320",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.102600,15.818600",
+    "spotInfo": {
+      "type": "Shallow sandy bay, flat to chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, stones, trees; no riding in the bathing area",
+      "season": "April-November",
+      "description": "A sandy campsite beach in eastern Blekinge, used mostly by windsurfers and full in summer. Local kiters often prefer nearby Torhamns udde."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta zatoka, od płaskiej do chopu",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, kamienie, drzewa; zakaz pływania w kąpielisku",
+      "season": "Kwiecień-Listopad",
+      "description": "Piaszczysta plaża przy kempingu we wschodnim Blekinge, używana głównie przez windsurferów i pełna latem. Miejscowi kiterzy często wolą pobliski Torhamns udde."
+    }
+  },
+  {
+    "name": "Lindö udde (Ronneby)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/1097366",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.119200,15.348800",
+    "spotInfo": {
+      "type": "Exposed rocky point, chop and waves",
+      "bestWind": "SW",
+      "waterTemp": "1-20°C",
+      "experience": "Advanced",
+      "launch": "Grass",
+      "hazards": "Stones on the way in and out, rocks",
+      "season": "April-November",
+      "description": "A wave spot south of Ronneby that often has big waves in south-westerlies. You have to get past stones both going out and coming in."
+    },
+    "spotInfoPL": {
+      "type": "Odsłonięty skalisty cypel, chop i fale",
+      "bestWind": "SW",
+      "waterTemp": "1-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Trawa",
+      "hazards": "Kamienie przy wejściu i wyjściu, skały",
+      "season": "Kwiecień-Listopad",
+      "description": "Spot falowy na południe od Ronneby, często z dużą falą przy południowo-zachodnim wietrze. Zarówno wypływając, jak i wracając trzeba ominąć kamienie."
+    }
+  },
+  {
+    "name": "Hasslö Yxnaviken (Karlskrona)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/753041",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.096800,15.469600",
+    "spotInfo": {
+      "type": "Small shallow bay, flat water",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "A few stones near land, bushes, tight space",
+      "season": "April-November",
+      "description": "A small bathing beach on the island of Hasslö with flat, shallow water that suits lessons, best in SE. It is cramped: two kites fit comfortably."
+    },
+    "spotInfoPL": {
+      "type": "Mała płytka zatoka, płaska woda",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "1-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kilka kamieni przy brzegu, krzaki, mało miejsca",
+      "season": "Kwiecień-Listopad",
+      "description": "Małe kąpielisko na wyspie Hasslö z płaską, płytką wodą dobrą do nauki, najlepsze przy SE. Jest ciasno: swobodnie mieszczą się dwa latawce."
+    }
+  },
+  {
+    "name": "Saltö havsbad (Karlskrona)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/6732",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.166300,15.563500",
+    "spotInfo": {
+      "type": "City beach in the archipelago, chop",
+      "bestWind": "SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Boat traffic, jetty; banned during the bathing season",
+      "season": "April-November",
+      "description": "A municipal beach in Karlskrona: get out past the jetty to open water and watch for boats. Surfing is banned here during the bathing season."
+    },
+    "spotInfoPL": {
+      "type": "Plaża miejska w archipelagu, chop",
+      "bestWind": "SW, W",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Ruch łodzi, pomost; zakaz w sezonie kąpielowym",
+      "season": "Kwiecień-Listopad",
+      "description": "Miejska plaża w Karlskronie: trzeba wypłynąć za pomost na otwartą wodę i uważać na łodzie. W sezonie kąpielowym obowiązuje zakaz pływania."
+    }
+  },
+  {
+    "name": "Stumholmen (Karlskrona)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/97860",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=56.158200,15.600500",
+    "spotInfo": {
+      "type": "Archipelago water, chop and small waves",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Aspö ferry, boat traffic, rocks",
+      "season": "April-November",
+      "description": "A grass launch on Stumholmen island in central Karlskrona and a good starting point for long runs into the archipelago. The Aspö ferry passes right outside."
+    },
+    "spotInfoPL": {
+      "type": "Wody archipelagu, chop i małe fale",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "1-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Prom na Aspö, ruch łodzi, skały",
+      "season": "Kwiecień-Listopad",
+      "description": "Start z trawy na wyspie Stumholmen w centrum Karlskrony, dobry punkt wyjścia do długich halsów po archipelagu. Tuż obok przepływa prom na Aspö."
+    }
+  },
+  {
+    "name": "Byggningen (Studsvik)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/267256",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.777900,17.389500",
+    "spotInfo": {
+      "type": "Long shallow sandy beach, flat to chop",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers; keep right when leaving the beach",
+      "season": "April-October",
+      "description": "One of the biggest and best kite beaches south of Stockholm, with fine sand, a long shallow shelf and free parking near Nyköping. Best in easterlies."
+    },
+    "spotInfoPL": {
+      "type": "Długa płytka piaszczysta plaża, od płaskiej do chopu",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się; wypływając, trzymaj się prawej strony",
+      "season": "Kwiecień-Październik",
+      "description": "Jedna z największych i najlepszych plaż kite na południe od Sztokholmu, z drobnym piaskiem, długą płycizną i darmowym parkingiem koło Nyköping. Najlepsza przy wschodnich wiatrach."
+    }
+  },
+  {
+    "name": "Brandalsund (Järna)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/406876",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.102600,17.678600",
+    "spotInfo": {
+      "type": "Shallow sheltered beach, flat to chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, gusty wind; do not ride in the bathing season",
+      "season": "April-October",
+      "description": "A wide beach near Södertälje, shallow and sandy for about 50 m, with free parking and grass for rigging. Works in southerly and westerly wind, though often gusty."
+    },
+    "spotInfoPL": {
+      "type": "Płytka osłonięta plaża, od płaskiej do chopu",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, szkwalisty wiatr; nie pływaj w sezonie kąpielowym",
+      "season": "Kwiecień-Październik",
+      "description": "Szeroka plaża koło Södertälje, płytka i piaszczysta na około 50 m, z darmowym parkingiem i trawą do rozkładania sprzętu. Działa przy południowym i zachodnim wietrze, choć często szkwalistym."
+    }
+  },
+  {
+    "name": "Fifång (Trosa)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/192835",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.861000,17.694800",
+    "spotInfo": {
+      "type": "Archipelago island, chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Pebbles",
+      "hazards": "Rocks, boat access only",
+      "season": "April-October",
+      "description": "An island in the Trosa archipelago that can only be reached by boat, working in southerly to westerly wind."
+    },
+    "spotInfoPL": {
+      "type": "Wyspa w archipelagu, chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Żwir",
+      "hazards": "Skały, dostęp tylko łodzią",
+      "season": "Kwiecień-Październik",
+      "description": "Wyspa w archipelagu Trosa, dostępna tylko łodzią, działająca przy wietrze od południowego do zachodniego."
+    }
+  },
+  {
+    "name": "Fituna",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47992",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.055300,17.744200",
+    "spotInfo": {
+      "type": "Narrow sea inlet, flat to chop",
+      "bestWind": "S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Trees down to the waterline, tiny stony launch",
+      "season": "April-October",
+      "description": "A sea inlet south of Stockholm that behaves like a lake and accelerates southerly wind. The stony beach is tiny and lined with trees, so kites are launched from the water."
+    },
+    "spotInfoPL": {
+      "type": "Wąska zatoka morska, od płaskiej do chopu",
+      "bestWind": "S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Kamienie i skały",
+      "hazards": "Drzewa aż do linii wody, maleńki kamienisty start",
+      "season": "Kwiecień-Październik",
+      "description": "Morska zatoka na południe od Sztokholmu, która zachowuje się jak jezioro i przyspiesza południowy wiatr. Kamienista plaża jest maleńka i otoczona drzewami, więc latawce startuje się z wody."
+    }
+  },
+  {
+    "name": "Dalarö Schweitzerbadet",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47997",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.137700,18.400300",
+    "spotInfo": {
+      "type": "Archipelago bay, flat to chop",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Stones near the shore and under water, pier; separate zones in summer",
+      "season": "April-October",
+      "description": "A classic Stockholm spot where SW accelerates between the mainland and the islands; other directions are gusty. Kiters launch from the middle of the small beach, and from mid-June to mid-August kite and bathing areas are separated."
+    },
+    "spotInfoPL": {
+      "type": "Zatoka w archipelagu, od płaskiej do chopu",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kamienie przy brzegu i pod wodą, pirs; latem osobne strefy",
+      "season": "Kwiecień-Październik",
+      "description": "Klasyczny spot Sztokholmu, gdzie SW przyspiesza między lądem a wyspami, a inne kierunki są szkwaliste. Kiterzy startują ze środka małej plaży, a od połowy czerwca do połowy sierpnia strefy kite i kąpieli są rozdzielone."
+    }
+  },
+  {
+    "name": "Erstaviken (Stockholm)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/213240",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.269700,18.252700",
+    "spotInfo": {
+      "type": "Shallow bay, flat to chop",
+      "bestWind": "SE",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass",
+      "hazards": "Trees and rocks beside the launch",
+      "season": "April-October",
+      "description": "A bay close to Stockholm, between Älta and Saltsjö-Duvnäs, that works only in SE. There is no sand but plenty of grass."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka, od płaskiej do chopu",
+      "bestWind": "SE",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Drzewa i skały obok startu",
+      "season": "Kwiecień-Październik",
+      "description": "Zatoka blisko Sztokholmu, między Ältą a Saltsjö-Duvnäs, działająca tylko przy SE. Piasku nie ma, za to trawy jest pod dostatkiem."
+    }
+  },
+  {
+    "name": "Björkvik (Ingarö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/509193",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.220500,18.538100",
+    "spotInfo": {
+      "type": "Archipelago bay, flat to chop",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Divers: watch for bubbles; swimmers",
+      "season": "April-October",
+      "description": "A Stockholm archipelago spot with kickers up to 1.5 m. Kiters use two sandy launches about 500 m west and east of the bathing area, which is also a very busy dive site."
+    },
+    "spotInfoPL": {
+      "type": "Zatoka w archipelagu, od płaskiej do chopu",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Nurkowie: uważaj na bąble; kąpiący się",
+      "season": "Kwiecień-Październik",
+      "description": "Spot w archipelagu sztokholmskim z kickerami do 1,5 m. Kiterzy korzystają z dwóch piaszczystych startów około 500 m na zachód i wschód od kąpieliska, które jest też bardzo popularnym miejscem nurkowym."
+    }
+  },
+  {
+    "name": "Sandarna (Ingarö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/870223",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.217600,18.528200",
+    "spotInfo": {
+      "type": "Shallow sandy bay, flat to chop",
+      "bestWind": "E, SE, S",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, rocks, trees; great care from 15 June to 15 August",
+      "season": "April-October",
+      "description": "A smaller beach about 40 minutes from Stockholm with a long shallow sandy bottom. A good alternative when it blows from the south and Dalarö is full."
+    },
+    "spotInfoPL": {
+      "type": "Płytka piaszczysta zatoka, od płaskiej do chopu",
+      "bestWind": "E, SE, S",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, skały, drzewa; duża ostrożność od 15 czerwca do 15 sierpnia",
+      "season": "Kwiecień-Październik",
+      "description": "Mniejsza plaża około 40 minut od Sztokholmu z długim, płytkim piaszczystym dnem. Dobra alternatywa, gdy wieje z południa, a Dalarö jest pełne."
+    }
+  },
+  {
+    "name": "Kapellskär",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/313",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.716900,19.066100",
+    "spotInfo": {
+      "type": "Exposed archipelago coast, flat to chop",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Flat rocks",
+      "hazards": "Large ferries, their wake and wind shadow, jetty",
+      "season": "April-October",
+      "description": "An exposed spot east of Norrtälje that gets more wind than most places around Stockholm. Rig on the grass and launch a little further south-west around the point."
+    },
+    "spotInfoPL": {
+      "type": "Odsłonięte wybrzeże archipelagu, od płaskiej do chopu",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Płaskie skały",
+      "hazards": "Duże promy, ich fala i cień wiatrowy, pomost",
+      "season": "Kwiecień-Październik",
+      "description": "Odsłonięty spot na wschód od Norrtälje, gdzie wieje mocniej niż w większości miejsc wokół Sztokholmu. Sprzęt rozkłada się na trawie, a startuje nieco dalej na południowy zachód, za cyplem."
+    }
+  },
+  {
+    "name": "Skälåker (Gålö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47996",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.099300,18.321300",
+    "spotInfo": {
+      "type": "Wide shallow beach, flat to chop",
+      "bestWind": "NE, E",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Rocks; marked kite zone from 15 June to 30 August",
+      "season": "April-October",
+      "description": "One of Stockholm's best beginner beaches, with standing depth and a big lawn for rigging. In summer you may kite only in the marked zone at the northern end; parking is paid."
+    },
+    "spotInfoPL": {
+      "type": "Szeroka płytka plaża, od płaskiej do chopu",
+      "bestWind": "NE, E",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Skały; wyznaczona strefa kite od 15 czerwca do 30 sierpnia",
+      "season": "Kwiecień-Październik",
+      "description": "Jedna z najlepszych plaż dla początkujących koło Sztokholmu, ze stojącą wodą i dużym trawnikiem na sprzęt. Latem wolno pływać tylko w wyznaczonej strefie na północnym końcu; parking jest płatny."
+    }
+  },
+  {
+    "name": "Byle hamn (Björkö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/48005",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.907000,19.011400",
+    "spotInfo": {
+      "type": "Stony coast, chop",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Stony beach, launch and land with care",
+      "season": "April-October",
+      "description": "A stony launch on Björkö in Roslagen for northerly winds, reached through Norrtälje and Älmsta."
+    },
+    "spotInfoPL": {
+      "type": "Kamieniste wybrzeże, chop",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Kamienie i skały",
+      "hazards": "Kamienista plaża, ostrożnie przy starcie i lądowaniu",
+      "season": "Kwiecień-Październik",
+      "description": "Kamienisty start na Björkö w regionie Roslagen, na północne wiatry, z dojazdem przez Norrtälje i Älmstę."
+    }
+  },
+  {
+    "name": "Sandviken (Väddö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/145037",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.980000,18.879000",
+    "spotInfo": {
+      "type": "Small sandy bay, flat to chop",
+      "bestWind": "NE",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, rocks to the south",
+      "season": "April-October",
+      "description": "About 150 m of sand on Väddö facing the Åland Sea, working in north-easterly wind, with rocks at the southern end."
+    },
+    "spotInfoPL": {
+      "type": "Mała piaszczysta zatoka, od płaskiej do chopu",
+      "bestWind": "NE",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, skały na południu",
+      "season": "Kwiecień-Październik",
+      "description": "Około 150 m piasku na Väddö nad Morzem Alandzkim, na północno-wschodni wiatr, ze skałami na południowym końcu."
+    }
+  },
+  {
+    "name": "Breviksbadet (Åkersberga)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/105843",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.454500,18.360300",
+    "spotInfo": {
+      "type": "Two small archipelago beaches, flat to chop",
+      "bestWind": "SE, S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, rocks, trees",
+      "season": "April-October",
+      "description": "Two small sandy beaches north-east of Stockholm that work in southerly winds. Bathers fill them in summer."
+    },
+    "spotInfoPL": {
+      "type": "Dwie małe plaże w archipelagu, od płaskiej do chopu",
+      "bestWind": "SE, S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, skały, drzewa",
+      "season": "Kwiecień-Październik",
+      "description": "Dwie małe piaszczyste plaże na północny wschód od Sztokholmu, działające przy południowych wiatrach. Latem zapełniają je plażowicze."
+    }
+  },
+  {
+    "name": "Österskärs havsbad",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/163006",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.455600,18.310600",
+    "spotInfo": {
+      "type": "Archipelago beach, flat to chop",
+      "bestWind": "E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Jetty, concrete structures",
+      "season": "April-October",
+      "description": "A bathing beach on Trälhavet bay near Åkersberga, usable in easterly to south-easterly wind."
+    },
+    "spotInfoPL": {
+      "type": "Plaża w archipelagu, od płaskiej do chopu",
+      "bestWind": "E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Pomost, betonowe elementy",
+      "season": "Kwiecień-Październik",
+      "description": "Kąpielisko nad zatoką Trälhavet koło Åkersbergi, działające przy wietrze od wschodniego do południowo-wschodniego."
+    }
+  },
+  {
+    "name": "Näsaängen (Stora Värtan)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/1063364",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.426000,18.104800",
+    "spotInfo": {
+      "type": "Sheltered bay, flat to chop",
+      "bestWind": "E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Intermediate",
+      "launch": "Sand and grass",
+      "hazards": "Boats, swimmers, trees; do not ride when the beach is busy",
+      "season": "April-October",
+      "description": "About 140 m of sand and grass north of Stockholm, also called Näsby Park, with standing depth and free parking. It needs a little more wind than most spots."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięta zatoka, od płaskiej do chopu",
+      "bestWind": "E, SE",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do średniozaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Łodzie, kąpiący się, drzewa; nie pływaj, gdy plaża jest pełna",
+      "season": "Kwiecień-Październik",
+      "description": "Około 140 m piasku i trawy na północ od Sztokholmu, zwane też Näsby Park, ze stojącą wodą i darmowym parkingiem. Potrzebuje nieco więcej wiatru niż większość miejsc."
+    }
+  },
+  {
+    "name": "Trouville (Sandhamn)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/98481",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.274200,18.922000",
+    "spotInfo": {
+      "type": "Outer archipelago beach, chop",
+      "bestWind": "SE, S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "April-October",
+      "description": "The main launch on Sandön, an island in the outer Stockholm archipelago with sand along much of its coast. Get there by passenger boat to Sandhamn."
+    },
+    "spotInfoPL": {
+      "type": "Plaża w zewnętrznym archipelagu, chop",
+      "bestWind": "SE, S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Kwiecień-Październik",
+      "description": "Główny start na Sandön, wyspie w zewnętrznym archipelagu Sztokholmu z piaskiem wzdłuż większości brzegu. Dopływa się statkiem pasażerskim do Sandhamn."
+    }
+  },
+  {
+    "name": "Torö Örudden",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47995",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.799700,17.790600",
+    "spotInfo": {
+      "type": "Stone spit, flat inside and waves outside",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Rocks, trees, side-offshore wind",
+      "season": "April-October",
+      "description": "A stone ridge left by the ice age, flat close to land and with waves further out, up to 3 m of swell after days of strong SW. The launch is narrow but the wind is steady."
+    },
+    "spotInfoPL": {
+      "type": "Kamienny cypel, płasko przy brzegu i fale dalej",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Kamienie i skały",
+      "hazards": "Skały, drzewa, wiatr boczno-odbrzegowy",
+      "season": "Kwiecień-Październik",
+      "description": "Kamienny wał z epoki lodowcowej, przy brzegu płasko, a dalej fale, do 3 m rozkołysu po kilku dniach mocnego SW. Start jest wąski, ale wiatr równy."
+    }
+  },
+  {
+    "name": "Torö Stenstrand",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/47994",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.797300,17.798000",
+    "spotInfo": {
+      "type": "Stone beach, chop and waves",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Advanced",
+      "launch": "Stones and rocks",
+      "hazards": "Stony shore, rocks, trees; launch and land assisted",
+      "season": "April-October",
+      "description": "Stockholm's best-known wave spot, with swell in strong south-westerlies. Rig by the tree line and get help launching and landing on the stones."
+    },
+    "spotInfoPL": {
+      "type": "Kamienna plaża, chop i fale",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Zaawansowany",
+      "launch": "Kamienie i skały",
+      "hazards": "Kamienisty brzeg, skały, drzewa; startuj i ląduj z pomocą",
+      "season": "Kwiecień-Październik",
+      "description": "Najbardziej znany spot falowy Sztokholmu, z rozkołysem przy mocnym południowo-zachodnim wietrze. Sprzęt rozłóż przy linii drzew, a na kamieniach startuj i ląduj z pomocą."
+    }
+  },
+  {
+    "name": "Torö Kärringviken",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/500747",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.804900,17.798500",
+    "spotInfo": {
+      "type": "Sheltered bay, flat to chop",
+      "bestWind": "NW",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass and pebbles",
+      "hazards": "Jetty, trees; private land",
+      "season": "April-October",
+      "description": "A bay on Torö that is shallower and safer than Örudden, mostly flat in NW. It is private land: park in the forest and carry your gear about 300 m."
+    },
+    "spotInfoPL": {
+      "type": "Osłonięta zatoka, od płaskiej do chopu",
+      "bestWind": "NW",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa i żwir",
+      "hazards": "Pomost, drzewa; teren prywatny",
+      "season": "Kwiecień-Październik",
+      "description": "Zatoka na Torö, płytsza i bezpieczniejsza niż Örudden, przy NW zwykle płaska. To teren prywatny: zaparkuj w lesie i przenieś sprzęt około 300 m."
+    }
+  },
+  {
+    "name": "Näsudden (Utö)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/255856",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.960800,18.269800",
+    "spotInfo": {
+      "type": "Shallow archipelago bay, flat to chop",
+      "bestWind": "W, NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Flat rocks",
+      "hazards": "Rocks, trees",
+      "season": "April-October",
+      "description": "A rocky, shallow launch on Utö in the southern Stockholm archipelago, for westerly to north-easterly wind."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka w archipelagu, od płaskiej do chopu",
+      "bestWind": "W, NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Płaskie skały",
+      "hazards": "Skały, drzewa",
+      "season": "Kwiecień-Październik",
+      "description": "Skalisty, płytki start na Utö w południowym archipelagu Sztokholmu, na wiatry od zachodnich do północno-wschodnich."
+    }
+  },
+  {
+    "name": "Görväln (Mälaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/48002",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.427900,17.770000",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "N, SW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Jetty, shoals further out, buoys, trees",
+      "season": "April-November",
+      "description": "A small beach with a meadow behind it in Järfälla, where a local board sailing club has its clubhouse. Best in N and SW, gusty otherwise."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "N, SW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Pomost, mielizny dalej od brzegu, boje, drzewa",
+      "season": "Kwiecień-Listopad",
+      "description": "Mała plaża z łąką w Järfälli, gdzie siedzibę ma lokalny klub deskowy. Najlepsza przy N i SW, przy innych kierunkach szkwalista."
+    }
+  },
+  {
+    "name": "Kallhällsbadet (Mälaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/26352",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.452600,17.792300",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "SW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Rocks, trees",
+      "season": "April-November",
+      "description": "A lake beach north-west of Stockholm for south-westerly wind, also used for snowkiting when the ice is safe."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "SW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Skały, drzewa",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża nad jeziorem na północny zachód od Sztokholmu, na południowo-zachodni wiatr, używana też do snowkite'u, gdy lód jest bezpieczny."
+    }
+  },
+  {
+    "name": "Lövsta (Mälaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/48003",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.389100,17.776300",
+    "spotInfo": {
+      "type": "Narrow lake sound, flat to chop",
+      "bestWind": "S, W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Flat rocks",
+      "hazards": "Trees close to the launch, gusty onshore wind",
+      "season": "April-November",
+      "description": "A rocky launch west of Hässelby and one of the best on Mälaren, because the terrain funnels the wind through the sound. Spring and autumn are most reliable."
+    },
+    "spotInfoPL": {
+      "type": "Wąska cieśnina jeziorna, od płaskiej do chopu",
+      "bestWind": "S, W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Płaskie skały",
+      "hazards": "Drzewa blisko startu, szkwały przy dopychającym wietrze",
+      "season": "Kwiecień-Listopad",
+      "description": "Skalisty start na zachód od Hässelby, jeden z najlepszych nad Mälaren, bo teren zwęża i przyspiesza wiatr w cieśninie. Najpewniej jest wiosną i jesienią."
+    }
+  },
+  {
+    "name": "Bredsand (Enköping)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/469941",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.598300,17.057900",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "S, SW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer",
+      "season": "April-November",
+      "description": "A lake beach outside Enköping on Mälaren, recommended by Västerås kiters for the start of the season."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "S, SW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża nad jeziorem Mälaren pod Enköping, polecana przez kiterów z Västerås na początek sezonu."
+    }
+  },
+  {
+    "name": "Sätrastrandsbadet (Mälaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/660973",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.287500,17.892200",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, boats, jetty, gusty wind",
+      "season": "April-November",
+      "description": "A bathing beach in south-west Stockholm for westerly to north-westerly wind, gustier than the coastal spots."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, łodzie, pomost, szkwalisty wiatr",
+      "season": "Kwiecień-Listopad",
+      "description": "Kąpielisko w południowo-zachodnim Sztokholmie na wiatry od zachodnich do północno-zachodnich, bardziej szkwaliste niż spoty na wybrzeżu."
+    }
+  },
+  {
+    "name": "Smidö (Bro)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/146192",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.474400,17.547400",
+    "spotInfo": {
+      "type": "Small lake bay, flat to chop",
+      "bestWind": "NW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Trees, limited space",
+      "season": "April-November",
+      "description": "A small Mälaren bay near Bro that works in north-westerly wind and has limited room."
+    },
+    "spotInfoPL": {
+      "type": "Mała zatoka jeziora, od płaskiej do chopu",
+      "bestWind": "NW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Drzewa, mało miejsca",
+      "season": "Kwiecień-Listopad",
+      "description": "Mała zatoka jeziora Mälaren koło Bro, działająca przy północno-zachodnim wietrze, z ograniczoną ilością miejsca."
+    }
+  },
+  {
+    "name": "Morga hage (Ekoln, Uppsala)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/209258",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.759900,17.637300",
+    "spotInfo": {
+      "type": "Shallow lake shore, flat to chop",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Sharp mussels: wear shoes; grazing cows",
+      "season": "April-November",
+      "description": "A shallow spot on lake Ekoln just south of Uppsala, launched from a cow pasture and best in W to SW. The car park is a walk uphill."
+    },
+    "spotInfoPL": {
+      "type": "Płytki brzeg jeziora, od płaskiej do chopu",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Ostre małże: załóż buty; pasące się krowy",
+      "season": "Kwiecień-Listopad",
+      "description": "Płytki spot nad jeziorem Ekoln tuż na południe od Uppsali, ze startem z pastwiska, najlepszy przy W-SW. Parking leży kawałek wyżej, więc trzeba dojść pieszo."
+    }
+  },
+  {
+    "name": "Dimbobaden (Hjälmaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/565221",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.138300,15.731900",
+    "spotInfo": {
+      "type": "Shallow lake, chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Shifty wind towards north-east",
+      "season": "April-November",
+      "description": "A lakeside launch just before the Dimbobaden beach, with a sandy bottom and roadside parking for only about four cars. Good in north-westerlies."
+    },
+    "spotInfoPL": {
+      "type": "Płytkie jezioro, chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Zmienny wiatr przy odkręcaniu na północny wschód",
+      "season": "Kwiecień-Listopad",
+      "description": "Start tuż przed plażą Dimbobaden, z piaszczystym dnem i miejscem przy drodze tylko na około cztery auta. Dobry przy północno-zachodnim wietrze."
+    }
+  },
+  {
+    "name": "Norra Ässundet (Örebro)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/743764",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.283500,15.411200",
+    "spotInfo": {
+      "type": "Shallow lake, chop and small waves",
+      "bestWind": "S, SW, W, N",
+      "waterTemp": "0-22°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass",
+      "hazards": "Shoals and stones, the worst ones marked",
+      "season": "April-November",
+      "description": "The home beach of Örebro's surfers on lake Hjälmaren and the area's best spot in westerlies, with ramps of about a metre in fresh wind. Parking and a summer café are 50 m from the water."
+    },
+    "spotInfoPL": {
+      "type": "Płytkie jezioro, chop i małe fale",
+      "bestWind": "S, SW, W, N",
+      "waterTemp": "0-22°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Mielizny i kamienie, najgroźniejsze oznaczone",
+      "season": "Kwiecień-Listopad",
+      "description": "Domowa plaża surferów z Örebro nad jeziorem Hjälmaren i najlepszy spot w okolicy przy zachodnich wiatrach, z rampami około metra. Parking i letnia kawiarnia są 50 m od wody."
+    }
+  },
+  {
+    "name": "Läppe (Hjälmaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/14365",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.132700,15.824600",
+    "spotInfo": {
+      "type": "Large shallow lake, chop and waves",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Old stone pier, stones, grazing sheep",
+      "season": "April-November",
+      "description": "A lake Hjälmaren beach with waves to jump in fresh wind, best in NW and good in N and NE. An old stone pier runs a few metres into the water."
+    },
+    "spotInfoPL": {
+      "type": "Duże płytkie jezioro, chop i fale",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Stary kamienny pirs, kamienie, pasące się owce",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża nad jeziorem Hjälmaren z falą do skakania przy mocniejszym wietrze, najlepsza przy NW, dobra przy N i NE. Stary kamienny pirs wchodzi kilka metrów w wodę."
+    }
+  },
+  {
+    "name": "Lunger (Hjälmaren)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/257436",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.292100,15.680100",
+    "spotInfo": {
+      "type": "Large shallow lake, chop and waves",
+      "bestWind": "SE",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Reeds, take care in the bay to the left",
+      "season": "April-November",
+      "description": "The best place near Örebro in south-easterlies, with long waves that make good ramps. It takes a few short tacks past the reeds to get out."
+    },
+    "spotInfoPL": {
+      "type": "Duże płytkie jezioro, chop i fale",
+      "bestWind": "SE",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Trzciny, ostrożnie w zatoce po lewej",
+      "season": "Kwiecień-Listopad",
+      "description": "Najlepsze miejsce koło Örebro przy południowo-wschodnim wietrze, z długą falą tworzącą dobre rampy. Żeby wypłynąć, trzeba zrobić kilka krótkich halsów obok trzcin."
+    }
+  },
+  {
+    "name": "Arnön (Vänern)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/507977",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.327000,13.804700",
+    "spotInfo": {
+      "type": "Large lake, chop and waves",
+      "bestWind": "SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Few hundred metres' walk to the water",
+      "season": "April-November",
+      "description": "A lake Vänern spot between Karlstad and Kristinehamn that usually gets more wind than Bomstad. Take the E18 exit at Väse and follow the signs to Arnön."
+    },
+    "spotInfoPL": {
+      "type": "Duże jezioro, chop i fale",
+      "bestWind": "SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Kilkaset metrów pieszo do wody",
+      "season": "Kwiecień-Listopad",
+      "description": "Spot nad jeziorem Vänern między Karlstad a Kristinehamn, gdzie zwykle wieje mocniej niż w Bomstad. Zjedź z E18 w Väse i kieruj się znakami na Arnön."
+    }
+  },
+  {
+    "name": "Bomstadbaden (Karlstad)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/54240",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=59.361100,13.359100",
+    "spotInfo": {
+      "type": "Long sandy lake beach, chop and waves",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers in good weather",
+      "season": "April-November",
+      "description": "Karlstad's most used spot, a long campsite beach on lake Vänern with good waves in strong wind. Ride at the far end of the beach, where there is a patch of grass for rigging."
+    },
+    "spotInfoPL": {
+      "type": "Długa piaszczysta plaża jeziorna, chop i fale",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się przy dobrej pogodzie",
+      "season": "Kwiecień-Listopad",
+      "description": "Najczęściej używany spot Karlstad, długa plaża przy kempingu nad jeziorem Vänern, z dobrą falą przy silnym wietrze. Pływaj na dalszym końcu plaży, gdzie jest kawałek trawy na sprzęt."
+    }
+  },
+  {
+    "name": "Ekudden (Mariestad)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/658918",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.718200,13.797000",
+    "spotInfo": {
+      "type": "Large lake, chop and small waves",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "1-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers in summer, winter ice",
+      "season": "April-November",
+      "description": "A campsite beach on lake Vänern that works in SW to NW and is best in SW. Locals ride all year, on snowboards or skates once the lake freezes."
+    },
+    "spotInfoPL": {
+      "type": "Duże jezioro, chop i małe fale",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "1-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się latem, lód zimą",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża przy kempingu nad jeziorem Vänern, działająca przy SW-NW, najlepsza przy SW. Miejscowi pływają cały rok, a gdy jezioro zamarznie, przesiadają się na snowboard lub łyżwy."
+    }
+  },
+  {
+    "name": "Svalnäs (Lidköping)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/707953",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.559500,12.940200",
+    "spotInfo": {
+      "type": "Shallow lake bay, chop and small waves",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Part of the beach closed to surfers June-September",
+      "season": "April-November",
+      "description": "A medium-sized sandy beach on lake Vänern west of Lidköping, shallow and good for all levels."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka jeziora, chop i małe fale",
+      "bestWind": "S, SW, W",
+      "waterTemp": "1-22°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Część plaży zamknięta dla surferów od czerwca do września",
+      "season": "Kwiecień-Listopad",
+      "description": "Średniej wielkości piaszczysta plaża nad jeziorem Vänern na zachód od Lidköping, płytka i dobra dla każdego poziomu."
+    }
+  },
+  {
+    "name": "Domsand (Vättern)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/525539",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=57.877300,14.119100",
+    "spotInfo": {
+      "type": "Deep cold lake, chop and waves",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Cold water",
+      "season": "April-November",
+      "description": "A beach on the western shore of lake Vättern north of Jönköping, the alternative on easterly days when the city beach faces the wrong way."
+    },
+    "spotInfoPL": {
+      "type": "Głębokie zimne jezioro, chop i fale",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Zimna woda",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża na zachodnim brzegu jeziora Vättern na północ od Jönköping, alternatywa na wschodnie dni, gdy plaża miejska jest źle ustawiona."
+    }
+  },
+  {
+    "name": "Hargebaden (Vättern)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/10037",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.782600,14.968400",
+    "spotInfo": {
+      "type": "Narrow lake bay, chop and small waves",
+      "bestWind": "S",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, floating rope, narrow bay, gusty towards east",
+      "season": "April-November",
+      "description": "A sandy beach south of Askersund with the whole length of lake Vättern upwind. The bay is only about 400 m across, so it needs wind from due south."
+    },
+    "spotInfoPL": {
+      "type": "Wąska zatoka jeziora, chop i małe fale",
+      "bestWind": "S",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, pływająca lina, wąska zatoka, szkwały przy skręcie na wschód",
+      "season": "Kwiecień-Listopad",
+      "description": "Piaszczysta plaża na południe od Askersund, z całą długością jeziora Vättern po stronie nawietrznej. Zatoka ma tylko około 400 m szerokości, więc potrzebny jest wiatr dokładnie z południa."
+    }
+  },
+  {
+    "name": "Karlsborg (Vättern)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/204077",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.535400,14.508900",
+    "spotInfo": {
+      "type": "Large lake, chop",
+      "bestWind": "E, W",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Cold water",
+      "season": "April-November",
+      "description": "A beach in central Karlsborg on lake Vättern with room to rig, used by locals in both westerly and easterly wind."
+    },
+    "spotInfoPL": {
+      "type": "Duże jezioro, chop",
+      "bestWind": "E, W",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Zimna woda",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża w centrum Karlsborga nad jeziorem Vättern z miejscem na sprzęt, używana przez miejscowych przy zachodnim i wschodnim wietrze."
+    }
+  },
+  {
+    "name": "Varamon (Motala)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/31685",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.553000,15.004800",
+    "spotInfo": {
+      "type": "Large sandy lake bay, flat to waves",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, trees, concrete structures",
+      "season": "April-November",
+      "description": "The local kite club's beach and one of the best lake spots in Sweden, with small waves in strong wind. Also used on ice and snow in winter."
+    },
+    "spotInfoPL": {
+      "type": "Duża piaszczysta zatoka jeziora, od płaskiej do fal",
+      "bestWind": "SW, W",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, drzewa, betonowe elementy",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża lokalnego klubu kite i jeden z najlepszych spotów jeziornych w Szwecji, z małą falą przy silnym wietrze. Zimą pływa się tu też po lodzie i śniegu."
+    }
+  },
+  {
+    "name": "Vätterviksbadet (Vadstena)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/10543",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.462800,14.895500",
+    "spotInfo": {
+      "type": "Shallow lake bay, chop",
+      "bestWind": "NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Crayfish traps and lines; stay within 300 m of the beach",
+      "season": "April-November",
+      "description": "A campsite beach north of Vadstena on lake Vättern. Crayfish traps are set in the bay, so stay within 300 m of the beach and avoid the point to the right."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka jeziora, chop",
+      "bestWind": "NW, N",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Więcierze na raki i liny; trzymaj się do 300 m od plaży",
+      "season": "Kwiecień-Listopad",
+      "description": "Plaża przy kempingu na północ od Vadsteny nad jeziorem Vättern. W zatoce stoją więcierze na raki, więc trzymaj się do 300 m od plaży i omijaj cypel po prawej."
+    }
+  },
+  {
+    "name": "Baskarp (Vättern)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/962937",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.017100,14.144500",
+    "spotInfo": {
+      "type": "Deep cold lake, chop and waves",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "2-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Cold water, waves in strong wind",
+      "season": "April-November",
+      "description": "A spot on the western shore of lake Vättern north of Habo, known for side-shore conditions and good waves in easterly winds."
+    },
+    "spotInfoPL": {
+      "type": "Głębokie zimne jezioro, chop i fale",
+      "bestWind": "NE, E, SE",
+      "waterTemp": "2-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Zimna woda, fale przy silnym wietrze",
+      "season": "Kwiecień-Listopad",
+      "description": "Spot na zachodnim brzegu jeziora Vättern na północ od Habo, znany z bocznego wiatru i dobrej fali przy wschodnich kierunkach."
+    }
+  },
+  {
+    "name": "Mullsjön (Hjo)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/403252",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.317700,14.228900",
+    "spotInfo": {
+      "type": "Small, extremely shallow lake, flat water",
+      "bestWind": "SW, W, NW, N",
+      "waterTemp": "0-22°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass",
+      "hazards": "Low water level in dry summers",
+      "season": "April-November",
+      "description": "A tiny and very shallow lake just outside Hjo with reliable wind, good for beginners and speed runs. Best in W to NW."
+    },
+    "spotInfoPL": {
+      "type": "Małe, bardzo płytkie jezioro, płaska woda",
+      "bestWind": "SW, W, NW, N",
+      "waterTemp": "0-22°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Niski poziom wody w suche lata",
+      "season": "Kwiecień-Listopad",
+      "description": "Maleńkie i bardzo płytkie jezioro tuż pod Hjo z pewnym wiatrem, dobre dla początkujących i do pływania na prędkość. Najlepsze przy W-NW."
+    }
+  },
+  {
+    "name": "Tvärskogsudde (Roxen)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/1229142",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=58.495300,15.637000",
+    "spotInfo": {
+      "type": "Freshwater lake, chop and small waves",
+      "bestWind": "NE, E",
+      "waterTemp": "0-22°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Grass",
+      "hazards": "Winter ice",
+      "season": "April-November",
+      "description": "A lake Roxen spot outside Linköping with steadier wind than most inland lakes, and onshore across the whole lake in NE. Used on ice in winter when it is thick enough."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, chop i małe fale",
+      "bestWind": "NE, E",
+      "waterTemp": "0-22°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Lód zimą",
+      "season": "Kwiecień-Listopad",
+      "description": "Spot nad jeziorem Roxen pod Linköping z równiejszym wiatrem niż na większości jezior, przy NE dopychającym przez całe jezioro. Zimą pływa się po lodzie, gdy jest dość gruby."
+    }
+  },
+  {
+    "name": "Rättvik (Siljan)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/658308",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=60.887000,15.109100",
+    "spotInfo": {
+      "type": "Shallow lake bay, flat to chop",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers; no kiting within 150 m of the beach and campsite",
+      "season": "May-October",
+      "description": "A shallow spot by the long pier in Rättvik on lake Siljan, for south-westerly wind. Kiting closer than 150 m to the beach and campsite is not allowed."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka jeziora, od płaskiej do chopu",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się; zakaz kite bliżej niż 150 m od plaży i kempingu",
+      "season": "Maj-Październik",
+      "description": "Płytki spot przy długim pomoście w Rättvik nad jeziorem Siljan, na południowo-zachodni wiatr. Kite bliżej niż 150 m od plaży i kempingu jest zabroniony."
+    }
+  },
+  {
+    "name": "Hedåsbadet (Sandviken)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/108639",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=60.580700,16.757300",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Trees",
+      "season": "May-October",
+      "description": "A lake beach in Sandviken on Storsjön in Gästrikland, working in south-westerly wind."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "SW",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Drzewa",
+      "season": "Maj-Październik",
+      "description": "Plaża jeziorna w Sandviken nad Storsjön w Gästrikland, działająca przy południowo-zachodnim wietrze."
+    }
+  },
+  {
+    "name": "Årsunda strandbad",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/712098",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=60.523600,16.731900",
+    "spotInfo": {
+      "type": "Freshwater lake, flat to chop",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers in summer, winter ice",
+      "season": "May-October",
+      "description": "A sandy beach on the southern shore of Storsjön in Gästrikland, good in northerly wind. Snowkiters use it when the ice holds."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro słodkowodne, od płaskiej do chopu",
+      "bestWind": "NW, N, NE",
+      "waterTemp": "0-20°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się latem, lód zimą",
+      "season": "Maj-Październik",
+      "description": "Piaszczysta plaża na południowym brzegu Storsjön w Gästrikland, dobra przy północnym wietrze. Gdy lód jest dość gruby, korzystają z niej snowkiterzy."
+    }
+  },
+  {
+    "name": "Åre strand (Åresjön)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/280682",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=63.396500,13.075800",
+    "spotInfo": {
+      "type": "Mountain lake, flat to chop",
+      "bestWind": "E, SE, W",
+      "waterTemp": "0-16°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Swimmers, boats, trees, cold water",
+      "season": "June-October",
+      "description": "A small sandy beach with a large car park in the ski resort of Åre, where the valley accelerates the wind. In winter the frozen lake is used for snowkiting."
+    },
+    "spotInfoPL": {
+      "type": "Jezioro górskie, od płaskiej do chopu",
+      "bestWind": "E, SE, W",
+      "waterTemp": "0-16°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Kąpiący się, łodzie, drzewa, zimna woda",
+      "season": "Czerwiec-Październik",
+      "description": "Mała piaszczysta plaża z dużym parkingiem w kurorcie narciarskim Åre, gdzie dolina przyspiesza wiatr. Zimą po zamarzniętym jeziorze pływają snowkiterzy."
+    }
+  },
+  {
+    "name": "Gläntan (Piteå)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/154872",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=65.239200,21.567800",
+    "spotInfo": {
+      "type": "Shallow Gulf of Bothnia beach, chop",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-19°C",
+      "experience": "Intermediate to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Swimmers, jetty, stones",
+      "season": "May-October",
+      "description": "A shallow beach near Pite havsbad in northern Sweden, also used for snowkiting in winter."
+    },
+    "spotInfoPL": {
+      "type": "Płytka plaża Zatoki Botnickiej, chop",
+      "bestWind": "E, SE, S, SW",
+      "waterTemp": "0-19°C",
+      "experience": "Od średniozaawansowanego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Kąpiący się, pomost, kamienie",
+      "season": "Maj-Październik",
+      "description": "Płytka plaża koło Pite havsbad na północy Szwecji, zimą używana też do snowkite'u."
+    }
+  },
+  {
+    "name": "Lulhällan (Luleå)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/96292",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=65.519600,22.155300",
+    "spotInfo": {
+      "type": "Shallow Gulf of Bothnia bay, flat water",
+      "bestWind": "S",
+      "waterTemp": "0-19°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sand and grass",
+      "hazards": "Airport approach just north: respect the kite zones",
+      "season": "May-October",
+      "description": "A flat, shallow spot for all levels near Luleå, best in southerly wind. The airport and air base are close, so never ride under the approach path north of the spot."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka Zatoki Botnickiej, płaska woda",
+      "bestWind": "S",
+      "waterTemp": "0-19°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Piasek i trawa",
+      "hazards": "Podejście do lotniska tuż na północ: przestrzegaj stref kite",
+      "season": "Maj-Październik",
+      "description": "Płaski, płytki spot dla każdego poziomu koło Luleå, najlepszy przy południowym wietrze. Lotnisko i baza wojskowa są blisko, więc nigdy nie pływaj pod ścieżką podejścia na północ od spotu."
+    }
+  },
+  {
+    "name": "Storsand (Luleälven)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/695586",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=65.625800,22.022100",
+    "spotInfo": {
+      "type": "Shallow river bay, flat to chop",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "0-19°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Boat traffic, trees",
+      "season": "May-October",
+      "description": "A narrow river beach on the Lule river near Luleå with flat water. Best in May-June and September-October; it can be full on sunny days."
+    },
+    "spotInfoPL": {
+      "type": "Płytka zatoka rzeczna, od płaskiej do chopu",
+      "bestWind": "SW, W, NW",
+      "waterTemp": "0-19°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Ruch łodzi, drzewa",
+      "season": "Maj-Październik",
+      "description": "Wąska plaża nad rzeką Lule koło Luleå z płaską wodą. Najlepsza w maju i czerwcu oraz we wrześniu i październiku; w słoneczne dni bywa pełna."
+    }
+  },
+  {
+    "name": "Lillskärsudden (Umeå)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/324202",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=63.668200,20.033100",
+    "spotInfo": {
+      "type": "Large shallow beach, flat to chop",
+      "bestWind": "E, SE, S, SW, W",
+      "waterTemp": "0-19°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Sandy beach",
+      "hazards": "Remote beach, cold water",
+      "season": "May-October",
+      "description": "A big, empty, stone-free beach about 30 km south of Umeå. Flat in westerlies, with waves when it blows hard; southerly winds are the steadiest."
+    },
+    "spotInfoPL": {
+      "type": "Duża płytka plaża, od płaskiej do chopu",
+      "bestWind": "E, SE, S, SW, W",
+      "waterTemp": "0-19°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Plaża piaszczysta",
+      "hazards": "Odludna plaża, zimna woda",
+      "season": "Maj-Październik",
+      "description": "Duża, pusta plaża bez kamieni około 30 km na południe od Umeå. Przy zachodnim wietrze płaska, przy silnym z falą; najrówniej wieje z południa."
+    }
+  },
+  {
+    "name": "Mårtensviken (Östersund)",
+    "country": "Sweden",
+    "windguruUrl": "https://www.windguru.cz/378607",
+    "windfinderUrl": "",
+    "webcamUrl": "",
+    "locationUrl": "https://www.google.com/maps?q=63.147000,14.689300",
+    "spotInfo": {
+      "type": "Lake bay, flat water",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-16°C",
+      "experience": "Beginner to Advanced",
+      "launch": "Grass",
+      "hazards": "Very cold meltwater in spring",
+      "season": "June-October",
+      "description": "A flat lake Storsjön bay near Östersund with big areas for launching and landing, good for learning to foil. The ice breaks up in early May, so bring a hood, gloves and a warm suit."
+    },
+    "spotInfoPL": {
+      "type": "Zatoka jeziora, płaska woda",
+      "bestWind": "S, SW, W",
+      "waterTemp": "0-16°C",
+      "experience": "Od początkującego do zaawansowanego",
+      "launch": "Trawa",
+      "hazards": "Bardzo zimna woda roztopowa wiosną",
+      "season": "Czerwiec-Październik",
+      "description": "Płaska zatoka jeziora Storsjön koło Östersund z dużą przestrzenią do startu i lądowania, dobra do nauki foila. Lód puszcza na początku maja, więc zabierz kaptur, rękawice i ciepłą piankę."
+    }
   }
 ]
