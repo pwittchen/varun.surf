@@ -31,6 +31,7 @@ object DataSources {
         Link("Kitewetter", "https://www.kitewetter.at/"),
         Link("Nederlandse Kitesurf Vereniging", "https://kitesurfvereniging.nl/spotkaart/"),
         Link("Dziobak", "http://www.dziobak.pl/"),
+        Link("Kitespots.se", "https://kitespots.se/"),
     )
 }
 
