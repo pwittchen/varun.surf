@@ -6711,11 +6711,49 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .map-side-peek-body {
     flex: 1 1 auto;
     min-height: 0;
+    overflow-x: hidden;
     overflow-y: auto;
     /* A forecast table scrolled to its end must not carry on into the page
        behind the map */
     overscroll-behavior: contain;
-    padding: 6px 18px 18px;
+    /* The scrollbar's 8px are always reserved and count towards the right
+       padding, so the content stays put when the thumb shows up */
+    scrollbar-gutter: stable;
+    padding: 6px 10px 18px 18px;
+}
+
+/* No scrollbar at rest: the thumb is painted only while the panel is being
+   scrolled (.scrolling is set in js/common/map.js) */
+.map-side-peek-body::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+}
+
+.map-side-peek-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.map-side-peek-body::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background: transparent;
+}
+
+.map-side-peek-body.scrolling::-webkit-scrollbar-thumb,
+.map-side-peek-body::-webkit-scrollbar-thumb:active {
+    background: var(--text-tertiary);
+}
+
+/* Firefox. Kept away from the other engines, where these properties would
+   switch the rules above off. */
+@supports not selector(::-webkit-scrollbar) {
+    .map-side-peek-body {
+        scrollbar-width: thin;
+        scrollbar-color: transparent transparent;
+    }
+
+    .map-side-peek-body.scrolling {
+        scrollbar-color: var(--text-tertiary) transparent;
+    }
 }
 
 /* Leaflet paints every link inside its own container its own blue
@@ -6777,22 +6815,28 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 /* The panel is a third the width of a spot card, so the daily table is set in
-   the tighter type the three-column grid uses - otherwise the rain column falls
+   the tighter type the three-column grid uses - otherwise the last columns fall
    off the right edge. */
 .map-side-peek .weather-table {
     margin-top: 8px;
-    font-size: 0.72rem;
 }
 
+/* Sized on the cells, which carry a font size of their own */
 .map-side-peek .weather-table th,
 .map-side-peek .weather-table td {
-    padding: 7px 4px;
+    padding: 7px 3px;
+    font-size: 0.75rem;
     white-space: nowrap;
+}
+
+.map-side-peek .weather-table th {
+    font-size: 0.6rem;
+    letter-spacing: 0.03em;
 }
 
 .map-side-peek .weather-table th:first-child,
 .map-side-peek .weather-table td:first-child {
-    padding-left: 8px;
+    padding-left: 0;
 }
 
 .map-side-peek .weather-table .wind-arrow {

@@ -764,6 +764,9 @@ export const SIDE_PEEK_WIDTH_PX = 360;
 // aside, so the marker doesn't end up glued to it.
 const SIDE_PEEK_MARKER_GAP_PX = 32;
 
+// How long the panel's scrollbar stays visible after the last scroll
+const SIDE_PEEK_SCROLLBAR_HIDE_MS = 800;
+
 const SIDE_PEEK_CLOSE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>';
 
 /**
@@ -829,6 +832,26 @@ export function createSpotSidePeek(options = {}) {
         L.DomEvent.disableScrollPropagation(element);
     }
 
+    // The scrollbar is painted only while the visitor scrolls. A position set by
+    // the code below fires the same event, so it is recorded and told apart.
+    let scrollbarTimer = null;
+    let settledScrollTop = 0;
+
+    const scrollBodyTo = (scrollTop) => {
+        body.scrollTop = scrollTop;
+        settledScrollTop = body.scrollTop;
+    };
+
+    body.addEventListener('scroll', () => {
+        if (body.scrollTop === settledScrollTop) {
+            return;
+        }
+        settledScrollTop = body.scrollTop;
+        body.classList.add('scrolling');
+        clearTimeout(scrollbarTimer);
+        scrollbarTimer = setTimeout(() => body.classList.remove('scrolling'), SIDE_PEEK_SCROLLBAR_HIDE_MS);
+    }, { passive: true });
+
     let opened = false;
 
     const refreshLabels = () => {
@@ -851,7 +874,7 @@ export function createSpotSidePeek(options = {}) {
         const scrollTop = body.scrollTop;
         headerContent.innerHTML = content.header || '';
         body.innerHTML = content.body || '';
-        body.scrollTop = scrollTop;
+        scrollBodyTo(scrollTop);
         footer.innerHTML = content.footer || '';
         footer.hidden = !content.footer;
     };
@@ -900,7 +923,7 @@ export function createSpotSidePeek(options = {}) {
     // visitor did ask for.
     const open = (content = {}) => {
         setContent(content);
-        body.scrollTop = 0;
+        scrollBodyTo(0);
         opened = true;
         element.classList.add('open');
         element.setAttribute('aria-hidden', 'false');
@@ -926,6 +949,7 @@ export function createSpotSidePeek(options = {}) {
         refreshLabels,
         destroy: () => {
             document.removeEventListener('keydown', onKeyDown);
+            clearTimeout(scrollbarTimer);
             mapContainer.classList.remove('map-with-side-peek');
             element.remove();
         }
