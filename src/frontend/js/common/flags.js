@@ -38,6 +38,7 @@ export const COUNTRY_FLAGS = {
     'Morocco': '🇲🇦',
     'Egypt': '🇪🇬',
     'Cape Verde': '🇨🇻',
+    'Madagascar': '🇲🇬',
     'Mauritius': '🇲🇺',
     'Brazil': '🇧🇷',
     'Peru': '🇵🇪',

@@ -32,6 +32,7 @@ object Countries {
         Country("UK", "Anglia", "GB"), Country("Turkey", "Turcja", "TR"),
         Country("Morocco", "Maroko", "MA"), Country("Egypt", "Egipt", "EG"),
         Country("Cape Verde", "Cabo Verde", "CV"), Country("Mauritius", "Mauritius", "MU"),
+        Country("Madagascar", "Madagaskar", "MG"),
         Country("Brazil", "Brazylia", "BR"), Country("Peru", "Peru", "PE"),
         Country("Chile", "Chile", "CL"), Country("USA", "USA", "US"),
         Country("Namibia", "Namibia", "NA"), Country("Mexico", "Meksyk", "MX"),

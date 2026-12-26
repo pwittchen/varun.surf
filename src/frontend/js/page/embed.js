@@ -108,6 +108,7 @@ const countriesPl = {
     Morocco: 'Maroko',
     Egypt: 'Egipt',
     CapeVerde: 'Cabo Verde',
+    Madagascar: 'Madagaskar',
     Mauritius: 'Mauritius',
     Brazil: 'Brazylia',
     Peru: 'Peru',
