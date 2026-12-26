@@ -45,36 +45,36 @@
        ------------------------------------------------------------------------- */
 
     /* Background Colors (near-neutral "ink" greys, faint cool cast) */
-    --bg-primary: #08090a;
-    --bg-secondary: #0f1113;
-    --bg-tertiary: #17191c;
+    --bg-primary: oklch(13.90% 0.0029 246.3);
+    --bg-secondary: oklch(17.63% 0.0052 248.1);
+    --bg-tertiary: oklch(21.26% 0.0067 258.4);
 
     /* Text Colors */
-    --text-primary: #f2f3f4;
-    --text-secondary: #8a8f98;
-    --text-tertiary: #62666d;
-    --text-white: #ffffff;
-    --text-black: #000000;
+    --text-primary: oklch(96.37% 0.0017 247.8);
+    --text-secondary: oklch(64.88% 0.0146 262.4);
+    --text-tertiary: oklch(59.86% 0.0149 262.4);
+    --text-white: oklch(100.00% 0.0000 0.0);
+    --text-black: oklch(0.00% 0.0000 0.0);
 
     /* Border Colors (hairlines, one step apart) */
-    --border-primary: #1c1e21;
-    --border-secondary: #26292e;
-    --border-hover: #3a3e45;
+    --border-primary: oklch(23.42% 0.0065 258.4);
+    --border-secondary: oklch(28.00% 0.0102 260.7);
+    --border-hover: oklch(36.28% 0.0132 261.7);
 
     /* Skeleton placeholders: a block that reads against the card, and the sheen
        that sweeps across it. Not the border hairlines - those are tuned to be
        barely visible, which is the opposite of what a placeholder wants. */
-    --skeleton-base: #23262a;
-    --skeleton-sheen: #33373d;
+    --skeleton-base: oklch(26.72% 0.0086 255.6);
+    --skeleton-sheen: oklch(33.53% 0.0119 258.4);
 
     /* Accent Colors (wind/water cyan — distinct from green "firing" status) */
-    --accent-primary: #22c3e6;
-    --accent-secondary: #0e8aa8;
-    --accent-hover: #1aa9c9;
-    --accent-color: #22c3e6;
+    --accent-primary: oklch(75.59% 0.1301 217.7);
+    --accent-secondary: oklch(58.72% 0.1050 220.9);
+    --accent-hover: oklch(68.00% 0.1182 218.5);
+    --accent-color: oklch(75.59% 0.1301 217.7);
 
     /* Card & Surface */
-    --card-bg: #0f1113;
+    --card-bg: oklch(17.63% 0.0052 248.1);
 
     /* Translucent surfaces (header, side rail) */
     --surface-glass: rgba(9, 10, 12, 0.72);
@@ -89,8 +89,24 @@
     /* Sidebar (desktop / tablet); body.sidebar-collapsed swaps in the rail width */
     --sidebar-width: 232px;
     --sidebar-width-collapsed: 64px;
-    /* Header box: 14px padding + 46px min-height + 1px border */
-    --header-height: 75px;
+    /* Header box, border included */
+    --header-height: 52px;
+
+    /* Type Scale: five steps, everything on a page picks from these. Larger
+       sizes are display type (the TV-like readouts) and stay literal. */
+    --text-xs: 0.6875rem;
+    --text-sm: 0.75rem;
+    --text-md: 0.8125rem;
+    --text-lg: 0.9375rem;
+    --text-xl: 1.25rem;
+
+    --font-ui: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+    /* Motion: one speed for feedback, one for things that move */
+    --ease: cubic-bezier(0.2, 0, 0, 1);
+    --t-fast: 120ms var(--ease);
+    --t-panel: 200ms var(--ease);
 
     /* Spacing Scale */
     --space-1: 4px;
@@ -100,18 +116,18 @@
     --space-6: 24px;
 
     /* Button & Active Backgrounds */
-    --gradient-button: #141618;
-    --gradient-button-hover: #1c1f22;
-    --gradient-active: #0e5d70;
-    --gradient-header: #0e5d70;
+    --gradient-button: oklch(19.89% 0.0051 248.1);
+    --gradient-button-hover: oklch(23.74% 0.0073 248.1);
+    --gradient-active: oklch(44.35% 0.0759 219.2);
+    --gradient-header: oklch(44.35% 0.0759 219.2);
 
     /* Accent button fill. Deliberately NOT --accent-primary: that cyan is tuned
        to carry text and icons *on* a dark surface, and white text sitting on it
        lands at ~2.1:1 — unreadable. These are the darkened accents that hold
        white text at AA (7.4:1 here, 5.3:1 on hover). */
-    --button-accent-bg: #0e5d70;
-    --button-accent-hover: #14758d;
-    --button-success-bg: #157f3c;
+    --button-accent-bg: oklch(44.35% 0.0759 219.2);
+    --button-accent-hover: oklch(52.18% 0.0898 219.9);
+    --button-success-bg: oklch(52.43% 0.1367 149.9);
 
     /* Shadows (hairline-first: surfaces are defined by borders, not elevation) */
     --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.24);
@@ -124,29 +140,29 @@
     --focus-ring: 0 0 0 3px rgba(34, 195, 230, 0.22);
 
     /* Status Colors */
-    --success-color: #22c55e;
-    --success-light: #059669;
-    --warning-color: #f59e0b;
-    --warning-light: #ea580c;
-    --danger-color: #ef4444;
-    --danger-light: #dc2626;
+    --success-color: oklch(72.27% 0.1920 149.6);
+    --success-light: oklch(59.60% 0.1274 163.2);
+    --warning-color: oklch(76.86% 0.1647 70.1);
+    --warning-light: oklch(64.61% 0.1943 41.1);
+    --danger-color: oklch(63.68% 0.2078 25.3);
+    --danger-light: oklch(57.71% 0.2152 27.3);
 
     /* Error State */
-    --error-bg: #4b0404;
-    --error-border: #840808;
-    --error-text: #fca5a5;
+    --error-bg: oklch(26.38% 0.1018 28.0);
+    --error-border: oklch(38.93% 0.1538 28.4);
+    --error-text: oklch(80.77% 0.1035 19.6);
 
     /* Wind Strength Colors (Dark Theme).
        Outside the forecast heat map, wind strength is a text colour and never
        a filled block: cards, tables and readouts keep a neutral surface. */
-    --wind-weak: #64748b;
+    --wind-weak: oklch(55.44% 0.0407 257.4);
     /* Map only: splits the sub-rideable range into calm (grey) and light (blue) */
-    --wind-calm: #64748b;
-    --wind-light: #38bdf8;
-    --wind-moderate: #2ee66d;
-    --wind-strong: #f59e0b;
-    --wind-strong-alt: #f9b116;
-    --wind-extreme: #f5484a;
+    --wind-calm: oklch(55.44% 0.0407 257.4);
+    --wind-light: oklch(75.35% 0.1390 232.7);
+    --wind-moderate: oklch(81.22% 0.2164 149.1);
+    --wind-strong: oklch(76.86% 0.1647 70.1);
+    --wind-strong-alt: oklch(80.79% 0.1645 78.5);
+    --wind-extreme: oklch(65.14% 0.2095 24.6);
 
     /* The one place a fill is the point: the dense forecast grid, where the
        colour *is* the heat map and has to read at a glance. */
@@ -156,57 +172,47 @@
     --wind-extreme-fill: rgba(245, 72, 74, 0.16);
 
     /* Temperature Colors */
-    --temp-positive: #f97316;
-    --temp-negative: #06b6d4;
+    --temp-positive: oklch(70.49% 0.1867 47.6);
+    --temp-negative: oklch(71.48% 0.1257 215.2);
 
     /* Precipitation Color */
-    --precipitation: #3b82f6;
-    --precipitation-none: #6b7280;
+    --precipitation: oklch(62.31% 0.1880 259.8);
+    --precipitation-none: oklch(55.10% 0.0234 264.4);
 
     /* Cloud Cover Colors */
-    --cloud-low: #6b7280;
-    --cloud-medium: #94a3b8;
-    --cloud-heavy: #cbd5e1;
+    --cloud-low: oklch(55.10% 0.0234 264.4);
+    --cloud-medium: oklch(71.07% 0.0351 256.8);
+    --cloud-heavy: oklch(86.90% 0.0198 252.9);
 
     /* Pressure Color */
-    --pressure: #a78bfa;
+    --pressure: oklch(70.90% 0.1592 293.5);
 
     /* Wave Colors */
-    --wave-small: #22c55e;
-    --wave-moderate: #f59e0b;
-    --wave-large: #ef4444;
+    --wave-small: oklch(72.27% 0.1920 149.6);
+    --wave-moderate: oklch(76.86% 0.1647 70.1);
+    --wave-large: oklch(63.68% 0.2078 25.3);
 
     /* Favorites */
-    --favorite-color: #fbbf24;
-    --favorite-hover: #f59e0b;
+    --favorite-color: oklch(83.69% 0.1644 84.4);
+    --favorite-hover: oklch(76.86% 0.1647 70.1);
 
     /* Special Colors */
-    --calc-warning-bg: #681414;
-    --status-up: #28a745;
-    --status-down: #dc3545;
-    --status-neutral: #6c757d;
-    --checkbox-unchecked: #888888;
+    --calc-warning-bg: oklch(34.11% 0.1175 26.1);
+    --status-up: oklch(64.01% 0.1751 146.7);
+    --status-down: oklch(59.15% 0.2020 21.2);
+    --status-neutral: oklch(55.75% 0.0165 244.9);
+    --checkbox-unchecked: oklch(62.68% 0.0000 0.0);
 
     /* Chart Grid */
-    --chart-grid: #333333;
+    --chart-grid: oklch(32.11% 0.0000 0.0);
 
     /* Map Marker Colors */
     --marker-border: #ffffff;
     --marker-no-data: #9ca3af;
 
     /* Globe view backdrop: deep space around the planet */
-    --globe-space-inner: #0d1a26;
-    --globe-space-outer: #050608;
-
-    /* Hero banner grade. The photos come from everywhere and in every light, so
-       each one is pulled toward the page: a touch muted, its edges sinking into
-       --bg-primary, a faint accent cast from the top-left corner, and a scrim
-       deep enough at the bottom to carry the white slogan. */
-    --hero-image-filter: saturate(0.9) contrast(1.05) brightness(0.94);
-    --hero-tint: linear-gradient(135deg, rgba(34, 195, 230, 0.16) 0%, rgba(34, 195, 230, 0) 55%);
-    --hero-vignette: radial-gradient(ellipse 85% 120% at 50% 35%, rgba(8, 9, 10, 0) 50%, rgba(8, 9, 10, 0.6) 100%);
-    --hero-scrim: linear-gradient(to bottom, rgba(8, 9, 10, 0.3) 0%, rgba(8, 9, 10, 0) 28%, rgba(8, 9, 10, 0) 45%, rgba(8, 9, 10, 0.78) 100%);
-    --hero-edge: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+    --globe-space-inner: oklch(21.22% 0.0301 247.5);
+    --globe-space-outer: oklch(12.17% 0.0062 261.6);
 
     /* Leaflet Controls (always light) */
     --leaflet-bg: #ffffff;
@@ -231,64 +237,54 @@
        ------------------------------------------------------------------------- */
 
     /* Background Colors (warm paper neutrals) */
-    --bg-primary: #ffffff;
-    --bg-secondary: #f7f7f5;
-    --bg-tertiary: #efefec;
+    --bg-primary: oklch(100.00% 0.0000 0.0);
+    --bg-secondary: oklch(97.56% 0.0026 106.4);
+    --bg-tertiary: oklch(95.13% 0.0040 106.5);
 
     /* Text Colors (warm ink rather than pure black) */
-    --text-primary: #37352f;
-    --text-secondary: #6b6a64;
-    --text-tertiary: #9b9a94;
-    --text-white: #ffffff;
-    --text-black: #1f1e1b;
+    --text-primary: oklch(32.89% 0.0107 91.7);
+    --text-secondary: oklch(52.33% 0.0093 99.0);
+    --text-tertiary: oklch(55.45% 0.0092 99.0);
+    --text-white: oklch(100.00% 0.0000 0.0);
+    --text-black: oklch(23.50% 0.0058 91.6);
 
     /* Border Colors (hairlines) */
-    --border-primary: #ebebe8;
-    --border-secondary: #e0e0dc;
-    --border-hover: #c7c6c0;
+    --border-primary: oklch(93.92% 0.0040 106.5);
+    --border-secondary: oklch(90.56% 0.0054 106.5);
+    --border-hover: oklch(82.56% 0.0083 98.9);
 
-    --skeleton-base: #e6e6e2;
-    --skeleton-sheen: #f4f4f2;
+    --skeleton-base: oklch(92.38% 0.0054 106.5);
+    --skeleton-sheen: oklch(96.66% 0.0026 106.4);
 
     /* Accent Colors (cyan matching the dark theme identity, darkened for contrast on white) */
-    --accent-primary: #0891b2;
-    --accent-secondary: #0e7490;
-    --accent-hover: #0e7490;
-    --accent-color: #0891b2;
+    --accent-primary: oklch(53.83% 0.0976 222.6);
+    --accent-secondary: oklch(51.98% 0.0936 223.1);
+    --accent-hover: oklch(51.98% 0.0936 223.1);
+    --accent-color: oklch(53.83% 0.0976 222.6);
 
     /* Card & Surface */
-    --card-bg: #ffffff;
+    --card-bg: oklch(100.00% 0.0000 0.0);
 
     /* Translucent surfaces (header, side rail) */
     --surface-glass: rgba(255, 255, 255, 0.8);
 
     /* Globe view backdrop: a pale sky rather than deep space */
-    --globe-space-inner: #f3f7f9;
-    --globe-space-outer: #dfe8ee;
+    --globe-space-inner: oklch(97.37% 0.0050 228.8);
+    --globe-space-outer: oklch(92.59% 0.0127 236.6);
     --surface-glass-border: rgba(15, 15, 15, 0.09);
 
-    /* Hero banner grade: a full-contrast photo is the loudest thing on a white
-       page, so here it is flattened and lifted instead - lower contrast, a thin
-       paper haze over it, and edges that fade toward --bg-secondary rather than
-       darken. The dark ground is kept only in the corner the white slogan sits in. */
-    --hero-image-filter: saturate(0.86) contrast(0.88) brightness(1.06);
-    --hero-tint: linear-gradient(135deg, rgba(8, 145, 178, 0.1) 0%, rgba(8, 145, 178, 0) 55%), linear-gradient(rgba(247, 247, 245, 0.1), rgba(247, 247, 245, 0.1));
-    --hero-vignette: radial-gradient(ellipse 90% 125% at 50% 40%, rgba(247, 247, 245, 0) 55%, rgba(247, 247, 245, 0.5) 100%);
-    --hero-scrim: radial-gradient(ellipse 80% 95% at 0% 100%, rgba(31, 30, 27, 0.62) 0%, rgba(31, 30, 27, 0) 72%), linear-gradient(to bottom, rgba(31, 30, 27, 0) 55%, rgba(31, 30, 27, 0.16) 100%);
-    --hero-edge: inset 0 0 0 1px rgba(15, 15, 15, 0.08);
-
     /* Button & Active Backgrounds */
-    --gradient-button: #ffffff;
-    --gradient-button-hover: #f4f4f2;
-    --gradient-active: #0891b2;
-    --gradient-header: #0891b2;
+    --gradient-button: oklch(100.00% 0.0000 0.0);
+    --gradient-button-hover: oklch(96.66% 0.0026 106.4);
+    --gradient-active: oklch(60.89% 0.1109 221.7);
+    --gradient-header: oklch(60.89% 0.1109 221.7);
 
     /* Accent button fill — same reasoning as the dark theme: the plain accent
        holds white text at only 3.7:1, so the button darkens it (5.4:1, and
        7.2:1 on hover, which deepens rather than lightens on a light ground). */
-    --button-accent-bg: #0e7490;
-    --button-accent-hover: #0b5f78;
-    --button-success-bg: #047857;
+    --button-accent-bg: oklch(51.98% 0.0936 223.1);
+    --button-accent-hover: oklch(45.24% 0.0821 224.8);
+    --button-success-bg: oklch(50.81% 0.1049 165.6);
 
     /* Shadows */
     --shadow-card: 0 1px 2px rgba(15, 15, 15, 0.05);
@@ -301,27 +297,27 @@
     --focus-ring: 0 0 0 3px rgba(8, 145, 178, 0.18);
 
     /* Error State */
-    --error-bg: #fee2e2;
-    --error-border: #ef4444;
-    --error-text: #991b1b;
+    --error-bg: oklch(93.56% 0.0309 17.7);
+    --error-border: oklch(63.68% 0.2078 25.3);
+    --error-text: oklch(44.37% 0.1613 26.9);
 
     /* Status Colors */
-    --success-color: #059669;
-    --success-light: #059669;
-    --warning-color: #ea580c;
-    --warning-light: #ea580c;
-    --danger-color: #dc2626;
-    --danger-light: #dc2626;
+    --success-color: oklch(59.60% 0.1274 163.2);
+    --success-light: oklch(59.60% 0.1274 163.2);
+    --warning-color: oklch(64.61% 0.1943 41.1);
+    --warning-light: oklch(64.61% 0.1943 41.1);
+    --danger-color: oklch(57.71% 0.2152 27.3);
+    --danger-light: oklch(57.71% 0.2152 27.3);
 
     /* Wind Strength Colors (Light Theme) — text colours, see dark theme note */
-    --wind-weak: #6b7280;
+    --wind-weak: oklch(55.10% 0.0234 264.4);
     /* Map only: splits the sub-rideable range into calm (grey) and light (blue) */
-    --wind-calm: #6b7280;
-    --wind-light: #0284c7;
-    --wind-moderate: #059669;
-    --wind-strong: #ea580c;
-    --wind-strong-alt: #ea580c;
-    --wind-extreme: #dc2626;
+    --wind-calm: oklch(55.10% 0.0234 264.4);
+    --wind-light: oklch(53.22% 0.1255 241.9);
+    --wind-moderate: oklch(51.33% 0.1093 163.4);
+    --wind-strong: oklch(54.84% 0.1567 43.8);
+    --wind-strong-alt: oklch(54.84% 0.1567 43.8);
+    --wind-extreme: oklch(57.71% 0.2152 27.3);
 
     /* Forecast heat map fills — see dark theme note */
     --wind-weak-fill: rgba(107, 114, 128, 0.12);
@@ -330,25 +326,25 @@
     --wind-extreme-fill: rgba(220, 38, 38, 0.14);
 
     /* Temperature Colors */
-    --temp-positive: #ea580c;
-    --temp-negative: #0891b2;
+    --temp-positive: oklch(54.84% 0.1567 43.8);
+    --temp-negative: oklch(60.89% 0.1109 221.7);
 
     /* Precipitation Color */
-    --precipitation: #2563eb;
-    --precipitation-none: #9ca3af;
+    --precipitation: oklch(54.61% 0.2152 262.9);
+    --precipitation-none: oklch(71.37% 0.0192 261.3);
 
     /* Cloud Cover Colors */
-    --cloud-low: #9ca3af;
-    --cloud-medium: #64748b;
-    --cloud-heavy: #475569;
+    --cloud-low: oklch(71.37% 0.0192 261.3);
+    --cloud-medium: oklch(55.44% 0.0407 257.4);
+    --cloud-heavy: oklch(44.55% 0.0374 257.3);
 
     /* Pressure Color */
-    --pressure: #7c3aed;
+    --pressure: oklch(54.13% 0.2466 293.0);
 
     /* Wave Colors */
-    --wave-small: #059669;
-    --wave-moderate: #ea580c;
-    --wave-large: #dc2626;
+    --wave-small: oklch(59.60% 0.1274 163.2);
+    --wave-moderate: oklch(64.61% 0.1943 41.1);
+    --wave-large: oklch(57.71% 0.2152 27.3);
 
     /* Chart Grid */
     --chart-grid: rgba(0, 0, 0, 0.15);
@@ -370,31 +366,35 @@
 }
 
 body {
-    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: var(--font-ui);
     background: var(--bg-primary);
     color: var(--text-primary);
     min-height: 100vh;
+    /* Keeps the content's top margin inside those 100vh instead of adding to it */
+    display: flow-root;
     /* Slightly negative tracking + grayscale smoothing: the dense-UI typography
        setup Linear/Notion use, which keeps small text crisp on dark surfaces. */
     letter-spacing: -0.011em;
+    /* This is an app of numbers read side by side: digits keep one width */
+    font-variant-numeric: tabular-nums;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition: background-color var(--t-fast), color var(--t-fast);
 }
 
-/* Numbers line up in columns wherever they are compared side by side */
-.weather-table,
-.condition-value,
-.wind-speed,
-.spot-now {
-    font-variant-numeric: tabular-nums;
+/* Keyboard focus: one ring for everything that can hold it. An outline rather
+   than a shadow, so no component's own box-shadow can quietly remove it. */
+:is(a, button, select, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
 }
 
-/* Keyboard focus is a soft accent ring rather than the platform outline */
-:where(a, button, input, select, textarea, [tabindex]):focus-visible {
-    outline: none;
-    border-color: var(--accent-primary);
-    box-shadow: var(--focus-ring);
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    letter-spacing: inherit;
 }
 
 ::selection {
@@ -418,7 +418,7 @@ body {
    The mobile header is taller — it carries the drawer — and restores its own
    margin in the <=929px block. */
 .main-content {
-    margin-top: 100px;
+    margin-top: var(--header-height);
     padding: 20px;
 }
 
@@ -434,7 +434,7 @@ body {
        collapsed sidebar does not visibly slide shut on every page load */
     body.sidebar-ready .main-content,
     body.sidebar-ready .fixed-header {
-        transition: padding-left 0.18s ease;
+        transition: padding-left var(--t-panel);
     }
 }
 
@@ -460,15 +460,12 @@ body {
 
 /* The header column has to sit exactly over the content column, so that the
    right edge of its controls (country / model dropdown, language switch) lines
-   up with the cards, hero banner and tables below. That means the same left
+   up with the cards and tables below. That means the same left
    inset for the sidebar — declared after the shorthand above, which is
    !important and would otherwise win. */
 @media (min-width: 930px) {
     .fixed-header {
-        /* Tighter band than the mobile header, which has to hold the drawer
-           toggle: with a single 36px row of controls in it, 14px of padding is
-           all the breathing room it needs — the rest was empty chrome. */
-        padding: 14px 20px !important;
+        padding: 0 20px !important;
         padding-left: calc(var(--sidebar-width) + 20px) !important;
     }
 }
@@ -480,11 +477,7 @@ body {
     display: flex;
     flex-direction: column;
     text-align: left;
-    /* Holds the header height on desktop, where the brand lives in the sidebar
-       and only the right-aligned controls sit here: 5px + a 36px control + 5px.
-       Keep this in step with --header-height, which the sidebar brand row uses
-       to land its hairline on the header's bottom border. */
-    min-height: 46px;
+    min-height: calc(var(--header-height) - 1px);
 }
 
 /* Logo + wordmark live in the sidebar brand row on desktop and are moved into
@@ -494,7 +487,7 @@ body {
     height: 32px;
     width: 32px;
     cursor: pointer;
-    transition: opacity 0.3s ease;
+    transition: opacity var(--t-fast);
 }
 
 .header-logo:hover {
@@ -506,7 +499,7 @@ body {
     display: block;
     width: 100%;
     height: 100%;
-    border-radius: 6px;
+    border-radius: var(--radius-md);
 }
 
 .header-logo .header-logo-light,
@@ -520,10 +513,9 @@ body {
 
 .header-controls {
     position: absolute;
-    top: 5px;
-    right: 0;
+    inset: 0 0 0 auto;
     display: flex;
-    gap: 12px;
+    gap: 8px;
     align-items: center;
 }
 
@@ -579,7 +571,7 @@ body.sidebar-collapsed {
 
 /* See the .main-content note: no width animation before the stored state lands */
 body.sidebar-ready .side-menu {
-    transition: width 0.18s ease;
+    transition: width var(--t-panel);
 }
 
 /* Brand row, sized to the header so the rule under it continues the header's
@@ -610,7 +602,7 @@ body.sidebar-collapsed .side-menu .sidebar-brand {
 /* The wordmark shrinks from the old oversized header lockup to a sidebar-sized
    brand; it is the page <h1>, so it stays a heading rather than a plain label. */
 .side-menu .header-title {
-    font-size: 1.05rem;
+    font-size: var(--text-lg);
     font-weight: 500;
     letter-spacing: -0.02em;
     margin-bottom: 0;
@@ -629,89 +621,29 @@ body.sidebar-collapsed .side-menu .header-title {
     height: 16px;
 }
 
+.theme-toggle .icon.play-icon {
+    stroke: none;
+}
+
 .sidebar-nav {
     flex: 1 1 auto;
     overflow-y: auto;
     overflow-x: hidden;
-    padding: 14px 10px;
+    padding: 10px 8px;
     display: flex;
     flex-direction: column;
-    gap: 2px;
 }
 
 .sidebar-section {
     display: flex;
     flex-direction: column;
-    gap: 2px;
+    gap: 1px;
 }
 
 .sidebar-section + .sidebar-section {
-    margin-top: 16px;
-}
-
-/* The heading is a button that folds its section away (see setupFolding) */
-.sidebar-section-title {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    width: 100%;
-    padding: 0 10px 6px;
-    background: none;
-    border: 0;
-    font-family: inherit;
-    font-size: 0.68rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-align: left;
-    color: var(--text-tertiary);
-    white-space: nowrap;
-    overflow: hidden;
-    cursor: pointer;
-}
-
-.sidebar-section-title:hover {
-    color: var(--text-primary);
-}
-
-.sidebar-section-title:focus-visible {
-    outline: 2px solid var(--accent-primary);
-    outline-offset: -2px;
-    border-radius: var(--radius-md);
-}
-
-.sidebar-section-chevron {
-    flex: 0 0 auto;
-    width: 12px;
-    height: 12px;
-    fill: currentColor;
-    transition: transform 0.18s ease;
-}
-
-.sidebar-section.folded .sidebar-section-chevron {
-    transform: rotate(-90deg);
-}
-
-/* Only the expanded sidebar folds: the rail keeps every icon in reach.
-   Important to win over .desktop-only, which forces its entries to flex. */
-body:not(.sidebar-collapsed) .sidebar-section.folded > :not(.sidebar-section-title) {
-    display: none !important;
-}
-
-/* Collapsed, the group headings turn into the hairlines they were implying */
-body.sidebar-collapsed .sidebar-section-title {
-    height: 1px;
-    padding: 0;
-    margin: 8px 12px;
-    width: auto;
-    font-size: 0;
-    background: var(--border-primary);
-    pointer-events: none;
-}
-
-body.sidebar-collapsed .sidebar-section-chevron {
-    display: none;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-primary);
 }
 
 /* Menu entries are full-width rows: icon, then label. They are chrome-less —
@@ -719,16 +651,16 @@ body.sidebar-collapsed .sidebar-section-chevron {
    hover and active states supply it. */
 .side-menu .theme-toggle {
     width: 100%;
-    height: 36px;
+    height: 30px;
     flex: 0 0 auto;
     justify-content: flex-start;
-    gap: 12px;
-    padding: 0 10px;
+    gap: 10px;
+    padding: 0 8px;
     background: transparent;
     border-color: transparent;
     border-radius: var(--radius-md);
     color: var(--text-secondary);
-    font-size: 0.875rem;
+    font-size: var(--text-md);
     font-weight: 500;
     white-space: nowrap;
     overflow: hidden;
@@ -748,25 +680,25 @@ body.sidebar-collapsed .side-menu .theme-toggle {
 /* Switched-on toggles and the entry for the page currently open read the same */
 .side-menu .theme-toggle.active,
 .side-menu .theme-toggle[aria-current="page"] {
-    background: var(--overlay-accent);
+    background: var(--overlay-light);
     border-color: transparent;
-    color: var(--accent-primary);
+    color: var(--text-primary);
     box-shadow: none;
 }
 
 /* A notch smaller than the 20px the header and drawer buttons use: in a list
    of labelled rows the glyph is a marker for the text, not the control itself. */
 .side-menu .theme-toggle .icon {
-    flex: 0 0 17px;
-    width: 17px;
-    height: 17px;
-    fill: var(--text-secondary);
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    color: var(--text-tertiary);
 }
 
 .side-menu .theme-toggle:hover .icon,
 .side-menu .theme-toggle.active .icon,
 .side-menu .theme-toggle[aria-current="page"] .icon {
-    fill: var(--accent-primary);
+    color: var(--text-primary);
 }
 
 /* Rows that navigate to another page (status / sources / MCP) rather than
@@ -790,18 +722,9 @@ body.sidebar-collapsed .sidebar-label {
     display: none;
 }
 
-/* ----------------------------------------------------------------------------
-   Switch rows (banner, favorites, firing now, live stations)
-
-   These four entries turn something on and off; the rest of the menu picks a
-   view or opens a page. Filling the row the same way for both said "this is
-   where you are" about a setting, so here the state moves into a switch on the
-   right and the row itself stays neutral.
-
-   Only in the expanded desktop sidebar: the collapsed rail has no room for a
-   switch and keeps the fill as its state, and at mobile widths the entries move
-   into the drawer, where they are icons in a grid — both untouched.
-   ---------------------------------------------------------------------------- */
+/* The switch on the settings rows that turn something on and off. In the header
+   the same element becomes the chip's "remove" mark; the mobile drawer, where
+   the entries are icons in a grid, drops it. */
 .sidebar-switch {
     display: none;
     flex: 0 0 auto;
@@ -809,7 +732,7 @@ body.sidebar-collapsed .sidebar-label {
     height: 15px;
     border-radius: var(--radius-pill);
     background: var(--border-hover);
-    transition: background 0.18s ease;
+    transition: background var(--t-fast);
 }
 
 .sidebar-switch::after {
@@ -823,66 +746,44 @@ body.sidebar-collapsed .sidebar-label {
        the page background. */
     background: #ffffff;
     box-shadow: var(--shadow-card);
-    transition: transform 0.18s ease;
+    transition: transform var(--t-panel);
 }
 
-body:not(.sidebar-collapsed) .side-menu .sidebar-toggle .sidebar-switch {
+.settings-menu .sidebar-switch {
     display: block;
 }
 
 /* The darkened accent rather than --accent-primary, for the same reason the
    buttons use it: the plain cyan is tuned to carry text *on* a dark surface,
    and the white knob riding on it all but disappears. */
-.side-menu .sidebar-toggle.active .sidebar-switch {
+.settings-menu .sidebar-toggle.active .sidebar-switch {
     background: var(--button-accent-bg);
 }
 
-.side-menu .sidebar-toggle.active .sidebar-switch::after {
+.settings-menu .sidebar-toggle.active .sidebar-switch::after {
     transform: translateX(11px);
-}
-
-/* With the switch carrying the state, the row reads like any other: neutral at
-   rest, accented under the pointer. */
-body:not(.sidebar-collapsed) .side-menu .theme-toggle.sidebar-toggle.active {
-    background: transparent;
-    color: var(--text-secondary);
-}
-
-body:not(.sidebar-collapsed) .side-menu .theme-toggle.sidebar-toggle.active .icon {
-    fill: var(--text-secondary);
-}
-
-body:not(.sidebar-collapsed) .side-menu .theme-toggle.sidebar-toggle.active:hover {
-    background: var(--overlay-light);
-    color: var(--text-primary);
-}
-
-body:not(.sidebar-collapsed) .side-menu .theme-toggle.sidebar-toggle.active:hover .icon {
-    fill: var(--accent-primary);
 }
 
 /* The sidebar rows carry their own labels; these spans stay hidden everywhere,
    the drawer included — there each entry is an icon in a three-across grid. */
-.side-menu .info-label,
-.side-menu .map-label,
-.side-menu .drawer-label {
+:is(.side-menu, .view-switch) :is(.info-label, .map-label, .drawer-label) {
     display: none !important;
 }
 
 .sidebar-footer {
     flex: 0 0 auto;
-    padding: 8px 10px;
+    padding: 8px;
     border-top: 1px solid var(--border-primary);
 }
 
 /* Narrow desktop widths keep the icon rail either way (see syncCollapsed), so
    the switch has nothing to offer */
-body.sidebar-forced-collapsed .sidebar-footer {
+body.sidebar-forced-collapsed .sidebar-collapse {
     display: none;
 }
 
 .sidebar-collapse .icon {
-    transition: transform 0.18s ease;
+    transition: transform var(--t-panel);
 }
 
 body.sidebar-collapsed .sidebar-collapse .icon {
@@ -894,17 +795,20 @@ body.sidebar-collapsed .sidebar-collapse .icon {
    drawer at all: the header — wordmark plus language switch — is the whole
    chrome, and the wordmark leads back to the dashboard. */
 @media (max-width: 929px) {
-    .side-menu {
+    .side-menu,
+    .settings-menu,
+    .view-toolbar {
         display: none !important;
     }
 
-    .sidebar-label {
+    .sidebar-label,
+    .sidebar-switch {
         display: none !important;
     }
 
     /* Their header carries no hamburger, so it is shorter than the others' */
     .tools-page .main-content {
-        margin-top: 95px;
+        margin-top: 68px;
     }
 }
 
@@ -919,14 +823,14 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     color: var(--text-primary);
     border-radius: var(--radius-sm);
     box-shadow: var(--shadow-hover);
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     font-weight: 500;
     line-height: 1.2;
     white-space: nowrap;
     pointer-events: none;
     opacity: 0;
     transform: translateX(-4px);
-    transition: opacity 0.15s ease, transform 0.15s ease;
+    transition: opacity var(--t-fast), transform var(--t-panel);
 }
 
 .side-menu-hint.visible {
@@ -950,7 +854,7 @@ body.sidebar-collapsed .sidebar-collapse .icon {
    the header, centred above the drawer, at <=929px. */
 .header-title {
     font-size: 2.2rem;
-    font-weight: 200;
+    font-weight: 500;
     color: var(--text-white);
     margin-bottom: 8px;
     margin-left: 0;
@@ -963,23 +867,13 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     color: var(--text-black);
 }
 
-/* The index page is the only one loading the Inter webfont, and the weights it
-   fetches skip 200 — so the wordmark drops to Inter's 100 face and renders far
-   thinner than on the spot page, which has no Inter and falls back to the system
-   font. Drop Inter for the wordmark here so both views render it identically. */
-body.index-page .header-title {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-}
-
 /* Coverage badge ("102 spots · 15 countries · 41 stations") sitting left of the
-   language switcher in the header controls. Hidden below 1300px, where the row
-   would otherwise run into the fixed logo + wordmark. */
+   search field in the header controls. Only where the row has room left for it
+   next to the view switch and the filters; /status carries the same counts. */
 .header-stats {
     margin-right: 4px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     font-weight: 500;
-    letter-spacing: .06em;
-    text-transform: uppercase;
     color: var(--text-tertiary);
     white-space: nowrap;
     cursor: default;
@@ -995,7 +889,7 @@ body.index-page .header-title {
 }
 
 .header-stats-separator {
-    margin: 0 8px;
+    margin: 0 6px;
     color: var(--text-tertiary);
 }
 
@@ -1004,7 +898,7 @@ body.index-page .header-title {
     cursor: help;
 }
 
-@media (max-width: 1299px) {
+@media (max-width: 1799px) {
     .header-stats {
         display: none !important;
     }
@@ -1017,7 +911,7 @@ body.index-page .header-title {
     color: var(--text-secondary);
     padding: 12px 12px;
     border-radius: var(--radius-md);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     display: flex;
     align-items: center;
@@ -1032,46 +926,39 @@ body.index-page .header-title {
     font-weight: 600;
 }
 
-/* Hamburger Menu */
+/* Hamburger Menu: level with the wordmark, which closes the header - so it holds
+   on to the bottom edge and stays beside it whether the drawer is open or not */
 .hamburger-menu {
     display: none;
-    background: transparent;
-    border: none;
-    color: var(--text-primary);
-    padding: 10px 14px;
-    border-radius: 50%;
-    cursor: pointer;
-    font-size: 1.3rem;
-    transition: all 0.3s ease, top 0.3s ease, right 0.3s ease, transform 0.3s ease;
     position: absolute;
-    top: 0;
-    right: 0;
-    z-index: 10001;
-    width: 48px;
-    height: 48px;
+    right: -10px;
+    bottom: 0;
+    /* Over the wordmark's row, under the search suggestions and dropdowns */
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+    padding: 0;
     align-items: center;
     justify-content: center;
-    box-shadow: none;
-}
-
-.hamburger-menu:hover {
-    transform: scale(1.1);
-}
-
-.hamburger-menu.active {
     background: transparent;
     border: none;
+    border-radius: var(--radius-md);
     color: var(--text-primary);
-    position: fixed;
-    top: auto;
-    bottom: 20px;
-    right: 20px;
-    box-shadow: none;
-    transform: rotate(90deg);
+    cursor: pointer;
 }
 
-.hamburger-menu.active:hover {
-    transform: rotate(90deg) scale(1.1);
+.hamburger-menu svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+}
+
+.hamburger-menu:not(.active) .hamburger-close,
+.hamburger-menu.active .hamburger-open {
+    display: none;
 }
 
 
@@ -1088,13 +975,13 @@ body.index-page .header-title {
     background: var(--gradient-button);
     border: 1px solid var(--border-secondary);
     color: var(--text-primary);
-    height: 36px;
+    height: 32px;
     padding: 0 32px 0 12px;
     border-radius: var(--radius-md);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     width: 100%;
-    transition: border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+    transition: border-color var(--t-fast), box-shadow var(--t-fast), background-color var(--t-fast);
 }
 
 .search-input::placeholder {
@@ -1120,10 +1007,10 @@ body.index-page .header-title {
     border: none;
     color: var(--text-secondary);
     cursor: pointer;
-    font-size: 1rem;
+    font-size: var(--text-lg);
     padding: 4px;
     display: none;
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .search-clear:hover {
@@ -1148,7 +1035,7 @@ body.index-page .header-title {
     border-radius: var(--radius-sm);
     color: var(--text-tertiary);
     font-family: inherit;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     font-weight: 600;
     line-height: 1;
     padding: 3px 7px;
@@ -1172,21 +1059,24 @@ body.index-page .header-title {
 
 /* Wider than the field it hangs from: a spot name and its country need more
    room than a query does, and the header's right edge is where it aligns */
-.spot-search-results {
+.dropdown-menu.spot-search-results {
     left: auto;
     right: 0;
     min-width: 300px;
+    max-height: none;
 }
 
 /* Left-aligned even inside the mobile drawer, which centres its own text */
-.spot-search-option {
+.dropdown-option.spot-search-option {
+    min-height: 0;
+    padding: 8px 12px;
     justify-content: flex-start;
     text-align: left;
 }
 
 .spot-search-flag {
     flex: 0 0 auto;
-    font-size: 1rem;
+    font-size: var(--text-lg);
 }
 
 .spot-search-option .dropdown-option-name {
@@ -1196,7 +1086,7 @@ body.index-page .header-title {
 .spot-search-country {
     flex: 0 0 auto;
     color: var(--text-tertiary);
-    font-size: .78rem;
+    font-size: var(--text-sm);
 }
 
 /* Keyboard highlight, the same surface the pointer hover paints */
@@ -1280,15 +1170,15 @@ body.index-page .header-title {
     background: var(--gradient-button);
     border: 1px solid var(--border-secondary);
     color: var(--text-primary);
-    height: 36px;
+    height: 32px;
     padding: 0 28px 0 12px;
     border-radius: var(--radius-md);
     cursor: pointer;
-    font-size: .9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     width: 220px;
     text-align: left;
-    transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    transition: background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
     position: relative;
     display: flex;
     align-items: center;
@@ -1321,10 +1211,20 @@ body.index-page .header-title {
 }
 
 .dropdown-arrow {
-    font-size: .8rem;
-    transition: transform .3s ease;
+    display: flex;
+    transition: transform var(--t-panel);
     color: var(--text-secondary);
     flex: 0 0 auto;
+}
+
+.dropdown-arrow svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 [data-theme="light"] .dropdown-arrow {
@@ -1353,7 +1253,7 @@ body.index-page .header-title {
     opacity: 0;
     visibility: hidden;
     transform: translateY(-4px);
-    transition: opacity .15s ease, transform .15s ease, visibility .15s;
+    transition: opacity var(--t-fast), transform var(--t-panel), visibility var(--t-fast);
     box-shadow: var(--shadow-overlay);
     max-height: 300px;
     overflow-y: auto;
@@ -1369,10 +1269,10 @@ body.index-page .header-title {
 .dropdown-option {
     padding: 9px 10px;
     cursor: pointer;
-    transition: background-color .12s ease, color .12s ease;
+    transition: background-color var(--t-fast), color var(--t-fast);
     border-bottom: none;
     border-radius: var(--radius-sm);
-    font-size: .9rem;
+    font-size: var(--text-md);
     display: flex;
     align-items: center;
     gap: 10px;
@@ -1420,9 +1320,9 @@ body.index-page .header-title {
     padding: 8px 12px;
     border-radius: var(--radius-md);
     cursor: pointer;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
-    transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    transition: background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
     display: flex;
     align-items: center;
     gap: 8px;
@@ -1440,7 +1340,7 @@ body.index-page .header-title {
 
 .info-toggle .info-label {
     display: none;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     padding-top: 4px;
 }
@@ -1451,7 +1351,7 @@ body.index-page .header-title {
 
 .map-label {
     display: none;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     padding-top: 4px;
 }
@@ -1473,33 +1373,27 @@ body.index-page .header-title {
 .theme-toggle .icon {
     width: 20px;
     height: 20px;
-    fill: var(--text-primary);
-    transition: fill 0.3s ease;
+    /* One line-drawn set: the glyphs take their colour from `color` */
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    color: var(--text-primary);
+    transition: color var(--t-fast);
 }
 
 .theme-toggle:hover .icon {
-    fill: var(--accent-primary);
+    color: var(--accent-primary);
 }
 
 .theme-toggle.active .icon {
-    fill: var(--accent-primary);
-}
-
-[data-theme="light"] .theme-toggle .icon {
-    fill: var(--text-primary);
-}
-
-[data-theme="light"] .theme-toggle:hover .icon {
-    fill: var(--accent-primary);
-}
-
-[data-theme="light"] .theme-toggle.active .icon {
-    fill: var(--accent-primary);
+    color: var(--accent-primary);
 }
 
 .theme-icon {
-    font-size: 1rem;
-    transition: transform 0.3s ease;
+    font-size: var(--text-lg);
+    transition: transform var(--t-panel);
 }
 
 /* Language Toggle */
@@ -1510,7 +1404,7 @@ body.index-page .header-title {
 }
 
 #languageToggle #langCode {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     font-weight: 600;
     letter-spacing: 0.02em;
 }
@@ -1578,7 +1472,7 @@ body.index-page .header-title {
            cyan cannot hold white text (~2.1:1), and this is a label made of
            two letters — there is nothing else on it to read. */
         background: var(--button-accent-bg);
-        transition: transform 0.18s ease;
+        transition: transform var(--t-panel);
     }
 
     #languageToggle[data-lang="pl"] .lang-track::before {
@@ -1591,11 +1485,11 @@ body.index-page .header-title {
         width: 34px;
         line-height: 28px;
         text-align: center;
-        font-size: 0.78rem;
+        font-size: var(--text-sm);
         font-weight: 600;
         letter-spacing: 0.04em;
         color: var(--text-secondary);
-        transition: color 0.18s ease;
+        transition: color var(--t-fast);
     }
 
     #languageToggle[data-lang="en"] .lang-option[data-lang="en"],
@@ -1643,13 +1537,13 @@ body.index-page .header-title {
     border: 1px solid transparent;
     border-radius: var(--radius-md);
     font-family: inherit;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     line-height: 1;
     white-space: nowrap;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+    transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast), box-shadow var(--t-fast);
 }
 
 /* Neutral: the default a bare .btn gets, so a button is never unstyled */
@@ -1705,7 +1599,7 @@ body.index-page .header-title {
 .mcp-copy-btn {
     height: 28px;
     padding: 0 10px;
-    font-size: 0.8125rem;
+    font-size: var(--text-md);
 }
 
 /* Icon-only: square, so it matches .theme-toggle in a row of controls */
@@ -1753,54 +1647,17 @@ body.index-page .header-title {
     gap: 20px;
 }
 
-.spots-grid.three-columns .spot-title {
-    max-width: 50%;
-    padding-top: 10px;
-    margin-left: 10px;
-    margin-top: 3px;
-}
-
-.spots-grid.three-columns .spot-name {
-    font-size: 1rem;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 100%;
-}
-
-.spots-grid.three-columns .external-link {
-    font-size: 0.6rem;
-}
-
-.spots-grid.three-columns .weather-table {
-    font-size: 0.75rem;
-}
-
-/* Tighter than the single spot page: the column labels give up a little size
-   and tracking so that seven columns of forecast fit a tile on one line */
-.spots-grid.three-columns .weather-table th {
-    font-size: 0.63rem;
-    letter-spacing: 0.03em;
-    padding: 8px 3px;
-}
-
-.spots-grid.three-columns .weather-table td {
-    padding: 8px 3px;
-    font-size: 0.75rem;
-}
-
 /* Nothing inside a tile wraps onto a second line: a two-line cell makes its row
    taller and knocks the neighbouring tiles out of step. The tile is never
    narrower than the widest single-line row (see the grid track minimum). */
 .spots-grid.three-columns .weather-table th,
 .spots-grid.three-columns .weather-table td,
-.spots-grid.three-columns .country-tag,
 .spots-grid.three-columns .external-link {
     white-space: nowrap;
 }
 
 .spots-grid.three-columns .wind-arrow {
-    font-size: 1rem;
+    font-size: var(--text-lg);
 }
 
 .spots-grid.three-columns .loading-message,
@@ -1819,7 +1676,7 @@ body.index-page .header-title {
     padding: 24px;
     box-shadow: none;
     border: 1px solid var(--border-primary);
-    transition: border-color .2s ease, background-color .2s ease;
+    transition: border-color var(--t-fast), background-color var(--t-fast);
     position: relative;
 }
 
@@ -1859,7 +1716,7 @@ body.index-page .header-title {
     margin-bottom: 4px;
     background: transparent;
     border: none;
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
     line-height: 1;
 }
 
@@ -1870,8 +1727,13 @@ body.index-page .header-title {
     gap: 4px;
 }
 
+/* A plain row unless the card stacks it, see section 32 */
+.now-details {
+    display: contents;
+}
+
 .now-wind {
-    font-weight: 700;
+    font-weight: 600;
     color: var(--text-primary);
 }
 
@@ -1908,7 +1770,7 @@ body.index-page .header-title {
 }
 
 .now-forecast-badge {
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     color: var(--text-tertiary);
     white-space: nowrap;
@@ -1919,13 +1781,6 @@ body.index-page .header-title {
 .now-wind.wind-moderate, .now-arrow.wind-moderate { color: var(--wind-moderate); }
 .now-wind.wind-strong, .now-arrow.wind-strong { color: var(--wind-strong); }
 .now-wind.wind-extreme, .now-arrow.wind-extreme { color: var(--wind-extreme); }
-
-/* Compact readout in dense three-column grid (still one uniform size) */
-.spots-grid.three-columns .spot-now {
-    gap: 10px;
-    padding: 4px 0;
-    font-size: 0.85rem;
-}
 
 .spot-card.dragging {
     opacity: 0.3;
@@ -1938,20 +1793,10 @@ body.index-page .header-title {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    margin-left: 22px;
     margin-bottom: 4px;
     padding-bottom: 14px;
     padding-left: 5px;
     border-bottom: 1px solid var(--border-primary);
-}
-
-/* In the grid tiles the rule is dropped: the card border already frames the
-   title, and a second hairline a few pixels inside it was drawing a box within
-   a box. The single spot page keeps its rule — there the header spans a much
-   wider card and needs the separation. */
-.spots-grid .spot-header {
-    border-bottom: none;
-    padding-bottom: 0;
 }
 
 .spot-title {
@@ -1968,7 +1813,7 @@ body.index-page .header-title {
 }
 
 .spot-name {
-    font-size: 1.125rem;
+    font-size: var(--text-xl);
     font-weight: 600;
     letter-spacing: -0.02em;
     color: var(--text-white);
@@ -1989,7 +1834,7 @@ body.index-page .header-title {
 }
 
 .last-updated {
-    font-size: .75rem;
+    font-size: var(--text-sm);
     color: var(--text-tertiary);
     font-weight: 400;
     /* One line whatever the tile width: a wrapped timestamp shifts the whole
@@ -2012,7 +1857,7 @@ body.index-page .header-title {
     background: var(--bg-tertiary);
     padding: 3px 8px;
     border-radius: var(--radius-sm);
-    font-size: .72rem;
+    font-size: var(--text-xs);
     color: var(--text-secondary);
     border: none;
     font-weight: 500;
@@ -2027,51 +1872,30 @@ body.index-page .header-title {
    9. DRAG & DROP
    ============================================================================ */
 
-.drag-ghost {
+/* The dragged card's preview: the card as it is, plus the handle it is held by.
+   The holder carries the grid's classes, so the card's own rules still apply. */
+.drag-ghost-holder.spots-grid {
+    display: block;
     position: fixed;
+    top: 0;
+    left: -9999px;
     pointer-events: none;
-    z-index: 10000;
-    opacity: 0.8;
-    transform: scale(1.05);
-    box-shadow: var(--shadow-ghost);
-    cursor: grabbing;
 }
 
-/* The handle sits in the gutter left of the header, which is why it used to
-   carry a tall padding and a border of its own: that was the stub continuing
-   the header's hairline across the gutter. The tile has no header rule any
-   more, so only the grip remains — padded a little to stay easy to grab. */
-.drag-handle {
-    position: absolute;
-    top: 18px;
-    left: 28px;
-    cursor: grab;
-    color: var(--text-secondary);
-    transition: color 0.2s ease;
-    user-select: none;
-    z-index: 10;
-    padding: 2px 4px;
-    margin-left: -4px;
+.drag-ghost-holder .spot-card .drag-handle {
+    width: 24px !important;
+    margin-left: 0 !important;
 }
 
-.drag-handle .drag-icon {
-    width: 16px;
-    height: 16px;
-    fill: currentColor;
-}
-
-.three-columns .drag-handle {
-    top: 28px !important;
-}
-
-.drag-handle:hover {
+.drag-ghost-holder .spot-card .drag-handle,
+.list-row-ghost .list-drag-handle {
+    opacity: 1 !important;
     color: var(--text-primary);
 }
 
-.drag-handle:active {
-    cursor: grabbing;
+.spots-grid .spot-card.dragging :is(.external-links, .favorite-icon:not(.favorited)) {
+    opacity: 0 !important;
 }
-
 
 /* ============================================================================
    10. FAVORITES
@@ -2079,7 +1903,7 @@ body.index-page .header-title {
 
 .favorite-icon {
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast), transform var(--t-panel);
     user-select: none;
     flex-shrink: 0;
     width: 20px;
@@ -2089,21 +1913,29 @@ body.index-page .header-title {
     justify-content: center;
 }
 
+/* An outline like the other icons; filled once the spot is a favourite */
 .favorite-icon-svg {
     width: 100%;
     height: 100%;
-    fill: var(--text-secondary);
-    transition: fill 0.3s ease, filter 0.3s ease;
-    filter: grayscale(100%);
+    fill: none;
+    stroke: var(--text-tertiary);
+    stroke-width: 1.8;
+    stroke-linejoin: round;
+    transition: fill var(--t-fast), stroke var(--t-fast);
 }
 
 .favorite-icon:hover .favorite-icon-svg {
-    filter: grayscale(0%);
+    stroke: var(--text-primary);
 }
 
 .favorite-icon.favorited .favorite-icon-svg {
     fill: var(--favorite-color);
-    filter: grayscale(0%);
+    stroke: var(--favorite-color);
+}
+
+/* The same star on the favourites switch, filled while it is on */
+#favoritesToggle.active .icon {
+    fill: currentColor;
 }
 
 .favorite-icon.animate {
@@ -2136,7 +1968,7 @@ body.index-page .header-title {
     text-align: center;
     font-weight: 500;
     border-bottom: 1px solid var(--border-primary);
-    font-size: .6875rem;
+    font-size: var(--text-xs);
     text-transform: uppercase;
     letter-spacing: .07em;
 }
@@ -2153,7 +1985,7 @@ body.index-page .header-title {
     padding: 12px 8px;
     text-align: center;
     border-bottom: 1px solid var(--border-primary);
-    font-size: .875rem;
+    font-size: var(--text-md);
     color: var(--text-primary);
 }
 
@@ -2310,21 +2142,21 @@ body.index-page .header-title {
 [data-theme="light"] .weather-table tbody tr.moderate-wind td:nth-child(3),
 [data-theme="light"] .weather-table tbody tr.moderate-wind td:nth-child(4) {
     color: var(--wind-moderate) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody tr.strong-wind td:nth-child(2),
 [data-theme="light"] .weather-table tbody tr.strong-wind td:nth-child(3),
 [data-theme="light"] .weather-table tbody tr.strong-wind td:nth-child(4) {
     color: var(--wind-strong) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody tr.extreme-wind td:nth-child(2),
 [data-theme="light"] .weather-table tbody tr.extreme-wind td:nth-child(3),
 [data-theme="light"] .weather-table tbody tr.extreme-wind td:nth-child(4) {
     color: var(--wind-extreme) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.wind-weak {
@@ -2333,17 +2165,17 @@ body.index-page .header-title {
 
 [data-theme="light"] .weather-table tbody td.wind-moderate {
     color: var(--wind-moderate) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.wind-strong {
     color: var(--wind-strong) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.wind-extreme {
     color: var(--wind-extreme) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.temp-positive {
@@ -2375,7 +2207,7 @@ body.index-page .header-title {
 
 [data-theme="light"] .weather-table tbody td.cloud-heavy {
     color: var(--cloud-heavy) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.pressure {
@@ -2388,19 +2220,19 @@ body.index-page .header-title {
 
 [data-theme="light"] .weather-table tbody td.wave-moderate {
     color: var(--wave-moderate) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 [data-theme="light"] .weather-table tbody td.wave-large {
     color: var(--wave-large) !important;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 /* Wind Arrow */
 .wind-arrow {
     display: inline-block;
-    font-size: 1.2rem;
-    transition: transform .3s ease;
+    font-size: var(--text-xl);
+    transition: transform var(--t-panel);
 }
 
 /* Live Indicator */
@@ -2456,7 +2288,7 @@ body.index-page .header-title {
     background: rgba(245, 158, 11, 0.14);
     border: 1px solid rgba(245, 158, 11, 0.35);
     color: var(--warning-color);
-    font-size: 0.65rem;
+    font-size: var(--text-xs);
     font-weight: 600;
     padding: 4px 6px;
     border-radius: var(--radius-sm);
@@ -2474,7 +2306,7 @@ body.index-page .header-title {
 }
 
 .forecast-indicator-label {
-    font-size: 0.7rem;
+    font-size: var(--text-xs);
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -2482,7 +2314,7 @@ body.index-page .header-title {
 }
 
 .forecast-indicator-time {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
@@ -2536,7 +2368,7 @@ body.index-page .header-title {
 
 .modal-title {
     color: var(--text-primary);
-    font-size: 1.05rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     letter-spacing: -0.02em;
     display: flex;
@@ -2551,11 +2383,24 @@ body.index-page .header-title {
     height: 28px;
 }
 
+/* The mark itself in the about dialog, in the variant drawn for the theme: the
+   app icon's black tile disappears into a dark dialog */
+.modal-title .header-logo {
+    width: 32px;
+    height: 32px;
+    margin: -2px 0;
+    cursor: default;
+}
+
+.modal-title .header-logo:hover {
+    opacity: 1;
+}
+
 /* Running version next to the about modal's title: present for whoever looks
    for it, quiet enough not to read as part of the heading. */
 .modal-title-version {
     color: var(--text-secondary);
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     font-weight: 500;
     letter-spacing: 0;
 }
@@ -2564,12 +2409,12 @@ body.index-page .header-title {
     background: transparent;
     border: none;
     color: var(--text-secondary);
-    font-size: 1.5rem;
+    font-size: var(--text-xl);
     line-height: 1;
     cursor: pointer;
     padding: 4px 8px;
     border-radius: var(--radius-sm);
-    transition: background .15s ease, color .15s ease;
+    transition: background var(--t-fast), color var(--t-fast);
 }
 
 .modal-close:hover {
@@ -2587,7 +2432,7 @@ body.index-page .header-title {
     margin-bottom: 18px;
     color: var(--text-primary);
     line-height: 1.6;
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
 }
 
 [data-theme="light"] .modal-intro {
@@ -2604,7 +2449,7 @@ body.index-page .header-title {
 
 .modal-section h3 {
     color: var(--text-primary);
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     letter-spacing: -0.01em;
     margin-bottom: 8px;
@@ -2617,7 +2462,7 @@ body.index-page .header-title {
 .modal-section p {
     color: var(--text-primary);
     line-height: 1.6;
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
 }
 
 [data-theme="light"] .modal-section p {
@@ -2659,8 +2504,8 @@ body.index-page .header-title {
     padding: 12px;
     background: var(--disclaimer-bg);
     border: 1px solid var(--disclaimer-border);
-    border-radius: 8px;
-    font-size: 0.85rem;
+    border-radius: var(--radius-md);
+    font-size: var(--text-md);
     color: var(--text-secondary);
     line-height: 1.5;
 }
@@ -2674,7 +2519,7 @@ body.index-page .header-title {
 .ai-analysis {
     color: var(--text-primary);
     line-height: 1.6;
-    font-size: .95rem;
+    font-size: var(--text-lg);
 }
 
 [data-theme="light"] .ai-analysis {
@@ -2684,7 +2529,7 @@ body.index-page .header-title {
 .ai-analysis h3 {
     color: var(--accent-primary);
     margin-bottom: 12px;
-    font-size: 1.1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
 }
 
@@ -2710,7 +2555,7 @@ body.index-page .header-title {
    the way the disclaimer under it does. */
 .ai-analysis-timestamp {
     margin-top: 8px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     line-height: 1.4;
     color: var(--text-secondary);
 }
@@ -2719,7 +2564,7 @@ body.index-page .header-title {
     background: var(--overlay-accent);
     color: var(--accent-primary);
     padding: 2px 6px;
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     font-weight: 500;
 }
 
@@ -2731,7 +2576,7 @@ body.index-page .header-title {
 .spot-info {
     color: var(--text-primary);
     line-height: 1.6;
-    font-size: .95rem;
+    font-size: var(--text-lg);
 }
 
 [data-theme="light"] .spot-info {
@@ -2741,7 +2586,7 @@ body.index-page .header-title {
 .spot-info h3 {
     color: var(--text-primary);
     margin-bottom: 12px;
-    font-size: 1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     letter-spacing: -0.01em;
 }
@@ -2768,7 +2613,7 @@ body.index-page .header-title {
 }
 
 .info-label {
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
     margin-bottom: 4px;
     font-weight: 500;
@@ -2797,13 +2642,6 @@ body.index-page .header-title {
     flex-wrap: wrap;
 }
 
-/* In the grid tiles the chips hang off the right edge, under the country tag
-   and timestamp they belong with — the left column stays reserved for the spot
-   name and the forecast rows below it. */
-.spots-grid .external-links {
-    justify-content: flex-end;
-}
-
 /* Ghost chips: no resting border or fill. Half a dozen outlined boxes in a row
    read as a toolbar competing with the forecast; unboxed labels sit quietly
    until the pointer picks one out. */
@@ -2816,11 +2654,11 @@ body.index-page .header-title {
     text-decoration: none;
     padding: 5px 8px;
     border-radius: var(--radius-sm);
-    font-size: .72rem;
+    font-size: var(--text-xs);
     font-weight: 500;
     letter-spacing: 0;
     border: 1px solid transparent;
-    transition: background-color .12s ease, color .12s ease, border-color .12s ease;
+    transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
     cursor: pointer;
 }
 
@@ -2840,19 +2678,19 @@ body.index-page .header-title {
 
 .external-link::after {
     content: "↗";
-    font-size: .7rem;
+    font-size: var(--text-xs);
     opacity: .6;
 }
 
 .external-link.location-link::after {
     content: "⚲";
-    font-size: .8rem;
+    font-size: var(--text-md);
     opacity: 1;
 }
 
 .external-link.webcam-link::after {
     content: "⊙";
-    font-size: .8rem;
+    font-size: var(--text-md);
     opacity: 1;
 }
 
@@ -2864,13 +2702,13 @@ body.index-page .header-title {
 
 .external-link.ai-link::after {
     content: "⟡";
-    font-size: .8rem;
+    font-size: var(--text-md);
     opacity: 1;
 }
 
 .external-link.info-link::after {
     content: "ⓘ";
-    font-size: .8rem;
+    font-size: var(--text-md);
     opacity: 1;
 }
 
@@ -2880,7 +2718,7 @@ body.index-page .header-title {
 
 .external-link.embed-link::after {
     content: "</>";
-    font-size: .7rem;
+    font-size: var(--text-xs);
     opacity: .8;
 }
 
@@ -2906,7 +2744,7 @@ body.index-page .header-title {
 }
 
 .error-title {
-    font-size: 1.2rem;
+    font-size: var(--text-xl);
     font-weight: 600;
     color: var(--text-white);
     margin-bottom: 8px;
@@ -2918,7 +2756,7 @@ body.index-page .header-title {
 
 .error-description {
     color: var(--error-text);
-    font-size: .9rem;
+    font-size: var(--text-md);
     margin-bottom: 16px;
     line-height: 1.5;
 }
@@ -2941,7 +2779,7 @@ body.index-page .header-title {
     align-items: center;
     gap: 8px;
     margin-bottom: 8px;
-    font-size: .85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
@@ -2973,7 +2811,7 @@ body.index-page .header-title {
     width: 0;
     border-radius: 2px;
     background: var(--accent-primary);
-    transition: width .4s ease;
+    transition: width var(--t-panel);
 }
 
 /* ----------------------------------------------------------------------------
@@ -2991,7 +2829,7 @@ body.index-page .header-title {
     display: inline-block;
     width: 70%;
     min-width: 2ch;
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     background: var(--skeleton-base);
     color: transparent;
     user-select: none;
@@ -3081,7 +2919,7 @@ body.forecasts-loading .skeleton-text {
 
 .loading-text {
     color: var(--text-secondary);
-    font-size: 1rem;
+    font-size: var(--text-lg);
     vertical-align: middle;
 }
 
@@ -3100,7 +2938,7 @@ body.forecasts-loading .skeleton-text {
 
 .calc-label {
     display: block;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     color: var(--text-primary);
     margin-bottom: 8px;
@@ -3117,8 +2955,8 @@ body.forecasts-loading .skeleton-text {
     color: var(--text-primary);
     padding: 0 12px;
     border-radius: var(--radius-md);
-    font-size: 0.9rem;
-    transition: border-color .15s ease, box-shadow .15s ease;
+    font-size: var(--text-md);
+    transition: border-color var(--t-fast), box-shadow var(--t-fast);
 }
 
 .calc-input:focus {
@@ -3135,9 +2973,9 @@ body.forecasts-loading .skeleton-text {
     color: var(--text-primary);
     padding: 0 12px;
     border-radius: var(--radius-md);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     cursor: pointer;
-    transition: border-color .15s ease, box-shadow .15s ease;
+    transition: border-color var(--t-fast), box-shadow var(--t-fast);
 }
 
 .calc-select:focus {
@@ -3155,7 +2993,7 @@ body.forecasts-loading .skeleton-text {
 .calc-result {
     background: var(--bg-tertiary);
     border: 1px solid var(--border-secondary);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     padding: 20px;
     margin-top: 20px;
     display: none;
@@ -3167,7 +3005,7 @@ body.forecasts-loading .skeleton-text {
 }
 
 .calc-result-title {
-    font-size: 1.1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     color: var(--accent-primary);
     margin-bottom: 16px;
@@ -3186,13 +3024,13 @@ body.forecasts-loading .skeleton-text {
 }
 
 .calc-result-label {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
     margin-bottom: 4px;
 }
 
 .calc-result-value {
-    font-size: 1.1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     color: var(--text-primary);
 }
@@ -3202,9 +3040,9 @@ body.forecasts-loading .skeleton-text {
     background: var(--calc-warning-bg);
     color: var(--text-white);
     padding: 15px;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     margin-top: 15px;
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
     line-height: 1.6;
 }
 
@@ -3233,7 +3071,7 @@ body.forecasts-loading .skeleton-text {
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: transform .2s ease, opacity .2s ease;
+    transition: transform var(--t-panel), opacity var(--t-fast);
 }
 
 .sponsor-item:hover {
@@ -3247,7 +3085,7 @@ body.forecasts-loading .skeleton-text {
     justify-content: center;
     text-decoration: none;
     color: var(--text-primary);
-    transition: color .2s ease;
+    transition: color var(--t-fast);
 }
 
 .sponsor-link:hover {
@@ -3263,14 +3101,14 @@ body.forecasts-loading .skeleton-text {
 }
 
 .sponsor-name {
-    font-size: 1rem;
+    font-size: var(--text-lg);
     font-weight: 500;
     color: var(--text-secondary);
     padding: 8px 16px;
     border: 1px solid var(--border-secondary);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     background: var(--bg-tertiary);
-    transition: all .2s ease;
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast), transform var(--t-panel);
 }
 
 .sponsor-link:hover .sponsor-name {
@@ -3306,7 +3144,7 @@ body.forecasts-loading .skeleton-text {
 /* Spot Embedded Map */
 .spot-embedded-map {
     background: var(--bg-secondary);
-    border-radius: 16px;
+    border-radius: var(--radius-lg);
 }
 
 .spot-embedded-map-frame iframe {
@@ -3372,7 +3210,7 @@ body.forecasts-loading .skeleton-text {
     align-items: center;
     justify-content: center;
     color: #fff;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     background: linear-gradient(180deg, #2c5b8f 0%, #8fb0cf 100%);
 }
 
@@ -3390,7 +3228,7 @@ body.forecasts-loading .skeleton-text {
     background: rgba(10, 18, 28, 0.55);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     pointer-events: none;
 }
 
@@ -3401,7 +3239,7 @@ body.forecasts-loading .skeleton-text {
     align-items: baseline;
     gap: 6px;
     padding: 6px 10px;
-    font-size: 0.8rem;
+    font-size: var(--text-md);
 }
 
 .spot-3d-wind-arrow {
@@ -3416,9 +3254,9 @@ body.forecasts-loading .skeleton-text {
 .spot-3d-wind-source {
     margin-left: 4px;
     padding: 1px 6px;
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     background: rgba(255, 255, 255, 0.18);
-    font-size: 0.7rem;
+    font-size: var(--text-xs);
     text-transform: uppercase;
     letter-spacing: 0.04em;
 }
@@ -3427,7 +3265,7 @@ body.forecasts-loading .skeleton-text {
     bottom: 10px;
     left: 10px;
     padding: 4px 8px;
-    font-size: 0.72rem;
+    font-size: var(--text-xs);
     opacity: 0.85;
 }
 
@@ -3436,7 +3274,7 @@ body.forecasts-loading .skeleton-text {
     right: 10px;
     padding: 6px 10px;
     border: none;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     cursor: pointer;
     pointer-events: auto;
 }
@@ -3449,14 +3287,14 @@ body.forecasts-loading .skeleton-text {
     bottom: 10px;
     right: 10px;
     padding: 2px 6px;
-    font-size: 0.62rem;
+    font-size: var(--text-xs);
     opacity: 0.75;
 }
 
 /* Spot Media Switcher */
 .spot-media-switcher {
     background: var(--bg-secondary);
-    border-radius: 16px;
+    border-radius: var(--radius-lg);
     padding: 12px 16px 16px;
     display: flex;
     flex-direction: column;
@@ -3475,10 +3313,10 @@ body.forecasts-loading .skeleton-text {
     border: none;
     color: var(--text-secondary);
     padding: 10px 20px;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast), transform var(--t-panel);
     border-bottom: 2px solid transparent;
     display: flex;
     align-items: center;
@@ -3489,7 +3327,7 @@ body.forecasts-loading .skeleton-text {
     width: 16px;
     height: 16px;
     color: var(--text-secondary);
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .spot-media-tab:hover {
@@ -3552,7 +3390,7 @@ body.forecasts-loading .skeleton-text {
 
 .spot-info-card .info-label,
 .ai-analysis-card .info-label {
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     color: var(--text-secondary);
     margin-bottom: 4px;
     font-weight: 500;
@@ -3563,7 +3401,7 @@ body.forecasts-loading .skeleton-text {
 .spot-info-card .info-value {
     font-weight: 500;
     color: var(--text-primary);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     line-height: 1.4;
 }
 
@@ -3578,7 +3416,7 @@ body.forecasts-loading .skeleton-text {
 }
 
 .ai-analysis-card .ai-analysis p {
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     line-height: 1.6;
     margin-bottom: 0;
 }
@@ -3587,7 +3425,7 @@ body.forecasts-loading .skeleton-text {
    to do not take over the layout */
 .ai-analysis-card .ai-analysis-note {
     margin-top: 8px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     line-height: 1.4;
     color: var(--warning-color);
 }
@@ -3608,7 +3446,7 @@ body.forecasts-loading .skeleton-text {
 .ondemand-generate-button {
     min-width: 13rem;
     padding: 7px 14px;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     font-weight: 500;
     font-family: inherit;
     text-align: center;
@@ -3617,7 +3455,7 @@ body.forecasts-loading .skeleton-text {
     border: 1px solid var(--border-primary);
     border-radius: var(--radius-md);
     cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    transition: background var(--t-fast), border-color var(--t-fast);
 }
 
 .ondemand-generate-button:hover {
@@ -3629,12 +3467,12 @@ body.forecasts-loading .skeleton-text {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
 .ai-analysis-card .ai-analysis-error {
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     line-height: 1.4;
     color: var(--warning-color);
 }
@@ -3676,13 +3514,13 @@ body.forecasts-loading .skeleton-text {
     justify-content: center;
     gap: 10px;
     min-height: 34px;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
 .ondemand-action-error {
     margin-top: 6px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     line-height: 1.4;
     color: var(--warning-color);
 }
@@ -3699,7 +3537,7 @@ body.forecasts-loading .skeleton-text {
 }
 
 .sponsors-card .sponsors-title {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     font-weight: 600;
     color: var(--text-primary);
     text-transform: uppercase;
@@ -3730,11 +3568,11 @@ body.forecasts-loading .skeleton-text {
 .sponsors-card .sponsor-link {
     font-weight: 500;
     color: var(--text-primary);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     line-height: 1.4;
     text-decoration: none;
     display: block;
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .sponsors-card .sponsor-link:hover {
@@ -3742,7 +3580,7 @@ body.forecasts-loading .skeleton-text {
 }
 
 .sponsors-card .sponsor-name {
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     color: inherit;
     padding: 0;
@@ -3760,7 +3598,7 @@ body.spot-page .external-link.ai-link {
 
 /* Desktop single spot view - subtle hover on table rows */
 body.spot-page .weather-table tbody tr {
-    transition: background-color 0.2s ease;
+    transition: background-color var(--t-fast);
 }
 
 body.spot-page .weather-table tbody tr:hover {
@@ -3789,11 +3627,11 @@ body.spot-page .error-message::before {
 }
 
 body.spot-page .error-title {
-    font-size: 1.35rem;
+    font-size: var(--text-xl);
 }
 
 body.spot-page .error-description {
-    font-size: 1rem;
+    font-size: var(--text-lg);
     line-height: 1.6;
 }
 
@@ -3823,7 +3661,7 @@ body.spot-page .error-description {
 }
 
 .conditions-label {
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     font-weight: 500;
     color: var(--text-tertiary);
     text-transform: uppercase;
@@ -3842,7 +3680,7 @@ body.spot-page .error-description {
 .wind-arrow-large {
     font-size: 4rem;
     color: var(--accent-primary);
-    transition: transform 0.6s ease, color 0.3s ease;
+    transition: transform var(--t-panel), color var(--t-fast);
     line-height: 1;
 }
 
@@ -3878,7 +3716,7 @@ body.spot-page .error-description {
     letter-spacing: -0.03em;
     line-height: 1;
     padding: 8px 0;
-    transition: color 0.3s ease;
+    transition: color var(--t-fast);
 }
 
 /* Wind strength colors for wind speed */
@@ -3899,7 +3737,7 @@ body.spot-page .error-description {
 }
 
 .wind-label {
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     color: var(--text-tertiary);
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -3922,7 +3760,7 @@ body.spot-page .error-description {
 }
 
 .condition-label {
-    font-size: 0.6875rem;
+    font-size: var(--text-xs);
     color: var(--text-tertiary);
     text-transform: uppercase;
     letter-spacing: 0.07em;
@@ -3931,7 +3769,7 @@ body.spot-page .error-description {
 }
 
 .condition-value {
-    font-size: 1.1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     color: var(--text-primary);
 }
@@ -3984,10 +3822,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border: none;
     color: var(--text-secondary);
     padding: 10px 14px;
-    font-size: 0.875rem;
+    font-size: var(--text-md);
     font-weight: 500;
     cursor: pointer;
-    transition: color .15s ease, background-color .15s ease, border-color .15s ease;
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast);
     border-bottom: 2px solid transparent;
     border-radius: var(--radius-sm) var(--radius-sm) 0 0;
     margin-bottom: -1px;
@@ -4000,7 +3838,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     width: 16px;
     height: 16px;
     color: var(--text-secondary);
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .forecast-tab:hover {
@@ -4033,11 +3871,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
     cursor: pointer;
     user-select: none;
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .filter-windy-days-label:hover {
@@ -4062,7 +3900,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border: 1px solid var(--border-hover);
     border-radius: var(--radius-sm);
     background: transparent;
-    transition: background-color .12s ease, border-color .12s ease;
+    transition: background-color var(--t-fast), border-color var(--t-fast);
 }
 
 .filter-windy-days-label:hover input[type="checkbox"] {
@@ -4105,7 +3943,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .no-windy-days-text {
-    font-size: 1.5rem;
+    font-size: var(--text-xl);
     font-weight: 600;
     color: var(--text-secondary);
     margin: 0;
@@ -4131,12 +3969,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .data-source-radio-container label {
     padding: 6px 12px;
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     font-weight: 500;
     color: var(--text-secondary);
     cursor: pointer;
-    border-radius: 6px;
-    transition: all 0.2s ease;
+    border-radius: var(--radius-md);
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast), transform var(--t-panel);
     white-space: nowrap;
 }
 
@@ -4268,7 +4106,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
     /* Forecast table: fit within the frame and drop non-essential columns */
     body.spot-page .weather-table {
-        font-size: .85rem;
+        font-size: var(--text-md);
         table-layout: fixed;
         width: 100%;
         max-width: 100%;
@@ -4337,7 +4175,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         flex: 1;
         text-align: center;
         padding: 10px 16px;
-        font-size: 0.85rem;
+        font-size: var(--text-md);
     }
 
     /* Spot info card collapses to a single column */
@@ -4407,7 +4245,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     color: var(--text-primary);
     border-bottom: 1px solid var(--border-primary);
@@ -4421,7 +4259,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     align-items: center;
     justify-content: center;
     padding: 0 8px;
-    font-size: 0.6875rem;
+    font-size: var(--text-xs);
     font-weight: 500;
     color: var(--text-secondary);
     text-transform: uppercase;
@@ -4470,7 +4308,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 600;
     color: var(--text-primary);
     border-bottom: 1px solid var(--border-primary);
@@ -4495,7 +4333,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     flex: 0 0 50px;
     text-align: center;
     padding: 14px 4px;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-primary);
     display: flex;
     align-items: center;
@@ -4505,7 +4343,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .windguru-time-cell {
     font-weight: 600;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     color: var(--text-secondary);
 }
 
@@ -4592,7 +4430,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 [data-theme="light"] .windguru-cell.precipitation,
 [data-theme="light"] .windguru-cell.cloud-heavy,
 [data-theme="light"] .windguru-cell.wave-high {
-    font-weight: 700;
+    font-weight: 600;
 }
 
 
@@ -4613,11 +4451,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .windguru-view .windguru-cell {
     flex: 0 0 32px;
     padding: 10px 2px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
 }
 
 .windguru-view .windguru-time-cell {
-    font-size: 0.65rem;
+    font-size: var(--text-xs);
 }
 
 .windguru-view .windguru-data-row {
@@ -4626,7 +4464,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .windguru-view .windguru-day-header {
     height: 38px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     padding: 0 4px;
 }
 
@@ -4636,11 +4474,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .windguru-view .windguru-label {
     height: 34px;
-    font-size: 0.65rem;
+    font-size: var(--text-xs);
 }
 
 .windguru-view .wind-arrow {
-    font-size: 0.8rem;
+    font-size: var(--text-md);
 }
 
 /* ============================================================================
@@ -4655,7 +4493,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .wind-chart-container {
     background: var(--bg-secondary);
     border: 1px solid var(--border-primary);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     padding: 16px;
 }
 
@@ -4695,7 +4533,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .legend-label {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
     font-weight: 500;
 }
@@ -4730,13 +4568,13 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: var(--bg-secondary);
     border: 1px solid var(--border-primary);
     border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-    padding: 16px 20px;
+    padding: 8px 12px;
     display: grid;
-    grid-template-columns: 24px 40px 1fr 100px 100px 120px 80px 80px 1fr 40px;
+    grid-template-columns: 16px 16px minmax(0, 1fr) 100px 100px 120px 80px 80px minmax(0, 1fr) 40px;
     gap: 16px;
     align-items: center;
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
@@ -4746,7 +4584,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     gap: 4px;
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .spots-list-header .header-cell:hover {
@@ -4756,7 +4594,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .spots-list-header .header-cell.sortable::after {
     content: '⇅';
     opacity: 0.3;
-    font-size: 0.8rem;
+    font-size: var(--text-md);
 }
 
 .spots-list-header .header-cell.sorted-asc::after {
@@ -4782,7 +4620,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background-color: var(--checkbox-unchecked);
     cursor: pointer;
     position: relative;
-    transition: background-color 0.2s ease, transform 0.1s ease;
+    transition: background-color var(--t-fast), transform var(--t-panel);
     margin: 0 auto;
     display: block;
 }
@@ -4805,13 +4643,13 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border-left: 1px solid var(--border-primary);
     border-right: 1px solid var(--border-primary);
     border-bottom: 1px solid var(--border-primary);
-    padding: 16px 20px;
+    padding: 8px 12px;
     display: grid;
-    grid-template-columns: 24px 40px 1fr 100px 100px 120px 80px 80px 1fr 40px;
+    grid-template-columns: 16px 16px minmax(0, 1fr) 100px 100px 120px 80px 80px minmax(0, 1fr) 40px;
     gap: 16px;
     align-items: center;
-    font-size: 0.95rem;
-    transition: background 0.2s ease, border-color 0.2s ease;
+    font-size: var(--text-md);
+    transition: background var(--t-fast), border-color var(--t-fast);
 }
 
 .list-row:hover {
@@ -4862,7 +4700,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     font-weight: 600;
     color: var(--text-primary);
     cursor: pointer;
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -4884,38 +4722,31 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .list-wind.wind-moderate,
 .list-gust.wind-moderate {
-    color: var(--success-color);
+    color: var(--wind-moderate);
 }
 
 .list-wind.wind-strong,
 .list-gust.wind-strong {
-    color: var(--warning-color);
+    color: var(--wind-strong);
 }
 
 .list-wind.wind-extreme,
 .list-gust.wind-extreme {
-    color: var(--danger-color);
+    color: var(--wind-extreme);
 }
 
 .list-direction {
     display: flex;
     align-items: center;
     gap: 6px;
-    color: var(--text-primary);
+    color: var(--text-secondary);
 }
 
 .list-direction .wind-arrow {
-    font-size: 1.2rem;
+    font-size: var(--text-xl);
 }
 
-.list-temp.temp-positive {
-    color: var(--success-color);
-}
-
-.list-temp.temp-negative {
-    color: var(--accent-primary);
-}
-
+.list-temp,
 .list-rain {
     color: var(--text-secondary);
 }
@@ -4941,8 +4772,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 6px;
-    transition: all 0.2s ease;
+    border-radius: var(--radius-md);
+    transition: color var(--t-fast), background-color var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast), transform var(--t-panel);
 }
 
 .list-favorite .favorite-icon:hover {
@@ -4950,22 +4781,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .list-favorite .favorite-icon-svg {
-    width: 18px;
-    height: 18px;
-    fill: var(--text-tertiary);
-    transition: fill 0.2s ease;
-}
-
-.list-favorite .favorite-icon.favorited .favorite-icon-svg {
-    fill: var(--favorite-hover);
-}
-
-.list-favorite .favorite-icon:hover .favorite-icon-svg {
-    fill: var(--accent-primary);
-}
-
-.list-favorite .favorite-icon.favorited:hover .favorite-icon-svg {
-    fill: var(--favorite-hover);
+    width: 16px;
+    height: 16px;
 }
 
 /* List view drag handle styles */
@@ -4979,7 +4796,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     justify-content: center;
     cursor: grab;
     color: var(--text-tertiary);
-    transition: color 0.2s ease;
+    transition: color var(--t-fast);
 }
 
 .list-drag-handle:hover {
@@ -5005,10 +4822,9 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     position: fixed;
     pointer-events: none;
     z-index: 10000;
-    opacity: 0.8;
     background: var(--bg-secondary);
-    border: 1px solid var(--accent-primary);
-    border-radius: 8px;
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-md);
     box-shadow: var(--shadow-ghost);
     cursor: grabbing;
 }
@@ -5018,9 +4834,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
    24. STATUS PAGE STYLES
    ============================================================================ */
 
-/* Shared by the status / sources / MCP / metrics pages. Their chrome is
-   the sidebar plus a header holding only the language switch, so the cards start
-   right under it. */
+/* Shared by the status / sources / tools / metrics / privacy pages: the sidebar,
+   a header naming the page, and cards on the same gutters as the spots grid. */
 .status-page {
     padding: 0 0 20px;
 }
@@ -5030,29 +4845,24 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .status-container {
     max-width: 100%;
     margin: 0 auto;
-    padding: 0 40px;
-}
-
-/* The phone has no pixels to spare on gutters */
-@media (max-width: 929px) {
-    .status-container {
-        padding: 0 20px;
-    }
+    padding: 0;
 }
 
 /* Status Card */
 .status-card {
     background: var(--card-bg);
     border: 1px solid var(--border-primary);
-    border-radius: 8px;
-    padding: 24px;
-    margin-bottom: 20px;
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    margin-bottom: 16px;
 }
 
 .status-card h3 {
     color: var(--text-primary);
-    font-size: 1.25rem;
-    margin-bottom: 16px;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 12px;
     margin-top: 0;
 }
 
@@ -5077,8 +4887,9 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .status-dot {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
+    flex: 0 0 auto;
     border-radius: 50%;
     background: var(--status-neutral);
     position: relative;
@@ -5115,18 +4926,18 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .status-text {
     color: var(--text-primary);
-    font-size: 1.125rem;
+    font-size: var(--text-lg);
     font-weight: 600;
 }
 
 .status-time {
     color: var(--text-secondary);
-    font-size: 0.875rem;
+    font-size: var(--text-md);
 }
 
 .status-version {
     color: var(--text-secondary);
-    font-size: 0.8rem;
+    font-size: var(--text-md);
     font-weight: 500;
 }
 
@@ -5139,20 +4950,18 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .status-info-item {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 4px;
 }
 
 .status-info-label {
     color: var(--text-secondary);
-    font-size: 0.875rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    font-size: var(--text-sm);
 }
 
 .status-info-value {
     color: var(--text-primary);
-    font-size: 0.9rem;
-    font-weight: 300;
+    font-size: var(--text-md);
+    font-weight: 500;
 }
 
 /* Health History */
@@ -5164,7 +4973,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .health-history-uptime {
-    font-size: 1.25rem;
+    font-size: var(--text-md);
     font-weight: 500;
     color: var(--status-up);
 }
@@ -5178,7 +4987,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .health-history-period {
-    font-size: 0.875rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
@@ -5195,7 +5004,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border-radius: 2px;
     background: var(--status-up);
     cursor: pointer;
-    transition: opacity 0.2s, transform 0.2s;
+    transition: opacity var(--t-fast), transform var(--t-panel);
     position: relative;
 }
 
@@ -5224,15 +5033,27 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     transform: translateX(-50%);
     background: var(--bg-tertiary);
     border: 1px solid var(--border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     padding: 6px 10px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     white-space: nowrap;
     z-index: 100;
     pointer-events: none;
     opacity: 0;
-    transition: opacity 0.2s;
+    transition: opacity var(--t-fast);
     margin-bottom: 4px;
+}
+
+/* The bars at the ends have no room for a centred tooltip */
+.health-history-bar:nth-child(-n + 12) .health-history-tooltip {
+    left: 0;
+    transform: none;
+}
+
+.health-history-bar:nth-last-child(-n + 12) .health-history-tooltip {
+    right: 0;
+    left: auto;
+    transform: none;
 }
 
 .health-history-bar:hover .health-history-tooltip {
@@ -5261,7 +5082,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .health-history-legend {
     display: flex;
     gap: 20px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     color: var(--text-secondary);
 }
 
@@ -5285,25 +5106,31 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: var(--status-down);
 }
 
+/* One outlined list split by hairlines, not a stack of boxes inside a box */
 .status-endpoints {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
 }
 
 .status-endpoint {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px;
-    background: var(--bg-primary);
-    border: 1px solid var(--border-primary);
-    border-radius: 6px;
-    transition: background-color 0.2s;
+    gap: 12px;
+    padding: 10px 12px;
+    font-size: var(--text-md);
+    transition: background-color var(--t-fast);
+}
+
+.status-endpoint + .status-endpoint {
+    border-top: 1px solid var(--border-primary);
 }
 
 .status-endpoint:hover {
-    background: var(--bg-secondary);
+    background: var(--bg-tertiary);
 }
 
 .status-endpoint-info {
@@ -5313,8 +5140,9 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .status-endpoint-dot {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
+    flex: 0 0 auto;
     border-radius: 50%;
     background: var(--status-neutral);
 }
@@ -5329,13 +5157,13 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .status-endpoint-name {
     color: var(--text-primary);
-    font-family: 'Courier New', monospace;
-    font-size: 0.9rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-md);
 }
 
 .status-endpoint-status {
     color: var(--text-secondary);
-    font-size: 0.875rem;
+    font-size: var(--text-md);
 }
 
 .status-links {
@@ -5345,16 +5173,38 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .status-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: var(--text-primary);
-    font-size: 0.9375rem;
+    font-size: var(--text-md);
+    text-decoration: none;
+}
+
+.status-links a span {
     text-decoration: underline;
     text-underline-offset: 2px;
+}
+
+.status-links svg {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 auto;
+    color: var(--text-secondary);
+    transition: color var(--t-fast);
+}
+
+.status-links a:hover svg {
+    color: var(--text-primary);
+}
+
+.status-endpoint-name.source-name {
+    font-family: inherit;
 }
 
 .source-link {
     color: var(--accent-primary);
     text-decoration: none;
-    font-family: 'Courier New', monospace;
 }
 
 .source-link:hover {
@@ -5364,7 +5214,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 /* Privacy Policy */
 .privacy-text {
     color: var(--text-secondary);
-    font-size: 0.9375rem;
+    max-width: 90ch;
+    font-size: var(--text-md);
     line-height: 1.6;
 }
 
@@ -5395,21 +5246,23 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     text-underline-offset: 2px;
 }
 
-/* Tools Page: MCP Server and CLI Cards */
+/* MCP and CLI Pages */
 .mcp-description {
     color: var(--text-secondary);
-    font-size: 0.9375rem;
-    line-height: 1.5;
+    max-width: 90ch;
+    font-size: var(--text-md);
+    line-height: 1.6;
     margin: 0 0 20px 0;
 }
 
-/* Jump links and /tools#... addresses stop below the sticky header */
+/* Addresses with a hash, /mcp#llms say, stop below the sticky header */
 .status-card[id] {
-    scroll-margin-top: 95px;
+    scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
-.mcp-description.tools-intro {
-    margin-bottom: 0;
+/* A closing note under the last command block */
+.mcp-info-grid + .mcp-description {
+    margin: 16px 0 0;
 }
 
 .mcp-description a {
@@ -5432,9 +5285,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .mcp-info-label {
     color: var(--text-secondary);
-    font-size: 0.8125rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    font-size: var(--text-sm);
 }
 
 .mcp-code {
@@ -5443,10 +5294,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     gap: 8px;
     background: var(--bg-primary);
     border: 1px solid var(--border-primary);
-    border-radius: 6px;
+    border-radius: var(--radius-md);
     padding: 10px 12px;
-    font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
-    font-size: 0.875rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-md);
 }
 
 .mcp-code code {
@@ -5464,6 +5315,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
    to sit on the same centre line as the code it copies. */
 .mcp-copy-btn {
     align-self: center;
+    font-family: var(--font-ui);
+}
+
+.mcp-code-block .mcp-copy-btn {
+    align-self: flex-start;
 }
 
 .mcp-copy-btn.copied {
@@ -5474,10 +5330,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .mcp-description code {
     background: var(--bg-primary);
     border: 1px solid var(--border-primary);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     padding: 1px 6px;
-    font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
-    font-size: 0.8125rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-md);
     color: var(--text-primary);
 }
 
@@ -5520,36 +5376,37 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .mcp-tool-name {
     color: var(--text-primary);
-    font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
-    font-size: 0.875rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-md);
     align-self: flex-start;
     background: var(--bg-primary);
     border: 1px solid var(--border-primary);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     padding: 2px 8px;
 }
 
 .mcp-tool-description {
     color: var(--text-secondary);
-    font-size: 0.875rem;
+    font-size: var(--text-md);
     line-height: 1.5;
 }
 
 .mcp-tool-description code {
     background: var(--bg-primary);
     border: 1px solid var(--border-primary);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     padding: 1px 5px;
-    font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
-    font-size: 0.75rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
     color: var(--text-primary);
 }
 
 /* Sources page */
 .sources-description {
     color: var(--text-secondary);
-    font-size: 0.9375rem;
-    line-height: 1.5;
+    max-width: 90ch;
+    font-size: var(--text-md);
+    line-height: 1.6;
     margin: 0 0 16px 0;
 }
 
@@ -5557,6 +5414,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     .mcp-code {
         flex-direction: column;
         align-items: stretch;
+    }
+
+    .mcp-code code {
+        align-self: stretch;
     }
 
     .mcp-copy-btn {
@@ -5578,11 +5439,18 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: transparent !important;
 }
 
-/* Metrics Grid */
+/* Metrics Grid: one outlined block, its cells split by hairlines */
 .metrics-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.metrics-grid + .metrics-grid {
+    margin-top: 12px;
 }
 
 .metrics-grid.metrics-grid-1 {
@@ -5622,61 +5490,54 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .metrics-item {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    padding: 16px;
-    background: var(--bg-primary);
-    border: 1px solid var(--border-primary);
-    border-radius: 6px;
+    gap: 6px;
+    min-width: 0;
+    padding: 12px;
+    /* Fills the 1px gap, and leaves an unfinished last row plain */
+    box-shadow: 0 0 0 1px var(--border-primary);
 }
 
 .metrics-item-wide {
-    grid-column: span 2;
-}
-
-@media (max-width: 480px) {
-    .metrics-item-wide {
-        grid-column: span 1;
-    }
+    grid-column: 1 / -1;
 }
 
 .metrics-label {
     color: var(--text-secondary);
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    font-size: var(--text-sm);
 }
 
 .metrics-value {
     color: var(--text-primary);
-    font-size: 0.9rem;
-    font-weight: 300;
+    font-size: var(--text-md);
+    font-weight: 400;
 }
 
 .metrics-value-large {
     color: var(--text-primary);
-    font-size: 1.5rem;
-    font-weight: 300;
+    font-size: var(--text-xl);
+    font-weight: 500;
+    letter-spacing: -0.02em;
 }
 
 .metrics-subvalue {
     color: var(--text-secondary);
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
 }
 
 /* Progress Bar */
 .metrics-progress-container {
     width: 100%;
-    height: 8px;
-    background: var(--bg-secondary);
-    border-radius: 4px;
+    height: 6px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-sm);
     overflow: hidden;
 }
 
 .metrics-progress-bar {
     height: 100%;
     background: var(--status-up);
-    border-radius: 4px;
-    transition: width 0.3s ease;
+    border-radius: var(--radius-sm);
+    transition: width var(--t-panel);
 }
 
 .metrics-progress-warning {
@@ -5692,7 +5553,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: baseline;
     gap: 4px;
-    font-size: 1.25rem;
+    font-size: var(--text-xl);
 }
 
 .metrics-stat-success {
@@ -5710,7 +5571,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .metrics-stat-failure {
     color: var(--status-down);
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
+}
+
+/* Nothing failed: nothing to shout about */
+.metrics-stat-failure.none {
+    color: inherit;
 }
 
 /* Outgoing proxy: green when a target is proxied, amber when it was switched on
@@ -5739,7 +5605,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .metrics-mini-chart-progress {
     stroke: var(--status-up);
-    transition: stroke-dashoffset 0.3s ease;
+    transition: stroke-dashoffset var(--t-panel);
 }
 
 /* Timestamps */
@@ -5755,7 +5621,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .metrics-timestamp-item {
     display: flex;
     gap: 8px;
-    font-size: 0.875rem;
+    font-size: var(--text-md);
 }
 
 .metrics-timestamp-label {
@@ -5782,7 +5648,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     justify-content: center;
     gap: 24px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     color: var(--text-secondary);
 }
 
@@ -5830,19 +5696,14 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
    25. EMBED MODAL STYLES
    ============================================================================ */
 
-/* The embed dialog is sized to the viewport rather than to its contents: the
+/* The embed dialog is as tall as the widget it previews, up to the window: the
    whole thing — options, live preview, code, copy button — has to be reachable
    without scrolling the modal, on a laptop as well as on a tall screen. The
    modal is a flex column, everything but the preview keeps its natural height,
-   and the preview absorbs whatever room is left. */
+   and the preview gives way when there is not enough room. */
 #embedModal .modal {
     display: flex;
     flex-direction: column;
-    /* A definite height, not a max: the preview can only grow into free space
-       that actually exists, and this is what creates it. Everything around the
-       preview is a fixed cost, so on a short laptop screen every pixel handed
-       to the dialog goes straight into how large the widget can be shown. */
-    height: min(92vh, 860px);
     max-height: 92vh;
 }
 
@@ -5877,10 +5738,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     gap: 12px;
 }
 
-/* The map style joins the row only for the map view, so it takes a row of its
-   own rather than leaving a hole in the row of options every view has. */
-#embedMapStyleDropdownContainer {
-    grid-column: 1 / -1;
+/* The map style joins only for the map view: four options make two rows of two
+   rather than a full row and a leftover */
+.embed-dropdowns:has(#embedMapStyleDropdownContainer:not([hidden])) {
+    grid-template-columns: 1fr 1fr;
 }
 
 .embed-dropdown .dropdown-button {
@@ -5905,33 +5766,28 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .embed-section-title {
-    font-size: 0.95rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     letter-spacing: -0.01em;
     margin-bottom: 8px;
     color: var(--text-primary);
 }
 
-/* The one flexible block: it gives its height back to the sections around it
+/* The one block that shrinks: it gives its height back to the sections around it
    when the window is short, down to a floor where the widget is still legible. */
 .embed-preview-section {
-    flex: 1 1 auto;
-    min-height: 0;
+    flex: 0 1 auto;
+    min-height: 150px;
     display: flex;
     flex-direction: column;
     margin: 0 0 16px;
 }
 
-/* flex-basis 0, not auto: the frame's height is set by fitEmbedPreview() to the
-   widget's full height, and a content-derived basis would let that feed back
-   into the box that is supposed to be measuring the space available for it. */
+/* flex-basis is the widget's height, set by fitEmbedPreview() */
 .embed-preview-container {
-    flex: 1 1 0;
+    flex: 0 1 auto;
     width: 100%;
-    min-height: 160px;
-    /* The widget is authored for 500px — past that the preview would only be
-       stretching empty space */
-    max-height: 500px;
+    min-height: 0;
     border: 1px solid var(--border-primary);
     border-radius: var(--radius-md);
     overflow: hidden;
@@ -5966,7 +5822,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     max-height: 150px;
     padding: 10px 12px;
     font-family: 'Courier New', Courier, monospace;
-    font-size: 0.8125rem;
+    font-size: var(--text-md);
     line-height: 1.55;
     background: var(--bg-secondary);
     color: var(--text-primary);
@@ -6030,14 +5886,13 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     flex-direction: column;
 }
 
-/* The map view hides the hero banner, so the map is the first element in the
-   content column. Drop its top margin on desktop so it starts right under the
+/* The map is the first element in the content column. Drop its top margin on desktop so it starts right under the
    header; the height grows by the same 20px so the bottom edge stays put.
    Below 930px there is no sidebar, so the original spacing is kept. */
 @media (min-width: 930px) {
     #mapContainer {
         margin-top: 0;
-        height: calc(100vh - 160px);
+        height: calc(100vh - var(--header-height) - 60px);
     }
 }
 
@@ -6049,6 +5904,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     z-index: 1;
 }
 
+/* Leaflet paints its own light grey here, which shows through the rounded corners
+   as a bright edge once the side peek covers them */
+#map.leaflet-container {
+    background: var(--bg-secondary);
+}
+
 /* ----------------------------------------------------------------------------
    Globe view (desktop only): the map's spots and wind field on a rotating
    planet, painted on three stacked canvases - see common/globe.js
@@ -6057,7 +5918,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 #globeContainer {
     position: relative;
     width: 100%;
-    height: calc(100vh - 160px);
+    height: calc(100vh - var(--header-height) - 60px);
     margin: 0 0 20px;
     border-radius: var(--radius-lg);
     overflow: hidden;
@@ -6117,7 +5978,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border-radius: var(--radius-pill);
     background: var(--leaflet-bg);
     color: var(--leaflet-text);
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     font-weight: 600;
     box-shadow: var(--shadow-card);
     pointer-events: none;
@@ -6133,7 +5994,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: var(--bg-secondary);
     color: var(--text-primary);
     border: 1px solid var(--border-secondary);
-    font-size: 0.78rem;
+    font-size: var(--text-sm);
     font-weight: 600;
     white-space: nowrap;
     pointer-events: none;
@@ -6149,10 +6010,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     min-width: 140px;
     max-width: 260px;
     padding: 12px 36px 12px 16px;
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     background: var(--bg-secondary);
     color: var(--text-primary);
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
@@ -6214,7 +6075,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     background: var(--leaflet-bg);
     border: 2px solid var(--leaflet-border);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     overflow: hidden;
 }
 
@@ -6235,14 +6096,14 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border: none;
     background: var(--leaflet-bg);
     color: var(--leaflet-text);
-    font-size: 1.1rem;
+    font-size: var(--text-lg);
     font-weight: 600;
     line-height: 1;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: background-color 0.2s ease;
+    transition: background-color var(--t-fast);
 }
 
 .globe-button + .globe-button {
@@ -6268,18 +6129,6 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     width: 18px;
     height: 18px;
     display: block;
-}
-
-/* The sidebar glyphs are filled shapes; the globe's is drawn with strokes */
-.theme-toggle.globe-toggle .icon {
-    fill: none !important;
-    stroke: var(--text-secondary);
-    transition: stroke 0.3s ease;
-}
-
-.theme-toggle.globe-toggle:hover .icon,
-.theme-toggle.globe-toggle.active .icon {
-    stroke: var(--accent-primary);
 }
 
 /* Custom Marker Styles */
@@ -6352,12 +6201,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border: 2px solid var(--marker-border);
     background-color: var(--wind-extreme);
     color: #fff;
-    font-size: 0.78rem;
-    font-weight: 700;
+    font-size: var(--text-sm);
+    font-weight: 600;
     line-height: 1;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
     box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.18), 0 2px 6px rgba(0, 0, 0, 0.35);
-    transition: transform 0.12s ease;
+    transition: transform var(--t-panel);
 }
 
 .map-cluster-bubble:hover {
@@ -6395,11 +6244,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     transform: translateX(-50%);
     z-index: 500;
     padding: 5px 12px;
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     background: var(--leaflet-bg);
     border: 1px solid var(--leaflet-border);
     color: var(--leaflet-text);
-    font-size: 0.72rem;
+    font-size: var(--text-xs);
     font-weight: 600;
     letter-spacing: 0.03em;
     box-shadow: var(--shadow-card);
@@ -6428,7 +6277,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .map-timeline-title {
-    font-size: 0.7rem;
+    font-size: var(--text-xs);
     font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -6445,8 +6294,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .map-timeline-value {
-    font-size: 0.85rem;
-    font-weight: 700;
+    font-size: var(--text-md);
+    font-weight: 600;
     color: var(--accent-primary);
     white-space: nowrap;
     /* Holds its width as the hour ticks over, so the arrows don't shuffle */
@@ -6468,7 +6317,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: transparent;
     color: var(--text-secondary);
     cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: background var(--t-fast), color var(--t-fast);
 }
 
 .map-timeline-step:hover:not(:disabled) {
@@ -6536,13 +6385,13 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: transparent;
     border: none;
     font-family: inherit;
-    font-size: 0.68rem;
+    font-size: var(--text-xs);
     font-weight: 600;
     line-height: 16px;
     color: var(--text-tertiary);
     white-space: nowrap;
     cursor: pointer;
-    transition: color 0.15s ease;
+    transition: color var(--t-fast);
 }
 
 .map-timeline-tick:hover {
@@ -6582,12 +6431,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     display: flex;
     align-items: center;
     gap: 6px;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     color: var(--text-secondary);
 }
 
 .map-popup-wind .wind-arrow {
-    font-size: 1rem;
+    font-size: var(--text-lg);
 }
 
 .map-popup-direction {
@@ -6602,7 +6451,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .map-popup-meta {
     margin-top: 2px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     color: var(--text-secondary);
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -6622,12 +6471,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: var(--bg-tertiary);
     color: var(--text-primary);
     font-family: inherit;
-    font-size: 0.72rem;
-    font-weight: 700;
+    font-size: var(--text-xs);
+    font-weight: 600;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
 }
 
 .map-popup-peek:hover {
@@ -6679,7 +6528,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     transform: translateX(100%);
     opacity: 0;
     visibility: hidden;
-    transition: transform 0.2s ease, opacity 0.2s ease, visibility 0.2s ease;
+    transition: transform var(--t-panel), opacity var(--t-fast), visibility var(--t-fast);
 }
 
 .map-side-peek.open {
@@ -6722,7 +6571,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     background: var(--bg-tertiary);
     color: var(--text-secondary);
     cursor: pointer;
-    transition: color 0.15s ease, border-color 0.15s ease;
+    transition: color var(--t-fast), border-color var(--t-fast);
 }
 
 .map-side-peek-close:hover {
@@ -6756,7 +6605,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .map-side-peek-body::-webkit-scrollbar-thumb {
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     background: transparent;
 }
 
@@ -6792,8 +6641,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .globe .map-side-peek-name {
     display: inline-block;
     color: var(--accent-primary);
-    font-size: 1.05rem;
-    font-weight: 700;
+    font-size: var(--text-lg);
+    font-weight: 600;
     line-height: 1.3;
     text-decoration: none;
 }
@@ -6829,8 +6678,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .map-side-peek-section-title {
     margin: 0;
-    font-size: 0.72rem;
-    font-weight: 700;
+    font-size: var(--text-xs);
+    font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--text-secondary);
@@ -6847,12 +6696,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .map-side-peek .weather-table th,
 .map-side-peek .weather-table td {
     padding: 7px 3px;
-    font-size: 0.75rem;
+    font-size: var(--text-sm);
     white-space: nowrap;
 }
 
 .map-side-peek .weather-table th {
-    font-size: 0.6rem;
+    font-size: var(--text-xs);
     letter-spacing: 0.03em;
 }
 
@@ -6862,12 +6711,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 .map-side-peek .weather-table .wind-arrow {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
 }
 
 .map-side-peek-description {
     margin: 10px 0 0;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     line-height: 1.5;
     color: var(--text-secondary);
 }
@@ -6889,11 +6738,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .map-side-peek .info-label {
     margin-bottom: 2px;
-    font-size: 0.72rem;
+    font-size: var(--text-xs);
 }
 
 .map-side-peek .info-value {
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     font-weight: 600;
     line-height: 1.4;
 }
@@ -6918,11 +6767,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     border-radius: var(--radius-md);
     background: var(--button-accent-bg);
     color: #fff;
-    font-size: 0.85rem;
+    font-size: var(--text-md);
     font-weight: 600;
     text-align: center;
     text-decoration: none;
-    transition: background 0.15s ease;
+    transition: background var(--t-fast);
 }
 
 .map-side-peek-cta:hover {
@@ -6953,7 +6802,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .leaflet-popup-content-wrapper {
     background: var(--bg-secondary);
     color: var(--text-primary);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     box-shadow: var(--shadow-card);
 }
 
@@ -6963,7 +6812,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 .leaflet-popup-content {
     margin: 12px 44px 12px 16px;
-    font-size: 0.9rem;
+    font-size: var(--text-md);
     font-weight: 500;
     min-width: 100px;
 }
@@ -7004,7 +6853,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .leaflet-control-layer-switcher {
     background: var(--leaflet-bg);
     border: 2px solid var(--leaflet-border);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     position: relative;
 }
 
@@ -7019,7 +6868,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     align-items: center;
     justify-content: center;
     color: var(--leaflet-text);
-    transition: background-color 0.2s ease;
+    transition: background-color var(--t-fast);
 }
 
 .layer-switcher-button:hover {
@@ -7043,7 +6892,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     margin-bottom: 8px;
     background: var(--leaflet-bg);
     border: 2px solid var(--leaflet-border);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     overflow: hidden;
     min-width: 120px;
 }
@@ -7052,10 +6901,10 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     padding: 10px 16px;
     cursor: pointer;
     color: var(--leaflet-text);
-    font-size: 0.875rem;
+    font-size: var(--text-md);
     font-weight: 500;
     white-space: nowrap;
-    transition: background-color 0.2s ease;
+    transition: background-color var(--t-fast);
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 
@@ -7079,7 +6928,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .leaflet-control-spots-toggle {
     background: var(--leaflet-bg);
     border: 2px solid var(--leaflet-border);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
 }
 
 .leaflet-control-wind-overlay .layer-switcher-button.active,
@@ -7097,7 +6946,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 .leaflet-control-reset-view {
     background: var(--leaflet-bg);
     border: 2px solid var(--leaflet-border);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
 }
 
 .reset-view-button {
@@ -7111,7 +6960,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     align-items: center;
     justify-content: center;
     color: var(--leaflet-text);
-    transition: background-color 0.2s ease;
+    transition: background-color var(--t-fast);
 }
 
 .reset-view-button:hover {
@@ -7122,117 +6971,6 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     width: 18px;
     height: 18px;
     display: block;
-}
-
-
-/* ============================================================================
-   27. HERO SECTION
-   ============================================================================ */
-
-.hero-section {
-    position: relative;
-    width: 100%;
-    height: 320px;
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    margin-bottom: 20px;
-    box-shadow: var(--shadow-card);
-}
-
-.hero-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 35%;
-    display: block;
-    filter: var(--hero-image-filter);
-}
-
-/* Layers from the top: accent cast, legibility scrim, vignette. The scrim sits
-   above the vignette so the light theme's paler edges never wash out the ground
-   under the slogan. The inset hairline gives the photo the same edge every card
-   has. */
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background: var(--hero-tint), var(--hero-scrim), var(--hero-vignette);
-    box-shadow: var(--hero-edge);
-    display: flex;
-    align-items: flex-end;
-    padding: 24px;
-    pointer-events: none;
-}
-
-.hero-slogan {
-    color: #ffffff;
-    font-size: 1.3rem;
-    font-weight: 600;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
-    max-width: 60%;
-    line-height: 1.4;
-}
-
-.hero-spot-label {
-    position: absolute;
-    bottom: 24px;
-    right: 24px;
-    background: rgba(0, 0, 0, 0.55);
-    color: #ffffff;
-    padding: 8px 16px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    font-weight: 500;
-    text-decoration: none;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    transition: background 0.2s ease;
-    z-index: 2;
-}
-
-.hero-spot-label:hover {
-    background: rgba(0, 0, 0, 0.75);
-}
-
-.hero-toggle.active svg {
-    fill: var(--accent-primary);
-}
-
-/* The two controls sitting on the photo - refresh on the right, close on the
-   left - share one look; only the corner they anchor to differs. */
-.hero-action {
-    position: absolute;
-    top: 24px;
-    background: rgba(0, 0, 0, 0.55);
-    border: none;
-    color: #ffffff;
-    width: 36px;
-    height: 36px;
-    border-radius: var(--radius-md);
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    transition: background 0.2s ease;
-    z-index: 2;
-}
-
-.hero-action svg {
-    fill: #ffffff;
-}
-
-.hero-action:hover {
-    background: rgba(0, 0, 0, 0.75);
-}
-
-.hero-refresh {
-    right: 24px;
-}
-
-.hero-close {
-    left: 24px;
 }
 
 
@@ -7326,14 +7064,6 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 /* Mobile drawer layout (max-width: 929px) */
 @media (max-width: 929px) {
-    .hero-section {
-        display: none !important;
-    }
-
-    .hero-toggle {
-        display: none !important;
-    }
-
     .spots-grid {
         grid-template-columns: 1fr !important;
     }
@@ -7360,7 +7090,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     }
 
     .weather-table {
-        font-size: .85rem;
+        font-size: var(--text-md);
         table-layout: fixed !important;
         width: 100% !important;
         max-width: 100% !important;
@@ -7393,11 +7123,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     }
 
     .error-title {
-        font-size: 1.1rem;
+        font-size: var(--text-lg);
     }
 
     .error-description {
-        font-size: .85rem;
+        font-size: var(--text-md);
     }
 
     .fixed-header {
@@ -7416,13 +7146,14 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         text-align: center;
         margin-top: 0;
         margin-left: 0;
-        font-size: 2.2rem;
+        margin-bottom: 0;
+        line-height: 40px;
+        font-size: 1.5rem;
         cursor: pointer;
     }
 
     .hamburger-menu {
-        display: block;
-        margin-top: 10px;
+        display: flex;
     }
 
     /* Drawer takes over on mobile: dissolve the sticky left menu wrapper so its
@@ -7438,14 +7169,14 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         flex-wrap: wrap;
         align-items: center;
         gap: 12px;
-        margin: 0 auto 15px auto;
+        margin: 0 auto;
         width: 100%;
         max-width: 300px;
         justify-content: center;
         max-height: 0;
         overflow: visible;
         opacity: 0;
-        transition: max-height 0.3s ease, opacity 0.3s ease, margin-bottom 0.3s ease;
+        transition: max-height var(--t-panel), opacity var(--t-fast), margin-bottom var(--t-panel);
         pointer-events: none;
     }
 
@@ -7458,7 +7189,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
     .header-controls > * {
         opacity: 0;
-        transition: opacity 0.3s ease;
+        transition: opacity var(--t-fast);
     }
 
     .header-controls.show > * {
@@ -7501,7 +7232,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
        buttons above it. Not offered on iOS, where it leads nowhere. */
     #androidAppLink {
         flex: 0 0 100%;
-        order: 9;
+        order: 10;
         display: flex;
         justify-content: center;
         gap: 10px;
@@ -7514,7 +7245,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
     #androidAppLink .drawer-label {
         display: inline;
-        font-size: 0.9rem;
+        font-size: var(--text-md);
         font-weight: 600;
         color: var(--text-primary);
     }
@@ -7528,6 +7259,14 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         max-width: 300px;
         flex: 0 0 100%;
         order: 10;
+    }
+
+    /* Almost as wide as the screen on a phone, so the list covers the drawer's
+       close button instead of ending right beside it */
+    .dropdown-menu.spot-search-results {
+        left: max(162px - 50vw, -60px);
+        right: max(162px - 50vw, -60px);
+        min-width: 0;
     }
 
     /* No physical key to press on the drawer layout */
@@ -7577,19 +7316,15 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     }
 
     .main-content {
-        margin-top: 120px;
+        margin-top: 72px;
     }
 
     .main-content.menu-open {
-        margin-top: 380px;
+        margin-top: 356px;
     }
 
     .info-grid {
         grid-template-columns: 1fr !important;
-    }
-
-    .drag-handle {
-        display: none;
     }
 
     .spot-header {
@@ -7620,7 +7355,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     }
 
     .sponsor-name {
-        font-size: 0.9rem;
+        font-size: var(--text-md);
         padding: 6px 12px;
     }
 
@@ -7650,12 +7385,41 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 @media (max-width: 1200px) {
     .spots-list-header,
     .list-row {
-        grid-template-columns: 24px 40px 1fr 90px 90px 100px 70px 70px 120px 40px;
+        grid-template-columns: 16px 16px minmax(0, 1fr) 90px 90px 100px 70px 70px 130px 40px;
         gap: 12px;
-        font-size: 0.85rem;
+        font-size: var(--text-md);
     }
 }
 
+/* With a mouse the drag handle only shows on hover, so it shares one column with
+   the live dot instead of holding an empty one open at the left edge */
+@media (hover: hover) and (min-width: 930px) {
+    .spots-list-header,
+    .list-row {
+        grid-template-columns: 16px minmax(0, 1fr) 100px 100px 120px 80px 80px minmax(0, 1fr) 40px;
+    }
+
+    .spots-list-header > :nth-child(-n+2),
+    .list-row > :nth-child(-n+2) {
+        grid-area: 1 / 1;
+    }
+
+    .list-indicator-cell {
+        transition: opacity var(--t-fast);
+    }
+
+    .list-row:is(:hover, :focus-within, .list-row-ghost) .list-indicator-cell {
+        opacity: 0;
+        pointer-events: none;
+    }
+}
+
+@media (hover: hover) and (min-width: 930px) and (max-width: 1200px) {
+    .spots-list-header,
+    .list-row {
+        grid-template-columns: 16px minmax(0, 1fr) 90px 90px 100px 70px 70px 130px 40px;
+    }
+}
 
 /* Mobile (max-width: 929px) */
 @media (max-width: 929px) {
@@ -7664,20 +7428,22 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         display: none !important;
     }
 
-    /* List view mobile */
-    .spots-list-header {
-        grid-template-columns: 30px 1fr 70px 70px 50px 40px;
+    /* List view mobile: the numbers take what they need, the name the rest */
+    .spots-list-header,
+    .list-row {
+        grid-template-columns: 16px minmax(0, 1fr) 48px 56px 40px 28px;
         gap: 8px;
-        padding: 12px 12px;
-        font-size: 0.75rem;
-        top: 100px;
+        padding: 12px;
+        font-size: var(--text-md);
     }
 
-    .list-row {
-        grid-template-columns: 30px 1fr 70px 70px 50px 40px;
-        gap: 8px;
-        padding: 12px 12px;
-        font-size: 0.8rem;
+    .spots-list-header {
+        font-size: var(--text-xs);
+    }
+
+    /* Tapping still sorts; the arrow shows only once a column is sorted */
+    .spots-list-header .header-cell.sortable:not(.sorted-asc, .sorted-desc)::after {
+        content: none;
     }
 
     /* Hide drag handle, direction, rain, and country columns on mobile */
@@ -7739,10 +7505,6 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 
 
     /* Embed modal mobile */
-    .embed-preview-container {
-        height: 320px;
-    }
-
     .embed-dropdowns {
         grid-template-columns: 1fr;
     }
@@ -7862,7 +7624,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         flex: 1;
         text-align: center;
         padding: 10px 16px;
-        font-size: 0.85rem;
+        font-size: var(--text-md);
     }
 
     /* Hide wave and pressure columns on mobile - not essential for kitesurfing */
@@ -7893,10 +7655,31 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
    29. TOOLS PAGES HEADER
    ============================================================================ */
 
-/* These pages inset their panels by another 40px (see .status-container), so
-   the language switch moves with them and stays flush with their right edge. */
-body.tools-page .header-actions {
-    right: 40px;
+/* The header names the page: at the left edge of the cards on desktop, across
+   from the wordmark on a phone */
+.page-title {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-size: var(--text-lg);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+}
+
+@media (max-width: 929px) {
+    .page-title {
+        inset: 0 0 0 auto;
+        font-size: var(--text-md);
+        font-weight: 500;
+        color: var(--text-secondary);
+    }
+
+    body.tools-page .header-title {
+        text-align: left;
+    }
 }
 
 /* On a phone these pages are read, not configured: the header is left with the
@@ -7905,5 +7688,611 @@ body.tools-page .header-actions {
 @media (max-width: 929px) {
     body.tools-page .header-actions {
         display: none;
+    }
+}
+
+
+/* ============================================================================
+   30. HEADER TOOLBAR (desktop, main page)
+   The view as a segmented control, the filters as chips beside it.
+   ============================================================================ */
+
+.view-toolbar {
+    position: absolute;
+    inset: 0 auto 0 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.view-switch,
+.filter-chips {
+    display: flex;
+    align-items: center;
+}
+
+.view-switch {
+    padding: 2px;
+    border-radius: var(--radius-md);
+    background: var(--bg-tertiary);
+}
+
+.filter-chips {
+    gap: 6px;
+}
+
+.view-toolbar .theme-toggle {
+    width: auto;
+    height: 28px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.view-toolbar .theme-toggle .icon {
+    width: 14px;
+    height: 14px;
+    color: var(--text-tertiary);
+}
+
+.view-toolbar .theme-toggle:hover,
+.view-toolbar .theme-toggle.active {
+    color: var(--text-primary);
+}
+
+.view-toolbar .theme-toggle:is(:hover, .active) .icon {
+    color: var(--text-primary);
+}
+
+.view-switch .theme-toggle {
+    background: transparent;
+    border-color: transparent;
+    border-radius: var(--radius-sm);
+}
+
+.view-switch .theme-toggle.active {
+    background: var(--bg-primary);
+    border-color: var(--border-secondary);
+    box-shadow: var(--shadow-card);
+}
+
+/* Off, a chip is an offer: dashed and empty. On, it is filled and carries the
+   cross that takes it off again. */
+.filter-chips .theme-toggle {
+    background: transparent;
+    border-style: dashed;
+    border-radius: var(--radius-pill);
+}
+
+.filter-chips .theme-toggle.active {
+    background: var(--overlay-accent);
+    border-style: solid;
+    border-color: transparent;
+}
+
+.filter-chips .theme-toggle.active .icon {
+    color: var(--accent-primary);
+}
+
+.filter-chips .theme-toggle.active .sidebar-switch {
+    display: block;
+    width: auto;
+    height: auto;
+    background: none;
+}
+
+.filter-chips .sidebar-switch::after {
+    content: '×';
+    width: auto;
+    height: auto;
+    margin: 0;
+    background: none;
+    box-shadow: none;
+    line-height: 1;
+    color: var(--text-secondary);
+}
+
+/* Icons alone once the labels would run into the search field */
+@media (max-width: 1399px) {
+    .view-toolbar .sidebar-label {
+        display: none;
+    }
+
+    .view-toolbar .theme-toggle {
+        padding: 0 8px;
+    }
+}
+
+@media (min-width: 930px) {
+    .index-page .search-container,
+    .index-page .dropdown-button {
+        width: 180px;
+    }
+
+    .index-page .dropdown-menu {
+        min-width: 220px;
+        left: auto;
+    }
+
+    /* Nothing to switch or filter away from the spots list; the buttons are
+       here for the mobile drawer */
+    .sidebar-modes {
+        display: none;
+    }
+}
+
+
+/* ============================================================================
+   31. SETTINGS MENU & COMMAND PALETTE
+   ============================================================================ */
+
+.settings-menu {
+    position: fixed;
+    left: calc(var(--sidebar-width) + 8px);
+    bottom: 12px;
+    z-index: 10000;
+    width: 220px;
+    padding: 4px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-overlay);
+}
+
+.settings-menu .theme-toggle:not(#languageToggle),
+.settings-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 34px;
+    padding: 0 8px;
+    background: transparent;
+    border: 0;
+    color: var(--text-primary);
+    font-size: var(--text-md);
+    font-weight: 500;
+}
+
+.settings-menu .theme-toggle:not(#languageToggle) {
+    justify-content: flex-start;
+}
+
+.settings-menu .theme-toggle:not(#languageToggle):hover {
+    background: var(--overlay-light);
+}
+
+.settings-menu .theme-toggle .icon {
+    width: 16px;
+    height: 16px;
+    color: var(--text-secondary);
+}
+
+body.sidebar-collapsed .settings-menu .sidebar-label {
+    display: block;
+}
+
+.settings-row {
+    justify-content: space-between;
+}
+
+.settings-menu #languageToggle {
+    height: 26px;
+    padding: 2px;
+}
+
+.settings-menu .lang-option {
+    line-height: 20px;
+}
+
+/* Reads as a search field, opens the palette */
+.side-menu .palette-toggle {
+    margin-bottom: 12px;
+    border-color: var(--border-secondary);
+    color: var(--text-tertiary);
+}
+
+.sidebar-home {
+    text-decoration: none;
+}
+
+.palette-toggle-key,
+.palette-key {
+    padding: 2px 5px;
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: var(--text-xs);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--text-tertiary);
+}
+
+body.sidebar-collapsed .palette-toggle-key {
+    display: none;
+}
+
+.palette {
+    width: min(580px, calc(100vw - 32px));
+    max-height: min(440px, 70vh);
+    margin: 14vh auto auto;
+    padding: 0;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-overlay);
+    color: var(--text-primary);
+    overflow: hidden;
+}
+
+.palette[open] {
+    display: flex;
+    flex-direction: column;
+    animation: palette-in var(--t-fast);
+}
+
+.palette::backdrop {
+    background: var(--overlay-dark);
+}
+
+@keyframes palette-in {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+}
+
+/* The field owns the focus for as long as the palette is open, so a ring around
+   it would say nothing */
+.palette-input {
+    flex: 0 0 auto;
+    padding: 14px 16px;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--border-primary);
+    outline: none;
+    font-family: inherit;
+    font-size: var(--text-lg);
+    color: var(--text-primary);
+}
+
+.palette-input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.palette-list {
+    overflow-y: auto;
+    padding: 6px;
+}
+
+.palette-group {
+    padding: 8px 10px 4px;
+    font-size: var(--text-xs);
+    font-weight: 500;
+    color: var(--text-tertiary);
+}
+
+.palette-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: var(--radius-md);
+    font-size: var(--text-md);
+    cursor: pointer;
+}
+
+.palette-item[aria-selected="true"] {
+    background: var(--overlay-light);
+}
+
+.palette-item-icon:empty {
+    display: none;
+}
+
+.palette-item-label {
+    flex: 1 1 auto;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.palette-item-detail {
+    color: var(--text-tertiary);
+}
+
+.palette-empty {
+    padding: 24px;
+    text-align: center;
+    font-size: var(--text-md);
+    color: var(--text-tertiary);
+}
+
+
+/* ============================================================================
+   32. SPOT CARD (main page grid)
+   One loud thing per card: the wind right now. The rest is context in grey, and
+   the controls wait for the pointer or the keyboard.
+   ============================================================================ */
+
+.spots-grid.three-columns .spot-card {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+
+.spots-grid .spot-header {
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.spots-grid .spot-title {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.spot-title-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.spots-grid .spot-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: var(--text-lg);
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.spot-country {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+.spots-grid .favorite-icon {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    background: none;
+    border: 0;
+}
+
+/* The wind on its own line, then what goes with it. No wider than the longer of
+   the two, so the spot name gets the rest. */
+.spots-grid .spot-now {
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    font-size: var(--text-sm);
+}
+
+.spots-grid .now-details {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.spots-grid .now-wind {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.spots-grid :is(.now-dir, .now-forecast-badge, .live-text) {
+    font-size: inherit;
+    font-weight: 500;
+}
+
+.spots-grid .now-dir .now-arrow {
+    color: var(--text-secondary);
+}
+
+.spots-grid .now-badge {
+    margin-left: 0;
+}
+
+.spots-grid .live-indicator {
+    gap: 6px;
+}
+
+.spots-grid .live-dot {
+    width: 6px;
+    height: 6px;
+}
+
+.spot-sparkline {
+    display: block;
+    width: 100%;
+    height: 34px;
+    margin-top: 12px;
+}
+
+.sparkline-gusts {
+    fill: var(--text-tertiary);
+    opacity: 0.22;
+}
+
+.sparkline-wind,
+.sparkline-reference {
+    fill: none;
+    vector-effect: non-scaling-stroke;
+}
+
+.sparkline-wind {
+    stroke: var(--text-secondary);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+
+.sparkline-reference {
+    stroke: var(--border-hover);
+    stroke-width: 1;
+    stroke-dasharray: 2 3;
+}
+
+.weather-table.forecast-compact {
+    margin-top: 8px;
+}
+
+.forecast-compact th {
+    padding: 6px 3px;
+    font-size: var(--text-xs);
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: nowrap;
+}
+
+.forecast-compact .th-unit {
+    opacity: 0.7;
+}
+
+.forecast-compact td {
+    padding: 6px 3px;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+[data-theme="light"] .forecast-compact td {
+    color: var(--text-secondary);
+}
+
+.forecast-compact :is(th, td):first-child {
+    padding-left: 0;
+}
+
+.forecast-compact td:first-child {
+    color: var(--text-primary);
+}
+
+.forecast-compact tbody td.gust-col {
+    font-weight: 400 !important;
+}
+
+.forecast-compact .wind-arrow {
+    font-size: var(--text-md);
+}
+
+.spot-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 24px;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.spot-footer .external-links {
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0 -6px 0 0;
+}
+
+.spot-footer .external-link {
+    padding: 4px 6px;
+    font-size: var(--text-xs);
+}
+
+/* Beside the star. The target is wider than the dots and the negative margins
+   keep it from making the row taller. */
+.drag-handle {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin: -5px 0;
+    border-radius: var(--radius-sm);
+    cursor: grab;
+    color: var(--text-tertiary);
+    user-select: none;
+}
+
+.drag-handle:hover {
+    background: var(--overlay-light);
+    color: var(--text-primary);
+}
+
+.drag-handle:active {
+    cursor: grabbing;
+}
+
+.drag-handle .drag-icon {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+}
+
+/* Only where a pointer can hover: on a touch screen they would never appear */
+@media (hover: hover) {
+    .spots-grid .spot-card :is(.drag-handle, .external-links, .favorite-icon:not(.favorited)) {
+        opacity: 0;
+        transition: opacity var(--t-fast);
+    }
+
+    .list-row .list-drag-handle,
+    .list-row .favorite-icon:not(.favorited) {
+        opacity: 0;
+        transition: opacity var(--t-fast);
+    }
+
+    .list-row:is(:hover, :focus-within) :is(.list-drag-handle, .favorite-icon) {
+        opacity: 1;
+    }
+
+    /* The handle takes no room until it shows: at rest the name has the whole row */
+    .spots-grid .spot-card:not(:hover, :focus-within) .drag-handle {
+        width: 0;
+        margin-left: -6px;
+        overflow: hidden;
+    }
+
+    .spots-grid .spot-card:is(:hover, :focus-within) :is(.drag-handle, .external-links, .favorite-icon) {
+        opacity: 1;
+    }
+}
+
+
+/* ============================================================================
+   33. PAGE TRANSITIONS & REDUCED MOTION
+   ============================================================================ */
+
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+}
+
+::view-transition-group(*) {
+    animation-duration: 200ms;
+    animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* The other half of the clicked card, see createSpotCard() */
+body.page-entering .main-content {
+    view-transition-name: spot;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
     }
 }

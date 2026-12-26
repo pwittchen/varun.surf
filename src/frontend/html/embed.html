@@ -5,6 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VARUN.SURF Embed Widget</title>
     <style>
+        /* The site's palette (css/styles.css), copied: the widget does not load the
+           app's stylesheet. Keep the two in step. */
+        .varun-embed-widget {
+            --bg: oklch(17.63% 0.0052 248.1);
+            --bg-inset: oklch(21.26% 0.0067 258.4);
+            --text: oklch(96.37% 0.0017 247.8);
+            --text-secondary: oklch(64.88% 0.0146 262.4);
+            --border: oklch(23.42% 0.0065 258.4);
+            --border-strong: oklch(36.28% 0.0132 261.7);
+            --accent: oklch(75.59% 0.1301 217.7);
+            --live: oklch(72.27% 0.1920 149.6);
+            --error: oklch(65.14% 0.2095 24.6);
+            --wind-weak: oklch(64.88% 0.0146 262.4);
+            --wind-moderate: oklch(81.22% 0.2164 149.1);
+            --wind-strong: oklch(76.86% 0.1647 70.1);
+            --wind-extreme: oklch(65.14% 0.2095 24.6);
+        }
+
+        .varun-embed-widget[data-theme="light"] {
+            --bg: oklch(100% 0 0);
+            --bg-inset: oklch(95.13% 0.0040 106.5);
+            --text: oklch(32.89% 0.0107 91.7);
+            --text-secondary: oklch(52.33% 0.0093 99.0);
+            --border: oklch(93.92% 0.0040 106.5);
+            --border-strong: oklch(82.56% 0.0083 98.9);
+            --accent: oklch(53.83% 0.0976 222.6);
+            --live: oklch(59.60% 0.1274 163.2);
+            --error: oklch(57.71% 0.2152 27.3);
+            --wind-weak: oklch(52.33% 0.0093 99.0);
+            --wind-moderate: oklch(51.33% 0.1093 163.4);
+            --wind-strong: oklch(54.84% 0.1567 43.8);
+            --wind-extreme: oklch(57.71% 0.2152 27.3);
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -12,47 +46,35 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background: transparent;
         }
 
         .varun-embed-widget {
             width: 100%;
             max-width: 600px;
-            border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-        }
-
-        .varun-embed-widget[data-theme="light"] {
-            background: #ffffff;
-            color: #1a1a1a;
-        }
-
-        .varun-embed-widget[data-theme="dark"] {
-            background: #1a1a1a;
-            color: #f5f5f5;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--text);
+            font-size: 13px;
+            line-height: 1.4;
         }
 
         .varun-header {
-            padding: 16px;
-            border-bottom: 1px solid;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-header {
-            background: #f8f9fa;
-            border-bottom-color: #e0e0e0;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-header {
-            background: #2a2a2a;
-            border-bottom-color: #404040;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 2px 12px;
+            padding: 12px 16px 0;
         }
 
         .varun-spot-name {
-            font-size: 20px;
-            font-weight: 700;
-            margin-bottom: 4px;
+            font-size: 15px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
         }
 
         .varun-spot-name a {
@@ -62,251 +84,148 @@
 
         .varun-spot-name a:hover {
             text-decoration: underline;
+            text-underline-offset: 2px;
         }
 
         .varun-country {
-            font-size: 14px;
-            opacity: 0.7;
+            font-size: 12px;
+            color: var(--text-secondary);
         }
 
         .varun-content {
-            padding: 16px;
+            padding: 12px 16px;
         }
 
-        .varun-loading {
-            text-align: center;
+        .varun-loading,
+        .varun-error {
             padding: 32px;
-            opacity: 0.6;
+            text-align: center;
+            color: var(--text-secondary);
         }
 
         .varun-error {
-            text-align: center;
-            padding: 32px;
-            color: #ef4444;
+            color: var(--error);
         }
 
-        /* Current Conditions View */
-        .varun-current-conditions {
-            display: grid;
-            gap: 16px;
+        .varun-wind-weak { color: var(--wind-weak); }
+        .varun-wind-moderate { color: var(--wind-moderate); }
+        .varun-wind-strong { color: var(--wind-strong); }
+        .varun-wind-extreme { color: var(--wind-extreme); }
+
+        .varun-unit {
+            color: var(--text-secondary);
+            font-weight: 400;
         }
 
-        .varun-wind-main {
-            text-align: center;
-            padding: 24px;
-            border-radius: 8px;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-wind-main {
-            background: #f1f5f9;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-wind-main {
-            background: #2d3748;
-        }
-
-        .varun-wind-main.varun-wind-weak {
-            background: rgba(148, 163, 184, 0.2);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-wind-main.varun-wind-weak {
-            background: rgba(148, 163, 184, 0.1);
-        }
-
-        .varun-wind-main.varun-wind-moderate {
-            background: rgba(59, 130, 246, 0.18);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-wind-main.varun-wind-moderate {
-            background: rgba(59, 130, 246, 0.12);
-        }
-
-        .varun-wind-main.varun-wind-strong {
-            background: rgba(34, 197, 94, 0.2);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-wind-main.varun-wind-strong {
-            background: rgba(34, 197, 94, 0.14);
-        }
-
-        .varun-wind-main.varun-wind-extreme {
-            background: rgba(239, 68, 68, 0.2);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-wind-main.varun-wind-extreme {
-            background: rgba(239, 68, 68, 0.15);
+        /* Current Conditions View: one row, the wind first and what goes with it
+           at the other end */
+        .varun-conditions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px 24px;
         }
 
         .varun-wind-speed {
-            font-size: 48px;
-            font-weight: 700;
-            margin-bottom: 8px;
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            white-space: nowrap;
         }
 
-        .varun-wind-speed.weak { color: #94a3b8; }
-        .varun-wind-speed.moderate { color: #3b82f6; }
-        .varun-wind-speed.strong { color: #22c55e; }
-        .varun-wind-speed.extreme { color: #ef4444; }
-
-        .varun-wind-label {
-            font-size: 14px;
-            opacity: 0.7;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+        .varun-wind-speed .varun-unit {
+            margin-left: 4px;
+            font-size: 13px;
+            letter-spacing: 0;
         }
 
-        .varun-conditions-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
+        .varun-source {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 2px;
+            font-size: 12px;
+            color: var(--text-secondary);
         }
 
-        .varun-condition-item {
-            padding: 12px;
-            border-radius: 6px;
+        .varun-source.live::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--live);
         }
 
-        .varun-embed-widget[data-theme="light"] .varun-condition-item {
-            background: #f8fafc;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-condition-item {
-            background: #374151;
+        .varun-conditions-extra {
+            display: flex;
+            gap: 24px;
         }
 
         .varun-condition-label {
+            margin-bottom: 2px;
             font-size: 12px;
-            opacity: 0.6;
-            margin-bottom: 4px;
-            text-transform: uppercase;
+            color: var(--text-secondary);
         }
 
         .varun-condition-value {
-            font-size: 18px;
-            font-weight: 600;
+            font-size: 15px;
+            font-weight: 500;
+            white-space: nowrap;
         }
 
-        /* Forecast Table View */
+        /* Forecast Table View: only the wind carries colour */
         .varun-forecast-table {
             width: 100%;
             border-collapse: collapse;
-            font-size: 14px;
+            font-variant-numeric: tabular-nums;
         }
 
         .varun-forecast-table th,
         .varun-forecast-table td {
-            padding: 8px 4px;
+            height: 30px;
+            padding: 0 4px;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .varun-forecast-table :is(th, td):first-child {
+            padding-left: 0;
             text-align: left;
         }
 
+        .varun-forecast-table :is(th, td):last-child {
+            padding-right: 0;
+            text-align: right;
+        }
+
         .varun-forecast-table th {
+            height: 24px;
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .varun-forecast-table td {
+            border-top: 1px solid var(--border);
+        }
+
+        .varun-forecast-table td:nth-child(n + 4) {
+            color: var(--text-secondary);
+        }
+
+        .varun-forecast-wind {
             font-weight: 600;
-            opacity: 0.7;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-forecast-table {
-            border-top: 1px solid #e0e0e0;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-forecast-table {
-            border-top: 1px solid #404040;
-        }
-
-        .varun-forecast-table tr {
-            transition: background 0.2s ease;
-        }
-
-        .varun-forecast-table tr.varun-wind-weak {
-            border-left: 3px solid #94a3b8;
-        }
-
-        .varun-forecast-table tr.varun-wind-moderate {
-            border-left: 3px solid #3b82f6;
-        }
-
-        .varun-forecast-table tr.varun-wind-strong {
-            border-left: 3px solid #22c55e;
-        }
-
-        .varun-forecast-table tr.varun-wind-extreme {
-            border-left: 3px solid #ef4444;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-forecast-table tr.varun-wind-weak {
-            background: rgba(148, 163, 184, 0.2);
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-forecast-table tr.varun-wind-moderate {
-            background: rgba(59, 130, 246, 0.15);
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-forecast-table tr.varun-wind-strong {
-            background: rgba(34, 197, 94, 0.15);
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-forecast-table tr.varun-wind-extreme {
-            background: rgba(239, 68, 68, 0.15);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-forecast-table tr.varun-wind-weak {
-            background: rgba(148, 163, 184, 0.1);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-forecast-table tr.varun-wind-moderate {
-            background: rgba(59, 130, 246, 0.08);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-forecast-table tr.varun-wind-strong {
-            background: rgba(34, 197, 94, 0.12);
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-forecast-table tr.varun-wind-extreme {
-            background: rgba(239, 68, 68, 0.12);
-        }
-
-        .varun-forecast-table td.varun-forecast-wind.varun-wind-weak,
-        .varun-forecast-table td.varun-forecast-gusts.varun-wind-weak {
-            color: #94a3b8;
-        }
-
-        .varun-forecast-table td.varun-forecast-wind.varun-wind-moderate,
-        .varun-forecast-table td.varun-forecast-gusts.varun-wind-moderate {
-            color: #3b82f6;
-        }
-
-        .varun-forecast-table td.varun-forecast-wind.varun-wind-strong,
-        .varun-forecast-table td.varun-forecast-gusts.varun-wind-strong {
-            color: #22c55e;
-        }
-
-        .varun-forecast-table td.varun-forecast-wind.varun-wind-extreme,
-        .varun-forecast-table td.varun-forecast-gusts.varun-wind-extreme {
-            color: #ef4444;
-            font-weight: 600;
-        }
-
-        .varun-wind-arrow {
-            display: inline-block;
-            font-size: 16px;
         }
 
         /* Map View */
         .varun-map-frame {
             position: relative;
-            height: 320px;
-            border-radius: 8px;
+            height: 280px;
+            border-radius: 6px;
             overflow: hidden;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-map-frame {
-            background: #f1f5f9;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-map-frame {
-            background: #2d3748;
+            background: var(--bg-inset);
         }
 
         .varun-map {
@@ -395,9 +314,7 @@
         .map-timeline-title {
             font-size: 11px;
             font-weight: 600;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            opacity: 0.55;
+            color: var(--text-secondary);
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
@@ -411,8 +328,8 @@
 
         .map-timeline-value {
             font-size: 13px;
-            font-weight: 700;
-            color: #3b82f6;
+            font-weight: 600;
+            color: var(--accent);
             white-space: nowrap;
             /* Holds its width as the hour ticks over, so the arrows don't shuffle */
             min-width: 8.5em;
@@ -451,15 +368,8 @@
             height: 4px;
             margin: 6px 0 2px;
             border-radius: 999px;
+            background: var(--border-strong);
             cursor: pointer;
-        }
-
-        .varun-embed-widget[data-theme="light"] .map-timeline-range {
-            background: #d5dbe3;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .map-timeline-range {
-            background: #4b5563;
         }
 
         .map-timeline-range::-webkit-slider-thumb {
@@ -468,8 +378,8 @@
             width: 16px;
             height: 16px;
             border-radius: 50%;
-            background: #3b82f6;
-            border: 2px solid currentColor;
+            background: var(--accent);
+            border: 2px solid var(--bg);
             cursor: grab;
         }
 
@@ -477,8 +387,8 @@
             width: 12px;
             height: 12px;
             border-radius: 50%;
-            background: #3b82f6;
-            border: 2px solid currentColor;
+            background: var(--accent);
+            border: 2px solid var(--bg);
             cursor: grab;
         }
 
@@ -502,66 +412,36 @@
             font-size: 11px;
             font-weight: 600;
             line-height: 16px;
-            color: inherit;
-            opacity: 0.55;
+            color: var(--text-secondary);
             white-space: nowrap;
             cursor: pointer;
         }
 
         .map-timeline-tick:hover {
-            opacity: 1;
+            color: var(--text);
         }
 
         .map-timeline-tick.active {
-            color: #3b82f6;
-            opacity: 1;
+            color: var(--accent);
         }
 
-        /* Footer */
         .varun-footer {
-            padding: 12px 16px;
+            padding: 8px 16px;
+            border-top: 1px solid var(--border);
             text-align: center;
             font-size: 12px;
-            border-top: 1px solid;
-        }
-
-        .varun-embed-widget[data-theme="light"] .varun-footer {
-            background: #f8f9fa;
-            border-top-color: #e0e0e0;
-        }
-
-        .varun-embed-widget[data-theme="dark"] .varun-footer {
-            background: #2a2a2a;
-            border-top-color: #404040;
+            color: var(--text-secondary);
         }
 
         .varun-footer a {
-            color: #3b82f6;
+            color: var(--text);
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 500;
         }
 
         .varun-footer a:hover {
             text-decoration: underline;
-        }
-
-        @media (max-width: 480px) {
-            .varun-wind-speed {
-                font-size: 36px;
-            }
-
-            .varun-conditions-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .varun-forecast-table {
-                font-size: 12px;
-            }
-
-            .varun-forecast-table th,
-            .varun-forecast-table td {
-                padding: 6px 2px;
-            }
+            text-underline-offset: 2px;
         }
     </style>
 </head>

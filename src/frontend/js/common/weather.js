@@ -63,20 +63,6 @@ export function getMapWindClass(windValue) {
     return getWindClass(windValue);
 }
 
-/**
- * Get simple wind class for TV display (without 'wind-' prefix).
- * @param {number} wind - Wind speed in knots
- * @param {number} gusts - Gust speed in knots
- * @returns {string} Class name (weak, moderate, strong, extreme)
- */
-export function getWindClassSimple(wind, gusts) {
-    const avgWind = (wind + gusts) / 2;
-    if (avgWind < 12) return 'weak';
-    if (avgWind >= 12 && avgWind < 18) return 'moderate';
-    if (avgWind >= 18 && avgWind <= 25) return 'strong';
-    return 'extreme';
-}
-
 // ============================================================================
 // CURRENT CONDITIONS
 // ============================================================================

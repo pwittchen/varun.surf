@@ -9,26 +9,26 @@ import java.util.List;
 
 import static com.google.common.truth.Truth.assertThat;
 
-@DisplayName("Tools Page E2E Tests")
-class ToolsPageE2eTest extends BaseE2eTest {
+@DisplayName("MCP Page E2E Tests")
+class McpPageE2eTest extends BaseE2eTest {
 
-    private void navigateToToolsPage() {
-        page.navigate(BASE_URL + "/tools");
+    private void navigateToMcpPage() {
+        page.navigate(BASE_URL + "/mcp");
         waitForPageLoad();
     }
 
     @Test
-    @DisplayName("Should load tools page with title")
-    void shouldLoadToolsPageWithTitle() {
-        navigateToToolsPage();
+    @DisplayName("Should load mcp page with title")
+    void shouldLoadMcpPageWithTitle() {
+        navigateToMcpPage();
 
-        assertThat(page.title()).contains("Tools");
+        assertThat(page.title()).contains("MCP");
     }
 
     @Test
     @DisplayName("Should display resolved sse endpoint and install command")
     void shouldDisplayResolvedSseEndpointAndInstallCommand() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator endpoint = page.locator("#mcp-endpoint-url");
         endpoint.waitFor(new Locator.WaitForOptions()
@@ -45,7 +45,7 @@ class ToolsPageE2eTest extends BaseE2eTest {
     @Test
     @DisplayName("Should display json configuration")
     void shouldDisplayJsonConfiguration() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator jsonConfig = page.locator("#mcp-json-config");
         jsonConfig.waitFor(new Locator.WaitForOptions()
@@ -61,7 +61,7 @@ class ToolsPageE2eTest extends BaseE2eTest {
     @Test
     @DisplayName("Should list all available mcp tools")
     void shouldListAllAvailableMcpTools() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator tools = page.locator("#mcp-tools-card .mcp-tool-name");
         tools.first().waitFor(new Locator.WaitForOptions()
@@ -84,20 +84,20 @@ class ToolsPageE2eTest extends BaseE2eTest {
     @Test
     @DisplayName("Should have copy buttons for configuration")
     void shouldHaveCopyButtonsForConfiguration() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator copyButtons = page.locator(".mcp-copy-btn");
         copyButtons.first().waitFor(new Locator.WaitForOptions()
             .setState(WaitForSelectorState.VISIBLE)
             .setTimeout(DEFAULT_TIMEOUT));
 
-        assertThat(copyButtons.count()).isEqualTo(5);
+        assertThat(copyButtons.count()).isEqualTo(4);
     }
 
     @Test
     @DisplayName("Should display llms.txt section with markdown endpoints")
     void shouldDisplayLlmsTxtSectionWithMarkdownEndpoints() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator llmsUrl = page.locator("#mcp-llms-url");
         llmsUrl.waitFor(new Locator.WaitForOptions()
@@ -119,36 +119,9 @@ class ToolsPageE2eTest extends BaseE2eTest {
     }
 
     @Test
-    @DisplayName("Should display the CLI install command and examples")
-    void shouldDisplayTheCliInstallCommandAndExamples() {
-        navigateToToolsPage();
-
-        Locator installCmd = page.locator("#cli-install-cmd");
-        installCmd.waitFor(new Locator.WaitForOptions()
-            .setState(WaitForSelectorState.VISIBLE)
-            .setTimeout(DEFAULT_TIMEOUT));
-
-        assertThat(installCmd.textContent()).isEqualTo("curl -fsSL " + BASE_URL + "/cli/install.sh | sh");
-        assertThat(page.locator("#cli-examples").textContent().split("\n").length).isGreaterThan(1);
-        assertThat(page.locator("#cli-examples").textContent()).contains("varun wind jastarnia");
-    }
-
-    @Test
-    @DisplayName("Should lead the old mcp and cli addresses to their sections")
-    void shouldLeadTheOldMcpAndCliAddressesToTheirSections() {
-        for (String section : List.of("mcp", "cli")) {
-            page.navigate(BASE_URL + "/" + section);
-            waitForPageLoad();
-
-            assertThat(page.url()).isEqualTo(BASE_URL + "/tools#" + section);
-            assertThat(page.locator("#" + section).isVisible()).isTrue();
-        }
-    }
-
-    @Test
     @DisplayName("Should have the sidebar with the current page highlighted")
     void shouldHaveTheSidebarWithTheCurrentPageHighlighted() {
-        navigateToToolsPage();
+        navigateToMcpPage();
 
         Locator links = page.locator("#sideMenu .sidebar-link");
         links.first().waitFor(new Locator.WaitForOptions()
@@ -157,10 +130,19 @@ class ToolsPageE2eTest extends BaseE2eTest {
 
         assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
             .isEqualTo(List.of("https://play.google.com/store/apps/details?id=surf.varun.app",
-                "/status", "/sources", "/tools"));
+                "/status", "/sources", "/mcp", "/cli"));
 
         Locator active = page.locator("#sideMenu [aria-current='page']");
         assertThat(active.count()).isEqualTo(1);
-        assertThat(active.getAttribute("href")).isEqualTo("/tools");
+        assertThat(active.getAttribute("href")).isEqualTo("/mcp");
+    }
+
+    @Test
+    @DisplayName("Should lead the tools address to the mcp page")
+    void shouldLeadTheToolsAddressToTheMcpPage() {
+        page.navigate(BASE_URL + "/tools");
+        waitForPageLoad();
+
+        assertThat(page.url()).isEqualTo(BASE_URL + "/mcp");
     }
 }

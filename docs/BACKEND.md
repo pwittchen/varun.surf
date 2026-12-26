@@ -823,7 +823,8 @@ src/e2e/java/com/github/pwittchen/varun/e2e/
 ├── MainPageE2eTest.java                  # Main page tests (spots, filters, modals)
 ├── SingleSpotE2eTest.java                # Single spot view tests (tabs, models)
 ├── SourcesPageE2eTest.java               # Sources page tests (data source listings)
-├── ToolsPageE2eTest.java                 # Tools page tests (MCP endpoint, install commands, redirects)
+├── McpPageE2eTest.java                   # MCP page tests (endpoint, install command, llms.txt)
+├── CliPageE2eTest.java                   # CLI page tests (install command, examples)
 └── StatusPageE2eTest.java                # Status page tests (system info, endpoints)
 ```
 

@@ -82,9 +82,9 @@ public class SessionAuthenticationFilterTest {
     }
 
     @Test
-    void shouldIssueSessionCookieOnToolsPageVisit() {
+    void shouldIssueSessionCookieOnMcpPageVisit() {
         var result = webTestClient.get()
-                .uri("/tools")
+                .uri("/mcp")
                 .exchange()
                 .expectStatus().isOk()
                 .returnResult(String.class);

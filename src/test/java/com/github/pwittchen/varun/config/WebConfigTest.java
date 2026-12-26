@@ -21,15 +21,11 @@ class WebConfigTest {
     }
 
     @Test
-    void shouldRedirectOldMcpAndCliPagesToToolsPage() {
-        client.get().uri("/mcp")
+    void shouldRedirectToolsPageToMcpPage() {
+        client.get().uri("/tools")
                 .exchange()
                 .expectStatus().isEqualTo(HttpStatus.TEMPORARY_REDIRECT)
-                .expectHeader().valueEquals("Location", "/tools#mcp");
-        client.get().uri("/cli")
-                .exchange()
-                .expectStatus().isEqualTo(HttpStatus.TEMPORARY_REDIRECT)
-                .expectHeader().valueEquals("Location", "/tools#cli");
+                .expectHeader().valueEquals("Location", "/mcp");
     }
 
     @Test

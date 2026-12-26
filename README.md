@@ -19,8 +19,8 @@
 |----------|------|
 | web | **[https://varun.surf](https://varun.surf)** |
 | android | **[https://varun.surf/android](https://varun.surf/android)** |
-| mcp | **[https://varun.surf/tools#mcp](https://varun.surf/tools#mcp)** |
-| cli | **[https://varun.surf/tools#cli](https://varun.surf/tools#cli)** |
+| mcp | **[https://varun.surf/mcp](https://varun.surf/mcp)** |
+| cli | **[https://varun.surf/cli](https://varun.surf/cli)** |
 
 </div>
 
@@ -388,7 +388,7 @@ Skill definitions are located in `.claude/skills/`.
 - refreshing forecasts every 3 hours in the backend (requires page refresh on the frontend)
 - browsing details regarding different spots like description, windguru, windfinder and ICM forecast links, location and webcam
 - filtering spots by country
-- searching spots
+- searching spots, with suggestions while typing
 - searching for another spot straight from the single spot view (desktop), which jumps to the spot picked
 - possibility to add spots to favorites
 - organizing spots in the custom order with a drag and drop mechanism
@@ -414,14 +414,13 @@ Skill definitions are located in `.claude/skills/`.
 - side peek opened from a map popup (desktop only): the spot's live conditions, daily forecast
   and description beside the map, with the map left where it was and a button onto the spot page
 - sidebar navigation shared by every page, with a mobile drawer
+- command palette (Ctrl/Cmd+K) for spots, countries and commands, and keyboard shortcuts
 - link to the navigation app (Google Maps)
 - displaying a photo of the spot (if available)
 - dynamic weather forecast model selector (40+ Windguru models, auto-discovered per spot)
 - embeddable HTML widget with current conditions, forecast or a map with the wind field
   and a 5-day forecast slider for the spot
 - session cookie authentication for API access (prevents direct API scraping without visiting the site)
-- hero section with random spot photo, name/location, and slogan in PL and EN, hidden from the photo
-  itself and brought back with the Banner button in the sidebar
 - automatic language detection from browser settings
 - stale live conditions indicators (yellow for outdated data)
 - fallback weather station mechanism (automatic switch when primary returns stale data)
@@ -476,7 +475,7 @@ claude mcp list
 
 You can now ask Claude things like *"what's the wind forecast for Jastarnia tomorrow?"* or *"list all kite spots in Spain"*, and it will call the relevant tool on the varun.surf MCP server.
 
-The [/tools](https://varun.surf/tools#mcp) page displays the live MCP endpoint URL, a ready-to-use JSON config
+The [/mcp](https://varun.surf/mcp) page displays the live MCP endpoint URL, a ready-to-use JSON config
 and a one-click copy of the install command, along with the list of available tools.
 
 ### configuration
@@ -551,7 +550,7 @@ Output is a table on a terminal, tab-separated text in a pipe, `--json` for scri
 workflow, `.github/workflows/cli.yml`, and `cli-vX.Y.Z` tags publish the binaries as a GitHub
 Release; the product and technical spec is [`cli/SPEC.md`](cli/SPEC.md).
 
-The [/tools](https://varun.surf/tools#cli) page shows the install command with a one-click copy, a few
+The [/cli](https://varun.surf/cli) page shows the install command with a one-click copy, a few
 example commands and links to the CLI README and GitHub Releases.
 
 ## data sources

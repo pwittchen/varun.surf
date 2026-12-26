@@ -75,7 +75,7 @@ class CacheControlFilterTest {
     @Test
     void shouldRevalidateHtmlWithCharset() {
         MediaType htmlWithCharset = MediaType.parseMediaType("text/html;charset=UTF-8");
-        assertThat(filter.cacheControlFor("/tools", false, htmlWithCharset))
+        assertThat(filter.cacheControlFor("/mcp", false, htmlWithCharset))
                 .isEqualTo(CacheControlFilter.REVALIDATE);
     }
 

@@ -32,8 +32,6 @@ export const STORAGE_KEYS = {
     FILTER_WINDY_DAYS: 'filterWindyDays',
     FORECAST_MODEL: 'forecastModel', // sessionStorage
 
-    // Hero section
-    HERO_VISIBLE: 'heroVisible',
 
     // Kite & board size calculator (last entered inputs)
     CALCULATOR_INPUTS: 'calculatorInputs',
@@ -56,8 +54,6 @@ export const STORAGE_KEYS = {
     // Sidebar collapsed to an icon rail (desktop / tablet)
     SIDEBAR_COLLAPSED: 'sidebarCollapsed',
 
-    // Sidebar sections folded shut (JSON array of data-section keys)
-    SIDEBAR_FOLDED_SECTIONS: 'sidebarFoldedSections',
 
     // The one-off invitation to install the Android app has been shown
     ANDROID_APP_PROMPT_SHOWN: 'androidAppPromptShown'
@@ -211,20 +207,6 @@ export function getSidebarCollapsed() {
 
 export function setSidebarCollapsed(collapsed) {
     localStorage.setItem(STORAGE_KEYS.SIDEBAR_COLLAPSED, collapsed ? 'true' : 'false');
-}
-
-// Every section starts unfolded; only the ones the user folds are stored
-export function getFoldedSidebarSections() {
-    try {
-        const folded = JSON.parse(localStorage.getItem(STORAGE_KEYS.SIDEBAR_FOLDED_SECTIONS));
-        return Array.isArray(folded) ? folded : [];
-    } catch {
-        return [];
-    }
-}
-
-export function setFoldedSidebarSections(sections) {
-    localStorage.setItem(STORAGE_KEYS.SIDEBAR_FOLDED_SECTIONS, JSON.stringify(sections));
 }
 
 // ============================================================================
@@ -384,19 +366,6 @@ export function getSelectedModel() {
 
 export function setSelectedModel(model) {
     sessionStorage.setItem(STORAGE_KEYS.FORECAST_MODEL, model);
-}
-
-// ============================================================================
-// HERO SECTION VISIBILITY
-// ============================================================================
-
-export function getHeroVisible() {
-    const stored = localStorage.getItem(STORAGE_KEYS.HERO_VISIBLE);
-    return stored === null ? true : stored === 'true';
-}
-
-export function setHeroVisible(visible) {
-    localStorage.setItem(STORAGE_KEYS.HERO_VISIBLE, visible ? 'true' : 'false');
 }
 
 // ============================================================================

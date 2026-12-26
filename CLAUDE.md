@@ -569,9 +569,9 @@ src/main/java/com/github/pwittchen/varun/
 - [x] Spot details: description, links (Windguru, Windfinder, ICM), location, webcam
 - [x] Country-based filtering
 - [x] Search functionality, focused from anywhere with the "/" key (the field
-      carries a "/" hint on the desktop layout). On the map view the field drops
-      a list of matching spots instead of switching to the list, and a pick flies
-      the map to the spot, opening its popup and (desktop) its side peek
+      carries a "/" hint on the desktop layout). It suggests matching spots
+      while filtering the list, and a pick opens the spot's page; on the map view
+      it only suggests, and a pick flies the map to the spot, opening its popup and (desktop) its side peek
 - [x] Header search on the single spot page (desktop only): with no list on the
       page to filter it drops a list of matching spots and jumps to the one
       picked, keyboard included; the spots list is fetched once on first focus
@@ -597,20 +597,17 @@ src/main/java/com/github/pwittchen/varun/
 - [x] Custom metrics dashboard (/api/v1/metrics)
 - [x] Status page with uptime and stats, linking to the metrics page and the GitHub repository
 - [x] Sources page (/sources) with spots, forecast and live station data sources
-- [x] Tools page (/tools, "Tools" in the sidebar) with the MCP endpoint, install command, JSON config
-      and llms.txt, and the CLI install command and examples; the old /mcp and /cli addresses
-      redirect to its sections
+- [x] MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command, JSON config
+      and llms.txt; /tools redirects to it
+- [x] CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
 - [x] Privacy policy page (/privacy, EN/PL) covering the website and the Android app,
       linked from the info modal, the app's About screen and the Play listing
 - [x] Short link /android redirecting to the app's Google Play listing (`WebConfig`)
 - [x] Health check history (90 data points, 1-minute intervals)
 - [x] Session cookie authentication (API access gated behind SESSION cookie)
-- [x] Hero section with random spot photo, name/location, and slogan (EN/PL),
-      closed from the photo itself behind a confirmation modal that names the
-      sidebar button bringing it back
 - [x] Dynamic multi-model forecast support (40+ Windguru models)
 - [x] Automatic language detection from browser settings
-- [x] EN/PL translations across every page, the status, sources, tools and
+- [x] EN/PL translations across every page, the status, sources, MCP, CLI and
       metrics pages included (markup copy via `data-i18n`, rendered copy via
       the `toolsPage.setup({onLanguageChange})` callback)
 - [x] Stale live conditions indicators (yellow for outdated data)
@@ -646,6 +643,11 @@ src/main/java/com/github/pwittchen/varun/
 - [x] Running version shown next to the about modal title (fetched from
       /api/v1/status the first time the modal opens)
 - [x] Sidebar navigation shared by every page, with a mobile drawer
+- [x] Command palette (Ctrl/Cmd+K) on every page with the sidebar: spots, countries
+      and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O" for the views
+      and J/K, Enter and F to walk, open and star spots on the main page
+- [x] View switch and filter chips in the main page header (desktop); theme and
+      language in a settings menu at the bottom of the sidebar
 - [x] Embeddable spot widget (/embed) with conditions, forecast or map view (satellite/light, wind field, 5-day forecast slider) and language selection
 - [x] TV view (/tv) for a full-screen spot display
 - [x] SEO pages rendered server-side (/spot/{id}, /country/{name}) and /sitemap.xml

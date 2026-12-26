@@ -68,7 +68,7 @@ class SourcesPageE2eTest extends BaseE2eTest {
 
         assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
             .isEqualTo(List.of("https://play.google.com/store/apps/details?id=surf.varun.app",
-                "/status", "/sources", "/tools"));
+                "/status", "/sources", "/mcp", "/cli"));
 
         Locator active = page.locator("#sideMenu [aria-current='page']");
         assertThat(active.count()).isEqualTo(1);

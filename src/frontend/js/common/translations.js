@@ -31,9 +31,6 @@ export const translations = {
         mapToggleTooltip: "Map view",
         globeToggleTooltip: "Globe view",
         kiteSizeToggleTooltip: "Kite/Board Size Calculator",
-        heroToggleTooltip: "Toggle hero banner",
-        heroToggleLabel: "Hero",
-        heroCloseTooltip: "Hide banner",
         randomSpotTooltip: "Open random spot",
         listViewTooltip: "List view",
         gridViewTooltip: "Grid view",
@@ -42,15 +39,20 @@ export const translations = {
         languageToggleTooltip: "Change language",
         statusLinkTooltip: "System status and statistics",
         sourcesLinkTooltip: "Where the data comes from",
-        toolsLinkTooltip: "MCP server and command-line client",
+        mcpLinkTooltip: "MCP server for AI assistants",
+        cliLinkTooltip: "Command-line client (CLI)",
 
         // Sidebar (section headings + short row labels; the full sentence
         // stays in the tooltips above)
-        sidebarSectionAppearance: "Appearance",
-        sidebarSectionView: "View",
-        sidebarSectionFilters: "Filters",
-        sidebarSectionTools: "Tools",
-        sidebarSectionMore: "More",
+        sidebarSpots: "Spots",
+        sidebarJumpTo: "Jump to…",
+        sidebarSettings: "Settings",
+        settingsLanguage: "Language",
+        palettePlaceholder: "Search spots, countries and commands…",
+        paletteCommands: "Commands",
+        paletteCountries: "Countries",
+        updatedLabel: "Updated",
+        sparklineLabel: "Wind over the coming days (kts), dashed line at 12 kts",
         sidebarInfo: "Info",
         sidebarAndroidApp: "Android app",
         sidebarTheme: "Theme",
@@ -58,7 +60,6 @@ export const translations = {
         sidebarGridView: "Grid",
         sidebarMap: "Map",
         sidebarGlobe: "Globe",
-        sidebarHero: "Banner",
         sidebarFavorites: "Favorites",
         sidebarFiring: "Firing now",
         sidebarLiveStations: "Live stations",
@@ -66,7 +67,8 @@ export const translations = {
         sidebarRandomSpot: "Random spot",
         sidebarStatus: "Status",
         sidebarSources: "Sources",
-        sidebarTools: "Tools",
+        sidebarMcp: "MCP",
+        sidebarCli: "CLI",
         sidebarCollapse: "Collapse",
         sidebarExpand: "Expand",
 
@@ -110,9 +112,6 @@ export const translations = {
         statusVersionLabel: "Version",
         statusUptimeLabel: "Uptime",
         statusStartedLabel: "Started",
-        statusSpotsLabel: "Spots",
-        statusCountriesLabel: "Countries",
-        statusLiveStationsLabel: "Live Stations",
         statusUnknownVersion: "unknown",
         statusUptimeHistoryTitle: "Uptime History",
         statusUptimeSuffix: "uptime",
@@ -147,7 +146,6 @@ export const translations = {
 
         // Privacy page
         privacyPageTitle: "Privacy Policy - VARUN.SURF",
-        privacyIntroTitle: "Privacy Policy",
         privacyIntroText: "<p>This policy covers the VARUN.SURF website (varun.surf) and the VARUN.SURF Android app. Both are run by Piotr Wittchen, who is the data controller. Last updated: 25 October 2026.</p>",
         privacyNoTrackingTitle: "In short",
         privacyNoTrackingText: "<ul><li>There are no accounts, no ads and no data sold or shared for advertising.</li><li>The Android app has no analytics, tracking or crash reporting SDKs.</li><li>Your location never leaves your device.</li><li>Favourites, alerts and settings are stored on your device, not on our server.</li></ul>",
@@ -166,19 +164,16 @@ export const translations = {
         privacyContactTitle: "Contact",
         privacyContactText: "<p>Questions about privacy: <a href=\"mailto:hello@varun.surf\">hello@varun.surf</a>.</p>",
 
-        // Tools page
-        toolsPageTitle: "Tools - VARUN.SURF",
-        toolsTitle: "Tools",
-        toolsDescription: "Use VARUN.SURF outside the browser: from an AI assistant through the <a href=\"#mcp\">MCP server</a> or <a href=\"#llms\">llms.txt</a>, or from a terminal with the <a href=\"#cli\">command-line client (CLI)</a>.",
-
-        // Tools page: CLI
+        // CLI page
+        cliPageTitle: "CLI - VARUN.SURF",
         cliTitle: "Command-line client (CLI)",
-        cliDescription: "The same answers in a terminal: <code>varun</code> tells you when it will blow at a spot and where to go, with live conditions, favourites and output for scripts (<code>--json</code>) or LLM pipelines (<code>--format md</code>). It runs on Linux (x86_64, arm64) and macOS on Apple Silicon; the installer checks the download's checksum and needs no sudo.",
+        cliDescription: "VARUN.SURF in a terminal: <code>varun</code> tells you when it will blow at a spot and where to go, with live conditions, favourites and output for scripts (<code>--json</code>) or LLM pipelines (<code>--format md</code>). It runs on Linux (x86_64, arm64) and macOS on Apple Silicon; the installer checks the download's checksum and needs no sudo.",
         cliInstallLabel: "Install",
         cliExamplesLabel: "Examples",
         cliMoreInfo: "All commands and options are described in the <a href=\"https://github.com/pwittchen/varun.surf/blob/master/cli/README.md\" target=\"_blank\" rel=\"noopener noreferrer\">CLI README</a>; binaries for a manual install are on <a href=\"https://github.com/pwittchen/varun.surf/releases\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Releases</a>.",
 
-        // Tools page: MCP and llms.txt
+        // MCP page: the server and llms.txt
+        mcpPageTitle: "MCP - VARUN.SURF",
         mcpOverviewTitle: "MCP server",
         mcpOverviewDescription: "VARUN.SURF exposes a <a href=\"https://modelcontextprotocol.io\" target=\"_blank\" rel=\"noopener noreferrer\">Model Context Protocol</a> server so AI assistants can look up kite spots, forecasts, and live wind conditions as tools. The server is public and requires no authentication.",
         mcpEndpointLabel: "Endpoint (SSE)",
@@ -359,11 +354,6 @@ export const translations = {
         // Modals
         aiAnalysisTitle: "AI Analysis",
         spotInformationTitle: "Spot Information",
-        heroCloseModalTitle: "Hide banner",
-        heroCloseModalQuestion: "Do you really want to hide the banner with the spot photo?",
-        heroCloseModalHint: "You can bring it back any time with the Banner button in the menu on the left.",
-        heroCloseModalCancel: "Cancel",
-        heroCloseModalConfirm: "Hide banner",
         aiAnalysisGeneratedAt: "Generated:",
         aiDisclaimer: "⚠️ This data is generated by AI and may contain errors or invalid information! It may also be outdated: to keep the costs down the analysis is generated on request and stays valid for 24 hours, while the forecast itself is updated every 3 hours.",
         generateAiAnalysisButton: "Generate AI analysis",
@@ -387,7 +377,7 @@ export const translations = {
         appInfoContactTitle: "Contact",
         appInfoContactText: "Questions, a missing kite spot, or an idea for collaboration or advertising? Email <a href=\"mailto:hello@varun.surf\" class=\"modal-link\">hello@varun.surf</a>.",
         appInfoDevTitle: "Developers",
-        appInfoDevText: "Use the data in AI assistants or a terminal with our <a href=\"/tools\" class=\"modal-link\">tools</a>. The code is on <a href=\"https://github.com/pwittchen/varun.surf\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>, along with the <a href=\"https://github.com/pwittchen/varun.surf/releases\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">changelog</a>.",
+        appInfoDevText: "Use the data in AI assistants through the <a href=\"/mcp\" class=\"modal-link\">MCP server</a> or in a terminal with the <a href=\"/cli\" class=\"modal-link\">CLI</a>. The code is on <a href=\"https://github.com/pwittchen/varun.surf\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">GitHub</a>, along with the <a href=\"https://github.com/pwittchen/varun.surf/releases\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">changelog</a>.",
         appInfoAuthorTitle: "Author",
         appInfoAuthorText: "Made in 🇵🇱 by <a href=\"https://wittchen.io\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">Piotr Wittchen</a>.",
         appInfoPrivacyTitle: "Privacy",
@@ -606,9 +596,6 @@ export const translations = {
         mapToggleTooltip: "Widok mapy",
         globeToggleTooltip: "Widok globusa",
         kiteSizeToggleTooltip: "Kalkulator rozmiaru latawca i deski",
-        heroToggleTooltip: "Pokaż/ukryj baner",
-        heroToggleLabel: "Baner",
-        heroCloseTooltip: "Ukryj baner",
         randomSpotTooltip: "Otwórz losowy spot",
         listViewTooltip: "Widok listy",
         gridViewTooltip: "Widok siatki",
@@ -617,15 +604,20 @@ export const translations = {
         languageToggleTooltip: "Zmień język",
         statusLinkTooltip: "Status systemu i statystyki",
         sourcesLinkTooltip: "Skąd pochodzą dane",
-        toolsLinkTooltip: "Serwer MCP i klient wiersza poleceń",
+        mcpLinkTooltip: "Serwer MCP dla asystentów AI",
+        cliLinkTooltip: "Klient wiersza poleceń (CLI)",
 
         // Sidebar (section headings + short row labels; the full sentence
         // stays in the tooltips above)
-        sidebarSectionAppearance: "Wygląd",
-        sidebarSectionView: "Widok",
-        sidebarSectionFilters: "Filtry",
-        sidebarSectionTools: "Narzędzia",
-        sidebarSectionMore: "Więcej",
+        sidebarSpots: "Spoty",
+        sidebarJumpTo: "Przejdź do…",
+        sidebarSettings: "Ustawienia",
+        settingsLanguage: "Język",
+        palettePlaceholder: "Szukaj spotów, krajów i poleceń…",
+        paletteCommands: "Polecenia",
+        paletteCountries: "Kraje",
+        updatedLabel: "Aktualizacja",
+        sparklineLabel: "Wiatr w najbliższych dniach (kts), linia przerywana to 12 kts",
         sidebarInfo: "Informacje",
         sidebarAndroidApp: "Aplikacja Android",
         sidebarTheme: "Motyw",
@@ -633,7 +625,6 @@ export const translations = {
         sidebarGridView: "Siatka",
         sidebarMap: "Mapa",
         sidebarGlobe: "Globus",
-        sidebarHero: "Baner",
         sidebarFavorites: "Ulubione",
         sidebarFiring: "Najsilniejszy wiatr",
         sidebarLiveStations: "Na żywo",
@@ -641,7 +632,8 @@ export const translations = {
         sidebarRandomSpot: "Losowy spot",
         sidebarStatus: "Status",
         sidebarSources: "Źródła",
-        sidebarTools: "Narzędzia",
+        sidebarMcp: "MCP",
+        sidebarCli: "CLI",
         sidebarCollapse: "Zwiń",
         sidebarExpand: "Rozwiń",
 
@@ -685,9 +677,6 @@ export const translations = {
         statusVersionLabel: "Wersja",
         statusUptimeLabel: "Czas działania",
         statusStartedLabel: "Uruchomiono",
-        statusSpotsLabel: "Spoty",
-        statusCountriesLabel: "Kraje",
-        statusLiveStationsLabel: "Stacje live",
         statusUnknownVersion: "nieznana",
         statusUptimeHistoryTitle: "Historia dostępności",
         statusUptimeSuffix: "dostępności",
@@ -726,7 +715,6 @@ export const translations = {
 
         // Privacy page
         privacyPageTitle: "Polityka prywatności - VARUN.SURF",
-        privacyIntroTitle: "Polityka prywatności",
         privacyIntroText: "<p>Ta polityka dotyczy strony VARUN.SURF (varun.surf) i aplikacji VARUN.SURF na Androida. Obie prowadzi Piotr Wittchen, który jest administratorem danych. Ostatnia aktualizacja: 25 października 2026.</p>",
         privacyNoTrackingTitle: "W skrócie",
         privacyNoTrackingText: "<ul><li>Nie ma kont ani reklam, a dane nie są sprzedawane ani udostępniane w celach reklamowych.</li><li>Aplikacja na Androida nie zawiera bibliotek analitycznych, śledzących ani raportujących awarie.</li><li>Twoja lokalizacja nigdy nie opuszcza urządzenia.</li><li>Ulubione, alerty i ustawienia są zapisane na urządzeniu, nie na naszym serwerze.</li></ul>",
@@ -745,19 +733,16 @@ export const translations = {
         privacyContactTitle: "Kontakt",
         privacyContactText: "<p>Pytania o prywatność: <a href=\"mailto:hello@varun.surf\">hello@varun.surf</a>.</p>",
 
-        // Tools page
-        toolsPageTitle: "Narzędzia - VARUN.SURF",
-        toolsTitle: "Narzędzia",
-        toolsDescription: "Korzystaj z VARUN.SURF poza przeglądarką: w asystencie AI przez <a href=\"#mcp\">serwer MCP</a> lub <a href=\"#llms\">llms.txt</a> albo w terminalu przez <a href=\"#cli\">klienta wiersza poleceń (CLI)</a>.",
-
-        // Tools page: CLI
+        // CLI page
+        cliPageTitle: "CLI - VARUN.SURF",
         cliTitle: "Klient wiersza poleceń (CLI)",
-        cliDescription: "Te same odpowiedzi w terminalu: <code>varun</code> powie Ci, kiedy zawieje na danym spocie i gdzie warto jechać, pokaże aktualne warunki i ulubione spoty, a wynik poda także dla skryptów (<code>--json</code>) i potoków LLM (<code>--format md</code>). Działa na Linuksie (x86_64, arm64) i macOS na Apple Silicon; instalator sprawdza sumę kontrolną pobranego pliku i nie wymaga sudo.",
+        cliDescription: "VARUN.SURF w terminalu: <code>varun</code> powie Ci, kiedy zawieje na danym spocie i gdzie warto jechać, pokaże aktualne warunki i ulubione spoty, a wynik poda także dla skryptów (<code>--json</code>) i potoków LLM (<code>--format md</code>). Działa na Linuksie (x86_64, arm64) i macOS na Apple Silicon; instalator sprawdza sumę kontrolną pobranego pliku i nie wymaga sudo.",
         cliInstallLabel: "Instalacja",
         cliExamplesLabel: "Przykłady",
         cliMoreInfo: "Wszystkie polecenia i opcje opisuje <a href=\"https://github.com/pwittchen/varun.surf/blob/master/cli/README.md\" target=\"_blank\" rel=\"noopener noreferrer\">README CLI</a>; pliki do ręcznej instalacji są w <a href=\"https://github.com/pwittchen/varun.surf/releases\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Releases</a>.",
 
-        // Tools page: MCP and llms.txt
+        // MCP page: the server and llms.txt
+        mcpPageTitle: "MCP - VARUN.SURF",
         mcpOverviewTitle: "Serwer MCP",
         mcpOverviewDescription: "VARUN.SURF udostępnia serwer <a href=\"https://modelcontextprotocol.io\" target=\"_blank\" rel=\"noopener noreferrer\">Model Context Protocol</a>, dzięki któremu asystenci AI mogą korzystać z kite spotów, prognoz i aktualnych warunków wiatrowych jak z narzędzi. Serwer jest publiczny i nie wymaga uwierzytelniania.",
         mcpEndpointLabel: "Endpoint (SSE)",
@@ -939,11 +924,6 @@ export const translations = {
         // Modals
         aiAnalysisTitle: "Analiza AI",
         spotInformationTitle: "Informacje o spocie",
-        heroCloseModalTitle: "Ukryj baner",
-        heroCloseModalQuestion: "Czy na pewno chcesz zamknąć baner ze zdjęciem spotu?",
-        heroCloseModalHint: "Możesz go włączyć z powrotem w każdej chwili przyciskiem Baner w menu po lewej.",
-        heroCloseModalCancel: "Anuluj",
-        heroCloseModalConfirm: "Ukryj baner",
         aiAnalysisGeneratedAt: "Wygenerowano:",
         aiDisclaimer: "⚠️ Te dane są generowane przez AI i mogą zawierać błędy lub nieprawidłowe informacje! Mogą być też nieaktualne: dla optymalizacji kosztów analiza jest generowana na żądanie i jest ważna przez 24 godziny, a sama prognoza jest aktualizowana co 3 godziny.",
         generateAiAnalysisButton: "Generuj analizę AI",
@@ -965,7 +945,7 @@ export const translations = {
         appInfoContactTitle: "Kontakt",
         appInfoContactText: "Masz pytanie, brakuje Ci jakiegoś spotu, chcesz współpracować albo się zareklamować? Napisz na <a href=\"mailto:hello@varun.surf\" class=\"modal-link\">hello@varun.surf</a>.",
         appInfoDevTitle: "Dla programistów",
-        appInfoDevText: "Z danych możesz korzystać w asystentach AI i w terminalu dzięki naszym <a href=\"/tools\" class=\"modal-link\">narzędziom</a>. Kod jest na <a href=\"https://github.com/pwittchen/varun.surf\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">GitHubie</a>, razem z <a href=\"https://github.com/pwittchen/varun.surf/releases\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">historią zmian</a>.",
+        appInfoDevText: "Z danych możesz korzystać w asystentach AI przez <a href=\"/mcp\" class=\"modal-link\">serwer MCP</a> i w terminalu przez <a href=\"/cli\" class=\"modal-link\">CLI</a>. Kod jest na <a href=\"https://github.com/pwittchen/varun.surf\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">GitHubie</a>, razem z <a href=\"https://github.com/pwittchen/varun.surf/releases\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">historią zmian</a>.",
         appInfoAuthorTitle: "Autor",
         appInfoAuthorText: "Stworzył w 🇵🇱 <a href=\"https://wittchen.io\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">Piotr Wittchen</a>.",
         appInfoPrivacyTitle: "Prywatność",

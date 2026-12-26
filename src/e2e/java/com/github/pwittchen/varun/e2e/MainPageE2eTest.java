@@ -421,7 +421,8 @@ class MainPageE2eTest extends BaseE2eTest {
 
         assertThat(page.locator("#statusLink").getAttribute("href")).isEqualTo("/status");
         assertThat(page.locator("#sourcesLink").getAttribute("href")).isEqualTo("/sources");
-        assertThat(page.locator("#toolsLink").getAttribute("href")).isEqualTo("/tools");
+        assertThat(page.locator("#mcpLink").getAttribute("href")).isEqualTo("/mcp");
+        assertThat(page.locator("#cliLink").getAttribute("href")).isEqualTo("/cli");
 
         page.locator("#statusLink").click();
         page.waitForLoadState();
@@ -442,7 +443,7 @@ class MainPageE2eTest extends BaseE2eTest {
 
         Locator body = page.locator("body");
         Locator collapseButton = page.locator("#sidebarCollapse");
-        Locator label = page.locator("#favoritesToggleSidebarLabel");
+        Locator label = page.locator("#spotsLinkSidebarLabel");
 
         assertThat(body.getAttribute("class")).doesNotContain("sidebar-collapsed");
         assertThat(label.isVisible()).isTrue();
@@ -569,6 +570,30 @@ class MainPageE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should suggest spots while searching and open the one picked")
+    void shouldSuggestSpotsWhileSearchingAndOpenTheOnePicked() {
+        navigateToMainPage();
+        waitForSpotsToLoad();
+
+        Locator searchInput = page.locator("#searchInput");
+        Locator suggestions = page.locator("#searchResults .spot-search-option");
+        searchInput.fill("jasta");
+        suggestions.first().waitFor(new Locator.WaitForOptions().setTimeout(DEFAULT_TIMEOUT));
+        assertThat(suggestions.first().textContent()).contains("Jastarnia");
+
+        // Enter alone keeps the filter and puts the suggestions away
+        searchInput.press("Enter");
+        assertThat(page.locator("#searchResults.open").count()).isEqualTo(0);
+        assertThat(page.url()).doesNotContain("/spot/");
+
+        searchInput.fill("jastar");
+        suggestions.first().waitFor(new Locator.WaitForOptions().setTimeout(DEFAULT_TIMEOUT));
+        searchInput.press("ArrowDown");
+        searchInput.press("Enter");
+        page.waitForURL("**/spot/*");
+    }
+
+    @Test
     @DisplayName("Should focus search input with the slash shortcut")
     void shouldFocusSearchInputWithSlashShortcut() {
         navigateToMainPage();
@@ -597,12 +622,56 @@ class MainPageE2eTest extends BaseE2eTest {
         waitForPageLoad();
 
         Locator themeToggle = page.locator("#themeToggle");
+        assertThat(themeToggle.isVisible()).isFalse();
+
+        page.locator("#settingsToggle").click();
+        String initialTheme = page.locator("html").getAttribute("data-theme");
+        themeToggle.click();
+        assertThat(page.locator("html").getAttribute("data-theme")).isNotEqualTo(initialTheme);
 
         themeToggle.click();
-        page.waitForTimeout(500);
+        assertThat(page.locator("html").getAttribute("data-theme")).isEqualTo(initialTheme);
 
-        themeToggle.click();
-        page.waitForTimeout(500);
+        page.keyboard().press("Escape");
+        assertThat(themeToggle.isVisible()).isFalse();
+    }
+
+    @Test
+    @DisplayName("Should open a spot from the command palette")
+    void shouldOpenSpotFromCommandPalette() {
+        navigateToMainPage();
+        waitForSpotsToLoad();
+
+        page.keyboard().press("Control+k");
+        Locator input = page.locator("#commandPaletteInput");
+        input.waitFor();
+        input.fill("Podersdorf");
+        page.locator(".palette-item").first().waitFor();
+        assertThat(page.locator(".palette-item[aria-selected='true'] .palette-item-label").textContent())
+            .contains("Podersdorf");
+
+        page.keyboard().press("Enter");
+        page.waitForURL("**/spot/**");
+    }
+
+    @Test
+    @DisplayName("Should walk the spots and switch views from the keyboard")
+    void shouldWalkSpotsAndSwitchViewsFromKeyboard() {
+        navigateToMainPage();
+        waitForSpotsToLoad();
+
+        page.keyboard().press("j");
+        page.keyboard().press("j");
+        assertThat(page.evaluate("() => [...document.querySelectorAll('.spot-card')].indexOf(document.activeElement)"))
+            .isEqualTo(1);
+
+        page.keyboard().press("f");
+        assertThat(page.locator(".spot-card .favorite-icon.favorited").count()).isEqualTo(1);
+
+        page.keyboard().press("g");
+        page.keyboard().press("l");
+        page.locator("#spotsGrid.spots-list").waitFor();
+        assertThat(page.locator("#listViewBtn").getAttribute("aria-pressed")).isEqualTo("true");
     }
 
     @Test

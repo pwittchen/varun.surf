@@ -3,8 +3,8 @@
 // Away from the main page, the menu entries that act on the spots list have no
 // list to act on. The view entries still mean something — they store which of
 // the three spots-list views to return to (the main page reads the same keys on
-// load) and navigate back. The filters do not: they are greyed out here, the way
-// the banner is, and only come back in the views that carry a list to filter.
+// load) and navigate back. The filters do not: they are greyed out here
+// and only come back in the views that carry a list to filter.
 // Every mode entry still shows its switch, set to what the spots list has stored:
 // greyed out says "not from here", not "off".
 // Shared by the single spot page and the status / sources / MCP /
@@ -37,7 +37,6 @@ export function markDisabled(id) {
 // pages writes it back: the entries are inert, so the switch is a readout of the
 // list the user will return to rather than a control.
 const STORED_MODES = [
-    ['heroToggle', state.getHeroVisible],
     ['favoritesToggle', state.getShowingFavorites],
     ['firingSortToggle', state.getFiringSort],
     ['liveStationsToggle', state.getLiveStationsOnly]
@@ -73,17 +72,23 @@ export function goToSpotsList() {
 export function setup() {
     reflectStoredModes();
 
-    // The hero banner belongs to the main page only
-    markDisabled('heroToggle');
-
     // A filter needs a spots list to act on, and these pages hold none. The three
     // of them used to store their mode and navigate back, which made a filter a
-    // way of leaving the page being read; they are greyed out here instead, the
-    // same way the banner is, and stay live in the three views that do carry the
+    // way of leaving the page being read; they are greyed out here instead
+    // and stay live in the three views that do carry the
     // list - grid, list and map.
     markDisabled('favoritesToggle');
     markDisabled('firingSortToggle');
     markDisabled('liveStationsToggle');
+
+    // The way back to the list, with the filters it was left with
+    onClick('spotsLink', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) {
+            return;
+        }
+        e.preventDefault();
+        goToSpotsList();
+    });
 
     // The view entries stay live: they say which of those three views to come
     // back to, which is something these pages can offer.

@@ -1,295 +1,264 @@
-/* TV-specific styles */
+/* TV view: one spot, read from across a room. Colours and radii are the app's
+   tokens (styles.css); only the sizes are its own, and they follow the screen so
+   the page fits a TV without scrolling. */
 body.tv-view {
-    background: var(--tv-bg);
     margin: 0;
-    padding: 0;
-    overflow-x: hidden;
+    background: var(--bg-primary);
+    color: var(--text-primary);
 }
 
 .tv-container {
-    max-width: 1920px;
-    margin: 0 auto;
-    padding: 2rem;
+    --tv-gap: clamp(12px, 1.6vw, 32px);
+    --tv-label: clamp(14px, 1.15vw, 24px);
+    --tv-value: clamp(20px, 1.9vw, 40px);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--tv-gap);
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: var(--tv-gap);
 }
 
 .tv-header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    margin-bottom: 2rem;
-    padding: 1.5rem 2rem;
-    background: var(--tv-header-bg);
-    border-radius: 16px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
-.tv-spot-title {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+    align-items: flex-start;
+    gap: var(--tv-gap);
 }
 
 .tv-spot-name {
-    font-size: 3rem;
-    font-weight: 700;
-    color: var(--text-primary);
     margin: 0;
+    font-size: clamp(28px, 3vw, 64px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
 }
 
 .tv-spot-country {
-    font-size: 1.5rem;
+    margin-top: 0.3em;
+    font-size: var(--tv-label);
     color: var(--text-secondary);
-    opacity: 0.8;
-}
-
-.tv-provider {
-    font-size: 1rem;
-    color: var(--text-primary);
-    opacity: 0.6;
-    margin-top: 0.5rem;
-}
-
-.tv-provider a {
-    color: var(--text-primary);
-    text-decoration: none;
-}
-
-.tv-provider a:hover {
-    opacity: 0.8;
 }
 
 .tv-controls {
     display: flex;
-    gap: 1rem;
     align-items: center;
-}
-
-.tv-theme-toggle {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    border: none;
-    background: transparent;
-    color: var(--button-text);
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-}
-
-.tv-theme-toggle:hover {
-    transform: scale(1.1);
-    opacity: 0.7;
-}
-
-.tv-theme-toggle svg {
-    width: 32px;
-    height: 32px;
-    fill: currentColor;
-}
-
-#tvLanguageToggle {
-    width: auto;
-    min-width: 90px;
-    padding: 0 20px;
     gap: 8px;
 }
 
-#tvLangCode {
-    font-size: 1.2rem;
-    font-weight: 600;
-    letter-spacing: 0.05em;
+.tv-provider {
+    margin-right: 12px;
+    font-size: var(--text-md);
+    color: var(--text-secondary);
+}
+
+.tv-provider a {
+    color: var(--text-primary);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.tv-provider a:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.tv-theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 36px;
+    min-width: 36px;
+    padding: 0 9px;
+    background: transparent;
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: color var(--t-fast), border-color var(--t-fast);
+}
+
+.tv-theme-toggle:hover {
+    border-color: var(--border-hover);
+    color: var(--text-primary);
+}
+
+.tv-theme-toggle svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
 .tv-content {
+    flex: 1 1 auto;
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: var(--tv-gap);
 }
 
+.tv-current-conditions,
+.tv-forecast-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+/* The wind takes whatever height the rest leaves */
 .tv-current-conditions {
-    background: var(--tv-card-bg);
-    padding: 3rem;
-    border-radius: 16px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
-.tv-conditions-label {
-    font-size: 1.8rem;
-    color: var(--text-secondary);
-    margin-bottom: 2rem;
-    text-align: center;
-    font-weight: 600;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
 }
 
 .tv-wind-main {
+    flex: 1 1 auto;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 3rem;
-    margin-bottom: 2rem;
-}
-
-.tv-wind-arrow {
-    font-size: 8rem;
-    transition: transform 0.3s ease;
+    justify-content: center;
+    gap: 0.5em;
+    padding: var(--tv-gap);
 }
 
 .tv-wind-speed {
-    font-size: 8rem;
-    font-weight: 700;
-    margin: 0;
+    font-size: clamp(72px, min(15vw, 26vh), 340px);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    white-space: nowrap;
 }
 
-.tv-wind-speed.weak { color: #94a3b8; }
-.tv-wind-speed.moderate { color: #3b82f6; }
-.tv-wind-speed.strong { color: #22c55e; }
-.tv-wind-speed.extreme { color: #ef4444; }
+.tv-wind-speed .tv-unit {
+    margin-left: 0.4em;
+    font-size: 0.25em;
+    letter-spacing: 0;
+}
+
+.tv-unit {
+    font-weight: 400;
+    color: var(--text-secondary);
+}
+
+.tv-conditions-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    font-size: var(--tv-label);
+    color: var(--text-secondary);
+}
+
+.tv-conditions-label.live::before {
+    content: '';
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    background: var(--success-color);
+}
 
 .tv-conditions-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-    margin-top: 2rem;
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
+    border-top: 1px solid var(--border-primary);
 }
 
 .tv-condition-item {
+    padding: calc(var(--tv-gap) * 0.75) var(--tv-gap);
     text-align: center;
-    padding: 2rem;
-    background: var(--tv-condition-item-bg);
-    border-radius: 12px;
+}
+
+.tv-condition-item + .tv-condition-item {
+    border-left: 1px solid var(--border-primary);
 }
 
 .tv-condition-label {
-    font-size: 1.3rem;
+    margin-bottom: 0.2em;
+    font-size: var(--tv-label);
     color: var(--text-secondary);
-    margin-bottom: 1rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
 }
 
 .tv-condition-value {
-    font-size: 2.5rem;
-    font-weight: 600;
-    color: var(--text-primary);
+    font-size: var(--tv-value);
+    font-weight: 500;
+    letter-spacing: -0.02em;
 }
 
 .tv-forecast-section {
-    background: var(--tv-card-bg);
-    padding: 2rem;
-    border-radius: 16px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
-.tv-forecast-horizontal {
-    display: flex;
-    gap: 1rem;
     overflow-x: auto;
+    padding: calc(var(--tv-gap) * 0.5) var(--tv-gap);
+}
+
+.tv-forecast-table {
     width: 100%;
+    border-collapse: collapse;
+    font-size: var(--tv-value);
+    font-variant-numeric: tabular-nums;
 }
 
-.tv-forecast-horizontal::-webkit-scrollbar {
-    height: 6px;
-}
-
-.tv-forecast-horizontal::-webkit-scrollbar-track {
-    background: var(--tv-scrollbar-track);
-    border-radius: 4px;
-}
-
-.tv-forecast-horizontal::-webkit-scrollbar-thumb {
-    background: var(--tv-scrollbar-thumb);
-    border-radius: 4px;
-}
-
-.tv-forecast-hour {
-    flex: 1;
-    min-width: 120px;
-    padding: 1.5rem 1rem;
-    background: var(--tv-forecast-hour-bg);
-    border-radius: 12px;
+.tv-forecast-table :is(th, td) {
+    padding: 0.32em 0.4em;
     text-align: center;
+    font-weight: 400;
+    white-space: nowrap;
 }
 
-.tv-forecast-time {
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-bottom: 1.5rem;
-    color: var(--text-primary);
+.tv-forecast-table tr + tr :is(th, td),
+.tv-forecast-table tbody :is(th, td) {
+    border-top: 1px solid var(--border-primary);
 }
 
-.tv-forecast-data {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-
-.tv-forecast-item {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.tv-forecast-item-label {
-    font-size: 1rem;
+.tv-forecast-table th {
+    font-size: var(--tv-label);
+    font-weight: 500;
     color: var(--text-secondary);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
 }
 
-.tv-forecast-item-value {
-    font-size: 1.8rem;
+.tv-forecast-table th:first-child {
+    padding-left: 0;
+    text-align: left;
+}
+
+.tv-forecast-table .tv-row-wind td {
     font-weight: 600;
 }
 
-.tv-forecast-item-value.weak { color: #94a3b8; }
-.tv-forecast-item-value.moderate { color: #3b82f6; }
-.tv-forecast-item-value.strong { color: #22c55e; }
-.tv-forecast-item-value.extreme { color: #ef4444; }
+.tv-forecast-table .tv-row-quiet td {
+    font-size: 0.75em;
+    color: var(--text-secondary);
+}
 
-.tv-loading {
-    text-align: center;
-    padding: 4rem;
-    font-size: 2rem;
+.tv-view .wind-weak { color: var(--text-secondary); }
+.tv-view .wind-moderate { color: var(--wind-moderate); }
+.tv-view .wind-strong { color: var(--wind-strong); }
+.tv-view .wind-extreme { color: var(--wind-extreme); }
+
+.tv-loading,
+.tv-error {
+    margin: auto;
+    font-size: var(--tv-value);
     color: var(--text-secondary);
 }
 
 .tv-error {
-    text-align: center;
-    padding: 4rem;
-    font-size: 2rem;
-    color: #ef4444;
+    color: var(--status-down);
 }
 
-/* Dark theme variables */
-[data-theme="dark"] {
-    --tv-bg: #0a0a0a;
-    --tv-header-bg: #1a1a1a;
-    --tv-card-bg: #1a1a1a;
-    --tv-condition-item-bg: #2a2a2a;
-    --tv-forecast-hour-bg: #2a2a2a;
-    --tv-scrollbar-track: #2a2a2a;
-    --tv-scrollbar-thumb: #404040;
-    --button-bg: #2a2a2a;
-    --button-hover-bg: #3a3a3a;
-    --button-text: #f5f5f5;
-    --text-primary: #f5f5f5;
-    --text-secondary: #a0a0a0;
-}
+/* Held in a hand rather than hung on a wall */
+@media (max-width: 700px) {
+    .tv-header {
+        flex-direction: column;
+    }
 
-/* Light theme variables */
-[data-theme="light"] {
-    --tv-bg: #f5f5f5;
-    --tv-header-bg: #ffffff;
-    --tv-card-bg: #ffffff;
-    --tv-condition-item-bg: #f8f9fa;
-    --tv-forecast-hour-bg: #f8f9fa;
-    --tv-scrollbar-track: #e0e0e0;
-    --tv-scrollbar-thumb: #b0b0b0;
-    --button-bg: #e0e0e0;
-    --button-hover-bg: #d0d0d0;
-    --button-text: #1a1a1a;
-    --text-primary: #1a1a1a;
-    --text-secondary: #666666;
+    .tv-wind-main {
+        padding: 48px var(--tv-gap);
+    }
 }

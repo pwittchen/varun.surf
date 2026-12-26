@@ -1,8 +1,8 @@
 // ============================================================================
 // TOOLS PAGES
-// The status / sources / tools / metrics pages share one controller: they
-// all show the same sidebar as the rest of the app (appShell), a header holding
-// nothing but the language switch, and the same modals. The menu entries that
+// The status / sources / MCP / CLI / metrics pages share one controller: they
+// all show the same sidebar as the rest of the app (appShell), a header naming
+// the page, and the same modals. The menu entries that
 // need the spots list hand their mode over and navigate back to it
 // (mainPageShortcuts), the rest work here.
 // At mobile widths the sidebar steps aside completely and the header — wordmark
@@ -12,6 +12,7 @@
 import * as androidApp from './androidApp.js';
 import * as appShell from './appShell.js';
 import * as calculator from './calculator.js';
+import * as commandPalette from './commandPalette.js';
 import * as constants from './constants.js';
 import * as mainPageShortcuts from './mainPageShortcuts.js';
 import * as modals from './modals.js';
@@ -57,6 +58,9 @@ function updateTranslations() {
 
     document.documentElement.lang = state.getLanguage();
     translations.applyStaticTranslations();
+
+    // "Status - VARUN.SURF" in the tab, "Status" in the header
+    document.getElementById('pageTitle').textContent = document.title.split(' - ')[0];
 
     MODAL_TEXT_IDS.forEach(id => {
         const el = document.getElementById(id);
@@ -168,4 +172,5 @@ export function setup(options = {}) {
     sideMenu.setup();
     sideMenu.setupHints();
     androidApp.setup();
+    commandPalette.setup();
 }

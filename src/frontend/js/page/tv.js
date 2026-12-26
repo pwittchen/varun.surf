@@ -81,7 +81,7 @@ function displaySpot(spot) {
             gusts: spot.currentConditions.gusts,
             direction: spot.currentConditions.direction,
             temp: spot.currentConditions.temp,
-            precipitation: 0
+            precipitation: null // A station does not report it
         };
         conditionsLabel = t('tvCurrentConditionsLive');
         isRealTime = true;
@@ -105,34 +105,23 @@ function displaySpot(spot) {
 
     // Current conditions section
     if (conditionsData) {
-        const windClass = weather.getWindClassSimple(conditionsData.wind, conditionsData.gusts);
-        const windArrow = weather.getWindArrow(conditionsData.direction);
-        const rotation = weather.getWindRotation(conditionsData.direction);
+        const cell = (label, value) => `
+                    <div class="tv-condition-item">
+                        <div class="tv-condition-label">${label}</div>
+                        <div class="tv-condition-value">${value}</div>
+                    </div>`;
 
+        // Coloured by the gusts, the way the readout on a spot card is
         contentHtml += `
             <div class="tv-current-conditions">
-                <div class="tv-conditions-label">${conditionsLabel}</div>
                 <div class="tv-wind-main">
-                    <div class="tv-wind-arrow" style="transform: rotate(${rotation}deg);">↓</div>
-                    <div class="tv-wind-speed ${windClass}">${conditionsData.wind} kts</div>
+                    <div class="tv-wind-speed ${weather.getWindClass(conditionsData.gusts)}">${conditionsData.wind}–${conditionsData.gusts}<span class="tv-unit">kts</span></div>
+                    <div class="tv-conditions-label${isRealTime ? ' live' : ''}">${conditionsLabel}</div>
                 </div>
                 <div class="tv-conditions-grid">
-                    <div class="tv-condition-item">
-                        <div class="tv-condition-label">${t('gustsLabel')}</div>
-                        <div class="tv-condition-value ${windClass}">${conditionsData.gusts} kts</div>
-                    </div>
-                    <div class="tv-condition-item">
-                        <div class="tv-condition-label">${t('directionLabel')}</div>
-                        <div class="tv-condition-value">${windArrow} ${conditionsData.direction}</div>
-                    </div>
-                    <div class="tv-condition-item">
-                        <div class="tv-condition-label">${t('tempLabel')}</div>
-                        <div class="tv-condition-value">${conditionsData.temp}°C</div>
-                    </div>
-                    <div class="tv-condition-item">
-                        <div class="tv-condition-label">${t('precipitationLabel')}</div>
-                        <div class="tv-condition-value">${conditionsData.precipitation} mm</div>
-                    </div>
+                    ${cell(t('directionLabel'), `${weather.getWindArrow(conditionsData.direction)} ${conditionsData.direction}`)}
+                    ${cell(t('tempLabel'), `${conditionsData.temp}°C`)}
+                    ${conditionsData.precipitation === null ? '' : cell(t('precipitationLabel'), `${conditionsData.precipitation} mm`)}
                 </div>
             </div>
         `;
@@ -144,39 +133,30 @@ function displaySpot(spot) {
         const limitedForecasts = futureForecasts.slice(0, 7); // Show next 7 hours
 
         if (limitedForecasts.length > 0) {
+            const row = (label, className, toCell) => `
+                        <tr class="${className}">
+                            <th scope="row">${label}</th>
+                            ${limitedForecasts.map(toCell).join('')}
+                        </tr>`;
+            const windCell = value => `<td class="${weather.getWindClass(value)}">${value}</td>`;
+            const unit = '<span class="tv-unit">kts</span>';
+
             contentHtml += `
                 <div class="tv-forecast-section">
-                    <div class="tv-forecast-horizontal">
-            `;
-
-            limitedForecasts.forEach(forecast => {
-                const time = date.formatTime(forecast.date);
-                const windClass = weather.getWindClassSimple(forecast.wind, forecast.gusts);
-                const windArrow = weather.getWindArrow(forecast.direction);
-
-                contentHtml += `
-                    <div class="tv-forecast-hour">
-                        <div class="tv-forecast-time">${time}</div>
-                        <div class="tv-forecast-data">
-                            <div class="tv-forecast-item">
-                                <div class="tv-forecast-item-value ${windClass}">${forecast.wind} kts</div>
-                            </div>
-                            <div class="tv-forecast-item">
-                                <div class="tv-forecast-item-value ${windClass}">${forecast.gusts} kts</div>
-                            </div>
-                            <div class="tv-forecast-item">
-                                <div class="tv-forecast-item-value">${windArrow} ${forecast.direction}</div>
-                            </div>
-                            <div class="tv-forecast-item">
-                                <div class="tv-forecast-item-value">${forecast.temp}°C</div>
-                            </div>
-                        </div>
-                    </div>
-                `;
-            });
-
-            contentHtml += `
-                    </div>
+                    <table class="tv-forecast-table">
+                        <thead>
+                        <tr>
+                            <th></th>
+                            ${limitedForecasts.map(forecast => `<th scope="col">${date.formatTime(forecast.date)}</th>`).join('')}
+                        </tr>
+                        </thead>
+                        <tbody>
+                        ${row(`${t('windLabel')} ${unit}`, 'tv-row-wind', forecast => windCell(forecast.wind))}
+                        ${row(`${t('gustsLabel')} ${unit}`, 'tv-row-gusts', forecast => windCell(forecast.gusts))}
+                        ${row(t('directionLabel'), 'tv-row-quiet', forecast => `<td>${weather.getWindArrow(forecast.direction)} ${forecast.direction}</td>`)}
+                        ${row(t('tempLabel'), 'tv-row-quiet', forecast => `<td>${forecast.temp}°C</td>`)}
+                        </tbody>
+                    </table>
                 </div>
             `;
         }
@@ -208,7 +188,7 @@ function initTheme() {
     function updateThemeUI(theme) {
         state.applyTheme(theme);
         if (theme === 'light') {
-            themeIcon.innerHTML = '<path d="M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5,5-2.24,5-5-2.24-5-5-5Zm0,7c-1.1,0-2-.9-2-2s.9-2,2-2,2,.9,2,2-.9,2-2,2Zm4.95-6.95c-.59-.59-.59-1.54,0-2.12l1.41-1.41c.59-.59,1.54-.59,2.12,0,.59,.59,.59,1.54,0,2.12l-1.41,1.41c-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44ZM7.05,16.95c.59,.59,.59,1.54,0,2.12l-1.41,1.41c-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44c-.59-.59-.59-1.54,0-2.12l1.41-1.41c.59-.59,1.54-.59,2.12,0ZM3.51,5.64c-.59-.59-.59-1.54,0-2.12,.59-.59,1.54-.59,2.12,0l1.41,1.41c.59,.59,.59,1.54,0,2.12-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44l-1.41-1.41Zm16.97,12.73c.59,.59,.59,1.54,0,2.12-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44l-1.41-1.41c-.59-.59-.59-1.54,0-2.12,.59-.59,1.54-.59,2.12,0l1.41,1.41Zm3.51-6.36c0,.83-.67,1.5-1.5,1.5h-2c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5h2c.83,0,1.5,.67,1.5,1.5ZM3.5,13.5H1.5c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5H3.5c.83,0,1.5,.67,1.5,1.5s-.67,1.5-1.5,1.5ZM10.5,3.5V1.5c0-.83,.67-1.5,1.5-1.5s1.5,.67,1.5,1.5V3.5c0,.83-.67,1.5-1.5,1.5s-1.5-.67-1.5-1.5Zm3,17v2c0,.83-.67,1.5-1.5,1.5s-1.5-.67-1.5-1.5v-2c0-.83,.67-1.5-1.5-1.5s1.5,.67,1.5,1.5Z"/>';
+            themeIcon.innerHTML = constants.THEME_ICON_SUN;
         } else {
             themeIcon.innerHTML = constants.THEME_ICON_MOON;
         }

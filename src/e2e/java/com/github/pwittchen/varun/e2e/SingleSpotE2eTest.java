@@ -156,6 +156,7 @@ class SingleSpotE2eTest extends BaseE2eTest {
 
         Locator themeToggle = page.locator("#themeToggle");
 
+        page.locator("#settingsToggle").click();
         themeToggle.click();
         page.waitForTimeout(500);
 
@@ -386,6 +387,7 @@ class SingleSpotE2eTest extends BaseE2eTest {
 
         String initialLang = langCode.textContent();
 
+        page.locator("#settingsToggle").click();
         languageToggle.click();
         page.waitForTimeout(1000);
 

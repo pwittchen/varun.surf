@@ -44,9 +44,6 @@ function renderStatus() {
 
     document.getElementById('version').textContent = lastStatus.version || t('statusUnknownVersion');
     document.getElementById('uptime').textContent = lastStatus.uptime || '-';
-    document.getElementById('spots-count').textContent = lastStatus.spotsCount || '0';
-    document.getElementById('countries-count').textContent = lastStatus.countriesCount || '0';
-    document.getElementById('live-stations').textContent = lastStatus.liveStations || '0';
 
     if (lastStatus.startTime) {
         document.getElementById('start-time').textContent =

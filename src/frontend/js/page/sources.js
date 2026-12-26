@@ -41,7 +41,7 @@ function renderSources(containerId, sources) {
             <div class="status-endpoint">
                 <div class="status-endpoint-info">
                     <span class="${dotClass}"></span>
-                    <span class="status-endpoint-name">${source.name} <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="source-link">${source.displayUrl}</a></span>
+                    <span class="status-endpoint-name source-name">${source.name} <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="source-link">${source.displayUrl}</a></span>
                 </div>
                 <span class="status-endpoint-status">${statusText}</span>
             </div>
@@ -59,7 +59,7 @@ function renderStationLinks(containerId, sources) {
     container.innerHTML = sources.map(source => `
         <div class="status-endpoint">
             <div class="status-endpoint-info">
-                <span class="status-endpoint-name">${source.name} <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="source-link">${source.displayUrl}</a></span>
+                <span class="status-endpoint-name source-name">${source.name} <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="source-link">${source.displayUrl}</a></span>
             </div>
         </div>
     `).join('');

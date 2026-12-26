@@ -105,6 +105,28 @@ export function formatInstant(isoTimestamp, locale) {
     return parsed.toLocaleString(locale, { dateStyle: 'medium', timeStyle: 'short' });
 }
 
+// Zones the server may stamp its times in: UTC in production, Warsaw when run locally
+const ZONE_OFFSETS = {UTC: 'Z', GMT: 'Z', Z: 'Z', CET: '+01:00', CEST: '+02:00'};
+
+/**
+ * How long ago a server timestamp was, e.g. "2h ago".
+ * Format: "2026-12-26 10:47:08 UTC"
+ * @param {string} timestamp - Timestamp in the format above
+ * @param {string} locale - BCP 47 locale tag, e.g. "pl"
+ * @returns {string} Relative time, or the timestamp as it came when unparseable
+ */
+export function formatRelative(timestamp, locale) {
+    const match = (timestamp || '').trim().match(/^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2}) (\w+)$/);
+    const offset = match && ZONE_OFFSETS[match[3]];
+    if (!offset) return timestamp || '';
+
+    const minutes = Math.max(0, Math.round((Date.now() - new Date(`${match[1]}T${match[2]}${offset}`)) / 60000));
+    const format = new Intl.RelativeTimeFormat(locale, {numeric: 'always', style: 'narrow'});
+    if (minutes < 60) return format.format(-minutes, 'minute');
+    if (minutes < 48 * 60) return format.format(-Math.round(minutes / 60), 'hour');
+    return format.format(-Math.round(minutes / 1440), 'day');
+}
+
 /**
  * Check if current conditions date is stale (>= 60 minutes old).
  * Supports multiple date formats from different weather stations.

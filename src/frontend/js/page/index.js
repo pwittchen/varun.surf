@@ -1,6 +1,7 @@
 import * as flags from '../common/flags.js';
 import * as translations from '../common/translations.js';
 import * as weather from '../common/weather.js';
+import * as commandPalette from '../common/commandPalette.js';
 import * as constants from '../common/constants.js';
 import * as date from '../common/date.js';
 import * as api from '../common/api.js';
@@ -31,45 +32,6 @@ let currentFilter = 'all';
 // Track previous URL for favorite toggle
 let previousUrl = state.getPreviousUrl();
 
-// Hero section slogans
-const HERO_SLOGANS = {
-    en: [
-        "Chase the wind. Ride the wave.",
-        "Your next session starts here.",
-        "Find your wind. Ride your spot.",
-        "Wind forecast for every kite spot.",
-        "All spots. One dashboard.",
-        "Where will the wind take you?",
-        "Check the wind. Hit the water.",
-        "No progress? Let go the bar.",
-        "Respect the locals.",
-        "Keep the spot clean.",
-        "The worst day on the water is better than the best day in the office.",
-        "Plan the epic kite trip.",
-        "Lend your pump to a kiter in need.",
-        "Be kind when someone on the water offers help.",
-        "A good rider rides well on every kite.",
-        "No wind? Check if there's a new drama on the kite forum."
-    ],
-    pl: [
-        "Goń wiatr. Jedź na fali.",
-        "Twoja sesja zaczyna się tutaj.",
-        "Znajdź wiatr i pływaj na swoim spocie.",
-        "Prognoza wiatru dla każdego spotu.",
-        "Wszystkie spoty. Jeden dashboard.",
-        "Dokąd zabierze Cię wiatr?",
-        "Sprawdź wiatr i wskakuj na wodę.",
-        "Progres stoi w miejscu? Odpuść bar.",
-        "Respektuj lokalesów.",
-        "Zachowaj czystość na spocie.",
-        "Najgorszy dzień na wodzie jest lepszy, niż najlepszy dzień w biurze.",
-        "Zaplanuj epicki kite trip.",
-        "Pożycz pompkę kitesurferowi w potrzebie.",
-        "Bądź uprzejmy, jeśli ktoś na wodzie oferuje pomoc.",
-        "Dobry zawodnik pływa na każdym kajcie dobrze.",
-        "Nie wieje? Sprawdź, czy jest nowa afera na kiteforum.",
-    ]
-};
 
 // ============================================================================
 // URL ROUTING HELPERS
@@ -257,7 +219,6 @@ async function renderFavorites() {
                     </div>
                 </div>
             `;
-            renderHeroSection();
             return;
         }
 
@@ -283,8 +244,6 @@ async function renderFavorites() {
             }
             renderSpotsIncrementally(spotsGrid, gridSpots, createSpotCard);
         }
-
-        renderHeroSection();
     } catch (error) {
         console.error('Failed to load favorites:', error.message);
         showErrorMessage(error);
@@ -305,7 +264,7 @@ function enterFavoritesMode() {
     currentFilter = 'all';
     state.setSelectedCountry('all');
     updateSelectedCountryLabel('all');
-    document.querySelectorAll('.dropdown-option').forEach(opt => {
+    document.querySelectorAll('#dropdownMenu .dropdown-option').forEach(opt => {
         opt.classList.toggle('selected', opt.dataset.country === 'all');
     });
 }
@@ -560,25 +519,6 @@ function initLanguage() {
         // Update kite size calculator modal content
         calculator.updateTranslations(translations.t);
 
-        // Update the hero banner close button and its confirmation modal
-        const heroClose = document.getElementById('heroClose');
-        if (heroClose) {
-            heroClose.title = translations.t('heroCloseTooltip');
-        }
-
-        [
-            'heroCloseModalTitle',
-            'heroCloseModalQuestion',
-            'heroCloseModalHint',
-            'heroCloseModalCancel',
-            'heroCloseModalConfirm'
-        ].forEach(id => {
-            const el = document.getElementById(id);
-            if (el) {
-                el.textContent = translations.t(id);
-            }
-        });
-
         // Update AI modal disclaimer
         const aiDisclaimer = document.querySelector('#aiModal .modal-disclaimer');
         if (aiDisclaimer) {
@@ -610,22 +550,6 @@ function initLanguage() {
                 renderFavorites();
             } else {
                 renderSpots(currentFilter, currentSearchQuery, true);
-            }
-        }
-
-        // Update hero section slogan and label for new language
-        const heroSection = document.getElementById('heroSection');
-        if (heroSection && heroSection.style.display !== 'none') {
-            const heroSlogan = document.getElementById('heroSlogan');
-            if (heroSlogan) {
-                const lang = state.getLanguage();
-                const slogans = HERO_SLOGANS[lang] || HERO_SLOGANS.en;
-                heroSlogan.textContent = slogans[Math.floor(Math.random() * slogans.length)];
-            }
-            const heroSpotLabel = document.getElementById('heroSpotLabel');
-            if (heroSpotLabel && heroSpotLabel.dataset.country) {
-                const spotName = heroSpotLabel.dataset.spotName;
-                heroSpotLabel.textContent = `${spotName}, ${translations.t(heroSpotLabel.dataset.country)}`;
             }
         }
     }
@@ -945,7 +869,7 @@ function updateSelectedCountryLabel(countryKey) {
 }
 
 function setupDropdownEvents() {
-    const dropdownOptions = document.querySelectorAll('.dropdown-option');
+    const dropdownOptions = document.querySelectorAll('#dropdownMenu .dropdown-option');
     const searchInput = document.getElementById('searchInput');
 
     dropdownOptions.forEach(option => {
@@ -975,10 +899,6 @@ function setupDropdownEvents() {
             }
 
             renderSpots(country, searchInput.value, true);
-
-            if (globalWeatherData.length > 0) {
-                renderHeroSection();
-            }
 
             // Update map markers if map view is visible
             if (isMapView) {
@@ -1073,19 +993,10 @@ function closeAIModal() {
     modals.closeModal('aiModal');
 }
 
-function openHeroCloseModal() {
-    modals.openModal('heroCloseModal');
-}
-
-function closeHeroCloseModal() {
-    modals.closeModal('heroCloseModal');
-}
-
 function setupModals() {
     const modalConfigs = [
         { modalId: 'aiModal', closeButtonId: 'modalClose', closeCallback: closeAIModal },
-        { modalId: 'appInfoModal', closeButtonId: 'appInfoModalClose', closeCallback: closeAppInfoModal },
-        { modalId: 'heroCloseModal', closeButtonId: 'heroCloseModalClose', closeCallback: closeHeroCloseModal }
+        { modalId: 'appInfoModal', closeButtonId: 'appInfoModalClose', closeCallback: closeAppInfoModal }
     ];
 
     modals.setupModals(modalConfigs);
@@ -1132,12 +1043,14 @@ function skeletonNowReadout() {
     return `
                 <div class="spot-now spot-now-skeleton">
                     <div class="now-main">${skeletonBlock('now-wind skeleton-now-wind')}</div>
+                    <div class="now-details">
                     <div class="now-dir">
                         ${skeletonBlock('wind-arrow now-arrow skeleton-now-arrow')}
                         ${skeletonBlock('now-dir-label skeleton-now-dir')}
                     </div>
                     ${skeletonBlock('now-temp skeleton-now-temp')}
                     <div class="now-badge">${skeletonBlock('now-forecast-badge skeleton-now-badge')}</div>
+                    </div>
                 </div>
             `;
 }
@@ -1150,7 +1063,8 @@ function spotHasWaveData(spot) {
 }
 
 // The daily forecast table, shared by the spot card and the map side peek: both
-// answer the same question, so they answer it with the same rows.
+// answer the same question, so they answer it with the same rows. Only wind and
+// gusts are coloured; everything else is context and stays grey.
 function buildForecastRows(spot, hasWaveData) {
     let forecastRows = '';
     if (spot.forecast && Array.isArray(spot.forecast)) {
@@ -1163,44 +1077,17 @@ function buildForecastRows(spot, hasWaveData) {
             const windTextClass = weather.getWindClass(day.wind);
             const gustTextClass = weather.getWindClass(day.gusts);
 
-            // Calculate average of base wind and gusts for row background
-            const averageWind = (day.wind + day.gusts) / 2;
-            const averageWindClass = weather.getWindClass(averageWind);
-
-            // Use average wind class for row background
-            const rowWindClass = averageWindClass === 'wind-weak' ? 'weak-wind' :
-                averageWindClass === 'wind-moderate' ? 'moderate-wind' :
-                    averageWindClass === 'wind-strong' ? 'strong-wind' : 'extreme-wind';
-
-            const tempClass = day.temp >= 18 ? 'temp-positive' : 'temp-negative';
             const windArrow = weather.getWindArrow(day.direction);
-            const precipClass = day.precipitation === 0 ? 'precipitation-none' : 'precipitation';
-
-            // Wave classes
-            let waveClass = '';
-            let waveText = '-';
-            if (day.wave != null) {
-                if (day.wave < 1.0) {
-                    waveClass = 'wave-small';
-                } else if (day.wave >= 1.0 && day.wave < 2.0) {
-                    waveClass = 'wave-moderate';
-                } else {
-                    waveClass = 'wave-large';
-                }
-                waveText = `${day.wave}`;
-            }
 
             forecastRows += `
-                        <tr class="${rowWindClass}">
-                            <td><strong>${translateDayName(day.date)}</strong></td>
-                            <td class="${windTextClass}">${day.wind} kts</td>
-                            <td class="${gustTextClass}">${day.gusts} kts</td>
-                            <td class="${windTextClass}">
-                                <span class="wind-arrow">${windArrow}</span> ${day.direction}
-                            </td>
-                            <td class="${tempClass}">${day.temp}°C</td>
-                            <td class="${precipClass}">${day.precipitation}%</td>
-                            ${hasWaveData ? `<td class="${waveClass} wave-col">${waveText}</td>` : ''}
+                        <tr>
+                            <td>${translateDayName(day.date)}</td>
+                            <td class="${windTextClass}">${day.wind}</td>
+                            <td class="${gustTextClass} gust-col">${day.gusts}</td>
+                            <td><span class="wind-arrow">${windArrow}</span> ${day.direction}</td>
+                            <td>${day.temp}°</td>
+                            <td>${day.precipitation}%</td>
+                            ${hasWaveData ? `<td class="wave-col">${day.wave ?? '–'}</td>` : ''}
                         </tr>
                     `;
         });
@@ -1220,12 +1107,12 @@ function buildForecastTable(spot) {
     const hasWaveData = spotHasWaveData(spot);
 
     return `
-                <table class="weather-table">
+                <table class="weather-table forecast-compact">
                     <thead>
                         <tr>
                             <th>${translations.t('dateHeader')}</th>
-                            <th>${translations.t('windHeader')}</th>
-                            <th>${translations.t('gustsHeader')}</th>
+                            <th>${translations.t('windHeader')} <span class="th-unit">kts</span></th>
+                            <th>${translations.t('gustsHeader')} <span class="th-unit">kts</span></th>
                             <th>${translations.t('directionHeader')}</th>
                             <th>${translations.t('tempHeader')}</th>
                             <th>${translations.t('rainHeader')}</th>
@@ -1274,15 +1161,17 @@ function buildNowReadout(spot) {
         nowReadout = `
                 <div class="spot-now status-${statusClass}">
                     <div class="now-main">
-                        <span class="now-wind ${windColorClass}">${baseWind}-${gustWind}</span>
+                        <span class="now-wind ${windColorClass}">${baseWind}–${gustWind}</span>
                         <span class="now-unit">kts</span>
                     </div>
+                    <div class="now-details">
                     <div class="now-dir">
                         <span class="wind-arrow now-arrow ${windColorClass}">${windArrow}</span>
                         <span class="now-dir-label">${spotConditions.direction || '-'}</span>
                     </div>
                     ${tempValue ? `<span class="now-temp">${tempValue}</span>` : ''}
                     <div class="now-badge">${badge}</div>
+                    </div>
                 </div>
             `;
     } else {
@@ -1307,43 +1196,82 @@ function buildExternalLinks(spot) {
             `;
 }
 
+// Below this a session is foil-only, so the sparkline marks it
+const SPARKLINE_REFERENCE_KTS = 12;
+
+// The coming days at a glance: the wind as a line, the gusts as the shade above
+// it. Every card shares one floor for the scale, so a calm spot looks calm next
+// to a windy one instead of being stretched to the same height.
+function buildSparkline(spot) {
+    const days = (spot.forecast || []).filter(day => Number.isFinite(day.wind) && Number.isFinite(day.gusts));
+    if (days.length < 2) {
+        return '<div class="spot-sparkline"></div>';
+    }
+
+    const top = Math.max(35, ...days.map(day => day.gusts));
+    const y = value => (32 - (value / top) * 30).toFixed(1);
+    const points = key => days.map((day, i) => `${(i * 100 / (days.length - 1)).toFixed(1)},${y(day[key])}`);
+    const wind = points('wind');
+    const label = `${translations.t('sparklineLabel')}: ${days.map(day => day.wind).join(', ')}`;
+
+    return `
+                <svg class="spot-sparkline" viewBox="0 0 100 34" preserveAspectRatio="none" role="img" aria-label="${label}">
+                    <title>${label}</title>
+                    <polygon class="sparkline-gusts" points="${points('gusts').join(' ')} ${[...wind].reverse().join(' ')}"/>
+                    <line class="sparkline-reference" x1="0" x2="100" y1="${y(SPARKLINE_REFERENCE_KTS)}" y2="${y(SPARKLINE_REFERENCE_KTS)}"/>
+                    <polyline class="sparkline-wind" points="${wind.join(' ')}"/>
+                </svg>
+            `;
+}
+
 function createSpotCard(spot) {
     const card = document.createElement('div');
+    const country = translations.t(spot.country.replace(/\s+/g, '')) || spot.country;
     card.className = 'spot-card';
-    card.dataset.country = translations.t(spot.country.replace(/\s+/g, ''));
+    card.dataset.country = country;
+    card.tabIndex = -1;
 
     const { html: nowReadout, statusClass } = buildNowReadout(spot);
-
-    // Check if a spot is favorited
     const isFavorited = isFavorite(spot.name);
-    const favoriteClass = isFavorited ? 'favorited' : '';
+    const favoriteTitle = translations.t(isFavorited ? 'removeFromFavorites' : 'addToFavorites');
 
     if (statusClass) {
         card.classList.add(`status-${statusClass}`);
     }
 
     card.innerHTML = `
-                <div class="drag-handle" draggable="true"><svg class="drag-icon" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="1.5"/><circle cx="12" cy="4" r="1.5"/><circle cx="4" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
                 <div class="spot-header">
                     <div class="spot-title">
-                        <div class="spot-name" onclick="window.location.href='${routing.buildSpotUrl(spot.wgId)}'">${spot.name || 'Unknown Spot'}</div>
-                    </div>
-                    <div class="spot-meta">
-                        <div class="country-tag-wrapper">
-                            <div class="favorite-icon ${favoriteClass}" onclick="toggleFavorite('${spot.name}')" title="${isFavorited ? 'Remove from favorites' : 'Add to favorites'}">
+                        <div class="spot-title-row">
+                            <a class="spot-name" href="${routing.buildSpotUrl(spot.wgId)}" draggable="false">${spot.name || 'Unknown Spot'}</a>
+                            <button type="button" class="favorite-icon ${isFavorited ? 'favorited' : ''}" title="${favoriteTitle}" aria-label="${favoriteTitle}">
                                 <svg class="favorite-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                                    <path d="M1.327,12.4,4.887,15,3.535,19.187A3.178,3.178,0,0,0,4.719,22.8a3.177,3.177,0,0,0,3.8-.019L12,20.219l3.482,2.559a3.227,3.227,0,0,0,4.983-3.591L19.113,15l3.56-2.6a3.227,3.227,0,0,0-1.9-5.832H16.4L15.073,2.432a3.227,3.227,0,0,0-6.146,0L7.6,6.568H3.231a3.227,3.227,0,0,0-1.9,5.832Z"/>
+                                    <path d="M12 3.6l2.6 5.27 5.81.84-4.2 4.1.99 5.79L12 16.87 6.8 19.6l.99-5.79-4.2-4.1 5.81-.84z"/>
                                 </svg>
-                            </div>
-                            <div class="country-tag">${translations.t(spot.country.replace(/\s+/g, '')) || 'Unknown'}</div>
+                            </button>
+                            <div class="drag-handle" draggable="true"><svg class="drag-icon" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="3" r="1.3"/><circle cx="11" cy="3" r="1.3"/><circle cx="5" cy="8" r="1.3"/><circle cx="11" cy="8" r="1.3"/><circle cx="5" cy="13" r="1.3"/><circle cx="11" cy="13" r="1.3"/></svg></div>
                         </div>
-                        <div class="last-updated">${spot.lastUpdated || 'No data'}</div>
+                        <div class="spot-country">${flags.getCountryFlag(spot.country)} ${country}</div>
                     </div>
+                    ${nowReadout}
                 </div>
-                ${buildExternalLinks(spot)}
-                ${nowReadout}
+                ${buildSparkline(spot)}
                 ${buildForecastTable(spot)}
+                <div class="spot-footer">
+                    <span class="last-updated" title="${translations.t('updatedLabel')}: ${spot.lastUpdated || '-'}">${date.formatRelative(spot.lastUpdated, state.getLanguage())}</span>
+                    ${buildExternalLinks(spot)}
+                </div>
             `;
+
+    card.querySelector('.favorite-icon').addEventListener('click', () => toggleFavorite(spot.name));
+
+    // The card opens into the spot page: the browser morphs the two into each
+    // other where cross-document view transitions are supported
+    card.querySelector('.spot-name').addEventListener('click', () => {
+        document.querySelectorAll('.spot-card[style*="view-transition-name"]')
+            .forEach(other => other.style.removeProperty('view-transition-name'));
+        card.style.setProperty('view-transition-name', 'spot');
+    });
 
     return card;
 }
@@ -1380,9 +1308,6 @@ async function renderSpots(filter = 'all', searchQuery = '', skipDelay = false, 
     if (globalWeatherData.length > 0 && !forceRefresh) {
         const filteredSpots = filterSpots(globalWeatherData, filter, searchQuery);
         displaySpots(filteredSpots, spotsGrid, searchQuery);
-        if (!heroInitialized) {
-            renderHeroSection();
-        }
         return;
     }
 
@@ -1399,9 +1324,6 @@ async function renderSpots(filter = 'all', searchQuery = '', skipDelay = false, 
 
         const filteredSpots = filterSpots(data, filter, searchQuery);
         displaySpots(filteredSpots, spotsGrid, searchQuery);
-        if (!heroInitialized) {
-            renderHeroSection();
-        }
     } catch (error) {
         console.error('Failed to load weather:', error.message);
         showErrorMessage(error);
@@ -1420,8 +1342,8 @@ function createListHeader() {
         { key: '', label: '', sortable: false, isDragHandle: true },
         { key: '', label: '', sortable: false, isCheckbox: true },
         { key: 'spot', label: translations.t('spotHeader'), sortable: true },
-        { key: 'wind', label: translations.t('windHeader'), sortable: true },
-        { key: 'gust', label: translations.t('gustsHeader'), sortable: true },
+        { key: 'wind', label: `${translations.t('windHeader')}, kts`, sortable: true },
+        { key: 'gust', label: `${translations.t('gustsHeader')}, kts`, sortable: true },
         { key: 'direction', label: translations.t('directionHeader'), sortable: true },
         { key: 'temp', label: translations.t('tempHeader'), sortable: true },
         { key: 'rain', label: translations.t('rainHeader'), sortable: true },
@@ -1473,6 +1395,7 @@ function createListHeader() {
 function createListRow(spot) {
     const row = document.createElement('div');
     row.className = 'list-row';
+    row.tabIndex = -1;
     row.dataset.country = translations.t(spot.country.replace(/\s+/g, ''));
     row.dataset.spotId = spot.wgId;
 
@@ -1518,13 +1441,13 @@ function createListRow(spot) {
         // Wind column
         const windCell = document.createElement('div');
         windCell.className = `list-wind ${weather.getWindClass(spotConditions.wind)}`;
-        windCell.textContent = `${spotConditions.wind} kts`;
+        windCell.textContent = `${spotConditions.wind}`;
         row.appendChild(windCell);
 
         // Gust column
         const gustCell = document.createElement('div');
         gustCell.className = `list-gust ${weather.getWindClass(spotConditions.gusts)}`;
-        gustCell.textContent = `${spotConditions.gusts} kts`;
+        gustCell.textContent = `${spotConditions.gusts}`;
         row.appendChild(gustCell);
 
         // Direction column
@@ -1536,10 +1459,7 @@ function createListRow(spot) {
 
         // Temperature column
         const tempCell = document.createElement('div');
-        const tempClass = Number.isFinite(spotConditions.temp)
-            ? (spotConditions.temp >= 18 ? 'temp-positive' : 'temp-negative')
-            : '';
-        tempCell.className = `list-temp ${tempClass}`;
+        tempCell.className = 'list-temp';
         tempCell.textContent = Number.isFinite(spotConditions.temp) ? `${spotConditions.temp}°C` : '-';
         row.appendChild(tempCell);
 
@@ -1566,7 +1486,7 @@ function createListRow(spot) {
     // Country column
     const countryCell = document.createElement('div');
     countryCell.className = 'list-country';
-    countryCell.textContent = translations.t(spot.country.replace(/\s+/g, '')) || 'Unknown';
+    countryCell.textContent = `${flags.getCountryFlag(spot.country)} ${translations.t(spot.country.replace(/\s+/g, '')) || 'Unknown'}`;
     row.appendChild(countryCell);
 
     // Favorite column
@@ -1580,7 +1500,7 @@ function createListRow(spot) {
     favoriteIcon.title = isFavorited ? translations.t('removeFromFavorites') : translations.t('addToFavorites');
     favoriteIcon.innerHTML = `
         <svg class="favorite-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path d="M1.327,12.4,4.887,15,3.535,19.187A3.178,3.178,0,0,0,4.719,22.8a3.177,3.177,0,0,0,3.8-.019L12,20.219l3.482,2.559a3.227,3.227,0,0,0,4.983-3.591L19.113,15l3.56-2.6a3.227,3.227,0,0,0-1.9-5.832H16.4L15.073,2.432a3.227,3.227,0,0,0-6.146,0L7.6,6.568H3.231a3.227,3.227,0,0,0-1.9,5.832Z"/>
+            <path d="M12 3.6l2.6 5.27 5.81.84-4.2 4.1.99 5.79L12 16.87 6.8 19.6l.99-5.79-4.2-4.1 5.81-.84z"/>
         </svg>
     `;
 
@@ -1881,9 +1801,10 @@ function displaySpots(filteredSpots, spotsGrid, searchQuery) {
 // SEARCH FUNCTIONALITY
 // ============================================================================
 
-// On the map the field stops filtering the list: it drops the spots the map is
-// showing that match, and a pick flies the map to the spot. The globe keeps the
-// old behaviour - the field takes the visitor back to the list.
+// The field suggests matching spots in every view. On the grid and the list it
+// also filters what is on screen, and a pick opens the spot's page. On the map it
+// only suggests the spots the map is showing, and a pick flies the map to the
+// spot. The globe takes the visitor back to the list.
 function isMapSearchActive() {
     return isMapView && !isGlobeView;
 }
@@ -1892,28 +1813,43 @@ function setupSearch() {
     const searchContainer = document.getElementById('searchContainer');
     const searchInput = document.getElementById('searchInput');
     const searchClear = document.getElementById('searchClear');
-    const mapSearchResults = document.getElementById('mapSearchResults');
+    const searchResults = document.getElementById('searchResults');
     let searchTimeout;
-    let mapSearchTimeout;
+    let suggestTimeout;
 
-    mapSearchMenu = spotSearch.createResultsMenu({
+    searchMenu = spotSearch.createResultsMenu({
         container: searchContainer,
         input: searchInput,
-        menu: mapSearchResults,
-        getSpots: () => onlyFavorites(filterSpots(globalWeatherData, currentFilter, '')),
+        menu: searchResults,
+        getSpots: () => isMapSearchActive()
+            ? onlyFavorites(filterSpots(globalWeatherData, currentFilter, ''))
+            : globalWeatherData,
         onPick: (spot) => {
+            if (!isMapSearchActive()) {
+                routing.navigateToSpot(spot.wgId);
+                return;
+            }
             searchInput.value = '';
             searchClear.classList.remove('visible');
             searchInput.blur();
             focusSpotOnMap(spot);
         },
-        isEnabled: isMapSearchActive
+        // The list is filtered by the same typing, so Enter there keeps the
+        // filter unless a suggestion was chosen with the arrows
+        preselect: isMapSearchActive
     });
+
+    // Suggestions come from the whole list of spots, so there is something to
+    // say even when the country filter hides the match
+    const suggest = (value) => {
+        clearTimeout(suggestTimeout);
+        suggestTimeout = setTimeout(() => searchMenu.search(value), spotSearch.DEBOUNCE_MS);
+    };
 
     searchInput.addEventListener('focus', () => {
         if (isMapSearchActive()) {
             if (searchInput.value.trim() !== '') {
-                mapSearchMenu.search(searchInput.value);
+                searchMenu.search(searchInput.value);
             }
             return;
         }
@@ -1937,14 +1873,15 @@ function setupSearch() {
                 updateMapMarkers();
             }
 
-            clearTimeout(mapSearchTimeout);
-            mapSearchTimeout = setTimeout(() => mapSearchMenu.search(value), spotSearch.DEBOUNCE_MS);
+            suggest(value);
             return;
         }
 
         if (isMapView) {
             hideMapView({ skipRender: true });
         }
+
+        suggest(value);
 
         // Show/hide clear button
         if (value.trim() !== '') {
@@ -1974,7 +1911,7 @@ function setupSearch() {
         if (isMapSearchActive()) {
             searchInput.value = '';
             searchClear.classList.remove('visible');
-            mapSearchMenu.close();
+            searchMenu.close();
             if (currentSearchQuery !== '') {
                 currentSearchQuery = '';
                 updateMapMarkers();
@@ -1989,6 +1926,7 @@ function setupSearch() {
 
         searchInput.value = '';
         searchClear.classList.remove('visible');
+        searchMenu.close();
         renderSpots(currentFilter, '');
         window.scrollTo(0, 0);
         searchInput.focus();
@@ -2011,7 +1949,7 @@ function setupSearch() {
             return;
         }
 
-        if (document.querySelector('.modal-overlay.active')) {
+        if (document.querySelector('.modal-overlay.active, dialog[open]')) {
             return;
         }
 
@@ -2023,14 +1961,21 @@ function setupSearch() {
     // Clear search on an Escape key
     searchInput.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && isMapSearchActive()) {
-            if (mapSearchMenu.isOpen()) {
-                mapSearchMenu.close();
+            if (searchMenu.isOpen()) {
+                searchMenu.close();
             } else if (searchInput.value !== '') {
                 searchInput.value = '';
                 searchClear.classList.remove('visible');
             } else {
                 searchInput.blur();
             }
+            return;
+        }
+
+        // First the suggestions, then the filter. Enter keeps the filter.
+        if ((e.key === 'Escape' || e.key === 'Enter') && searchMenu.isOpen()) {
+            clearTimeout(suggestTimeout);
+            searchMenu.close();
             return;
         }
 
@@ -2066,18 +2011,20 @@ function setupDragAndDrop() {
             draggedCard.classList.add('dragging');
             e.dataTransfer.effectAllowed = 'move';
 
-            // Create a visual clone of the dragged card
-            dragGhost = draggedCard.cloneNode(true);
-            dragGhost.classList.add('drag-ghost');
-            dragGhost.classList.remove('dragging');
-            dragGhost.style.width = draggedCard.offsetWidth + 'px';
-            dragGhost.style.position = 'fixed';
-            dragGhost.style.left = '-9999px';
-            dragGhost.style.top = '-9999px';
+            // The clone stays inside a stand-in for the grid: outside one it would
+            // lose the grid's styling and look like a different card
+            const box = draggedCard.getBoundingClientRect();
+            const clone = draggedCard.cloneNode(true);
+            clone.classList.remove('dragging');
+            clone.style.width = `${box.width}px`;
+            clone.style.height = `${box.height}px`;
+            dragGhost = document.createElement('div');
+            dragGhost.className = `${spotsGrid.className} drag-ghost-holder`;
+            dragGhost.appendChild(clone);
             document.body.appendChild(dragGhost);
 
-            // Set the drag image to the clone
-            e.dataTransfer.setDragImage(dragGhost, e.offsetX, e.offsetY);
+            // Held at the point it was grabbed by
+            e.dataTransfer.setDragImage(clone, e.clientX - box.left, e.clientY - box.top);
         }
     });
 
@@ -2305,6 +2252,15 @@ function saveListOrderFn() {
 // BACKGROUND AUTO-REFRESH FUNCTIONALITY
 // ============================================================================
 
+// A refresh must not throw a keyboard user back to the top of the page
+function replaceKeepingFocus(entry, freshEntry) {
+    const hadFocus = entry.contains(document.activeElement);
+    entry.replaceWith(freshEntry);
+    if (hadFocus) {
+        freshEntry.focus({preventScroll: true});
+    }
+}
+
 // Swaps already-rendered cards for ones built from fresh data, and re-points the
 // lazy-render queue at the fresh spot objects so batches rendered later do not
 // show data from before the refresh.
@@ -2315,7 +2271,7 @@ function replaceRenderedCards(spotsGrid, freshSpots) {
         const spotName = card.querySelector('.spot-name');
         const updatedSpot = spotName && freshByName.get(spotName.textContent);
         if (updatedSpot) {
-            card.replaceWith(createSpotCard(updatedSpot));
+            replaceKeepingFocus(card, createSpotCard(updatedSpot));
         }
     });
 
@@ -2326,7 +2282,7 @@ function replaceRenderedCards(spotsGrid, freshSpots) {
     spotsGrid.querySelectorAll('.list-row').forEach(row => {
         const updatedSpot = freshByWgId.get(row.dataset.spotId);
         if (updatedSpot) {
-            row.replaceWith(createListRow(updatedSpot));
+            replaceKeepingFocus(row, createListRow(updatedSpot));
         }
     });
 
@@ -2457,7 +2413,7 @@ function setupHamburgerMenu() {
         if (isOpen) {
             headerControls.classList.remove('show');
             hamburgerMenu.classList.remove('active');
-            hamburgerMenu.textContent = '☰';
+            hamburgerMenu.setAttribute('aria-expanded', 'false');
             if (mainContent) {
                 mainContent.classList.remove('menu-open');
             }
@@ -2471,7 +2427,7 @@ function setupHamburgerMenu() {
         } else {
             headerControls.classList.add('show');
             hamburgerMenu.classList.add('active');
-            hamburgerMenu.textContent = '✕';
+            hamburgerMenu.setAttribute('aria-expanded', 'true');
             if (mainContent) {
                 mainContent.classList.add('menu-open');
             }
@@ -2859,6 +2815,69 @@ function handleMapRoute() {
         });
 }
 
+// "Spots" in the sidebar: from the map or the globe back to the list, and from
+// the list back to its top
+function setupSpotsLink() {
+    const spotsLink = document.getElementById('spotsLink');
+    if (!spotsLink) {
+        return;
+    }
+    spotsLink.setAttribute('aria-current', 'page');
+    spotsLink.addEventListener('click', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) {
+            return;
+        }
+        e.preventDefault();
+        if (isMapView) {
+            hideMapView();
+        }
+        window.scrollTo(0, 0);
+    });
+}
+
+// J / K walk the spots, Enter opens the one in focus, F stars it. Works on the
+// cards and on the list rows alike.
+function setupSpotKeys() {
+    const entrySelector = '#spotsGrid .spot-card, #spotsGrid .list-row';
+
+    function move(step) {
+        const entries = [...document.querySelectorAll(entrySelector)];
+        if (entries.length === 0) {
+            return;
+        }
+        const current = entries.indexOf(document.activeElement?.closest(entrySelector));
+        // With nothing in focus yet, start from the first spot on screen
+        const next = current === -1
+            ? entries.findIndex(entry => entry.getBoundingClientRect().bottom > 100)
+            : Math.min(entries.length - 1, Math.max(0, current + step));
+        entries[next]?.focus({preventScroll: true});
+        entries[next]?.scrollIntoView({block: 'nearest'});
+    }
+
+    document.addEventListener('keydown', e => {
+        if (isMapView || !commandPalette.acceptsShortcut(e)) {
+            return;
+        }
+        const key = e.key.toLowerCase();
+        if (key === 'j' || key === 'k') {
+            e.preventDefault();
+            move(key === 'j' ? 1 : -1);
+            return;
+        }
+
+        const entry = document.activeElement?.closest(entrySelector);
+        const name = entry?.querySelector('.spot-name, .list-spot-name');
+        if (!name) {
+            return;
+        }
+        if (key === 'f') {
+            toggleFavorite(name.textContent);
+        } else if (e.key === 'Enter' && document.activeElement === entry) {
+            name.click();
+        }
+    });
+}
+
 function setupInfoToggle() {
     const infoToggle = document.getElementById('infoToggle');
     if (infoToggle) {
@@ -2886,10 +2905,9 @@ function setupHeaderTitle() {
     }
 }
 
-// Scroll to top on page reload
-window.onbeforeunload = function () {
-    window.scrollTo(0, 0);
-};
+// Start at the top on page reload. Not by scrolling on the way out: that would
+// pull the clicked card off screen just as it is about to open into its page.
+window.history.scrollRestoration = 'manual';
 
 // ============================================================================
 // MAP VIEW FUNCTIONALITY
@@ -3271,8 +3289,8 @@ function openMapSidePeek(wgId) {
     }
 }
 
-// The results hanging from the header search while the map is on screen
-let mapSearchMenu = null;
+// The suggestions hanging from the header search
+let searchMenu = null;
 
 // Deep enough that no spot is swallowed by a cluster, so the one searched for
 // has a marker of its own to open.
@@ -3395,22 +3413,14 @@ function fitMapToSpots(spots) {
     map.zoomToFillWorld(leafletMap);
 }
 
-// What the map and the globe both do on the way in: the spots list, the banner
+// What the map and the globe both do on the way in: the spots list
 // and the firing sort (a sort means nothing without a list) step aside.
 function enterSpatialView() {
     isMapView = true;
     const spotsGrid = document.getElementById('spotsGrid');
     const listViewBtn = document.getElementById('listViewBtn');
     const gridViewBtn = document.getElementById('gridViewBtn');
-    const heroSection = document.getElementById('heroSection');
 
-    // Hide hero section and spots grid, disable hero toggle button
-    if (heroSection) heroSection.style.display = 'none';
-    const heroToggle = document.getElementById('heroToggle');
-    if (heroToggle) {
-        heroToggle.classList.add('disabled-in-map');
-        heroToggle.classList.remove('active');
-    }
     // Disable the firing-sort toggle while the map is shown (deselect + disable)
     const firingSortToggle = document.getElementById('firingSortToggle');
     if (firingSortToggle) {
@@ -3521,20 +3531,13 @@ function hideMapView(options = {}) {
         leaveLeafletMap();
     }
 
-    // Show spots grid, restore hero section, and re-enable hero toggle button
     spotsGrid.style.display = '';
-    const heroToggle = document.getElementById('heroToggle');
-    if (heroToggle) {
-        heroToggle.classList.remove('disabled-in-map');
-        if (state.getHeroVisible()) heroToggle.classList.add('active');
-    }
     // Re-enable the firing-sort toggle and restore its previous selected state
     const firingSortToggle = document.getElementById('firingSortToggle');
     if (firingSortToggle) {
         firingSortToggle.classList.remove('disabled-in-map');
         firingSortToggle.classList.toggle('active', firingSortEnabled);
     }
-    updateHeroVisibility();
 
     // Restore view button state
     if (currentViewMode === 'list') {
@@ -3580,8 +3583,8 @@ function leaveLeafletMap() {
 
     // Whatever was typed to find a spot on the map is not a filter for the
     // list or the globe; the field goes back to the query they are showing
-    if (mapSearchMenu) {
-        mapSearchMenu.close();
+    if (searchMenu) {
+        searchMenu.close();
     }
     const searchInput = document.getElementById('searchInput');
     const searchClear = document.getElementById('searchClear');
@@ -3858,138 +3861,6 @@ function setupGlobeToggle() {
     });
 }
 
-// ============================================================================
-// HERO SECTION
-// ============================================================================
-
-function initHeroSection() {
-    const heroSection = document.getElementById('heroSection');
-    const heroToggle = document.getElementById('heroToggle');
-    if (!heroSection || !heroToggle) return;
-
-    const isVisible = state.getHeroVisible();
-
-    function updateHeroToggleUI(visible) {
-        if (visible) {
-            heroToggle.classList.add('active');
-        } else {
-            heroToggle.classList.remove('active');
-        }
-    }
-
-    updateHeroToggleUI(isVisible);
-
-    function applyHeroVisible(visible) {
-        state.setHeroVisible(visible);
-        updateHeroToggleUI(visible);
-
-        if (isMapView) return;
-
-        if (visible && globalWeatherData.length > 0) {
-            renderHeroSection();
-            heroSection.style.display = '';
-        } else {
-            heroSection.style.display = 'none';
-        }
-    }
-
-    heroToggle.addEventListener('click', () => {
-        applyHeroVisible(!state.getHeroVisible());
-    });
-
-    const heroRefresh = document.getElementById('heroRefresh');
-    if (heroRefresh) {
-        heroRefresh.addEventListener('click', () => {
-            if (globalWeatherData.length > 0) {
-                renderHeroSection();
-            }
-        });
-    }
-
-    // The X on the photo hides the banner for good, so it asks first - and the
-    // dialog is where the sidebar button that brings it back is named.
-    const heroClose = document.getElementById('heroClose');
-    if (heroClose) {
-        heroClose.addEventListener('click', openHeroCloseModal);
-    }
-
-    const heroCloseConfirm = document.getElementById('heroCloseModalConfirm');
-    if (heroCloseConfirm) {
-        heroCloseConfirm.addEventListener('click', () => {
-            closeHeroCloseModal();
-            applyHeroVisible(false);
-        });
-    }
-
-    const heroCloseCancel = document.getElementById('heroCloseModalCancel');
-    if (heroCloseCancel) {
-        heroCloseCancel.addEventListener('click', closeHeroCloseModal);
-    }
-}
-
-let heroInitialized = false;
-
-function updateHeroVisibility() {
-    const heroSection = document.getElementById('heroSection');
-    if (!heroSection) return;
-
-    if (!state.getHeroVisible() || window.innerWidth <= 929 || isMapView) {
-        heroSection.style.display = 'none';
-    } else if (heroInitialized) {
-        heroSection.style.display = '';
-    }
-}
-
-function renderHeroSection() {
-    const heroSection = document.getElementById('heroSection');
-    if (!heroSection || !state.getHeroVisible() || isMapView) return;
-
-    if (window.innerWidth <= 929) {
-        heroSection.style.display = 'none';
-        return;
-    }
-
-    const hasPhoto = spot => {
-        const url = typeof spot.spotPhotoUrl === 'string' ? spot.spotPhotoUrl.trim() : '';
-        return url.length > 0;
-    };
-
-    const allSpotsWithPhotos = globalWeatherData.filter(hasPhoto);
-
-    if (allSpotsWithPhotos.length === 0) {
-        heroSection.style.display = 'none';
-        return;
-    }
-
-    const countrySpotsWithPhotos = currentFilter && currentFilter !== 'all'
-        ? allSpotsWithPhotos.filter(spot => spot.country === currentFilter)
-        : [];
-    const spotsWithPhotos = countrySpotsWithPhotos.length > 0 ? countrySpotsWithPhotos : allSpotsWithPhotos;
-
-    const randomSpot = spotsWithPhotos[Math.floor(Math.random() * spotsWithPhotos.length)];
-
-    const heroImage = document.getElementById('heroImage');
-    heroImage.src = randomSpot.spotPhotoUrl;
-    heroImage.alt = randomSpot.name;
-
-    const heroSpotLabel = document.getElementById('heroSpotLabel');
-    const countryKey = randomSpot.country.replace(/\s+/g, '');
-    heroSpotLabel.textContent = `${randomSpot.name}, ${translations.t(countryKey)}`;
-    heroSpotLabel.href = routing.buildSpotUrl(randomSpot.wgId);
-    heroSpotLabel.dataset.country = countryKey;
-    heroSpotLabel.dataset.spotName = randomSpot.name;
-
-    const lang = state.getLanguage();
-    const slogans = HERO_SLOGANS[lang] || HERO_SLOGANS.en;
-    const slogan = slogans[Math.floor(Math.random() * slogans.length)];
-    document.getElementById('heroSlogan').textContent = slogan;
-
-    heroSection.style.display = '';
-    heroInitialized = true;
-}
-
-window.addEventListener('resize', updateHeroVisibility);
-
 function setupMapToggle() {
     const mapToggle = document.getElementById('mapToggle');
     if (!mapToggle) return;
@@ -4116,8 +3987,21 @@ document.addEventListener('DOMContentLoaded', () => {
     setupRandomSpotToggle();
     handlePopState();
     setupInfoToggle();
+    setupSpotsLink();
+    setupSpotKeys();
+    commandPalette.setup({
+        getSpots: () => globalWeatherData,
+        onCountry: country => {
+            const option = [...document.querySelectorAll('#dropdownMenu .dropdown-option')]
+                .find(candidate => candidate.dataset.country === country);
+            if (option) {
+                option.click();
+            } else {
+                routing.navigateToCountry(country);
+            }
+        }
+    });
     renderMainSponsors();
-    initHeroSection();
     handleStarredURL();
     startForecastProgressWatch();
 });

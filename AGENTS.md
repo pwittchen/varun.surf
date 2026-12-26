@@ -761,7 +761,8 @@ Implemented features (complete):
 - Detailed spot information (description, water type, hazards, best season)
 - External links (Windguru, Windfinder, ICM model, webcam)
 - Country-based filtering
-- Search functionality (by spot name), focused from anywhere with the "/" key
+- Search functionality (by spot name), focused from anywhere with the "/" key,
+  with suggestions of matching spots that open the spot picked
 - Header search on the single spot page (desktop only), which jumps straight to
   another spot instead of filtering a list
 - Favorites system (localStorage-based)
@@ -776,18 +777,15 @@ Implemented features (complete):
 - Custom metrics dashboard (/api/v1/metrics)
 - Status page with uptime and stats, linking to the metrics page and the GitHub repository
 - Sources page (/sources) with spots, forecast and live station data sources
-- Tools page (/tools, "Tools" in the sidebar) with the MCP endpoint, install command, JSON config
-  and llms.txt, and the CLI install command and examples; the old /mcp and /cli addresses
-  redirect to its sections
+- MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command, JSON config
+  and llms.txt; /tools redirects to it
+- CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
 - Short link /android redirecting to the app's Google Play listing (`WebConfig`)
 - Health check history (90 data points, 1-minute intervals)
 - Session cookie authentication (API access gated behind SESSION cookie)
-- Hero section with random spot photo, name/location, and slogan (EN/PL), closed
-  from the photo itself behind a confirmation modal that names the sidebar button
-  bringing it back
 - Dynamic multi-model forecast support (40+ Windguru models)
 - Automatic language detection from browser settings
-- EN/PL translations across every page, the status, sources, tools and
+- EN/PL translations across every page, the status, sources, MCP, CLI and
   metrics pages included (markup copy via `data-i18n`, rendered copy via
   the `toolsPage.setup({onLanguageChange})` callback)
 - Stale live conditions indicators (yellow for outdated data, >=1 hour old)
@@ -812,6 +810,11 @@ Implemented features (complete):
 - Running version shown next to the about modal title, fetched from
   /api/v1/status the first time the modal opens and cached for the session
 - Sidebar navigation shared by every page, with a mobile drawer
+- Command palette (Ctrl/Cmd+K) on every page with the sidebar: spots, countries
+  and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O" for the views
+  and J/K, Enter and F to walk, open and star spots on the main page
+- View switch and filter chips in the main page header (desktop); theme and
+  language in a settings menu at the bottom of the sidebar
 - Embeddable spot widget (/embed) with conditions, forecast or map view (satellite/light, wind field, 5-day forecast slider) and language selection
 - TV view (/tv) for a full-screen spot display
 - SEO pages rendered server-side (/spot/{id}, /country/{name}) and /sitemap.xml

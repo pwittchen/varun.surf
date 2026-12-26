@@ -223,6 +223,12 @@ function updateMiniChart(elementId, value) {
     `;
 }
 
+function renderFailures(elementId, count) {
+    const el = document.getElementById(elementId);
+    el.textContent = formatFailures(count);
+    el.classList.toggle('none', !count);
+}
+
 // "12 failed" / "12 błędów" - the count drives the Polish noun form
 function formatFailures(count) {
     const failures = count || 0;
@@ -238,14 +244,14 @@ function updateFetchingMetrics(counters, timers) {
     // Forecasts
     document.getElementById('forecast-total').textContent = formatNumber(counters.forecastsTotal);
     document.getElementById('forecast-success').textContent = formatNumber(counters.forecastsSuccess);
-    document.getElementById('forecast-failure').textContent = formatFailures(counters.forecastsFailure);
+    renderFailures('forecast-failure', counters.forecastsFailure);
     document.getElementById('forecast-duration').textContent =
         formatAverage(timers.forecastsDuration?.meanMs);
 
     // Conditions
     document.getElementById('conditions-total').textContent = formatNumber(counters.conditionsTotal);
     document.getElementById('conditions-success').textContent = formatNumber(counters.conditionsSuccess);
-    document.getElementById('conditions-failure').textContent = formatFailures(counters.conditionsFailure);
+    renderFailures('conditions-failure', counters.conditionsFailure);
     document.getElementById('conditions-duration').textContent =
         formatAverage(timers.conditionsDuration?.meanMs);
 
@@ -257,7 +263,7 @@ function updateFetchingMetrics(counters, timers) {
 function updateOnDemandMetrics(counters, timers) {
     document.getElementById('ai-analysis-total').textContent = formatNumber(counters.aiAnalysisTotal);
     document.getElementById('ai-analysis-success').textContent = formatNumber(counters.aiAnalysisSuccess);
-    document.getElementById('ai-analysis-failure').textContent = formatFailures(counters.aiAnalysisFailure);
+    renderFailures('ai-analysis-failure', counters.aiAnalysisFailure);
     document.getElementById('ai-analysis-duration').textContent =
         formatAverage(timers.aiAnalysisDuration?.meanMs);
     document.getElementById('ai-analysis-requests').textContent =
@@ -379,7 +385,7 @@ function drawCpuHistoryChart() {
 
     // Draw Y-axis labels
     ctx.fillStyle = textColor;
-    ctx.font = '10px sans-serif';
+    ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'right';
     ctx.fillText('100%', padding.left - 5, padding.top + 4);
     ctx.fillText('50%', padding.left - 5, padding.top + chartHeight / 2 + 4);
@@ -422,8 +428,9 @@ function drawCpuHistoryChart() {
 
     // Draw X-axis time labels
     ctx.fillStyle = textColor;
+    ctx.textAlign = 'right';
+    ctx.fillText(t('metricsChartNow'), canvas.width, canvas.height - 5);
     ctx.textAlign = 'center';
-    ctx.fillText(t('metricsChartNow'), canvas.width - padding.right, canvas.height - 5);
     ctx.fillText(t('metricsChartFiveMinutesAgo'), padding.left, canvas.height - 5);
 }
 
@@ -441,7 +448,7 @@ function drawRamHistoryChart() {
     // Clear canvas
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-    const padding = { top: 10, right: 10, bottom: 20, left: 50 };
+    const padding = { top: 10, right: 10, bottom: 20, left: 64 };
     const chartWidth = canvas.width - padding.left - padding.right;
     const chartHeight = canvas.height - padding.top - padding.bottom;
 
@@ -466,7 +473,7 @@ function drawRamHistoryChart() {
 
     // Draw Y-axis labels
     ctx.fillStyle = textColor;
-    ctx.font = '10px sans-serif';
+    ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'right';
     ctx.fillText(`${yAxisMax} MB`, padding.left - 5, padding.top + 4);
     ctx.fillText(`${Math.round(yAxisMax / 2)} MB`, padding.left - 5, padding.top + chartHeight / 2 + 4);
@@ -511,8 +518,9 @@ function drawRamHistoryChart() {
 
     // Draw X-axis time labels
     ctx.fillStyle = textColor;
+    ctx.textAlign = 'right';
+    ctx.fillText(t('metricsChartNow'), canvas.width, canvas.height - 5);
     ctx.textAlign = 'center';
-    ctx.fillText(t('metricsChartNow'), canvas.width - padding.right, canvas.height - 5);
     ctx.fillText(t('metricsChartFiveMinutesAgo'), padding.left, canvas.height - 5);
 }
 
@@ -555,7 +563,7 @@ function drawThreadsHistoryChart() {
 
     // Draw Y-axis labels
     ctx.fillStyle = textColor;
-    ctx.font = '10px sans-serif';
+    ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'right';
     ctx.fillText(`${yAxisMax}`, padding.left - 5, padding.top + 4);
     ctx.fillText(`${Math.round(yAxisMax / 2)}`, padding.left - 5, padding.top + chartHeight / 2 + 4);
@@ -598,8 +606,9 @@ function drawThreadsHistoryChart() {
 
     // Draw X-axis time labels
     ctx.fillStyle = textColor;
+    ctx.textAlign = 'right';
+    ctx.fillText(t('metricsChartNow'), canvas.width, canvas.height - 5);
     ctx.textAlign = 'center';
-    ctx.fillText(t('metricsChartNow'), canvas.width - padding.right, canvas.height - 5);
     ctx.fillText(t('metricsChartFiveMinutesAgo'), padding.left, canvas.height - 5);
 }
 

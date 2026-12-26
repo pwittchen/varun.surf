@@ -3,9 +3,10 @@
 // The single-spot card third-party sites drop into an iframe. It carries its own
 // markup, styles and dictionary - a page that runs on somebody else's site can't
 // assume anything of ours is loaded - and shares only what would otherwise be
-// copied: the map's tile layers and wind field.
+// copied: the map's tile layers and wind field, the flags and the wind classes.
 // ============================================================================
 
+import * as flags from '../common/flags.js';
 import * as map from '../common/map.js';
 import * as weather from '../common/weather.js';
 import { translations as appTranslations } from '../common/translations.js';
@@ -27,8 +28,6 @@ const mapStyle = rawMapStyle === 'light' ? 'light' : 'satellite';
 const translations = {
     en: {
         loadingSpotData: 'Loading spot data...',
-        windSpeedLabel: 'Wind Speed',
-        gustsLabel: 'Gusts',
         directionLabel: 'Direction',
         temperatureLabel: 'Temperature',
         precipitationLabel: 'Precipitation',
@@ -50,8 +49,6 @@ const translations = {
     },
     pl: {
         loadingSpotData: 'Ładowanie danych spotu...',
-        windSpeedLabel: 'Prędkość wiatru',
-        gustsLabel: 'Porywy',
         directionLabel: 'Kierunek',
         temperatureLabel: 'Temperatura',
         precipitationLabel: 'Opady',
@@ -223,7 +220,9 @@ function displaySpot(spot) {
         spotName.innerHTML = '';
         spotName.appendChild(spotLink);
     }
-    spotCountry.textContent = translateCountry(spot.country);
+    spotCountry.textContent = spot.country
+        ? `${flags.getCountryFlag(spot.country)} ${translateCountry(spot.country)}`
+        : '';
 
     if (view === 'conditions') {
         displayCurrentConditions(spot, widgetContent);
@@ -247,7 +246,7 @@ function displayCurrentConditions(spot, container) {
             gusts: spot.currentConditions.gusts,
             direction: spot.currentConditions.direction,
             temp: spot.currentConditions.temp,
-            precipitation: 0 // Current conditions don't have precipitation
+            precipitation: null // A station does not report it
         };
         isRealTime = true;
     } else if (spot.forecastHourly && spot.forecastHourly.length > 0) {
@@ -270,40 +269,23 @@ function displayCurrentConditions(spot, container) {
         return;
     }
 
-    const avgWind = getAverageWind(data.wind, data.gusts);
-    let windClass = 'weak';
-    if (avgWind >= 12 && avgWind < 18) windClass = 'moderate';
-    else if (avgWind >= 18 && avgWind <= 25) windClass = 'strong';
-    else if (avgWind > 25) windClass = 'extreme';
+    const cell = (label, value) => `
+                <div class="varun-condition-item">
+                    <div class="varun-condition-label">${label}</div>
+                    <div class="varun-condition-value">${value}</div>
+                </div>`;
 
-    const arrow = getWindArrow(data.direction);
-    const dataSourceLabel = isRealTime ? t('liveDataLabel') : t('estimatedFromForecastLabel');
-    const dataSource = `<div style="font-size: 11px; opacity: 0.6; margin-top: 8px;">${dataSourceLabel}</div>`;
-
+    // Coloured by the gusts, the way the readout on a spot card is
     container.innerHTML = `
-        <div class="varun-current-conditions">
-            <div class="varun-wind-main ${windClass}">
-                <div class="varun-wind-speed ${windClass}">${data.wind} kts</div>
-                <div class="varun-wind-label">${t('windSpeedLabel')}</div>
-                ${dataSource}
+        <div class="varun-conditions">
+            <div>
+                <div class="varun-wind-speed ${windClass(data.gusts)}">${data.wind}–${data.gusts}<span class="varun-unit">kts</span></div>
+                <div class="varun-source${isRealTime ? ' live' : ''}">${isRealTime ? t('liveDataLabel') : t('estimatedFromForecastLabel')}</div>
             </div>
-            <div class="varun-conditions-grid">
-                <div class="varun-condition-item">
-                    <div class="varun-condition-label">${t('gustsLabel')}</div>
-                    <div class="varun-condition-value">${data.gusts} kts</div>
-                </div>
-                <div class="varun-condition-item">
-                    <div class="varun-condition-label">${t('directionLabel')}</div>
-                    <div class="varun-condition-value">${arrow} ${data.direction}</div>
-                </div>
-                <div class="varun-condition-item">
-                    <div class="varun-condition-label">${t('temperatureLabel')}</div>
-                    <div class="varun-condition-value">${data.temp}°C</div>
-                </div>
-                <div class="varun-condition-item">
-                    <div class="varun-condition-label">${t('precipitationLabel')}</div>
-                    <div class="varun-condition-value">${data.precipitation ?? 0} mm</div>
-                </div>
+            <div class="varun-conditions-extra">
+                ${cell(t('directionLabel'), `${getWindArrow(data.direction)} ${data.direction}`)}
+                ${cell(t('temperatureLabel'), `${data.temp}°C`)}
+                ${data.precipitation === null ? '' : cell(t('precipitationLabel'), `${data.precipitation} mm`)}
             </div>
         </div>
     `;
@@ -333,8 +315,8 @@ function displayForecastVertical(spot, container) {
             <thead>
                 <tr>
                     <th>${t('timeHeader')}</th>
-                    <th>${t('windHeader')}</th>
-                    <th>${t('gustsHeader')}</th>
+                    <th>${t('windHeader')} <span class="varun-unit">kts</span></th>
+                    <th>${t('gustsHeader')} <span class="varun-unit">kts</span></th>
                     <th>${t('dirHeader')}</th>
                     <th>${t('tempHeader')}</th>
                 </tr>
@@ -345,14 +327,11 @@ function displayForecastVertical(spot, container) {
     limitedForecast.forEach(forecast => {
         const time = formatTime(forecast.date);
         const arrow = getWindArrow(forecast.direction);
-        const windClass = getWindClassFromValues(forecast.wind, forecast.gusts);
-        const windText = `${forecast.wind} kts`;
-        const gustText = `${forecast.gusts} kts`;
         tableHtml += `
-            <tr class="${windClass}">
-                <td><strong>${time}</strong></td>
-                <td class="varun-forecast-wind ${windClass}">${windText}</td>
-                <td class="varun-forecast-gusts ${windClass}">${gustText}</td>
+            <tr>
+                <td>${time}</td>
+                <td class="varun-forecast-wind ${windClass(forecast.wind)}">${forecast.wind}</td>
+                <td class="${windClass(forecast.gusts)}">${forecast.gusts}</td>
                 <td>${arrow} ${forecast.direction}</td>
                 <td>${forecast.temp}°C</td>
             </tr>
@@ -601,16 +580,8 @@ function sanitizeNumber(value, fallback = 0) {
     return Number.isFinite(parsed) ? parsed : fallback;
 }
 
-function getAverageWind(wind, gusts) {
-    return (sanitizeNumber(wind) + sanitizeNumber(gusts)) / 2;
-}
-
-function getWindClassFromValues(wind, gusts) {
-    const avgWind = getAverageWind(wind, gusts);
-    if (avgWind < 12) return 'varun-wind-weak';
-    if (avgWind < 18) return 'varun-wind-moderate';
-    if (avgWind <= 25) return 'varun-wind-strong';
-    return 'varun-wind-extreme';
+function windClass(value) {
+    return `varun-${weather.getWindClass(value)}`;
 }
 
 /**

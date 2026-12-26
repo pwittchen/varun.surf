@@ -1,12 +1,12 @@
 // ============================================================================
 // SIDEBAR
 // Behaviour of the sidebar every page shares (its markup lives in appShell.js):
-// a brand, labelled menu entries grouped into foldable sections, and a collapse
-// switch that shrinks it to an icon rail (both remembered across visits).
+// a brand, the command palette, labelled destinations, a settings popover and a
+// collapse switch that shrinks it to an icon rail (remembered across visits).
 // At mobile widths (<=929px) the sidebar steps aside. Where the page has a
 // drawer (main page, single spot page) its entries move into #headerIcons
 // (inside .header-controls) and the brand into the header; on the pages with no
-// drawer (status / sources / tools / metrics) only the brand moves, and the
+// drawer (status / sources / MCP / CLI / metrics) only the brand moves, and the
 // header — wordmark plus language switch — is the whole chrome.
 // ============================================================================
 
@@ -31,18 +31,20 @@ const TOOLTIP_KEYS = {
     liveStationsToggle: 'liveStationsTooltip',
     mapToggle: 'mapToggleTooltip',
     globeToggle: 'globeToggleTooltip',
-    heroToggle: 'heroToggleTooltip',
     kiteSizeToggle: 'kiteSizeToggleTooltip',
     randomSpotToggle: 'randomSpotTooltip',
     listViewBtn: 'listViewTooltip',
     gridViewBtn: 'gridViewTooltip',
     statusLink: 'statusLinkTooltip',
     sourcesLink: 'sourcesLinkTooltip',
-    toolsLink: 'toolsLinkTooltip'
+    mcpLink: 'mcpLinkTooltip',
+    cliLink: 'cliLinkTooltip',
+    spotsLink: 'sidebarSpots',
+    commandPaletteToggle: 'sidebarJumpTo',
+    settingsToggle: 'sidebarSettings'
 };
 
-// Row labels next to the icons, plus the section headings above them. Short by
-// design: the full sentence stays in the tooltip.
+// Row labels next to the icons. Short by design: the full sentence stays in the tooltip.
 const SIDEBAR_LABEL_KEYS = {
     infoToggleSidebarLabel: 'sidebarInfo',
     androidAppLinkSidebarLabel: 'sidebarAndroidApp',
@@ -51,7 +53,6 @@ const SIDEBAR_LABEL_KEYS = {
     gridViewBtnSidebarLabel: 'sidebarGridView',
     mapToggleSidebarLabel: 'sidebarMap',
     globeToggleSidebarLabel: 'sidebarGlobe',
-    heroToggleSidebarLabel: 'sidebarHero',
     favoritesToggleSidebarLabel: 'sidebarFavorites',
     firingSortToggleSidebarLabel: 'sidebarFiring',
     liveStationsToggleSidebarLabel: 'sidebarLiveStations',
@@ -59,12 +60,12 @@ const SIDEBAR_LABEL_KEYS = {
     randomSpotToggleSidebarLabel: 'sidebarRandomSpot',
     statusLinkSidebarLabel: 'sidebarStatus',
     sourcesLinkSidebarLabel: 'sidebarSources',
-    toolsLinkSidebarLabel: 'sidebarTools',
-    sidebarSectionAppearance: 'sidebarSectionAppearance',
-    sidebarSectionView: 'sidebarSectionView',
-    sidebarSectionFilters: 'sidebarSectionFilters',
-    sidebarSectionTools: 'sidebarSectionTools',
-    sidebarSectionMore: 'sidebarSectionMore'
+    mcpLinkSidebarLabel: 'sidebarMcp',
+    cliLinkSidebarLabel: 'sidebarCli',
+    spotsLinkSidebarLabel: 'sidebarSpots',
+    commandPaletteToggleSidebarLabel: 'sidebarJumpTo',
+    settingsToggleSidebarLabel: 'sidebarSettings',
+    settingsLanguageLabel: 'settingsLanguage'
 };
 
 // Text labels next to the icon; visible only in the mobile drawer, where the
@@ -125,7 +126,8 @@ function updateCollapseLabel() {
 export function convertTitlesToHints(ids) {
     ids.forEach(id => {
         const btn = document.getElementById(id);
-        if (btn && btn.title) {
+        // Outside the sidebar there is no hint bubble, so the title stays
+        if (btn && btn.title && !btn.closest('.view-toolbar, .settings-menu')) {
             btn.dataset.hint = btn.title;
             btn.setAttribute('aria-label', btn.title);
             btn.removeAttribute('title');
@@ -195,7 +197,7 @@ export function setupHints() {
     window.addEventListener('resize', hide);
 }
 
-// The four entries that switch a mode on and off (banner, favorites, firing
+// The three entries that switch a mode on and off (favorites, firing
 // now, live stations) carry a switch in the expanded sidebar. Its state is the
 // `active` class the pages already toggle, so rather than teaching every call
 // site about it, the class is watched and mirrored onto aria-checked.
@@ -203,7 +205,19 @@ function syncSwitch(btn) {
     btn.setAttribute('aria-checked', btn.classList.contains('active') ? 'true' : 'false');
 }
 
+// The segmented view control: which view is on, said to a screen reader too
+function syncPressed(btn) {
+    btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false');
+}
+
 function setupSwitches() {
+    const views = document.querySelectorAll('#viewSwitch > button');
+    const viewObserver = new MutationObserver(records => records.forEach(record => syncPressed(record.target)));
+    views.forEach(btn => {
+        syncPressed(btn);
+        viewObserver.observe(btn, {attributes: true, attributeFilter: ['class']});
+    });
+
     const toggles = document.querySelectorAll('.sidebar-toggle');
     if (toggles.length === 0) {
         return;
@@ -238,38 +252,33 @@ function setupCollapse() {
     });
 }
 
-// Section folding: each titled section's heading is a button that folds its
-// entries away behind a chevron. Which sections are folded is stored, so the
-// sidebar opens the way it was left. Only the expanded sidebar folds (see the
-// CSS): the icon rail has no headings to unfold from, and in the drawer the
-// entries have left their sections.
-function setupFolding() {
-    const folded = new Set(state.getFoldedSidebarSections());
+// Preferences popover, opened from the sidebar footer
+function setupSettings() {
+    const btn = document.getElementById('settingsToggle');
+    const menu = document.getElementById('settingsMenu');
+    if (!btn || !menu) {
+        return;
+    }
 
-    document.querySelectorAll('.sidebar-section[data-section]').forEach(section => {
-        const key = section.dataset.section;
-        const title = section.querySelector('.sidebar-section-title');
-        if (!title) {
-            return;
+    function setOpen(open) {
+        menu.hidden = !open;
+        btn.setAttribute('aria-expanded', String(open));
+        btn.classList.toggle('active', open);
+    }
+
+    btn.addEventListener('click', () => setOpen(menu.hidden));
+
+    document.addEventListener('click', e => {
+        if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) {
+            setOpen(false);
         }
+    });
 
-        function apply() {
-            const isFolded = folded.has(key);
-            section.classList.toggle('folded', isFolded);
-            title.setAttribute('aria-expanded', isFolded ? 'false' : 'true');
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && !menu.hidden) {
+            setOpen(false);
+            btn.focus();
         }
-
-        apply();
-
-        title.addEventListener('click', () => {
-            if (folded.has(key)) {
-                folded.delete(key);
-            } else {
-                folded.add(key);
-            }
-            state.setFoldedSidebarSections([...folded]);
-            apply();
-        });
     });
 }
 
@@ -298,7 +307,7 @@ export function setup() {
     const headerContent = document.querySelector('.header-content');
 
     setupCollapse();
-    setupFolding();
+    setupSettings();
     setupSwitches();
     onResize(syncCollapsed);
 
@@ -306,16 +315,25 @@ export function setup() {
         return;
     }
 
-    // Pages without a drawer (status / sources / tools / metrics) hand over
+    // Pages without a drawer (status / sources / MCP / CLI / metrics) hand over
     // the wordmark only: at mobile widths their header is the whole chrome.
     const headerIcons = document.getElementById('headerIcons');
     const brand = document.getElementById('sidebarBrand');
 
-    // Capture where each moveable element belongs in the sidebar, so it always
-    // goes back to its own section rather than to the end of the menu.
+    // The language switch is authored in the header, which is where the mobile
+    // drawer wants it; on desktop it is one of the settings
+    const languageToggle = document.getElementById('languageToggle');
+    const settingsLanguage = document.getElementById('settingsLanguage');
+    if (languageToggle && settingsLanguage) {
+        settingsLanguage.appendChild(languageToggle);
+    }
+
+    // Capture where each moveable element belongs (sidebar, header toolbar or
+    // settings menu), so it always goes back to its own place.
     const homes = [
         ...(brand ? [brand] : []),
-        ...(headerIcons ? sideMenu.querySelectorAll('.sidebar-item') : [])
+        ...(headerIcons ? document.querySelectorAll('.sidebar-item') : []),
+        ...(headerIcons && languageToggle ? [languageToggle] : [])
     ].map(el => ({el, parent: el.parentElement, next: el.nextElementSibling}));
 
     if (homes.length === 0) {

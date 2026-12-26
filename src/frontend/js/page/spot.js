@@ -9,6 +9,7 @@ import * as map from '../common/map.js';
 import * as state from '../common/state.js';
 import * as modals from '../common/modals.js';
 import * as appShell from '../common/appShell.js';
+import * as commandPalette from '../common/commandPalette.js';
 import * as mainPageShortcuts from '../common/mainPageShortcuts.js';
 import * as sideMenu from '../common/sideMenu.js';
 import * as androidApp from '../common/androidApp.js';
@@ -730,50 +731,55 @@ function updateEmbedMapStyleVisibility() {
 }
 
 // Generate embed code based on configuration
-// The map view stacks a 320px map and the forecast slider under the same header
-// and footer as the other two, so its snippet asks for the extra room rather than
-// handing out an iframe that clips its own slider.
-const EMBED_HEIGHTS = { map: 560 };
-const EMBED_DEFAULT_HEIGHT = 500;
+// Each view is as tall as its content (147, 357 and 441px), so its snippet asks for
+// that and a little to spare: for a long spot name, and for the current conditions
+// wrapping onto a second row in a narrow column.
+const EMBED_HEIGHTS = { conditions: 240, forecast: 400, map: 485 };
 
 function generateEmbedCode() {
     const embedUrl = buildEmbedUrl(embedThemeSelection, embedViewSelection);
-    const height = EMBED_HEIGHTS[embedViewSelection] || EMBED_DEFAULT_HEIGHT;
-    return `<iframe src="${embedUrl}" width="100%" height="${height}" frameborder="0" style="border-radius: 12px; max-width: 600px;"></iframe>`;
+    const height = EMBED_HEIGHTS[embedViewSelection];
+    return `<iframe src="${embedUrl}" width="100%" height="${height}" frameborder="0" style="border-radius: 10px; max-width: 600px;"></iframe>`;
 }
 
-// The preview frame is narrower than the widget wants to be tall: the widget is
-// as tall as its content (a good 450px for current conditions, more for the
-// forecast table) while the frame only gets the room the modal has left over.
-// Cropping it into a scroll box makes the preview useless — you cannot see at a
+// The preview takes the widget's own height, so the dialog is as tall as the view
+// it shows. Only when the window has no room for that does the preview shrink, and
+// then cropping it into a scroll box would make it useless — you cannot see at a
 // glance what you are about to embed. So the iframe is laid out at the widget's
 // full height and scaled down to fit, like a page thumbnail.
 //
 // Scaling shrinks the width along with the height, which would leave the widget
 // floating in a band of empty frame. To keep it edge to edge, the iframe is laid
 // out wider by exactly the reciprocal of the scale, so that scaling brings it
-// back to the frame's width. That only works because this widget's height does
-// not depend on its width — its rows and tiles are fixed height — so widening
-// the frame cannot invalidate the height the scale was computed from.
+// back to the frame's width. That only works because at these widths the widget's
+// height does not depend on its width, so widening the frame cannot invalidate
+// the height the scale was computed from.
 function fitEmbedPreview() {
     const frame = document.getElementById('embedPreview');
     const container = frame?.parentElement;
     if (!frame || !container) return;
-
-    const width = container.clientWidth;
-    const available = container.clientHeight;
 
     let widgetHeight = 0;
     try {
         // Same origin, so the widget can be measured directly. Its rect is in
         // the iframe's own coordinates and so is unaffected by our transform.
         const doc = frame.contentDocument;
+        // Still loading: the room reserved for the view stays as it is, rather
+        // than the dialog collapsing and growing back
+        if (doc?.querySelector('.varun-loading')) return;
         allowFullWidthPreview(doc);
         const widget = doc?.getElementById('varunWidget');
         widgetHeight = widget ? widget.getBoundingClientRect().height : 0;
     } catch (e) {
         widgetHeight = 0;
     }
+
+    if (widgetHeight) {
+        setEmbedPreviewHeight(container, widgetHeight);
+    }
+
+    const width = container.clientWidth;
+    const available = container.clientHeight;
 
     if (!widgetHeight || !width) {
         frame.style.width = '100%';
@@ -787,6 +793,11 @@ function fitEmbedPreview() {
     frame.style.width = `${width / scale}px`;
     frame.style.height = `${Math.ceil(widgetHeight)}px`;
     frame.style.transform = scale < 1 ? `scale(${scale})` : '';
+}
+
+// What the preview asks for; CSS lets it shrink when the window is too short
+function setEmbedPreviewHeight(container, height) {
+    container.style.flexBasis = `${Math.ceil(height) + 2}px`; // + the hairline border
 }
 
 // The widget stops at 600px in the wild, which is the width the embed snippet
@@ -838,6 +849,7 @@ function updateEmbedCode() {
         embedPreview.style.transform = '';
         embedPreview.style.width = '100%';
         embedPreview.style.height = '100%';
+        setEmbedPreviewHeight(embedPreview.parentElement, EMBED_HEIGHTS[embedViewSelection]);
         embedPreview.src = buildEmbedUrl(embedThemeSelection, embedViewSelection);
     }
 }
@@ -3297,7 +3309,7 @@ function initTheme() {
     function updateThemeUI(theme) {
         state.applyTheme(theme);
         if (theme === 'light') {
-            themeIcon.innerHTML = '<path d="M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5,5-2.24,5-5-2.24-5-5-5Zm0,7c-1.1,0-2-.9-2-2s.9-2,2-2,2,.9,2,2-.9,2-2,2Zm4.95-6.95c-.59-.59-.59-1.54,0-2.12l1.41-1.41c.59-.59,1.54-.59,2.12,0,.59,.59,.59,1.54,0,2.12l-1.41,1.41c-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44ZM7.05,16.95c.59,.59,.59,1.54,0,2.12l-1.41,1.41c-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44c-.59-.59-.59-1.54,0-2.12l1.41-1.41c.59-.59,1.54-.59,2.12,0ZM3.51,5.64c-.59-.59-.59-1.54,0-2.12,.59-.59,1.54-.59,2.12,0l1.41,1.41c.59,.59,.59,1.54,0,2.12-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44l-1.41-1.41Zm16.97,12.73c.59,.59,.59,1.54,0,2.12-.29,.29-.68,.44-1.06,.44s-.77-.15-1.06-.44l-1.41-1.41c-.59-.59-.59-1.54,0-2.12,.59-.59,1.54-.59,2.12,0l1.41,1.41Zm3.51-6.36c0,.83-.67,1.5-1.5,1.5h-2c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5h2c.83,0,1.5,.67,1.5,1.5ZM3.5,13.5H1.5c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5H3.5c.83,0,1.5,.67,1.5,1.5s-.67,1.5-1.5,1.5ZM10.5,3.5V1.5c0-.83,.67-1.5,1.5-1.5s1.5,.67,1.5,1.5V3.5c0,.83-.67,1.5-1.5,1.5s-1.5-.67-1.5-1.5Zm3,17v2c0,.83-.67,1.5-1.5,1.5s-1.5-.67-1.5-1.5v-2c0-.83,.67-1.5-1.5-1.5s1.5,.67,1.5,1.5Z"/>';
+            themeIcon.innerHTML = constants.THEME_ICON_SUN;
         } else {
             themeIcon.innerHTML = constants.THEME_ICON_MOON;
         }
@@ -3552,7 +3564,7 @@ function closeHeaderDrawer() {
 
     if (hamburgerMenu) {
         hamburgerMenu.classList.remove('active');
-        hamburgerMenu.textContent = '☰';
+        hamburgerMenu.setAttribute('aria-expanded', 'false');
     }
 
     if (mainContent) {
@@ -3576,7 +3588,7 @@ function setupHamburgerMenu() {
         } else {
             headerControls.classList.add('show');
             hamburgerMenu.classList.add('active');
-            hamburgerMenu.textContent = '✕';
+            hamburgerMenu.setAttribute('aria-expanded', 'true');
             if (mainContent) {
                 mainContent.classList.add('menu-open');
             }
@@ -3922,6 +3934,10 @@ function getSpotWindSpeed() {
 // ============================================================================
 
 document.addEventListener('DOMContentLoaded', async function () {
+    // The class names the content for the transition from the clicked card; once
+    // that has played it would only cost the page a stacking context
+    setTimeout(() => document.body.classList.remove('page-entering'), 800);
+
     // The sidebar and its modals are shared markup; everything below wires them up
     appShell.renderSidebar();
     appShell.renderModals();
@@ -3942,5 +3958,6 @@ document.addEventListener('DOMContentLoaded', async function () {
     setupResizeHandler();
     setupModelDropdown();
     spotSearch.setup();
+    commandPalette.setup();
     setupSpot();
 });

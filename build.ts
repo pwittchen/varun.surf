@@ -12,7 +12,8 @@ const HTML_ENTRIES = [
   { name: "spot", path: join(FRONTEND_DIR, "html/spot.html") },
   { name: "status", path: join(FRONTEND_DIR, "html/status.html") },
   { name: "sources", path: join(FRONTEND_DIR, "html/sources.html") },
-  { name: "tools", path: join(FRONTEND_DIR, "html/tools.html") },
+  { name: "mcp", path: join(FRONTEND_DIR, "html/mcp.html") },
+  { name: "cli", path: join(FRONTEND_DIR, "html/cli.html") },
   { name: "privacy", path: join(FRONTEND_DIR, "html/privacy.html") },
   { name: "metrics", path: join(FRONTEND_DIR, "html/metrics.html") },
   { name: "embed", path: join(FRONTEND_DIR, "html/embed.html") },
@@ -78,7 +79,8 @@ async function bundleJavaScript(): Promise<Map<string, string>> {
     join(FRONTEND_DIR, "js/page/spot.js"),
     join(FRONTEND_DIR, "js/page/status.js"),
     join(FRONTEND_DIR, "js/page/sources.js"),
-    join(FRONTEND_DIR, "js/page/tools.js"),
+    join(FRONTEND_DIR, "js/page/mcp.js"),
+    join(FRONTEND_DIR, "js/page/cli.js"),
     join(FRONTEND_DIR, "js/page/privacy.js"),
     join(FRONTEND_DIR, "js/page/metrics.js"),
     join(FRONTEND_DIR, "js/page/embed.js"),
@@ -152,7 +154,10 @@ async function bundleCSS(): Promise<Map<string, string>> {
       // Remove spaces around selectors. "+" is deliberately left out: calc()
       // requires whitespace around it, so stripping it silently breaks
       // calc(a + b) declarations (and nth-child(2n + 1) selectors).
-      .replace(/\s*([{}:;,>~])\s*/g, "$1")
+      // The space before ":" stays too: it is what tells ".a :is(.b)" (a
+      // descendant) from ".a:is(.b)" (the element itself).
+      .replace(/\s*([{};,>~])\s*/g, "$1")
+      .replace(/:\s+/g, ":")
       .replace(/;}/g, "}") // Remove last semicolon
       .trim();
 
@@ -235,8 +240,12 @@ async function processHTML(
       `src="${jsMap.get("sources") || "/assets/sources.js"}"`
     );
     html = html.replace(
-      /src="\.\.\/js\/page\/tools\.js"/g,
-      `src="${jsMap.get("tools") || "/assets/tools.js"}"`
+      /src="\.\.\/js\/page\/mcp\.js"/g,
+      `src="${jsMap.get("mcp") || "/assets/mcp.js"}"`
+    );
+    html = html.replace(
+      /src="\.\.\/js\/page\/cli\.js"/g,
+      `src="${jsMap.get("cli") || "/assets/cli.js"}"`
     );
     html = html.replace(
       /src="\.\.\/js\/page\/privacy\.js"/g,

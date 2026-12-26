@@ -40,9 +40,22 @@ function elements() {
     };
 }
 
+function countryName(spot) {
+    return spot.country ? translations.t(spot.country.replace(/\s+/g, '')) || spot.country : '';
+}
+
+// "tar" means Tarifa before Jastarnia: names starting with the query, then names
+// with a word starting with it, then the rest of the names, then countries
+function matchRank(spot, query) {
+    const name = normalizeForSearch(spot.name);
+    if (name.startsWith(query)) return 0;
+    if (name.includes(` ${query}`)) return 1;
+    return name.includes(query) ? 2 : 3;
+}
+
 // One fetch per page: the second focus reuses the first one's promise, whether
 // it has resolved yet or not.
-function loadSpots() {
+export function loadSpots() {
     if (allSpots) {
         return Promise.resolve(allSpots);
     }
@@ -67,8 +80,8 @@ function loadSpots() {
 /**
  * The list of matching spots hanging from a search field, with the keyboard
  * and pointer handling that goes with it. Shared by the single spot page, where
- * a pick opens the spot's page, and the main page's map view, where it flies
- * the map to the spot.
+ * a pick opens the spot's page, and the main page, where it does the same or,
+ * on the map, flies to the spot.
  *
  * @param {object} options - Configuration options
  * @param {HTMLElement} options.container - Element holding the field and the menu;
@@ -78,11 +91,12 @@ function loadSpots() {
  * @param {function} options.getSpots - Returns the spots to match against, or a
  *   promise of them while they are still on their way
  * @param {function} options.onPick - Called with the spot picked
- * @param {function} [options.isEnabled] - The keys are left alone while false
+ * @param {function} [options.preselect] - Whether the first result is active from
+ *   the start, so that Enter alone takes it
  * @returns {{search:function, close:function, isOpen:function}}
  */
 export function createResultsMenu(options) {
-    const { container, input, menu, getSpots, onPick, isEnabled = () => true } = options;
+    const { container, input, menu, getSpots, onPick, preselect = () => true } = options;
 
     let results = [];
     let activeIndex = -1;
@@ -122,7 +136,7 @@ export function createResultsMenu(options) {
                  data-wg-id="${spot.wgId}">
                 <span class="spot-search-flag">${flags.getCountryFlag(spot.country)}</span>
                 <span class="dropdown-option-name">${spot.name}</span>
-                <span class="spot-search-country">${spot.country || ''}</span>
+                <span class="spot-search-country">${countryName(spot)}</span>
             </div>
         `).join('');
         menu.classList.add('open');
@@ -146,7 +160,7 @@ export function createResultsMenu(options) {
         if (results.length === 0) return;
 
         const next = activeIndex + step;
-        if (next < 0) {
+        if (next < 0 || (activeIndex < 0 && step < 0)) {
             setActiveIndex(results.length - 1);
         } else if (next >= results.length) {
             setActiveIndex(0);
@@ -182,14 +196,13 @@ export function createResultsMenu(options) {
 
         results = (spots || [])
             .filter(spot => spotMatchesQuery(spot, query))
+            .sort((a, b) => matchRank(a, query) - matchRank(b, query))
             .slice(0, MAX_RESULTS);
-        activeIndex = results.length > 0 ? 0 : -1;
+        activeIndex = results.length > 0 && preselect() ? 0 : -1;
         renderResults();
     };
 
     input.addEventListener('keydown', (e) => {
-        if (!isEnabled()) return;
-
         switch (e.key) {
             case 'ArrowDown':
                 e.preventDefault();
@@ -202,8 +215,12 @@ export function createResultsMenu(options) {
             case 'Enter':
                 if (activeIndex >= 0 && results[activeIndex]) {
                     e.preventDefault();
+                    e.stopImmediatePropagation();
                     pick(results[activeIndex]);
                 }
+                break;
+            case 'Tab':
+                close();
                 break;
             default:
                 break;
@@ -327,7 +344,7 @@ export function setup() {
             return;
         }
 
-        if (document.querySelector('.modal-overlay.active')) {
+        if (document.querySelector('.modal-overlay.active, dialog[open]')) {
             return;
         }
 
