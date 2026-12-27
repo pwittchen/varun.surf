@@ -192,7 +192,7 @@ is generated only when a visitor presses a button - see On-Demand Generation bel
 
 **Configuration**:
 - Disabled by default: `app.feature.ai.forecast.analysis.enabled: false`
-- Provider: OpenAI (gpt-5-mini), generated on demand only
+- Provider: OpenAI (gpt-6-luna), generated on demand only
 
 **Professional Prompt Engineering**:
 - System role: Professional kitesurfing weather analyst
@@ -520,8 +520,8 @@ spring:
       api-key: ${OPENAI_API_KEY}  # Set via environment variable
       chat:
         options:
-          model: gpt-5-mini        # Model for OpenAI provider
-          temperature: 1.0         # GPT-5 accepts only 1, Spring AI defaults to 0.7
+          model: gpt-6-luna        # Model for OpenAI provider
+          temperature: 1.0         # reasoning models accept only 1, Spring AI defaults to 0.7
           reasoning-effort: low
     mcp:
       server:
@@ -871,7 +871,7 @@ names where the result will turn up, which differs by layout
 (`*ModalHintMobile`). In-flight state lives in module-level Sets in `spot.js`,
 because the card is rebuilt from scratch every minute by the background refresh.
 
-**Cost per generation on gpt-4o-mini**: an analysis prompt is ~2200 input tokens
+**Cost per generation on gpt-6-luna**: an analysis prompt is ~2200 input tokens
 (EN) or ~2500 (PL) plus ~120 output, and a press buys both - ~4700 input plus ~240
 output per spot per day. The bill is
 proportional to how many spots people open, not to the size of the spot list.
@@ -898,7 +898,7 @@ app:
           enabled: true
 ```
 
-**Provider**: OpenAI (gpt-5-mini) - production-ready, consistent output
+**Provider**: OpenAI (gpt-6-luna) - production-ready, consistent output
 
 ## Critical Implementation Notes for AI Agents
 

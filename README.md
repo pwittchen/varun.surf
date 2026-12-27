@@ -298,7 +298,7 @@ API, for free, together with the other forecast models.
 > **NOTE:** I added this feature as an experiment, but it does not really add any big value to this particular project,
 so I disabled it by default. It also used to run on a timer - a daily pass over every spot in two languages - which
 spent most of the budget on spots nobody opened that day. On-demand generation ties the cost to what people actually
-look at, and stops it growing with the spot list. A single analysis is roughly 2.2-2.5k input tokens on gpt-4o-mini.
+look at, and stops it growing with the spot list. A single analysis is roughly 2.2-2.5k input tokens on gpt-6-luna.
 
 ## architecture
 

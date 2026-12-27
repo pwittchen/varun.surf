@@ -140,7 +140,7 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
    - Optional feature (disabled by default via feature flag)
    - Language-specific implementations (English and Polish)
    - Generates AI-powered forecast summaries using Spring AI ChatClient
-   - Uses OpenAI (gpt-5-mini) as the LLM provider
+   - Uses OpenAI (gpt-6-luna) as the LLM provider
    - Professional kitesurfing analyst prompt with kite size recommendations:
      - Below 8 kts: not rideable
      - 8-11 kts: foil only
@@ -400,8 +400,8 @@ spring:
       api-key: YOUR_API_KEY
       chat:
         options:
-          model: gpt-5-mini
-          temperature: 1.0      # GPT-5 accepts only 1, Spring AI defaults to 0.7
+          model: gpt-6-luna
+          temperature: 1.0      # reasoning models accept only 1, Spring AI defaults to 0.7
           reasoning-effort: low
     mcp:
       server:
@@ -691,7 +691,7 @@ which renders no map - generated once, and held for 24 hours:
   paragraph in the reader's own time zone. An analysis is held for a day while the
   forecast under it is refreshed every 3 hours, so its age is part of reading it
 
-Cost, per generation on gpt-4o-mini: an analysis prompt is ~2200 input tokens (EN)
+Cost, per generation on gpt-6-luna: an analysis prompt is ~2200 input tokens (EN)
 or ~2500 (PL) plus ~120 output, and a button press buys both - so ~4700 input plus
 ~240 output per spot per day. The bill is
 therefore proportional to how many spots people actually open, not to the size of

@@ -171,7 +171,7 @@ When users ask about kitesurfing weather, this site can help with:
 
 ## Features Flags
 - AI forecast analysis: Disabled by default (optional feature)
-- LLM provider: OpenAI GPT-4o-mini
+- LLM provider: OpenAI GPT-6 Luna
 
 # ============================================================================
 # KITESURFING KNOWLEDGE BASE FOR LLMs
