@@ -357,14 +357,44 @@ class AggregatorServiceTest {
         forecastCache().put(1, new ForecastData(daily, Map.of()));
 
         // when
-        aggregatorService.refetchForecastsWhenMostAreMissing();
+        aggregatorService.refetchMissingForecasts();
 
         // then
         assertThat(forecastCache()).hasSize(4);
     }
 
     @Test
-    void shouldNotFetchForecastsAgainWhenMostSpotsHaveOne() throws FetchingForecastException {
+    void shouldFetchOnlyMissingForecastsWhenMostSpotsHaveOne() throws FetchingForecastException {
+        // given
+        var daily = List.of(new Forecast("Today", 10.0, 12.0, "N", 15.0, 0.5, 0, 0));
+        var data = new ForecastData(daily, Map.of());
+
+        when(spotsDataProvider.getSpots()).thenReturn(Flux.just(
+                createTestSpot(1, "One"), createTestSpot(2, "Two"),
+                createTestSpot(3, "Three"), createTestSpot(4, "Four"), createTestSpot(5, "Five")));
+        when(forecastService.getForecastData(3)).thenReturn(Mono.just(data));
+        when(forecastService.getForecastData(4)).thenReturn(Mono.error(new IOException("connect failed")));
+
+        aggregatorService.init();
+        awaitSpotsLoaded(5);
+        forecastCache().put(1, data);
+        forecastCache().put(2, data);
+        forecastCache().put(5, data);
+
+        // when
+        aggregatorService.refetchMissingForecasts();
+
+        // then
+        assertThat(forecastCache().keySet()).containsExactly(1, 2, 3, 5);
+        assertThat(aggregatorService.getSpotById(3).orElseThrow().forecast()).isEqualTo(daily);
+        verify(forecastService, never()).getForecastData(1);
+        verify(forecastService, never()).getForecastData(2);
+        verify(forecastService, never()).getForecastData(5);
+        verify(metricsService, never()).incrementForecastFetchCounter();
+    }
+
+    @Test
+    void shouldNotFetchForecastsAgainWhenNoneAreMissing() throws FetchingForecastException {
         // given
         var daily = List.of(new Forecast("Today", 10.0, 12.0, "N", 15.0, 0.5, 0, 0));
 
@@ -373,9 +403,10 @@ class AggregatorServiceTest {
         aggregatorService.init();
         awaitSpotsLoaded(2);
         forecastCache().put(1, new ForecastData(daily, Map.of()));
+        forecastCache().put(2, new ForecastData(daily, Map.of()));
 
         // when
-        aggregatorService.refetchForecastsWhenMostAreMissing();
+        aggregatorService.refetchMissingForecasts();
 
         // then
         verify(forecastService, never()).getForecastData(anyInt());
@@ -391,7 +422,7 @@ class AggregatorServiceTest {
         awaitSpotsLoaded(2);
 
         // when
-        aggregatorService.refetchForecastsWhenMostAreMissing();
+        aggregatorService.refetchMissingForecasts();
 
         // then
         verify(forecastService, never()).getForecastData(anyInt());

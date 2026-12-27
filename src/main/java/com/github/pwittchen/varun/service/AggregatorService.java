@@ -103,8 +103,8 @@ public class AggregatorService {
     // back for; hourly keeps the caches from holding a day of stale text.
     private static final long ON_DEMAND_EVICTION_INTERVAL_MS = 60 * 60 * 1000;    // 1 hour
 
-    // How often a mostly empty forecast cache gets another sweep. Forecasts live only in memory,
-    // so a failed sweep after a deploy would otherwise leave the list empty for the full 3 hours.
+    // How often spots without a forecast get another attempt. Forecasts live only in memory, so
+    // whatever a sweep missed after a deploy would otherwise stay empty for the full 3 hours.
     private static final long FORECAST_RECOVERY_INTERVAL_MS = 15 * 60 * 1000;    // 15 minutes
 
     // How far the map's hourly wind timeline reaches when the caller doesn't say.
@@ -564,20 +564,64 @@ public class AggregatorService {
     }
 
     /**
-     * Runs the sweep again when most spots have no forecast, instead of waiting for the next
-     * three-hour tick. This reads the cache rather than the last pass: the spots visitors open fetch
-     * their own forecast, so a cache holding a few entries can still mean the sweep got nothing.
+     * Fetches the forecasts that are missing instead of waiting for the next three-hour tick, and
+     * does nothing when every spot has one. When most are missing the whole sweep runs again;
+     * otherwise only the spots without a forecast are asked for. This reads the cache rather than
+     * the last pass: the spots visitors open fetch their own forecast, so a cache holding a few
+     * entries can still mean the sweep got nothing.
      */
     @Scheduled(fixedRate = FORECAST_RECOVERY_INTERVAL_MS, initialDelay = FORECAST_RECOVERY_INTERVAL_MS)
-    public void refetchForecastsWhenMostAreMissing() throws FetchingForecastException {
+    public void refetchMissingForecasts() throws FetchingForecastException {
         if (!backgroundTasksEnabled || forecastFetchInProgress.get() || forecastService.isPaused()) {
             return;
         }
-        if (forecastCache.size() >= spots.size() / 2) {
+        final List<Spot> missing = spots.values().stream().filter(spot -> !hasForecast(spot)).toList();
+        if (missing.isEmpty()) {
             return;
         }
-        log.warn("Only {} of {} spots have a forecast, fetching forecasts again", forecastCache.size(), spots.size());
-        fetchForecasts();
+        if (missing.size() > spots.size() / 2) {
+            log.warn("{} of {} spots have no forecast, fetching forecasts again", missing.size(), spots.size());
+            fetchForecasts();
+            return;
+        }
+        fetchMissingForecasts(missing);
+    }
+
+    private boolean hasForecast(final Spot spot) {
+        final ForecastData data = forecastCache.get(spot.wgId());
+        return data != null && !data.daily().isEmpty();
+    }
+
+    /**
+     * Not a sweep, so it leaves the sweep's progress and counters alone. It shares the sweep's
+     * semaphore, and once Windguru refuses a request the pause fails the remaining ones unsent.
+     */
+    private void fetchMissingForecasts(final List<Spot> missing) {
+        log.info("Fetching forecasts for {} spots that have none", missing.size());
+        final AtomicInteger recovered = new AtomicInteger();
+
+        try (var scope = openScope("forecastMissing")) {
+            missing.forEach(spot -> scope.fork(() -> {
+                forecastLimiter.acquire();
+                try {
+                    if (storeForecast(spot, forecastService.getForecastData(spot.forecastWgId()).block())) {
+                        recovered.incrementAndGet();
+                    }
+                } catch (Exception e) {
+                    log.warn("Failed to fetch missing forecast for spot {} ({}, forecastWgId: {}): {}",
+                            spot.wgId(), spot.name(), spot.forecastWgId(), e.getMessage());
+                } finally {
+                    forecastLimiter.release();
+                }
+                return null;
+            }));
+            scope.join();
+        } catch (Exception e) {
+            log.error("Error while fetching missing forecasts", e);
+        }
+
+        log.info("Fetched {} of {} missing forecasts", recovered.get(), missing.size());
+        updateMetricsGauges();
     }
 
     @Recover
@@ -674,9 +718,17 @@ public class AggregatorService {
      * nothing is counted as empty and cached as nothing, which is neither a success nor a failure
      */
     private boolean cacheForecast(final Spot spot, final ForecastData data) {
+        if (!storeForecast(spot, data)) {
+            forecastFetchEmpty.incrementAndGet();
+            return false;
+        }
+        forecastFetchSucceeded.incrementAndGet();
+        return true;
+    }
+
+    private boolean storeForecast(final Spot spot, final ForecastData data) {
         int cacheId = spot.wgId();
         if (data == null || data.daily().isEmpty()) {
-            forecastFetchEmpty.incrementAndGet();
             log.debug("No forecast data for spot {} ({}, forecastWgId: {})", cacheId, spot.name(), spot.forecastWgId());
             return false;
         }
@@ -687,7 +739,6 @@ public class AggregatorService {
                 .ofNullable(forecastCache.get(cacheId))
                 .map(merged -> cached.withForecasts(merged.daily(), Collections.emptyList()))
                 .orElse(cached));
-        forecastFetchSucceeded.incrementAndGet();
         log.debug("Fetched forecast for spot {} ({}): {} daily entries, {} models",
                 cacheId, spot.name(), data.daily().size(), data.hourly().size());
         return true;

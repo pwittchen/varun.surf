@@ -66,9 +66,10 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 
 1. **AggregatorService** (`service/AggregatorService.java`)
    - Central orchestrator with scheduled tasks:
-     - Forecasts: every 3 hours (GFS model, daily + hourly), and again every 15 minutes
-       while fewer than half of the spots have a forecast, so a failed sweep after a
-       restart does not leave the list empty until the next tick
+     - Forecasts: every 3 hours (GFS model, daily + hourly). Every 15 minutes the spots
+       that still have no forecast are fetched again (the whole sweep when most of them
+       have none), and nothing is fetched when none is missing, so what a sweep missed
+       after a restart does not stay empty until the next tick
      - Current conditions: every 1 minute
      - Expired on-demand data eviction: every 1 hour
    - Nothing calls an LLM on a timer. The AI analysis is the only paid operation,
