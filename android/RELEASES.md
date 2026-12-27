@@ -11,7 +11,7 @@ Maintained by the `release-notes-android` skill.
 ## 1.1.2
 
 - Version name: `1.1.2`
-- Version code: `pending`
+- Version code: `40`
 - Date: 2026-12-27 09:55 +01:00
 - Tag: `android-v1.1.2`
 
