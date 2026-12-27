@@ -476,6 +476,16 @@ function initLanguage() {
             appInfoDescription.textContent = translations.t('appInfoDescription');
         }
 
+        const appInfoVideoTitle = document.getElementById('appInfoVideoTitle');
+        if (appInfoVideoTitle) {
+            appInfoVideoTitle.textContent = translations.t('appInfoVideoTitle');
+        }
+
+        const appInfoVideoText = document.getElementById('appInfoVideoText');
+        if (appInfoVideoText) {
+            appInfoVideoText.innerHTML = translations.t('appInfoVideoText');
+        }
+
         const appInfoContactTitle = document.getElementById('appInfoContactTitle');
         if (appInfoContactTitle) {
             appInfoContactTitle.textContent = translations.t('appInfoContactTitle');

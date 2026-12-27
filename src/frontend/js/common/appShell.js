@@ -173,6 +173,10 @@ const MODALS_HTML = `
         <div class="modal-content">
             <p class="modal-intro" id="appInfoDescription">Kite spots, forecasts and live wind for kitesurfers worldwide, made to promote watersports and help you discover new places.</p>
             <div class="modal-section">
+                <h3 id="appInfoVideoTitle">Promo video</h3>
+                <p id="appInfoVideoText">See varun.surf in action in a <a href="https://www.youtube.com/watch?v=lb8X-2_qyp4" class="modal-link" target="_blank" rel="noopener">one-minute video</a> on YouTube.</p>
+            </div>
+            <div class="modal-section">
                 <h3 id="appInfoContactTitle">Contact</h3>
                 <p id="appInfoContactText">Questions, a missing kite spot, or an idea for collaboration or advertising? Email <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
             </div>

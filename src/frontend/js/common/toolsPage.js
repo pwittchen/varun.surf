@@ -26,6 +26,7 @@ import * as translations from './translations.js';
 const MODAL_TEXT_IDS = [
     'appInfoModalTitle',
     'appInfoDescription',
+    'appInfoVideoTitle',
     'appInfoContactTitle',
     'appInfoDevTitle',
     'appInfoAuthorTitle',
@@ -33,6 +34,7 @@ const MODAL_TEXT_IDS = [
 ];
 
 const MODAL_HTML_IDS = [
+    'appInfoVideoText',
     'appInfoContactText',
     'appInfoDevText',
     'appInfoAuthorText',
