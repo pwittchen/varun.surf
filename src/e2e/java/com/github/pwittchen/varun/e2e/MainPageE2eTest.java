@@ -570,6 +570,42 @@ class MainPageE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should offer a way out when no spot matches the search")
+    void shouldOfferAWayOutWhenNoSpotMatchesTheSearch() {
+        navigateToMainPage();
+        waitForSpotsToLoad();
+
+        // Markup in the query has to come back as text
+        String query = "<b>nosuchspot</b>";
+        page.locator("#searchInput").fill(query);
+
+        Locator emptyState = page.locator("#spotsGrid .empty-state");
+        emptyState.waitFor(new Locator.WaitForOptions().setTimeout(DEFAULT_TIMEOUT));
+        assertThat(emptyState.textContent()).contains(query);
+
+        emptyState.locator("button").first().click();
+        waitForSpotsToLoad();
+
+        assertThat(emptyState.count()).isEqualTo(0);
+        assertThat(page.locator("#searchInput").inputValue()).isEmpty();
+    }
+
+    @Test
+    @DisplayName("Should lead from an unknown country back to all spots")
+    void shouldLeadFromAnUnknownCountryBackToAllSpots() {
+        page.navigate(BASE_URL + "/country/atlantis");
+
+        Locator emptyState = page.locator("#spotsGrid .empty-state");
+        emptyState.waitFor(new Locator.WaitForOptions().setTimeout(DEFAULT_TIMEOUT));
+        assertThat(emptyState.textContent()).contains("atlantis");
+
+        emptyState.locator("button").click();
+        waitForSpotsToLoad();
+
+        assertThat(page.url()).doesNotContain("/country/");
+    }
+
+    @Test
     @DisplayName("Should suggest spots while searching and open the one picked")
     void shouldSuggestSpotsWhileSearchingAndOpenTheOnePicked() {
         navigateToMainPage();

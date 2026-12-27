@@ -377,6 +377,19 @@ class SingleSpotE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should explain that a spot does not exist and link back to the list")
+    void shouldExplainThatASpotDoesNotExist() {
+        page.navigate(BASE_URL + "/spot/99999999");
+
+        Locator emptyState = page.locator("#errorMessage .empty-state");
+        emptyState.waitFor(new Locator.WaitForOptions().setTimeout(DEFAULT_TIMEOUT));
+
+        // The message itself, not its translation key
+        assertThat(emptyState.textContent()).doesNotContain("spotNotFound");
+        assertThat(emptyState.locator("a.btn").getAttribute("href")).isEqualTo("/");
+    }
+
+    @Test
     @DisplayName("Should change language on single spot page")
     void shouldChangeLanguageOnSingleSpotPage() {
         navigateToSpotPage();

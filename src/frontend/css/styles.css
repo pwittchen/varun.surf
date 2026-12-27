@@ -147,11 +147,6 @@
     --danger-color: oklch(63.68% 0.2078 25.3);
     --danger-light: oklch(57.71% 0.2152 27.3);
 
-    /* Error State */
-    --error-bg: oklch(26.38% 0.1018 28.0);
-    --error-border: oklch(38.93% 0.1538 28.4);
-    --error-text: oklch(80.77% 0.1035 19.6);
-
     /* Wind Strength Colors (Dark Theme).
        Outside the forecast heat map, wind strength is a text colour and never
        a filled block: cards, tables and readouts keep a neutral surface. */
@@ -295,11 +290,6 @@
 
     /* Focus Ring */
     --focus-ring: 0 0 0 3px rgba(8, 145, 178, 0.18);
-
-    /* Error State */
-    --error-bg: oklch(93.56% 0.0309 17.7);
-    --error-border: oklch(63.68% 0.2078 25.3);
-    --error-text: oklch(44.37% 0.1613 26.9);
 
     /* Status Colors */
     --success-color: oklch(59.60% 0.1274 163.2);
@@ -1660,8 +1650,7 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     font-size: var(--text-lg);
 }
 
-.spots-grid.three-columns .loading-message,
-.spots-grid.three-columns .error-message {
+.spots-grid.three-columns .loading-message {
     grid-column: 1 / -1;
 }
 
@@ -2727,38 +2716,63 @@ body.sidebar-collapsed .sidebar-collapse .icon {
    15. LOADING & ERROR STATES
    ============================================================================ */
 
-/* Error Message */
-.error-message {
-    background: var(--error-bg);
-    border: 1px solid var(--error-border);
+/* Empty and error states (common/emptyState.js): the same neutral surface as a
+   card. A failure is told apart by its icon, not by a red panel. */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    padding: 56px var(--space-6);
+    background: var(--card-bg);
+    border: 1px solid var(--border-primary);
     border-radius: var(--radius-lg);
-    padding: 24px;
-    margin: 20px 0;
     text-align: center;
 }
 
-.error-icon {
-    font-size: 2rem;
-    margin-bottom: 12px;
-    display: block;
+/* Spans the whole grid whatever the column count */
+.spots-grid .empty-state {
+    grid-column: 1 / -1;
 }
 
-.error-title {
-    font-size: var(--text-xl);
+.empty-state-icon {
+    width: 28px;
+    height: 28px;
+    margin-bottom: var(--space-2);
+    fill: none;
+    stroke: var(--text-tertiary);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.empty-state.is-error .empty-state-icon {
+    stroke: var(--danger-color);
+}
+
+.empty-state-title {
+    margin: 0;
+    font-size: var(--text-lg);
     font-weight: 600;
-    color: var(--text-white);
-    margin-bottom: 8px;
+    color: var(--text-primary);
 }
 
-[data-theme="light"] .error-title {
-    color: #721c24;
-}
-
-.error-description {
-    color: var(--error-text);
+.empty-state-text {
+    max-width: 52ch;
+    margin: 0;
     font-size: var(--text-md);
-    margin-bottom: 16px;
     line-height: 1.5;
+    color: var(--text-secondary);
+    /* A long query has no spaces to break at */
+    overflow-wrap: anywhere;
+}
+
+.empty-state-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
 }
 
 /* Forecast sweep progress */
@@ -3607,32 +3621,6 @@ body.spot-page .weather-table tbody tr:hover {
 
 [data-theme="light"] body.spot-page .weather-table tbody tr:hover {
     background-color: var(--overlay-light) !important;
-}
-
-/* Single spot view tweaks */
-body.spot-page .error-message {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    width: 100%;
-    margin: 40px auto;
-    padding: 28px;
-    text-align: center;
-}
-
-body.spot-page .error-message::before {
-    content: "⚠️";
-    font-size: 2.2rem;
-}
-
-body.spot-page .error-title {
-    font-size: var(--text-xl);
-}
-
-body.spot-page .error-description {
-    font-size: var(--text-lg);
-    line-height: 1.6;
 }
 
 
@@ -7118,16 +7106,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         text-overflow: ellipsis;
     }
 
-    .error-message {
-        padding: 20px;
-    }
-
-    .error-title {
-        font-size: var(--text-lg);
-    }
-
-    .error-description {
-        font-size: var(--text-md);
+    .empty-state {
+        padding: 40px 20px;
     }
 
     .fixed-header {

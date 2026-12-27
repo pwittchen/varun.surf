@@ -41,6 +41,7 @@ varun.surf/
 │   │   │   ├── toolsPage.js       # Status / sources / MCP / CLI / metrics page wiring
 │   │   │   ├── copyButtons.js     # Copy-to-clipboard buttons (MCP and CLI pages)
 │   │   │   ├── mainPageShortcuts.js # Keyboard shortcuts on the dashboard
+│   │   │   ├── emptyState.js      # Empty and error state panel (main and spot page)
 │   │   │   ├── search.js          # Spot search matching (shared by both search fields)
 │   │   │   ├── spotSearch.js      # Single spot page header search (jump to another spot)
 │   │   │   ├── weather.js         # Wind formatting and color coding
@@ -1000,7 +1001,7 @@ function t(key) {
 modalTitle.textContent = t('aiAnalysisTitle');
 
 // In error messages
-showErrorMessage(t('errorLoadingSpot'));
+displayError('errorLoadingSpot');
 
 // In dynamic content
 searchInput.placeholder = t('searchPlaceholder');
@@ -1184,18 +1185,19 @@ const debounceSearch = debounce((query) => {
 - Connection errors
 
 ### Error Display
-```javascript
-function showErrorMessage(errorKey) {
-    const spotsGrid = document.getElementById('spotsGrid');
-    spotsGrid.innerHTML = `
-        <div class="error-message">
-            <span class="error-icon">⚠️</span>
-            <div class="error-title">${t('error')}</div>
-            <div class="error-description">${t(errorKey)}</div>
-        </div>
-    `;
-}
-```
+
+Every empty and error state is the one neutral panel built by
+`createEmptyState()` in `common/emptyState.js`: a line icon, a title, a
+description and buttons that lead out of it (clear the search, drop the live
+stations filter, show all spots, try again, back to the list). A failure
+(`isError`) differs only in the colour of its icon.
+
+- It is built from DOM nodes, never `innerHTML`: the text can carry the search
+  query or a piece of the URL
+- `showGridState()` in `index.js` and `renderError()` in `spot.js` redraw the
+  panel after a language switch
+- "No spots found" names the filters that are on, since the country and the live
+  stations filter are remembered between visits
 
 ### Graceful Degradation
 - Missing AI analysis → hide AI button

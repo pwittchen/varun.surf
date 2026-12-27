@@ -16,6 +16,7 @@ import * as androidApp from '../common/androidApp.js';
 import * as calculator from '../common/calculator.js';
 import * as spotSearch from '../common/spotSearch.js';
 import * as spot3d from '../common/spot3d.js';
+import { createEmptyState } from '../common/emptyState.js';
 
 // ============================================================================
 // GLOBAL STATE MANAGEMENT
@@ -29,7 +30,6 @@ let currentLanguage = 'en';
 
 // Error state tracking
 let currentErrorKey = null;
-let currentErrorText = '';
 
 // Loading state tracking
 let currentLoadingKey = 'loadingSpotData';
@@ -144,9 +144,10 @@ function setLoadingMessage(key) {
     const errorMessage = document.getElementById('errorMessage');
 
     currentLoadingKey = key;
+    currentErrorKey = null;
 
     if (errorMessage) {
-        errorMessage.style.display = 'none';
+        errorMessage.hidden = true;
     }
 
     if (loadingMessage) {
@@ -3136,12 +3137,11 @@ function displaySpot(spot) {
     }
 
     if (errorMessage) {
-        errorMessage.style.display = 'none';
+        errorMessage.hidden = true;
     }
 
     const previousSpot = currentSpot;
     currentErrorKey = null;
-    currentErrorText = '';
     currentLoadingKey = null;
 
     // Carry the live map nodes over to the rebuilt card instead of throwing them
@@ -3264,12 +3264,17 @@ function setupDataSourceDropdown() {
     });
 }
 
+// Retrying helps where the server was slow or failing, not where the link is wrong
+const ERROR_STATES = {
+    invalidSpotId: { icon: 'pin', titleKey: 'spotNotFoundTitle' },
+    spotNotFound: { icon: 'pin', titleKey: 'spotNotFoundTitle' },
+    errorLoadingSpot: { icon: 'alert', titleKey: 'errorLoadingSpotTitle', isError: true },
+    forecastTimeout: { icon: 'alert', titleKey: 'forecastTimeoutTitle', isError: true }
+};
+
 // Display error message
 function displayError(messageKey) {
     const loadingMessage = document.getElementById('loadingMessage');
-    const errorMessage = document.getElementById('errorMessage');
-    const errorTitle = document.getElementById('errorTitle');
-    const errorDescription = document.getElementById('errorDescription');
 
     clearForecastPolling();
     clearBackgroundRefresh();
@@ -3277,24 +3282,29 @@ function displayError(messageKey) {
     if (loadingMessage) {
         loadingMessage.style.display = 'none';
     }
-    errorMessage.style.display = 'flex';
 
-    const hasTranslation = typeof messageKey === 'string' && (
-        (translations.en && Object.prototype.hasOwnProperty.call(translations.en, messageKey)) ||
-        (translations.pl && Object.prototype.hasOwnProperty.call(translations.pl, messageKey))
-    );
+    currentErrorKey = messageKey;
+    currentLoadingKey = null;
+    renderError();
+}
 
-    if (hasTranslation) {
-        currentErrorKey = messageKey;
-        currentErrorText = translations.t(messageKey);
-    } else {
-        currentErrorKey = null;
-        currentErrorText = typeof messageKey === 'string' ? messageKey : '';
+// Also redraws the message after a language switch
+function renderError() {
+    const { icon, titleKey, isError } = ERROR_STATES[currentErrorKey];
+    const actions = [{ label: translations.t('emptyBackToSpots'), href: '/' }];
+    if (isError) {
+        actions.unshift({ label: translations.t('emptyTryAgain'), onClick: () => window.location.reload() });
     }
 
-    errorTitle.textContent = translations.t('error');
-    errorDescription.textContent = currentErrorText;
-    currentLoadingKey = null;
+    const errorMessage = document.getElementById('errorMessage');
+    errorMessage.replaceChildren(createEmptyState({
+        icon,
+        isError,
+        title: translations.t(titleKey),
+        lines: [translations.t(currentErrorKey)],
+        actions
+    }));
+    errorMessage.hidden = false;
 }
 
 // ============================================================================
@@ -3459,21 +3469,8 @@ function updateUITranslations() {
     }
 
     // Update error message
-    const errorMessage = document.getElementById('errorMessage');
-    if (errorMessage && errorMessage.style.display !== 'none') {
-        const errorTitle = document.getElementById('errorTitle');
-        const errorDescription = document.getElementById('errorDescription');
-
-        if (errorTitle) {
-            errorTitle.textContent = translations.t('error');
-        }
-
-        if (errorDescription) {
-            if (currentErrorKey) {
-                currentErrorText = translations.t(currentErrorKey);
-            }
-            errorDescription.textContent = currentErrorText;
-        }
+    if (currentErrorKey) {
+        renderError();
     }
 }
 

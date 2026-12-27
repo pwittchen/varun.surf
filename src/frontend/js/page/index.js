@@ -15,6 +15,7 @@ import * as appShell from '../common/appShell.js';
 import * as sideMenu from '../common/sideMenu.js';
 import * as androidApp from '../common/androidApp.js';
 import * as spotSearch from '../common/spotSearch.js';
+import { createEmptyState } from '../common/emptyState.js';
 import { normalizeForSearch, spotMatchesQuery } from '../common/search.js';
 
 // ============================================================================
@@ -28,6 +29,10 @@ let currentSearchQuery = '';
 let showingFavorites = false;
 let autoRefreshInterval = null;
 let currentFilter = 'all';
+
+// Redraws the empty or error state standing in for the spots, null while there
+// is none. Kept so that a language switch can rewrite it in place.
+let redrawGridState = null;
 
 // Track previous URL for favorite toggle
 let previousUrl = state.getPreviousUrl();
@@ -97,18 +102,12 @@ function updatePageTitle(country) {
 }
 
 function showInvalidCountryError(countryName) {
-    const spotsGrid = document.getElementById('spotsGrid');
-    spotsGrid.innerHTML = `
-            <div class="error-message">
-                <span class="error-icon">⚠️</span>
-                <div class="error-title">${translations.t('invalidCountry')}</div>
-                <div class="error-description">
-                    ${translations.t('invalidCountryDescription')}<br/>
-                    <br/>
-                    <strong>Invalid country: "${countryName}"</strong>
-                </div>
-            </div>
-        `;
+    showGridState(() => ({
+        icon: 'pin',
+        title: translations.t('invalidCountry'),
+        lines: [`${translations.t('invalidCountryDescription')} "${countryName}".`],
+        actions: [{ label: translations.t('emptyShowAllSpots'), onClick: showAllSpots }]
+    }));
 }
 
 // ============================================================================
@@ -183,15 +182,13 @@ async function renderFavorites() {
     const favorites = state.getFavorites();
 
     if (favorites.length === 0) {
-        spotsGrid.innerHTML = `
-                <div class="error-message">
-                    <span class="error-icon">⭐</span>
-                    <div class="error-title">${translations.t('noFavoritesTitle')}</div>
-                    <div class="error-description">
-                        ${translations.t('noFavoritesDescription')}
-                    </div>
-                </div>
-            `;
+        cancelLazyRendering();
+        showGridState(() => ({
+            icon: 'star',
+            title: translations.t('noFavoritesTitle'),
+            lines: [translations.t('noFavoritesDescription')],
+            actions: [{ label: translations.t('emptyShowAllSpots'), onClick: showAllSpots }]
+        }));
         return;
     }
 
@@ -206,19 +203,11 @@ async function renderFavorites() {
         }
 
         cancelLazyRendering();
+        redrawGridState = null;
         spotsGrid.innerHTML = '';
 
         if (favoriteSpots.length === 0) {
-            spotsGrid.innerHTML = `
-                <div class="error-message">
-                    <span class="error-icon">🔍</span>
-                    <div class="error-title">${translations.t('errorNoSpotsTitle')}</div>
-                    <div class="error-description">
-                        ${translations.t('errorNoSpotsDescription')}<br/>
-                        ${translations.t('errorTryAdjusting')}
-                    </div>
-                </div>
-            `;
+            showNoSpotsFound({ liveOnly: showOnlyLiveStations });
             return;
         }
 
@@ -555,7 +544,9 @@ function initLanguage() {
         updateMapMarkers();
 
         // Re-render spots to update table headers and content
-        if (globalWeatherData.length > 0) {
+        if (redrawGridState) {
+            redrawGridState();
+        } else if (globalWeatherData.length > 0) {
             if (showingFavorites) {
                 renderFavorites();
             } else {
@@ -580,8 +571,90 @@ function initLanguage() {
 // UI MESSAGE FUNCTIONS
 // ============================================================================
 
+// Puts an empty or error state in place of the spots. Takes a function rather than
+// the finished options, so the text can be read again in another language.
+function showGridState(describe) {
+    redrawGridState = () => {
+        document.getElementById('spotsGrid').replaceChildren(createEmptyState(describe()));
+    };
+    redrawGridState();
+}
+
+// Nothing passed the filters: says which ones are on - they may have been set on
+// an earlier visit - and offers to drop them, the narrowest first.
+function showNoSpotsFound({ query = '', country = 'all', liveOnly = false }) {
+    const hasQuery = query.trim() !== '';
+    const hasCountry = country !== 'all';
+
+    showGridState(() => {
+        const lines = [hasQuery
+            ? `${translations.t('errorNoSpotsSearchDescription')} "${query.trim()}".`
+            : translations.t('errorNoSpotsDescription')];
+        if (hasCountry) {
+            const countryName = translations.t(country.replace(/\s+/g, '')) || country;
+            lines.push(`${translations.t('emptyCountryActive')} ${countryName}.`);
+        }
+        if (liveOnly) {
+            lines.push(translations.t('emptyLiveStationsActive'));
+        }
+
+        const actions = [];
+        if (hasQuery) {
+            actions.push({ label: translations.t('emptyClearSearch'), onClick: clearSearchAndRender });
+        }
+        if (liveOnly) {
+            actions.push({
+                label: translations.t('emptyShowWithoutStations'),
+                onClick: () => setLiveStationsFilter(false)
+            });
+        }
+        if (hasCountry || actions.length !== 1) {
+            actions.push({ label: translations.t('emptyShowAllSpots'), onClick: showAllSpots });
+        }
+
+        return { icon: 'search', title: translations.t('errorNoSpotsTitle'), lines, actions };
+    });
+}
+
+function clearSearchField() {
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchClear').classList.remove('visible');
+    if (searchMenu) {
+        searchMenu.close();
+    }
+}
+
+function clearSearchAndRender() {
+    clearSearchField();
+    renderSpots(currentFilter, '', true);
+}
+
+// Drops everything that narrows the list down: search, country, favorites and the
+// live stations filter
+function showAllSpots() {
+    clearSearchField();
+    currentSearchQuery = '';
+
+    showingFavorites = false;
+    state.setShowingFavorites(false);
+    document.getElementById('favoritesToggle').classList.remove('active');
+
+    currentFilter = 'all';
+    state.setSelectedCountry('all');
+    updateSelectedCountryLabel('all');
+    document.querySelectorAll('#dropdownMenu .dropdown-option').forEach(option => {
+        option.classList.toggle('selected', option.dataset.country === 'all');
+    });
+    updateUrlForCountry('all');
+    updatePageTitle('all');
+
+    // Renders the list as well
+    setLiveStationsFilter(false);
+}
+
 function showLoadingMessage() {
     const spotsGrid = document.getElementById('spotsGrid');
+    redrawGridState = null;
     spotsGrid.innerHTML = `
                 <div class="loading-message">
                     <div class="loading-spinner"></div>
@@ -678,35 +751,20 @@ function stopForecastProgressWatch() {
 }
 
 function showErrorMessage(error) {
-    const spotsGrid = document.getElementById('spotsGrid');
-
-    let errorTitle = translations.t('errorLoadDataTitle');
-    let errorMessage = translations.t('errorLoadDataDescription');
-
-    if (error.message.includes('HTTP Error: 404')) {
-        errorTitle = translations.t('errorDataNotFoundTitle');
-        errorMessage = translations.t('errorDataNotFoundDescription');
-    } else if (error.message.includes('HTTP Error: 500')) {
-        errorTitle = translations.t('errorServerTitle');
-        errorMessage = translations.t('errorServerDescription');
-    } else if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
-        errorTitle = translations.t('errorConnectionTitle');
-        errorMessage = translations.t('errorConnectionDescription');
-    } else if (error.message.includes('JSON') || error.message.includes('Invalid data format')) {
-        errorTitle = translations.t('errorDataFormatTitle');
-        errorMessage = translations.t('errorDataFormatDescription');
+    let key = 'errorLoadData';
+    if (/HTTP Error: 5\d\d/.test(error.message)) {
+        key = 'errorServer';
+    } else if (/Failed to fetch|NetworkError|Load failed/.test(error.message)) {
+        key = 'errorConnection';
     }
 
-    spotsGrid.innerHTML = `
-                <div class="error-message">
-                    <span class="error-icon">⚠️</span>
-                    <div class="error-title">${errorTitle}</div>
-                    <div class="error-description">
-                        ${errorMessage}<br/>
-                        ${translations.t('errorRefresh')}
-                    </div>
-                </div>
-            `;
+    showGridState(() => ({
+        icon: 'alert',
+        isError: true,
+        title: translations.t(`${key}Title`),
+        lines: [translations.t(`${key}Description`)],
+        actions: [{ label: translations.t('emptyTryAgain'), onClick: () => window.location.reload() }]
+    }));
 }
 
 // ============================================================================
@@ -1757,21 +1815,10 @@ function applySavedOrder(spots, savedOrder, keyOf) {
 // about which spots there were, then swapped the whole grid in at once.
 function displaySpots(filteredSpots, spotsGrid, searchQuery) {
     cancelLazyRendering();
+    redrawGridState = null;
     spotsGrid.innerHTML = '';
     if (filteredSpots.length === 0) {
-        const message = searchQuery ?
-            `${translations.t('errorNoSpotsSearchDescription')} "${searchQuery}"` :
-            `${translations.t('errorNoSpotsDescription')}`;
-        spotsGrid.innerHTML = `
-                    <div class="error-message">
-                        <span class="error-icon">🔍</span>
-                        <div class="error-title">${translations.t('errorNoSpotsTitle')}</div>
-                        <div class="error-description">
-                            ${message}<br/>
-                            ${translations.t('errorTryAdjusting')}
-                        </div>
-                    </div>
-                `;
+        showNoSpotsFound({ query: searchQuery, country: currentFilter, liveOnly: showOnlyLiveStations });
     } else if (currentViewMode === 'list') {
         // Explicit column sort wins; otherwise default to "firing now" when enabled
         let sortedSpots = listSortColumn
@@ -2749,6 +2796,7 @@ function handleCountryURL() {
             if (actualCountry) {
                 // Valid country in URL
                 state.setSelectedCountry(actualCountry);
+                updateSelectedCountryLabel(actualCountry);
                 updatePageTitle(actualCountry);
                 renderSpots(actualCountry, '', true);
             } else {
