@@ -40,6 +40,9 @@
    ============================================================================ */
 
 :root {
+    /* Scrollbars and other browser-drawn controls follow the theme */
+    color-scheme: dark;
+
     /* -------------------------------------------------------------------------
        Dark Theme Colors (Default)
        ------------------------------------------------------------------------- */
@@ -227,6 +230,8 @@
 }
 
 [data-theme="light"] {
+    color-scheme: light;
+
     /* -------------------------------------------------------------------------
        Light Theme Colors
        ------------------------------------------------------------------------- */
@@ -348,6 +353,12 @@
 /* ============================================================================
    2. RESET & BASE STYLES
    ============================================================================ */
+
+/* A frame whose scheme differs from its document's gets an opaque backdrop, which
+   would show white behind the embed widget's rounded corners in the dark theme */
+iframe {
+    color-scheme: light;
+}
 
 * {
     margin: 0;
