@@ -911,13 +911,15 @@ function updateHeaderStats(spotsCount, countriesCount, stationsCount) {
     const stationsLabel = translations.plural(stationsCount, 'headerStatsStations');
     const stationsTooltip = translations.t('headerStatsStationsTooltip');
 
+    // One wrapper around it all: the CSS shows the badge whole or not at all
     headerStats.innerHTML =
+        `<span class="header-stats-text">` +
         `<span class="header-stats-value">${spotsCount}</span> ${spotsLabel}` +
         `<span class="header-stats-separator">·</span>` +
         `<span class="header-stats-value">${countriesCount}</span> ${countriesLabel}` +
         `<span class="header-stats-separator">·</span>` +
         `<span class="header-stats-stations" title="${stationsTooltip}">` +
-        `<span class="header-stats-value">${stationsCount}</span> ${stationsLabel}</span>`;
+        `<span class="header-stats-value">${stationsCount}</span> ${stationsLabel}</span></span>`;
 }
 
 function updateSelectedCountryLabel(countryKey) {

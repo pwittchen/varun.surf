@@ -869,9 +869,21 @@ body.sidebar-collapsed .sidebar-collapse .icon {
 }
 
 /* Coverage badge ("102 spots · 15 countries · 41 stations") sitting left of the
-   search field in the header controls. Only where the row has room left for it
-   next to the view switch and the filters; /status carries the same counts. */
+   search field in the header controls. It takes whatever the view switch, the
+   filters and the search leave free, and shows only when it fits there whole:
+   the box is one line high and wraps, so a badge too wide for the space next to
+   the ::before strut drops to a second line, which is clipped. No breakpoint
+   could do that - the room depends on the language, the sidebar and the active
+   filters. /status carries the same counts. */
 .header-stats {
+    display: flex;
+    flex: 1 1 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    min-width: 0;
+    height: 20px;
+    line-height: 20px;
+    overflow: hidden;
     margin-right: 4px;
     font-size: var(--text-sm);
     font-weight: 500;
@@ -880,8 +892,14 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     cursor: default;
 }
 
-.header-stats:empty {
-    display: none;
+.header-stats::before {
+    content: '';
+    width: 1px;
+    height: 20px;
+}
+
+.header-stats-text {
+    flex: 0 0 auto;
 }
 
 .header-stats-value {
@@ -899,7 +917,7 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     cursor: help;
 }
 
-@media (max-width: 1799px) {
+@media (max-width: 929px) {
     .header-stats {
         display: none !important;
     }
@@ -7797,6 +7815,30 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 @media (min-width: 930px) {
+    /* One row, so the controls know where the toolbar ends and the coverage
+       badge can tell how much room is left between the two */
+    .index-page .header-content {
+        flex-direction: row;
+        gap: 16px;
+    }
+
+    .index-page .view-toolbar {
+        position: relative;
+        flex: 0 0 auto;
+    }
+
+    .index-page .header-controls {
+        position: relative;
+        flex: 1 1 0;
+        /* Or the clipped badge would still claim its full width */
+        min-width: 0;
+        justify-content: flex-end;
+    }
+
+    .index-page .header-controls > :not(.header-stats) {
+        flex-shrink: 0;
+    }
+
     .index-page .search-container,
     .index-page .dropdown-button {
         width: 180px;
