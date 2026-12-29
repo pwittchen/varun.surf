@@ -199,7 +199,7 @@ These go into the backend repo and are deployed before the app ships.
 - [ ] No debug logging in release (Timber is planted only when `BuildConfig.DEBUG`)
 - [ ] `versionName` 1.0.0 from the `android-v1.0.0` tag; `versionCode` > any previously uploaded
 - [ ] Launcher icon: adaptive + monochrome render correctly (light, dark, themed icons)
-- [ ] Polish device shows Polish UI, `spotInfoPL`, `aiAnalysisPl`, and the Polish store listing
+- [ ] Polish device shows Polish UI, `spotInfoPL`, the Polish AI analysis, and the Polish store listing
 - [ ] 200 % font scale and TalkBack pass on main screens (spec 8.2)
 - [ ] Offline launch after one successful start shows cached data with no error dialogs (spec 11)
 

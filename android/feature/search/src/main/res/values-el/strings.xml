@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Αναζήτηση spot ή χωρών</string>
+    <string name="search_back">Πίσω</string>
+    <string name="search_clear">Καθαρισμός</string>
+    <string name="recent_searches">Πρόσφατες αναζητήσεις</string>
+    <string name="recent_spots">Είδες πρόσφατα</string>
+    <string name="results">Αποτελέσματα</string>
+    <string name="clear_history">Διαγραφή ιστορικού</string>
+    <string name="no_results_title">Δεν βρέθηκαν spot</string>
+    <string name="no_results_message">Τίποτα δεν ταιριάζει με «%1$s». Δοκίμασε ένα πιο σύντομο όνομα ή μια χώρα.</string>
+    <string name="no_spots_cached">Τα spot θα φορτωθούν μόλις συνδεθείς στο internet.</string>
+</resources>

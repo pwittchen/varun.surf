@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Instellingen</string>
+    <string name="back">Terug</string>
+
+    <string name="section_appearance">Weergave</string>
+    <string name="theme">Thema</string>
+    <string name="theme_system">Systeemstandaard</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="dynamic_color">Dynamische kleuren</string>
+    <string name="dynamic_color_summary">Gebruik kleuren uit je achtergrond</string>
+    <string name="language">Taal</string>
+    <string name="language_system">Systeemstandaard</string>
+    <string name="density">Dichtheid van spotkaarten</string>
+    <string name="density_comfortable">Ruim</string>
+    <string name="density_compact">Compact</string>
+    <string name="table_density">Dichtheid van tabellen</string>
+    <string name="start_tab">Startscherm</string>
+    <string name="start_auto">Favorieten als je die hebt, anders spots</string>
+    <string name="start_spots">Spots</string>
+    <string name="start_favourites">Favorieten</string>
+    <string name="start_map">Kaart</string>
+
+    <string name="section_units">Eenheden</string>
+    <string name="wind_unit">Wind</string>
+    <string name="wind_knots">Knopen (kts)</string>
+    <string name="wind_ms">Meter per seconde (m/s)</string>
+    <string name="wind_kmh">Kilometer per uur (km/u)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatuur</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Voorspelling &amp; kaart</string>
+    <string name="remember_model">Voorspellingsmodel onthouden</string>
+    <string name="remember_model_summary">Open elke spot met het laatst gekozen model</string>
+    <string name="fade_off_direction">Uren met verkeerde richting vervagen</string>
+    <string name="fade_off_direction_summary">Vervaag de uren in de voorspelling waarin de wind niet uit de beste richtingen voor de spot komt</string>
+    <string name="show_kite_size">Aanbevolen kitemaat</string>
+    <string name="show_kite_size_summary">Een rij in de voorspellingstabel met de kitemaat voor de vlagen van elk uur, op basis van je gewicht in de calculator</string>
+    <string name="timeline_reach">Tijdlijn van de kaart</string>
+    <string name="timeline_five_days">5 dagen</string>
+    <string name="timeline_full">Hele voorspelling</string>
+    <string name="particles">Deeltjes in het windveld</string>
+    <string name="particles_auto">Automatisch</string>
+    <string name="particles_low">Weinig</string>
+    <string name="particles_high">Veel</string>
+    <string name="particles_off">Uit</string>
+
+    <string name="section_privacy">Locatie &amp; meldingen</string>
+    <string name="use_location">Mijn locatie gebruiken</string>
+    <string name="use_location_summary">Afstanden en spots in de buurt. Je locatie verlaat nooit de telefoon.</string>
+    <string name="notifications">Meldingen</string>
+    <string name="notifications_summary">Beheer de meldingen van windalarmen in de systeeminstellingen</string>
+
+    <string name="section_data">Data</string>
+    <string name="clear_cache">Cache wissen</string>
+    <string name="clear_cache_summary">Verwijdert opgeslagen voorspellingen, afbeeldingen en kaarttegels. Favorieten en alarmen blijven staan.</string>
+    <string name="clear_cache_confirm">Cache wissen?</string>
+    <string name="clear_cache_done">Cache gewist</string>
+    <string name="clear">Wissen</string>
+    <string name="cancel">Annuleren</string>
+</resources>

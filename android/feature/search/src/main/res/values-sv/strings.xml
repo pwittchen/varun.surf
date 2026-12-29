@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Sök spots eller länder</string>
+    <string name="search_back">Tillbaka</string>
+    <string name="search_clear">Rensa</string>
+    <string name="recent_searches">Senaste sökningar</string>
+    <string name="recent_spots">Senast visade</string>
+    <string name="results">Resultat</string>
+    <string name="clear_history">Rensa historik</string>
+    <string name="no_results_title">Inga spots hittades</string>
+    <string name="no_results_message">Inget matchar \"%1$s\". Prova ett kortare namn eller ett land.</string>
+    <string name="no_spots_cached">Spots laddas när du är online.</string>
+</resources>

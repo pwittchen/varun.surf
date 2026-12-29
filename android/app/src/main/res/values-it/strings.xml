@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spot</string>
+    <string name="tab_favourites">Preferiti</string>
+    <string name="tab_map">Mappa</string>
+    <string name="tab_more">Altro</string>
+    <string name="navigation_expand">Mostra navigazione</string>
+    <string name="navigation_collapse">Nascondi navigazione</string>
+
+    <string name="more_calculator">Calcolatore kite e tavola</string>
+    <string name="more_calculator_summary">Misura di kite e tavola in base al vento e al tuo peso</string>
+    <string name="more_alerts">Avvisi vento</string>
+    <string name="more_alerts_summary">Ricevi una notifica quando soffia sui tuoi spot</string>
+    <string name="more_settings">Impostazioni</string>
+    <string name="more_settings_summary">Tema, lingua, unità, mappa</string>
+    <string name="more_about">Info</string>
+    <string name="more_about_summary">Stato del servizio, fonti dei dati, sponsor</string>
+
+    <string name="shortcut_map_short">Mappa vento</string>
+    <string name="shortcut_map_long">Apri la mappa del vento</string>
+    <string name="shortcut_search_short">Cerca</string>
+    <string name="shortcut_search_long">Cerca spot</string>
+</resources>

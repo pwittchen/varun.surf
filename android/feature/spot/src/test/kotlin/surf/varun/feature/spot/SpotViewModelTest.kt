@@ -111,12 +111,17 @@ class SpotViewModelTest {
 
     @Test
     fun paidOperationIsNotStartedTwiceWhileRunning() = runTest(dispatcher) {
-        onDemand.states.value = mapOf(surf.varun.core.data.repository.OnDemandKind.AI_ANALYSIS to OnDemandState.Running)
+        onDemand.states.value = mapOf("en" to OnDemandState.Running)
         val vm = viewModel()
-        vm.uiState.first { it.analysisState == OnDemandState.Running }
+        vm.uiState.first { it.analysisStates["en"] == OnDemandState.Running }
         vm.requestAnalysis()
         vm.confirm("en")
         assertThat(onDemand.analysisCalls).isEmpty()
+
+        // Another language is another analysis, so it doesn't wait for the running one
+        vm.requestAnalysis()
+        vm.confirm("de")
+        assertThat(onDemand.analysisCalls).containsExactly("de")
     }
 
     @Test

@@ -61,7 +61,7 @@ shape. **Drop** = not built, with the reason. **New** = mobile-only.
 | Stale live data indicator (yellow) | **Keep** | Same rule, rendered as a tinted timestamp chip |
 | Sponsors | **Keep** | Small, unobtrusive row at the end of the list and on the About screen |
 | Theme toggle (dark/light) | **Adapt** | System / Light / Dark in settings, plus Material You dynamic colour |
-| Language (EN/PL, auto-detected) | **Adapt** | Android per-app language (`LocaleManager`, Android 13+ system picker; in-app picker below) |
+| Language (15, auto-detected) | **Adapt** | Android per-app language (`LocaleManager`, Android 13+ system picker; in-app picker below) |
 | Sidebar navigation / mobile drawer | **Adapt** | Bottom navigation bar (section 5.1) |
 | About modal with running version | **Keep** | About screen; app version + backend version from `/api/v1/status` |
 
@@ -77,7 +77,7 @@ shape. **Drop** = not built, with the reason. **New** = mobile-only.
 | Forecast model dropdown (GFS, IFS, ... 40+, ICM) | **Keep** | Model selector chip → bottom sheet listing `availableModels` |
 | AI analysis button + confirmation modal | **Keep** | Same flow, confirmation as a `ModalBottomSheet` / dialog (section 6.5) |
 | ICM forecast button + confirmation modal | **Drop** | Removed from the web too: the server fetches ICM with the other models, for free |
-| AI analysis EN/PL + generation time | **Keep** | Shown in app language; "generated at HH:mm" in device time zone |
+| AI analysis in every app language + generation time | **Keep** | Shown in app language; "generated at HH:mm" in device time zone |
 | Spot info (type, best wind, water temp, hazards, season, description) | **Keep** | Info section with icons; follows app language (`spotInfo` / `spotInfoPL`) |
 | Embedded map | **Adapt** | Static mini map (MapLibre `MapSnapshotter` image, cached) + "Navigate" button opening any maps app via `geo:` intent |
 | Links (Windguru, Windfinder, ICM, webcam) | **Keep** | Opened in Custom Tabs |
@@ -169,7 +169,7 @@ Base URL: `https://varun.surf` (configurable per build type: `debug` may point a
 | `/api/v1/spots/{wgId}/{model}` | GET | Spot screen with selected model | `model` = `AvailableModel.key` (e.g. `gfs`, `ifs`, `icm`, ...) |
 | `/api/v1/forecast/{wgId}` | GET | Grid-aligned hourly forecast (wind, temp, rain, cloud, pressure, waves) | 404 for unknown spot. Used by widgets and alerts worker (smaller than full spot) |
 | `/api/v1/wind?hours=N` | GET | Map timeline + wind field | Default 120 h, max 16 days. ~100 KB gzipped |
-| `/api/v1/spots/{wgId}/analysis?lang=en\|pl` | POST | Generate AI analysis (both languages) | 404 unknown, 503 failed. Costs money - confirmation required |
+| `/api/v1/spots/{wgId}/analysis?language=<code>` | POST | Generate AI analysis in one language | 400 unsupported language, 404 unknown, 503 failed. Costs money - confirmation required |
 | `/api/v1/spots/{wgId}/icm` | POST | Not used | Fetches ICM by name; opening a spot fetches it anyway |
 | `/api/v1/sponsors` | GET | Sponsors row | |
 | `/api/v1/status` | GET | About → service status, backend version | |
@@ -201,8 +201,7 @@ Spot {
   currentConditionsHistory?: List<CurrentConditions>   // single spot only, 12 h, ~1/min
   forecast: List<Forecast>        // daily; date = "Today", "Tomorrow", then weekday labels
   forecastHourly?: List<Forecast> // single spot only; date = "Fri 23 Oct 2026 14:00"
-  aiAnalysisEn?, aiAnalysisPl?: String
-  aiAnalysisEnCreatedAt?, aiAnalysisPlCreatedAt?: String  // ISO-8601 instant
+  aiAnalyses?: { [language code]: { text, createdAt } }  // createdAt: ISO-8601 instant
   spotPhotoUrl?: String           // relative, e.g. "/images/spots/500760.jpg?v=47b8f173"
   coordinates?: { lat, lon }
   spotInfo, spotInfoPL: SpotInfo  // type, bestWind, waterTemp, experience, launch, hazards, season, description
@@ -293,9 +292,9 @@ Port `src/frontend/js/common/calculator.js` 1:1:
 
 ### 4.5 AI analysis language
 
-Show `aiAnalysisPl` when the app language is Polish, else `aiAnalysisEn`; if the
-chosen one is missing but the other exists, show it with a small "in English / po
-polsku" label rather than nothing.
+Show the entry of `aiAnalyses` in the app language. When there is none, offer the generate
+button, whatever other languages have; each is generated once and kept for its 24 hours, so
+switching back shows the earlier one again.
 
 ### 4.6 Windy days filter
 
@@ -440,7 +439,7 @@ Inputs persisted (web persists them too).
 
 ### 5.8 Settings
 
-Theme (system/light/dark), dynamic colour on/off, language (system/EN/PL), units
+Theme (system/light/dark), dynamic colour on/off, language (system or any of the 15), units
 (wind, temperature), card density, hero photo on/off, default start tab, map timeline
 reach (5 days / full run), wind field particle quality (auto/low/high), location usage,
 notifications, clear cache.
@@ -511,10 +510,9 @@ Each press may cost an LLM call (the server caches for 24 h, so repeated presses
 free, but the client cannot know). Therefore:
 
 - Always confirm via a dialog explaining "This generates a forecast summary with AI.
-  It's shared with every visitor for 24 h." (wording from the web's modal, both
-  languages).
-- Button disabled while a request is in flight; one request per spot at a time
-  (in-memory `Mutex` keyed by `wgId`) - the server also deduplicates.
+  It's shared with every visitor for 24 h." (wording from the web's modal).
+- Button disabled while a request is in flight; one request per spot and language at a time
+  (in-memory `Mutex` keyed by both) - the server also deduplicates.
 - Client timeout for these POSTs: 90 s (they stream server-side).
 - Survive configuration change and navigation away: run in an application-scoped
   coroutine; result is written to the spot cache, so it appears when the user returns.
@@ -553,11 +551,12 @@ free, but the client cannot know). Therefore:
 
 ### 6.9 Localization
 
-- EN and PL from day one; all strings in `strings.xml` (no hard-coded copy). Port the
+- The website's 15 languages (`common/languages.js`), English when the phone's is not among
+  them; all strings in `strings.xml` (no hard-coded copy). Port the
   relevant keys from `src/frontend/js/common/translations.js` so wording matches.
 - Country names localized (server sends English names; map them).
 - Dates/times via `java.time` + device locale; 24 h vs 12 h per system setting.
-- Plurals via `plurals` resources (Polish has 3 forms).
+- Plurals via `plurals` resources (Polish and Czech have 3 forms and more).
 
 ### 6.10 Privacy
 
@@ -783,7 +782,7 @@ side sheet instead of the bottom sheet on expanded width.
   the background except through workers.
 - AI analysis / ICM generation can only be triggered through an explicit confirmation,
   never twice concurrently for the same spot, and never from background work.
-- A Polish-language device shows Polish UI, `spotInfoPL`, and `aiAnalysisPl`.
+- A Polish-language device shows Polish UI, `spotInfoPL`, and the Polish AI analysis.
 - Wind alerts fire for a test rule within one worker period and respect quiet hours
   and the once-per-day limit.
 - Opening `https://varun.surf/spot/500760` from another app opens the spot in the app.

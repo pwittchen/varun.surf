@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Søg efter spots eller lande</string>
+    <string name="search_back">Tilbage</string>
+    <string name="search_clear">Ryd</string>
+    <string name="recent_searches">Seneste søgninger</string>
+    <string name="recent_spots">Senest viste</string>
+    <string name="results">Resultater</string>
+    <string name="clear_history">Ryd historik</string>
+    <string name="no_results_title">Ingen spots fundet</string>
+    <string name="no_results_message">Intet matcher \"%1$s\". Prøv et kortere navn eller et land.</string>
+    <string name="no_spots_cached">Spots indlæses, når du er online.</string>
+</resources>

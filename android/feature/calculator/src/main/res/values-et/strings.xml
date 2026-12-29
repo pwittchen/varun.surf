@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Lohe ja laua suurus</string>
+    <string name="back">Tagasi</string>
+    <string name="wind_speed_label">Tuule kiirus (sõlmed)</string>
+    <string name="rider_weight_label">Sõitja kaal (kg)</string>
+    <string name="skill_level_label">Oskustase ja olud</string>
+    <string name="skill_level_placeholder">Vali oskustase ja olud</string>
+    <string name="skill_beginner_flat">Algaja - sile vesi</string>
+    <string name="skill_beginner_small">Algaja - väikesed lained</string>
+    <string name="skill_intermediate_flat">Kesktase - sile vesi</string>
+    <string name="skill_intermediate_medium">Kesktase - keskmised lained</string>
+    <string name="skill_advanced_flat">Edasijõudnu - sile vesi</string>
+    <string name="skill_advanced_medium">Edasijõudnu - keskmised lained</string>
+    <string name="skill_advanced_large">Edasijõudnu - suured lained</string>
+    <string name="recommended_equipment">Soovitatav varustus</string>
+    <string name="kite_size_label">Lohe suurus</string>
+    <string name="board_size_label">Laua suurus</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surfilaud / directional)</string>
+    <string name="calc_disclaimer">Need on üldised soovitused. Tegelik varustuse valik sõltub lohe mudelist, laua tüübist ja sinu eelistustest. Pea kohalike olude osas alati nõu kogenud lohesurfarite või instruktoritega.</string>
+    <string name="prefilled_from_spot">Tuul on võetud spoti andmetest</string>
+
+    <string name="warning_invalid_wind_title">Vale tuule kiirus</string>
+    <string name="warning_invalid_wind">Sisesta tuule kiirus vahemikus 5 kuni 50 sõlme.</string>
+    <string name="warning_invalid_weight_title">Vale sõitja kaal</string>
+    <string name="warning_invalid_weight">Sisesta kaal vahemikus 40 kuni 150 kg.</string>
+    <string name="warning_weight_low_title">Kaal on liiga väike</string>
+    <string name="warning_weight_low">Sinu kaal on liiga väike ja sõitmine võib olla ohtlik. Lohesurfis on kontrolli ja ohutuse tagamiseks vaja piisavat kehakaalu.</string>
+    <string name="warning_skill_title">Oskustase on valimata</string>
+    <string name="warning_skill">Vali oma oskustase ja olud.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Ehk peaksid enne vee peale minekut veidi kaalust alla võtma!</string>
+    <string name="warning_extreme_title">Ekstreemsed olud!</string>
+    <string name="warning_extreme">Üle 40 sõlme puhuv tuul on äärmiselt ohtlik. Soovitame tungivalt sellistes oludes vee peale MITTE minna. Hoia end!</string>
+    <string name="warning_low_wind_title">Nõrk tuul</string>
+    <string name="warning_low_wind">Tavavarustusega sõitmiseks on tuult liiga vähe. Võid aga proovida foil-lauda, mis töötab nõrga tuulega suurepäraselt!</string>
+    <string name="warning_waves_title">Lainete jaoks on tuult liiga vähe</string>
+    <string name="warning_waves">Alla 15-sõlmesest tuulest ei piisa keskmistes või suurtes lainetes sõitmiseks. Lained tekitavad lisatakistust ning kiiruse ja kontrolli hoidmiseks on vaja tugevamat tuult. Soovitame sellistes oludes vee peale MITTE minna.</string>
+</resources>

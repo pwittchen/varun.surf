@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Tillbaka</string>
+    <string name="more_actions">Fler åtgärder</string>
+    <string name="kite_size_description">Kitekalkylator</string>
+
+    <string name="section_now">Nu</string>
+    <string name="section_forecast">Prognos</string>
+    <string name="section_ai">AI-analys</string>
+    <string name="section_about">Om spotten</string>
+    <string name="section_location">Plats</string>
+    <string name="section_links">Länkar</string>
+    <string name="section_sponsors">Spottens sponsorer</string>
+
+    <string name="wind">Vind</string>
+    <string name="gusts">Byar</string>
+    <string name="direction">Riktning</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">inte från spottens bästa vindriktningar</string>
+    <string name="off_direction_note">Under de nedtonade timmarna kommer vinden inte från spottens bästa riktningar:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Regn</string>
+    <string name="clouds">Moln</string>
+    <string name="pressure">Lufttryck</string>
+    <string name="wave">Vågor</string>
+    <string name="wave_period">Period</string>
+    <string name="wave_direction">Vågriktn.</string>
+    <string name="time">Tid</string>
+    <string name="reading_age">Uppmätt %1$s</string>
+    <string name="stale_reading">Inaktuell mätning - %1$s</string>
+    <string name="history_title">Senaste 12 timmarna</string>
+    <string name="history_description">Livevind de senaste 12 timmarna, från %1$s till %2$s, %3$s</string>
+    <string name="history_too_short">Inte tillräckligt med livemätningar för ett diagram än</string>
+    <string name="gusting">i byarna %1$s</string>
+
+    <string name="model">Modell</string>
+    <string name="models_loading">Laddar modeller…</string>
+    <string name="model_sheet_title">Prognosmodell</string>
+    <string name="windy_days">Blåsiga dagar</string>
+    <string name="view_table">Tabell</string>
+    <string name="view_chart">Diagram</string>
+    <string name="no_windy_days">Inga blåsiga dagar!</string>
+    <string name="no_hourly_forecast">Timprognosen laddas…</string>
+    <string name="chart_description">Diagram över vind och byar timme för timme</string>
+
+    <string name="ai_disclaimer">⚠️ Den här informationen är genererad av AI och kan innehålla fel eller felaktiga uppgifter! Den kan också vara inaktuell: för att hålla nere kostnaderna genereras analysen på begäran och gäller i 24 timmar, medan själva prognosen uppdateras var 3:e timme.</string>
+    <string name="ai_generated_at">Genererad: %1$s</string>
+    <string name="ai_generate_button">Generera AI-analys</string>
+    <string name="ai_generating">Genererar AI-analys…</string>
+    <string name="ai_error">AI-analysen kunde inte genereras. Försök igen senare.</string>
+    <string name="ai_modal_title">Generera AI-analys</string>
+    <string name="ai_modal_question">Vill du verkligen generera analysen?</string>
+    <string name="ai_modal_hint">Att skriva analysen kostar ett AI-anrop, så den genereras på begäran och gäller i 24 timmar. Den delas med alla som besöker spotten. Den skrivs bara på det språk som är valt i appen, och byter du språk kan du generera den igen. Den dyker upp här, i stället för den här knappen.</string>
+    <string name="ai_report">Rapportera analysen</string>
+    <string name="ai_report_subject">Rapport: AI-analys för %1$s</string>
+    <string name="ai_report_body">Vad är fel med den här analysen?\n\n\n---\nSpot: %1$s (%2$s)\nGenererad: %3$s\n\n%4$s</string>
+    <string name="cancel">Avbryt</string>
+    <string name="generate">Generera</string>
+
+    <string name="info_type">Typ av spot</string>
+    <string name="info_best_wind">Bästa vind</string>
+    <string name="info_water_temp">Vattentemperatur</string>
+    <string name="info_experience">Nivå</string>
+    <string name="info_launch">Startplats</string>
+    <string name="info_hazards">Faror</string>
+    <string name="info_season">Säsong</string>
+
+    <string name="coordinates">Koordinater</string>
+    <string name="copy_coordinates">Kopiera koordinater</string>
+    <string name="coordinates_copied">Koordinaterna har kopierats</string>
+    <string name="map_attribution">Kartrutor © Esri - källa: Esri, Maxar, Earthstar Geographics och GIS User Community</string>
+    <string name="mini_map_description">Karta över spottens plats</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webbkamera</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Data uppdaterade %1$s</string>
+
+    <string name="not_found_title">Den här spotten finns inte längre</string>
+    <string name="not_found_message">Den har tagits bort från varun.surf. Du kan ta bort den från dina favoriter och larm.</string>
+    <string name="not_found_remove">Ta bort från favoriter och larm</string>
+    <string name="not_found_removed">Borttagen</string>
+    <string name="offline_title">Du är offline</string>
+    <string name="offline_message">Den här spotten har inte sparats på enheten än. Anslut till internet för att ladda den.</string>
+    <string name="error_title">Kunde inte ladda spotten</string>
+    <string name="error_message">Något gick fel när spotten skulle laddas. Försök igen om en stund.</string>
+    <string name="loading">Kollar förhållandena på spotten…</string>
+</resources>

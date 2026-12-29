@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Vind på spottet</string>
+    <string name="widget_spot_description">Livevind på ét spot, og prognosen for de næste timer, når der er plads</string>
+    <string name="widget_favourites_name">Favoritter</string>
+    <string name="widget_favourites_description">Dine favoritspots, kraftigst vind først</string>
+    <string name="widget_favourites_title">Favoritter</string>
+    <string name="widget_config_title">Vælg et spot til widgetten</string>
+    <string name="widget_config_search">Søg efter spots</string>
+    <string name="widget_refresh">Opdater</string>
+    <string name="widget_no_spot">Markér et spot som favorit i appen, eller vælg et til denne widget</string>
+    <string name="widget_no_favourites">Tryk på ☆ ved et spot i appen for at se det her</string>
+    <string name="widget_no_data">Ingen data endnu</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">prognose</string>
+    <string name="widget_just_now">lige nu</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">for %d min. siden</item>
+        <item quantity="other">for %d min. siden</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">for %d t. siden</item>
+        <item quantity="other">for %d t. siden</item>
+    </plurals>
+</resources>

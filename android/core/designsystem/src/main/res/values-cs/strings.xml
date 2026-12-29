@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">ze severu</string>
+    <string name="direction_ne">ze severovýchodu</string>
+    <string name="direction_e">z východu</string>
+    <string name="direction_se">z jihovýchodu</string>
+    <string name="direction_s">z jihu</string>
+    <string name="direction_sw">z jihozápadu</string>
+    <string name="direction_w">ze západu</string>
+    <string name="direction_nw">ze severozápadu</string>
+    <string name="direction_unknown">směr větru neznámý</string>
+    <string name="wind_from">vítr %1$s</string>
+</resources>

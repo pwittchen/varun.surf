@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">sa sjevera</string>
+    <string name="direction_ne">sa sjeveroistoka</string>
+    <string name="direction_e">s istoka</string>
+    <string name="direction_se">s jugoistoka</string>
+    <string name="direction_s">s juga</string>
+    <string name="direction_sw">s jugozapada</string>
+    <string name="direction_w">sa zapada</string>
+    <string name="direction_nw">sa sjeverozapada</string>
+    <string name="direction_unknown">smjer vjetra nepoznat</string>
+    <string name="wind_from">vjetar %1$s</string>
+</resources>

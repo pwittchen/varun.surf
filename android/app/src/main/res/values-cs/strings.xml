@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spoty</string>
+    <string name="tab_favourites">Oblíbené</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_more">Další</string>
+    <string name="navigation_expand">Zobrazit navigaci</string>
+    <string name="navigation_collapse">Skrýt navigaci</string>
+
+    <string name="more_calculator">Kalkulačka kitu a prkna</string>
+    <string name="more_calculator_summary">Velikost kitu a prkna podle větru a tvé váhy</string>
+    <string name="more_alerts">Upozornění na vítr</string>
+    <string name="more_alerts_summary">Dozvíš se, když na tvých spotech fouká</string>
+    <string name="more_settings">Nastavení</string>
+    <string name="more_settings_summary">Motiv, jazyk, jednotky, mapa</string>
+    <string name="more_about">O aplikaci</string>
+    <string name="more_about_summary">Stav služby, zdroje dat, sponzoři</string>
+
+    <string name="shortcut_map_short">Mapa větru</string>
+    <string name="shortcut_map_long">Otevřít mapu větru</string>
+    <string name="shortcut_search_short">Hledat</string>
+    <string name="shortcut_search_long">Hledat spoty</string>
+</resources>

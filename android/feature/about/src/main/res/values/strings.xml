@@ -24,7 +24,7 @@
     <string name="section_sponsors">Sponsors</string>
     <string name="section_contact">Contact &amp; project</string>
     <string name="author">Made in 🇵🇱 by Piotr Wittchen</string>
-    <string name="contact_email">hello@varun.surf</string>
+    <string name="contact_email" translatable="false">hello@varun.surf</string>
     <string name="github">Source code on GitHub</string>
     <string name="suggest_spot">Suggest a new kite spot</string>
     <string name="suggest_spot_subject">New kite spot suggestion</string>

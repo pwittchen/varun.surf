@@ -114,7 +114,7 @@
     -> returns Mono<Spot>
 
   POST /api/v1/spots/{id}/analysis?language=<code>   (website: one language)
-  POST /api/v1/spots/{id}/analysis?lang=en|pl        (Android app: EN and PL together)
+  POST /api/v1/spots/{id}/analysis?lang=en|pl        (Android app up to 1.1.2: EN and PL together)
     -> SpotsController.generateAiAnalysis(id, language, lang)
     -> AggregatorService.generateAiAnalysis(id, language)
        or generateAiAnalysisInEnglishAndPolish(id, lang)
@@ -177,8 +177,8 @@ Spot
 ├─ currentConditions : CurrentConditions
 ├─ currentConditionsHistory : List<CurrentConditions> (12-hour history, 1-min intervals)
 ├─ aiAnalyses : Map<String, AiAnalysis(text, createdAt)> (by language code, read by the website)
-├─ aiAnalysisEn : String (optional, English summary for the Android app; EN and PL come as a pair or not at all)
-├─ aiAnalysisPl : String (optional, Polish summary for the Android app)
+├─ aiAnalysisEn : String (optional, English summary for the Android app up to 1.1.2; EN and PL come as a pair or not at all)
+├─ aiAnalysisPl : String (optional, Polish summary for the Android app up to 1.1.2)
 ├─ aiAnalysisEnCreatedAt : String (optional, ISO-8601 instant the English analysis was written at)
 ├─ aiAnalysisPlCreatedAt : String (optional, ISO-8601 instant the Polish analysis was written at)
 ├─ spotPhotoUrl : String (optional, spot photo from /images/spots/{wgId}.jpg)
@@ -505,10 +505,10 @@ Spots:
     - Response: Mono<Spot>
 
   POST /api/v1/spots/{id}/analysis?language=<code>
-    - The website's call: writes the spot's AI analysis in that one language and
+    - The call of the website and the Android app: writes the spot's AI analysis in that one language and
       answers with the spot carrying it in aiAnalyses; 400 for an unsupported code
   POST /api/v1/spots/{id}/analysis?lang=en|pl
-    - The Android app's call: writes English and Polish together, 503 when either
+    - The call of the Android app up to 1.1.2: writes English and Polish together, 503 when either
       fails. Its fields (aiAnalysisEn / aiAnalysisPl) are filled only as a pair
     - The only path that spends an LLM call on an analysis; nothing generates one
       in the background

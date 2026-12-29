@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spots</string>
+    <string name="favourites_title">Favoris</string>
+    <string name="search_hint">Chercher un spot…</string>
+
+    <string name="country_all">Tous les pays</string>
+    <string name="country_all_short">Tous</string>
+    <string name="country_sheet_title">Pays</string>
+    <string name="country_search_hint">Chercher un pays</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="many">%d de spots</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="sort_label">Trier</string>
+    <string name="sort_firing">Ça envoie</string>
+    <string name="sort_name">Nom</string>
+    <string name="sort_windiest_today">Plus ventés aujourd\'hui</string>
+    <string name="sort_distance">Distance</string>
+    <string name="filter_live">Live uniquement</string>
+
+    <string name="no_favourites_title">Pas encore de favoris</string>
+    <string name="no_favourites_message">Appuie sur ☆ sur un spot pour l\'ajouter à tes favoris.</string>
+    <string name="no_spots_title">Aucun spot trouvé</string>
+    <string name="no_spots_message">Essaie un autre pays ou désactive un filtre.</string>
+    <string name="clear_filters">Effacer les filtres</string>
+    <string name="offline_empty_title">Pas de connexion</string>
+    <string name="offline_empty_message">Connecte-toi une fois à internet pour charger les spots - ils restent ensuite disponibles hors ligne.</string>
+    <string name="loading_spots">On cherche le vent…</string>
+
+    <string name="reorder">Réorganiser</string>
+    <string name="reorder_done">Terminé</string>
+    <string name="drag_handle">Glisser pour déplacer %1$s</string>
+    <string name="move_up">Monter</string>
+    <string name="move_down">Descendre</string>
+    <string name="sponsors_title">Sponsors</string>
+    <string name="favourite_missing">Ce spot n\'existe plus</string>
+    <string name="remove">Retirer</string>
+</resources>

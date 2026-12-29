@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spots</string>
+    <string name="tab_favourites">Favorieten</string>
+    <string name="tab_map">Kaart</string>
+    <string name="tab_more">Meer</string>
+    <string name="navigation_expand">Navigatie tonen</string>
+    <string name="navigation_collapse">Navigatie verbergen</string>
+
+    <string name="more_calculator">Kite- en boardcalculator</string>
+    <string name="more_calculator_summary">Kite- en boardmaat voor de wind en jouw gewicht</string>
+    <string name="more_alerts">Windalarmen</string>
+    <string name="more_alerts_summary">Krijg een melding als het op jouw spots waait</string>
+    <string name="more_settings">Instellingen</string>
+    <string name="more_settings_summary">Thema, taal, eenheden, kaart</string>
+    <string name="more_about">Over de app</string>
+    <string name="more_about_summary">Servicestatus, databronnen, sponsors</string>
+
+    <string name="shortcut_map_short">Windkaart</string>
+    <string name="shortcut_map_long">Windkaart openen</string>
+    <string name="shortcut_search_short">Zoeken</string>
+    <string name="shortcut_search_long">Spots zoeken</string>
+</resources>

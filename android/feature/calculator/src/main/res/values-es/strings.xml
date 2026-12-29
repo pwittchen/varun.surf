@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Tamaño de cometa y tabla</string>
+    <string name="back">Atrás</string>
+    <string name="wind_speed_label">Viento (nudos)</string>
+    <string name="rider_weight_label">Peso del rider (kg)</string>
+    <string name="skill_level_label">Nivel y condiciones</string>
+    <string name="skill_level_placeholder">Elige nivel y condiciones</string>
+    <string name="skill_beginner_flat">Principiante - Agua plana</string>
+    <string name="skill_beginner_small">Principiante - Olas pequeñas</string>
+    <string name="skill_intermediate_flat">Intermedio - Agua plana</string>
+    <string name="skill_intermediate_medium">Intermedio - Olas medianas</string>
+    <string name="skill_advanced_flat">Avanzado - Agua plana</string>
+    <string name="skill_advanced_medium">Avanzado - Olas medianas</string>
+    <string name="skill_advanced_large">Avanzado - Olas grandes</string>
+    <string name="recommended_equipment">Material recomendado</string>
+    <string name="kite_size_label">Tamaño de cometa</string>
+    <string name="board_size_label">Tamaño de tabla</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (tabla de surf / direccional)</string>
+    <string name="calc_disclaimer">Son recomendaciones generales. El material adecuado puede variar según el modelo de cometa, el tipo de tabla y tus preferencias. Consulta siempre con riders con experiencia o instructores que conozcan las condiciones locales.</string>
+    <string name="prefilled_from_spot">Viento tomado del spot</string>
+
+    <string name="warning_invalid_wind_title">Velocidad del viento no válida</string>
+    <string name="warning_invalid_wind">Introduce una velocidad del viento entre 5 y 50 nudos.</string>
+    <string name="warning_invalid_weight_title">Peso no válido</string>
+    <string name="warning_invalid_weight">Introduce un peso entre 40 y 150 kg.</string>
+    <string name="warning_weight_low_title">Peso demasiado bajo</string>
+    <string name="warning_weight_low">Pesas demasiado poco y navegar puede ser peligroso. El kitesurf requiere un peso suficiente para tener control y seguridad.</string>
+    <string name="warning_skill_title">Falta el nivel</string>
+    <string name="warning_skill">Elige tu nivel y las condiciones.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">¡Quizá deberías perder algo de peso antes de meterte al agua!</string>
+    <string name="warning_extreme_title">¡Condiciones extremas!</string>
+    <string name="warning_extreme">Un viento de más de 40 nudos es extremadamente peligroso. Te recomendamos encarecidamente que NO entres al agua en estas condiciones. ¡Cuídate!</string>
+    <string name="warning_low_wind_title">Poco viento</string>
+    <string name="warning_low_wind">No hay viento suficiente para navegar con un equipo normal. Pero puedes probar con una tabla de kitefoil, ¡que va genial con poco viento!</string>
+    <string name="warning_waves_title">Viento insuficiente para olas</string>
+    <string name="warning_waves">Menos de 15 nudos no bastan para navegar con olas medianas o grandes. Las olas crean más resistencia y necesitas más potencia para mantener la velocidad y el control. Te recomendamos que no entres al agua en estas condiciones.</string>
+</resources>

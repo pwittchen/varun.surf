@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spotid</string>
+    <string name="favourites_title">Lemmikud</string>
+    <string name="search_hint">Otsi spotte…</string>
+
+    <string name="country_all">Kõik riigid</string>
+    <string name="country_all_short">Kõik</string>
+    <string name="country_sheet_title">Riik</string>
+    <string name="country_search_hint">Otsi riiki</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spott</item>
+        <item quantity="other">%d spotti</item>
+    </plurals>
+
+    <string name="sort_label">Järjesta</string>
+    <string name="sort_firing">Praegu puhub</string>
+    <string name="sort_name">Nimi</string>
+    <string name="sort_windiest_today">Täna tuuliseim</string>
+    <string name="sort_distance">Kaugus</string>
+    <string name="filter_live">Ilmajaamaga</string>
+
+    <string name="no_favourites_title">Lemmikuid veel pole</string>
+    <string name="no_favourites_message">Spoti lemmikutesse lisamiseks puuduta selle juures ☆.</string>
+    <string name="no_spots_title">Spotte ei leitud</string>
+    <string name="no_spots_message">Proovi mõnda teist riiki või lülita mõni filter välja.</string>
+    <string name="clear_filters">Tühjenda filtrid</string>
+    <string name="offline_empty_title">Ühendus puudub</string>
+    <string name="offline_empty_message">Spottide laadimiseks loo üks kord internetiühendus - edaspidi on need saadaval ka ilma selleta.</string>
+    <string name="loading_spots">Otsin tuult…</string>
+
+    <string name="reorder">Muuda järjekorda</string>
+    <string name="reorder_done">Valmis</string>
+    <string name="drag_handle">Lohista järjekorra muutmiseks: %1$s</string>
+    <string name="move_up">Liiguta üles</string>
+    <string name="move_down">Liiguta alla</string>
+    <string name="sponsors_title">Sponsorid</string>
+    <string name="favourite_missing">Seda spotti enam pole</string>
+    <string name="remove">Eemalda</string>
+</resources>

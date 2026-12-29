@@ -14,6 +14,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 import surf.varun.core.domain.AlertEvaluator
 import surf.varun.core.model.WindUnit
+import surf.varun.core.ui.inAppLanguage
 
 /** Posts wind alert notifications (channel "wind_alerts"). */
 object AlertNotifier {
@@ -22,11 +23,12 @@ object AlertNotifier {
     fun ensureChannel(context: Context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
         val manager = context.getSystemService(NotificationManager::class.java) ?: return
+        val localized = context.inAppLanguage()
         val channel = NotificationChannel(
             CHANNEL_ID,
-            context.getString(R.string.alert_channel_name),
+            localized.getString(R.string.alert_channel_name),
             NotificationManager.IMPORTANCE_DEFAULT,
-        ).apply { description = context.getString(R.string.alert_channel_description) }
+        ).apply { description = localized.getString(R.string.alert_channel_description) }
         manager.createNotificationChannel(channel)
     }
 
@@ -69,16 +71,17 @@ object AlertNotifier {
                 .putExtra(MuteAlertReceiver.EXTRA_ALERT_ID, alertId),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
-        val body = AlertMessages.body(context, hit, unit)
+        val localized = context.inAppLanguage()
+        val body = AlertMessages.body(localized, hit, unit)
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_wind)
-            .setContentTitle(AlertMessages.title(context, hit))
+            .setContentTitle(AlertMessages.title(localized, hit))
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))
             .setContentIntent(open)
             .setAutoCancel(true)
             .setCategory(NotificationCompat.CATEGORY_RECOMMENDATION)
-            .addAction(0, context.getString(R.string.alert_mute_today), mute)
+            .addAction(0, localized.getString(R.string.alert_mute_today), mute)
             .build()
         try {
             NotificationManagerCompat.from(context).notify(notificationId(alertId), notification)

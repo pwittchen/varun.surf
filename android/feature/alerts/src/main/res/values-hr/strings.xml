@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Upozorenja na vjetar</string>
+    <string name="alerts_empty_title">Još nema upozorenja na vjetar</string>
+    <string name="alerts_empty_message">Dobit ćeš obavijest kad vjetar na spotu dosegne brzinu koju želiš - uživo s postaje ili prema prognozi.</string>
+    <string name="alerts_create">Novo upozorenje</string>
+    <string name="alerts_enabled_description">Upozorenje za %1$s uključeno</string>
+    <string name="alerts_delete">Izbriši upozorenje</string>
+    <string name="alerts_deleted">Upozorenje izbrisano</string>
+    <string name="alerts_undo">Poništi</string>
+    <string name="alerts_muted_until">Utišano do %1$s</string>
+    <string name="alerts_notifications_off">Obavijesti su isključene za varun.surf pa upozorenja ne mogu stići do tebe. Uključi ih u postavkama sustava.</string>
+    <string name="alerts_open_settings">Postavke</string>
+    <string name="back">Natrag</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">bilo koji smjer</string>
+    <string name="alert_trigger_live">postaja uživo</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">prognoza, sljedeći %d dan</item>
+        <item quantity="few">prognoza, sljedeća %d dana</item>
+        <item quantity="other">prognoza, sljedećih %d dana</item>
+    </plurals>
+
+    <string name="editor_new_title">Novo upozorenje na vjetar</string>
+    <string name="editor_edit_title">Uredi upozorenje na vjetar</string>
+    <string name="editor_save">Spremi</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Traži spot</string>
+    <string name="editor_change_spot">Promijeni</string>
+    <string name="editor_min_wind">Najslabiji vjetar: %1$s</string>
+    <string name="editor_max_wind_toggle">Gornja granica</string>
+    <string name="editor_max_wind">Najjači vjetar: %1$s</string>
+    <string name="editor_directions">Smjerovi vjetra</string>
+    <string name="editor_directions_hint">Ako ništa nije odabrano, vrijedi bilo koji smjer. Unaprijed ispunjeno prema najboljem vjetru za spot.</string>
+    <string name="editor_any">Bilo koji</string>
+    <string name="editor_trigger">Obavijesti prema</string>
+    <string name="editor_trigger_forecast">Prognoza</string>
+    <string name="editor_trigger_live">Postaja uživo</string>
+    <string name="editor_trigger_forecast_hint">Bilo koji dnevni sat (06:00-21:00 na spotu) u razdoblju prognoze koji dovoljno dugo ispunjava uvjet. Najviše jedna obavijest dnevno.</string>
+    <string name="editor_trigger_live_hint">Meteorološka postaja na spotu mjeri trenutačni vjetar. Provjera svakih 15 minuta, najviše jedna obavijest svaka 3 sata.</string>
+    <string name="editor_no_live_station">Ovaj spot nema postaju uživo - koristi upozorenje prema prognozi.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Sljedeći %d dan</item>
+        <item quantity="few">Sljedeća %d dana</item>
+        <item quantity="other">Sljedećih %d dana</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Najmanje %d sat</item>
+        <item quantity="few">Najmanje %d sata zaredom</item>
+        <item quantity="other">Najmanje %d sati zaredom</item>
+    </plurals>
+    <string name="editor_quiet_hours">Tihi sati</string>
+    <string name="editor_quiet_from">Od</string>
+    <string name="editor_quiet_to">Do</string>
+    <string name="editor_decrease">Smanji</string>
+    <string name="editor_increase">Povećaj</string>
+    <string name="editor_error_spot">Prvo odaberi spot</string>
+    <string name="editor_error_range">Maksimum ne smije biti manji od minimuma</string>
+    <string name="editor_permission_title">Obavijesti su blokirane</string>
+    <string name="editor_permission_message">Upozorenje je spremljeno, ali Android neće prikazivati njegove obavijesti dok ih ne dopustiš za varun.surf u postavkama sustava.</string>
+    <string name="editor_ok">U redu</string>
+
+    <string name="alert_channel_name">Upozorenja na vjetar</string>
+    <string name="alert_channel_description">Kad vjetar na spotu odgovara nekom od tvojih upozorenja</string>
+    <string name="alert_live_title">%1$s: puše!</string>
+    <string name="alert_forecast_title">%1$s: puhat će</string>
+    <string name="alert_live_body">%1$s: puše - %2$s %3$s %4$s (udari %5$s)</string>
+    <string name="alert_forecast_body">%4$s: puhat će %1$s %2$s-%3$s, do %5$s %6$s</string>
+    <string name="alert_mute_today">Utišaj danas</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Søk etter spotter eller land</string>
+    <string name="search_back">Tilbake</string>
+    <string name="search_clear">Tøm</string>
+    <string name="recent_searches">Siste søk</string>
+    <string name="recent_spots">Sist vist</string>
+    <string name="results">Resultater</string>
+    <string name="clear_history">Tøm historikken</string>
+    <string name="no_results_title">Fant ingen spotter</string>
+    <string name="no_results_message">Ingen treff på \"%1$s\". Prøv et kortere navn eller et land.</string>
+    <string name="no_spots_cached">Spottene lastes når du er på nett.</string>
+</resources>

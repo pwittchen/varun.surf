@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spots</string>
+    <string name="tab_favourites">Favoriten</string>
+    <string name="tab_map">Karte</string>
+    <string name="tab_more">Mehr</string>
+    <string name="navigation_expand">Navigation einblenden</string>
+    <string name="navigation_collapse">Navigation ausblenden</string>
+
+    <string name="more_calculator">Kite- &amp; Boardrechner</string>
+    <string name="more_calculator_summary">Kite- und Boardgröße passend zu Wind und Gewicht</string>
+    <string name="more_alerts">Windalarme</string>
+    <string name="more_alerts_summary">Benachrichtigung, wenn es an deinen Spots ballert</string>
+    <string name="more_settings">Einstellungen</string>
+    <string name="more_settings_summary">Design, Sprache, Einheiten, Karte</string>
+    <string name="more_about">Über die App</string>
+    <string name="more_about_summary">Service-Status, Datenquellen, Sponsoren</string>
+
+    <string name="shortcut_map_short">Windkarte</string>
+    <string name="shortcut_map_long">Windkarte öffnen</string>
+    <string name="shortcut_search_short">Suchen</string>
+    <string name="shortcut_search_long">Spots suchen</string>
+</resources>

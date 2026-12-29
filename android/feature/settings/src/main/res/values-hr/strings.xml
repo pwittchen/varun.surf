@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Postavke</string>
+    <string name="back">Natrag</string>
+
+    <string name="section_appearance">Izgled</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Zadano u sustavu</string>
+    <string name="theme_light">Svijetla</string>
+    <string name="theme_dark">Tamna</string>
+    <string name="dynamic_color">Dinamične boje</string>
+    <string name="dynamic_color_summary">Koristi boje s tvoje pozadine</string>
+    <string name="language">Jezik</string>
+    <string name="language_system">Zadano u sustavu</string>
+    <string name="density">Gustoća kartica</string>
+    <string name="density_comfortable">Udobna</string>
+    <string name="density_compact">Kompaktna</string>
+    <string name="table_density">Gustoća tablice</string>
+    <string name="start_tab">Zaslon pri pokretanju</string>
+    <string name="start_auto">Favoriti ako ih imaš, inače spotovi</string>
+    <string name="start_spots">Spotovi</string>
+    <string name="start_favourites">Favoriti</string>
+    <string name="start_map">Karta</string>
+
+    <string name="section_units">Jedinice</string>
+    <string name="wind_unit">Vjetar</string>
+    <string name="wind_knots">Čvorovi (kts)</string>
+    <string name="wind_ms">Metri u sekundi (m/s)</string>
+    <string name="wind_kmh">Kilometri na sat (km/h)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatura</string>
+    <string name="temperature_c">Celzijus (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Prognoza i karta</string>
+    <string name="remember_model">Zapamti model prognoze</string>
+    <string name="remember_model_summary">Otvori svaki spot sa zadnjim odabranim modelom</string>
+    <string name="fade_off_direction">Priguši sate s lošim smjerom</string>
+    <string name="fade_off_direction_summary">Priguši u prognozi sate kad vjetar ne puše iz najboljih smjerova za spot</string>
+    <string name="show_kite_size">Predložena veličina kitea</string>
+    <string name="show_kite_size_summary">Redak u tablici prognoze s veličinom kitea za udare u svakom satu, prema tvojoj težini iz kalkulatora</string>
+    <string name="timeline_reach">Vremenska crta karte</string>
+    <string name="timeline_five_days">5 dana</string>
+    <string name="timeline_full">Cijela prognoza</string>
+    <string name="particles">Čestice polja vjetra</string>
+    <string name="particles_auto">Automatski</string>
+    <string name="particles_low">Malo</string>
+    <string name="particles_high">Puno</string>
+    <string name="particles_off">Isključeno</string>
+
+    <string name="section_privacy">Lokacija i obavijesti</string>
+    <string name="use_location">Koristi moju lokaciju</string>
+    <string name="use_location_summary">Udaljenosti i spotovi u blizini. Tvoja lokacija nikad ne napušta mobitel.</string>
+    <string name="notifications">Obavijesti</string>
+    <string name="notifications_summary">Upravljaj obavijestima o vjetru u postavkama sustava</string>
+
+    <string name="section_data">Podaci</string>
+    <string name="clear_cache">Očisti predmemoriju</string>
+    <string name="clear_cache_summary">Izbriši spremljene prognoze, slike i pločice karte. Favoriti i upozorenja ostaju.</string>
+    <string name="clear_cache_confirm">Očistiti predmemoriju?</string>
+    <string name="clear_cache_done">Predmemorija je očišćena</string>
+    <string name="clear">Očisti</string>
+    <string name="cancel">Odustani</string>
+</resources>

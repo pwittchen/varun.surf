@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spotter</string>
+    <string name="favourites_title">Favoritter</string>
+    <string name="search_hint">Søk etter spotter…</string>
+
+    <string name="country_all">Alle land</string>
+    <string name="country_all_short">Alle</string>
+    <string name="country_sheet_title">Land</string>
+    <string name="country_search_hint">Finn et land</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spotter</item>
+    </plurals>
+
+    <string name="sort_label">Sorter</string>
+    <string name="sort_firing">Blåser nå</string>
+    <string name="sort_name">Navn</string>
+    <string name="sort_windiest_today">Mest vind i dag</string>
+    <string name="sort_distance">Avstand</string>
+    <string name="filter_live">Bare live</string>
+
+    <string name="no_favourites_title">Ingen favoritter ennå</string>
+    <string name="no_favourites_message">Trykk på ☆ ved en spot for å legge den til i favorittene dine.</string>
+    <string name="no_spots_title">Fant ingen spotter</string>
+    <string name="no_spots_message">Prøv et annet land eller slå av et filter.</string>
+    <string name="clear_filters">Fjern filtre</string>
+    <string name="offline_empty_title">Ingen forbindelse</string>
+    <string name="offline_empty_message">Koble til internett én gang for å laste spottene - etterpå er de tilgjengelige uten nett.</string>
+    <string name="loading_spots">Leter etter vinden…</string>
+
+    <string name="reorder">Endre rekkefølge</string>
+    <string name="reorder_done">Ferdig</string>
+    <string name="drag_handle">Dra for å flytte %1$s</string>
+    <string name="move_up">Flytt opp</string>
+    <string name="move_down">Flytt ned</string>
+    <string name="sponsors_title">Sponsorer</string>
+    <string name="favourite_missing">Denne spoten finnes ikke lenger</string>
+    <string name="remove">Fjern</string>
+</resources>

@@ -35,6 +35,7 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import surf.varun.core.ui.Format
+import surf.varun.core.ui.inAppLanguage
 
 /** The favourites, strongest wind first (spec 6.8). */
 class FavouritesWidget : GlanceAppWidget() {
@@ -68,7 +69,7 @@ class FavouritesWidgetReceiver : GlanceAppWidgetReceiver() {
 
 @Composable
 private fun FavouritesContent(data: FavouritesWidgetData) {
-    val context = LocalContext.current
+    val context = LocalContext.current.inAppLanguage()
     val unit = Format.windUnitLabel(context, data.windUnit)
     Column(
         GlanceModifier

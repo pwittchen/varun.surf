@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spots</string>
+    <string name="tab_favourites">Favoris</string>
+    <string name="tab_map">Carte</string>
+    <string name="tab_more">Plus</string>
+    <string name="navigation_expand">Afficher la navigation</string>
+    <string name="navigation_collapse">Masquer la navigation</string>
+
+    <string name="more_calculator">Calculateur d\'aile et de planche</string>
+    <string name="more_calculator_summary">Taille d\'aile et de planche selon le vent et ton poids</string>
+    <string name="more_alerts">Alertes de vent</string>
+    <string name="more_alerts_summary">Sois prévenu quand ça envoie sur tes spots</string>
+    <string name="more_settings">Réglages</string>
+    <string name="more_settings_summary">Thème, langue, unités, carte</string>
+    <string name="more_about">À propos</string>
+    <string name="more_about_summary">État du service, sources de données, sponsors</string>
+
+    <string name="shortcut_map_short">Carte vent</string>
+    <string name="shortcut_map_long">Ouvrir la carte du vent</string>
+    <string name="shortcut_search_short">Chercher</string>
+    <string name="shortcut_search_long">Chercher un spot</string>
+</resources>

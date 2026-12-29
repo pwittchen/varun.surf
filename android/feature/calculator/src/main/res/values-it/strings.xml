@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Misura kite e tavola</string>
+    <string name="back">Indietro</string>
+    <string name="wind_speed_label">Velocità del vento (nodi)</string>
+    <string name="rider_weight_label">Peso del rider (kg)</string>
+    <string name="skill_level_label">Livello e condizioni</string>
+    <string name="skill_level_placeholder">Scegli livello e condizioni</string>
+    <string name="skill_beginner_flat">Principiante - Acqua piatta</string>
+    <string name="skill_beginner_small">Principiante - Onde piccole</string>
+    <string name="skill_intermediate_flat">Intermedio - Acqua piatta</string>
+    <string name="skill_intermediate_medium">Intermedio - Onde medie</string>
+    <string name="skill_advanced_flat">Avanzato - Acqua piatta</string>
+    <string name="skill_advanced_medium">Avanzato - Onde medie</string>
+    <string name="skill_advanced_large">Avanzato - Onde grandi</string>
+    <string name="recommended_equipment">Attrezzatura consigliata</string>
+    <string name="kite_size_label">Misura kite</string>
+    <string name="board_size_label">Misura tavola</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surfino / direzionale)</string>
+    <string name="calc_disclaimer">Questi sono consigli generali. La scelta dell\'attrezzatura può variare in base al modello di kite, al tipo di tavola e alle preferenze personali. Per le condizioni locali chiedi sempre a rider esperti o istruttori.</string>
+    <string name="prefilled_from_spot">Vento preso dallo spot</string>
+
+    <string name="warning_invalid_wind_title">Velocità del vento non valida</string>
+    <string name="warning_invalid_wind">Inserisci una velocità del vento valida, tra 5 e 50 nodi.</string>
+    <string name="warning_invalid_weight_title">Peso del rider non valido</string>
+    <string name="warning_invalid_weight">Inserisci un peso valido, tra 40 e 150 kg.</string>
+    <string name="warning_weight_low_title">Peso troppo basso</string>
+    <string name="warning_weight_low">Il tuo peso è troppo basso e uscire può essere pericoloso. Nel kitesurf serve un peso sufficiente per avere controllo e sicurezza.</string>
+    <string name="warning_skill_title">Livello obbligatorio</string>
+    <string name="warning_skill">Scegli il tuo livello e le condizioni.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Forse dovresti perdere un po\' di peso prima di entrare in acqua!</string>
+    <string name="warning_extreme_title">Condizioni estreme!</string>
+    <string name="warning_extreme">Il vento oltre i 40 nodi è estremamente pericoloso. Ti sconsigliamo vivamente di entrare in acqua in queste condizioni. Non rischiare!</string>
+    <string name="warning_low_wind_title">Vento leggero</string>
+    <string name="warning_low_wind">Non c\'è abbastanza vento per uscire con l\'attrezzatura classica. Puoi però provare con una tavola da kitefoil, che va alla grande con vento leggero!</string>
+    <string name="warning_waves_title">Vento insufficiente per le onde</string>
+    <string name="warning_waves">Sotto i 15 nodi il vento non basta per uscire con onde medie o grandi. Le onde creano ulteriore resistenza e serve più potenza per mantenere velocità e controllo. Ti sconsigliamo di entrare in acqua in queste condizioni.</string>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Tilbage</string>
+    <string name="more_actions">Flere handlinger</string>
+    <string name="kite_size_description">Kiteberegner</string>
+
+    <string name="section_now">Nu</string>
+    <string name="section_forecast">Prognose</string>
+    <string name="section_ai">AI-analyse</string>
+    <string name="section_about">Om spottet</string>
+    <string name="section_location">Placering</string>
+    <string name="section_links">Links</string>
+    <string name="section_sponsors">Spottets sponsorer</string>
+
+    <string name="wind">Vind</string>
+    <string name="gusts">Vindstød</string>
+    <string name="direction">Retning</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">uden for spottets bedste vindretninger</string>
+    <string name="off_direction_note">I de nedtonede timer kommer vinden ikke fra spottets bedste retninger:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Regn</string>
+    <string name="clouds">Skyer</string>
+    <string name="pressure">Lufttryk</string>
+    <string name="wave">Bølger</string>
+    <string name="wave_period">Periode</string>
+    <string name="wave_direction">Bølgeretn.</string>
+    <string name="time">Tid</string>
+    <string name="reading_age">Målt %1$s</string>
+    <string name="stale_reading">Forældet måling - %1$s</string>
+    <string name="history_title">Seneste 12 timer</string>
+    <string name="history_description">Livevind de seneste 12 timer, fra %1$s til %2$s: %3$s</string>
+    <string name="history_too_short">Endnu ikke nok livemålinger til en graf</string>
+    <string name="gusting">vindstød %1$s</string>
+
+    <string name="model">Model</string>
+    <string name="models_loading">Henter modeller…</string>
+    <string name="model_sheet_title">Prognosemodel</string>
+    <string name="windy_days">Dage med vind</string>
+    <string name="view_table">Tabel</string>
+    <string name="view_chart">Graf</string>
+    <string name="no_windy_days">Ingen dage med vind!</string>
+    <string name="no_hourly_forecast">Timeprognosen indlæses…</string>
+    <string name="chart_description">Graf over vind og vindstød time for time</string>
+
+    <string name="ai_disclaimer">⚠️ Disse data er genereret af AI og kan indeholde fejl eller forkerte oplysninger! De kan også være forældede: For at holde omkostningerne nede genereres analysen på forespørgsel og gælder i 24 timer, mens selve prognosen opdateres hver 3. time.</string>
+    <string name="ai_generated_at">Genereret: %1$s</string>
+    <string name="ai_generate_button">Generér AI-analyse</string>
+    <string name="ai_generating">Genererer AI-analyse…</string>
+    <string name="ai_error">AI-analysen kunne ikke genereres. Prøv igen senere.</string>
+    <string name="ai_modal_title">Generér AI-analyse</string>
+    <string name="ai_modal_question">Er du sikker på, at du vil generere analysen?</string>
+    <string name="ai_modal_hint">Det koster et AI-kald at skrive analysen, så den genereres på forespørgsel og gælder i 24 timer. Den deles med alle, der besøger spottet. Den skrives kun på det sprog, der er valgt i appen, og skifter du sprog, kan du generere den igen. Den dukker op her i stedet for denne knap.</string>
+    <string name="ai_report">Rapportér analysen</string>
+    <string name="ai_report_subject">Rapport: AI-analyse for %1$s</string>
+    <string name="ai_report_body">Hvad er der galt med denne analyse?\n\n\n---\nSpot: %1$s (%2$s)\nGenereret: %3$s\n\n%4$s</string>
+    <string name="cancel">Annuller</string>
+    <string name="generate">Generér</string>
+
+    <string name="info_type">Spottype</string>
+    <string name="info_best_wind">Bedste vind</string>
+    <string name="info_water_temp">Vandtemperatur</string>
+    <string name="info_experience">Niveau</string>
+    <string name="info_launch">Startsted</string>
+    <string name="info_hazards">Farer</string>
+    <string name="info_season">Sæson</string>
+
+    <string name="coordinates">Koordinater</string>
+    <string name="copy_coordinates">Kopiér koordinater</string>
+    <string name="coordinates_copied">Koordinater kopieret</string>
+    <string name="map_attribution">Kortfliser © Esri - Kilde: Esri, Maxar, Earthstar Geographics og GIS User Community</string>
+    <string name="mini_map_description">Kort over spottets placering</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webcam</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Data opdateret %1$s</string>
+
+    <string name="not_found_title">Dette spot findes ikke længere</string>
+    <string name="not_found_message">Det er fjernet fra varun.surf. Du kan fjerne det fra dine favoritter og alarmer.</string>
+    <string name="not_found_remove">Fjern fra favoritter og alarmer</string>
+    <string name="not_found_removed">Fjernet</string>
+    <string name="offline_title">Du er offline</string>
+    <string name="offline_message">Dette spot er ikke gemt på enheden endnu. Opret forbindelse til internettet for at indlæse det.</string>
+    <string name="error_title">Kunne ikke indlæse spottet</string>
+    <string name="error_message">Noget gik galt, da spottet skulle indlæses. Prøv igen om lidt.</string>
+    <string name="loading">Tjekker forholdene på spottet…</string>
+</resources>

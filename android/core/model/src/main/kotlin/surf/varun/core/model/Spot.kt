@@ -15,8 +15,8 @@ data class Spot(
     val liveHistory: List<LiveConditions> = emptyList(),
     val daily: List<ForecastEntry> = emptyList(),
     val hourly: List<ForecastEntry> = emptyList(),
-    val aiAnalysisEn: AiAnalysis? = null,
-    val aiAnalysisPl: AiAnalysis? = null,
+    /** The valid AI analyses by language code; each language is generated on its own. */
+    val aiAnalyses: Map<String, AiAnalysis> = emptyMap(),
     val info: SpotInfo? = null,
     val infoPl: SpotInfo? = null,
     val sponsors: List<Sponsor> = emptyList(),

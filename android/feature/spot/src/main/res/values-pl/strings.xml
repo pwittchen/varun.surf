@@ -45,13 +45,12 @@
 
     <string name="ai_disclaimer">⚠️ Te dane są generowane przez AI i mogą zawierać błędy lub nieprawidłowe informacje! Mogą być też nieaktualne: dla optymalizacji kosztów analiza jest generowana na żądanie i jest ważna przez 24 godziny, a sama prognoza jest aktualizowana co 3 godziny.</string>
     <string name="ai_generated_at">Wygenerowano: %1$s</string>
-    <string name="ai_other_language">po angielsku</string>
     <string name="ai_generate_button">Generuj analizę AI</string>
     <string name="ai_generating">Generowanie analizy AI…</string>
     <string name="ai_error">Nie udało się wygenerować analizy AI. Spróbuj ponownie później.</string>
     <string name="ai_modal_title">Generuj analizę AI</string>
     <string name="ai_modal_question">Czy na pewno chcesz wygenerować analizę?</string>
-    <string name="ai_modal_hint">Napisanie analizy kosztuje wywołanie AI, dlatego jest generowana na żądanie i jest ważna przez 24 godziny. Widzą ją wszyscy odwiedzający spot, a powstaje od razu po polsku i po angielsku, więc zmiana języka nadal działa. Pojawi się w tym miejscu, zamiast tego przycisku.</string>
+    <string name="ai_modal_hint">Napisanie analizy kosztuje wywołanie AI, dlatego jest generowana na żądanie i jest ważna przez 24 godziny. Widzą ją wszyscy odwiedzający spot. Powstaje tylko w języku ustawionym w aplikacji, a po zmianie języka można ją wygenerować ponownie. Pojawi się w tym miejscu, zamiast tego przycisku.</string>
     <string name="ai_report">Zgłoś analizę</string>
     <string name="ai_report_subject">Zgłoszenie: analiza AI dla %1$s</string>
     <string name="ai_report_body">Co jest nie tak z tą analizą?\n\n\n---\nSpot: %1$s (%2$s)\nWygenerowano: %3$s\n\n%4$s</string>

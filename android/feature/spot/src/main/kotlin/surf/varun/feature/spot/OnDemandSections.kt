@@ -23,10 +23,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import surf.varun.core.data.repository.OnDemandState
-import surf.varun.core.designsystem.component.InfoChip
 import surf.varun.core.model.Spot
 import surf.varun.core.ui.Format
 import surf.varun.core.ui.Intents
+import surf.varun.core.ui.appLanguageCode
 import surf.varun.core.ui.localizedAnalysis
 
 /** Section 3: the AI analysis, or the button that pays for one (spec 5.3.3, 6.5). */
@@ -37,13 +37,8 @@ internal fun AiSection(state: SpotUiState, actions: SpotActions) {
     val analysis = spot.localizedAnalysis()
     SectionCard(stringResource(R.string.section_ai)) {
         if (analysis != null) {
-            val (text, otherLanguage) = analysis
-            if (otherLanguage) {
-                InfoChip(stringResource(R.string.ai_other_language))
-                Spacer(Modifier.height(8.dp))
-            }
-            Text(text.text, style = MaterialTheme.typography.bodyMedium)
-            text.createdAt?.let {
+            Text(analysis.text, style = MaterialTheme.typography.bodyMedium)
+            analysis.createdAt?.let {
                 Spacer(Modifier.height(8.dp))
                 Text(
                     stringResource(R.string.ai_generated_at, Format.instant(context, it)),
@@ -57,15 +52,15 @@ internal fun AiSection(state: SpotUiState, actions: SpotActions) {
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            val generatedAt = text.createdAt?.let { Format.instant(context, it) } ?: "-"
+            val generatedAt = analysis.createdAt?.let { Format.instant(context, it) } ?: "-"
             ReportButton(
                 label = stringResource(R.string.ai_report),
                 subject = stringResource(R.string.ai_report_subject, spot.name),
-                body = stringResource(R.string.ai_report_body, spot.name, spotUrl(spot), generatedAt, text.text),
+                body = stringResource(R.string.ai_report_body, spot.name, spotUrl(spot), generatedAt, analysis.text),
             )
         } else {
             PaidButton(
-                state = state.analysisState,
+                state = state.analysisStates[appLanguageCode()] ?: OnDemandState.Idle,
                 label = stringResource(R.string.ai_generate_button),
                 running = stringResource(R.string.ai_generating),
                 error = stringResource(R.string.ai_error),

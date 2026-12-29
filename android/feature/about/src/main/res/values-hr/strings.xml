@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">O aplikaciji</string>
+    <string name="back">Natrag</string>
+    <string name="about_description">VARUN.SURF objedinjuje kite spotove, vremenske prognoze i vjetar uživo za kitesurfere iz cijelog svijeta. Cilj je projekta promovirati sportove na vodi i tjelesnu aktivnost te potaknuti ljude da otkrivaju nova mjesta.</string>
+    <string name="app_version">Verzija aplikacije</string>
+    <string name="section_status">Status servisa</string>
+    <string name="status_up">Svi sustavi rade</string>
+    <string name="status_down">Otkriveni problemi u servisu</string>
+    <string name="status_unreachable">Povezivanje nije moguće</string>
+    <string name="backend_version">Verzija backenda</string>
+    <string name="uptime">Vrijeme rada</string>
+    <string name="started">Pokrenuto</string>
+    <string name="spots_count">Spotovi</string>
+    <string name="countries_count">Zemlje</string>
+    <string name="live_stations_count">Postaje uživo</string>
+    <string name="forecast_sweep">Osvježavanje prognoza</string>
+    <string name="forecast_sweep_running">U tijeku: %1$d / %2$d spotova</string>
+    <string name="forecast_sweep_done">Zadnji put završeno %1$s</string>
+    <string name="section_sources">Izvori podataka</string>
+    <string name="sources_forecasts">Prognoze</string>
+    <string name="sources_live">Postaje uživo</string>
+    <string name="sources_spots">Podaci o spotovima</string>
+    <string name="section_sponsors">Sponzori</string>
+    <string name="section_contact">Kontakt i projekt</string>
+    <string name="author">U 🇵🇱 izradio Piotr Wittchen</string>
+    <string name="github">Izvorni kod na GitHubu</string>
+    <string name="suggest_spot">Predloži novi kite spot</string>
+    <string name="suggest_spot_subject">Prijedlog novog kite spota</string>
+    <string name="website">varun.surf na webu</string>
+    <string name="section_privacy">Privatnost</string>
+    <string name="privacy_policy">Pravila privatnosti</string>
+    <string name="privacy_text">Aplikacija ne prikuplja osobne podatke: nema korisničkih računa, analitike, oglasa ni prijava rušenja. Favoriti, upozorenja i postavke ostaju na ovom mobitelu. Tvoja lokacija, ako je dopustiš, koristi se samo na mobitelu za izračun udaljenosti i nikad se nikamo ne šalje. Backend izdaje funkcionalni kolačić sesije koji te ne identificira.</string>
+    <string name="licences">Licence otvorenog koda</string>
+    <string name="licences_summary">Biblioteke na kojima je izrađena aplikacija</string>
+    <string name="map_data">Podaci karte © suradnici OpenStreetMapa, pločice OpenFreeMap</string>
+</resources>

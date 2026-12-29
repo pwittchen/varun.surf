@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Info</string>
+    <string name="back">Indietro</string>
+    <string name="about_description">VARUN.SURF riunisce spot, previsioni meteo e vento live per kitesurfer di tutto il mondo. L\'obiettivo del progetto è promuovere gli sport acquatici e l\'attività fisica e invogliare le persone a scoprire posti nuovi.</string>
+    <string name="app_version">Versione dell\'app</string>
+    <string name="section_status">Stato del servizio</string>
+    <string name="status_up">Tutti i sistemi operativi</string>
+    <string name="status_down">Rilevati problemi nel servizio</string>
+    <string name="status_unreachable">Connessione non riuscita</string>
+    <string name="backend_version">Versione del server</string>
+    <string name="uptime">Attivo da</string>
+    <string name="started">Avviato</string>
+    <string name="spots_count">Spot</string>
+    <string name="countries_count">Paesi</string>
+    <string name="live_stations_count">Stazioni live</string>
+    <string name="forecast_sweep">Aggiornamento previsioni</string>
+    <string name="forecast_sweep_running">In corso: %1$d / %2$d spot</string>
+    <string name="forecast_sweep_done">Ultimo completato %1$s</string>
+    <string name="section_sources">Fonti dei dati</string>
+    <string name="sources_forecasts">Previsioni</string>
+    <string name="sources_live">Stazioni live</string>
+    <string name="sources_spots">Dati sugli spot</string>
+    <string name="section_sponsors">Sponsor</string>
+    <string name="section_contact">Contatti e progetto</string>
+    <string name="author">Fatto in 🇵🇱 da Piotr Wittchen</string>
+    <string name="github">Codice sorgente su GitHub</string>
+    <string name="suggest_spot">Suggerisci un nuovo spot</string>
+    <string name="suggest_spot_subject">Suggerimento per un nuovo spot</string>
+    <string name="website">varun.surf sul web</string>
+    <string name="section_privacy">Privacy</string>
+    <string name="privacy_policy">Informativa sulla privacy</string>
+    <string name="privacy_text">L\'app non raccoglie dati personali: niente account, analisi, pubblicità o segnalazione dei crash. Preferiti, avvisi e impostazioni restano su questo telefono. La tua posizione, se la consenti, viene usata solo sul telefono per calcolare le distanze e non viene mai inviata da nessuna parte. Il server rilascia un cookie di sessione tecnico che non ti identifica.</string>
+    <string name="licences">Licenze open source</string>
+    <string name="licences_summary">Le librerie usate da questa app</string>
+    <string name="map_data">Dati della mappa © contributori di OpenStreetMap, tile di OpenFreeMap</string>
+</resources>

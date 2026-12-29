@@ -18,7 +18,6 @@ import surf.varun.core.data.repository.CachedWindTimelineRepository
 import surf.varun.core.data.repository.NetworkOnDemandRepository
 import surf.varun.core.data.repository.NetworkServiceRepository
 import surf.varun.core.data.repository.OfflineFirstSpotsRepository
-import surf.varun.core.data.repository.OnDemandKind
 import surf.varun.core.data.repository.OnDemandState
 import surf.varun.core.data.repository.RoomAlertsRepository
 import surf.varun.core.data.repository.RoomFavouritesRepository
@@ -130,31 +129,35 @@ class RepositoriesTest {
     @Test
     fun paidCallsAreSingleFlightAndWriteTheResult() = runBlocking<Unit> {
         spots.refreshSpots()
-        val analysed = Fixtures.spot.replace("\"aiAnalysisEn\":null", "\"aiAnalysisEn\":\"Windy weekend\"")
+        val analysed = Fixtures.spot.replace(
+            "\"aiAnalysisEn\":null",
+            "\"aiAnalysisEn\":null,\"aiAnalyses\":{\"de\":{\"text\":\"Windiges Wochenende\",\"createdAt\":\"2026-12-29T10:00:00Z\"}}",
+        )
         backend.overrides["/api/v1/spots/${Fixtures.SPOT_ID}/analysis"] = {
             Thread.sleep(200)
             backend.ok(analysed)
         }
         val repo = NetworkOnDemandRepository(backend.dataSource, db.spotDao(), CoroutineScope(SupervisorJob() + Dispatchers.IO))
-        val first = repo.generateAnalysis(Fixtures.SPOT_ID, "en")
-        val second = repo.generateAnalysis(Fixtures.SPOT_ID, "en")
+        val first = repo.generateAnalysis(Fixtures.SPOT_ID, "de")
+        val second = repo.generateAnalysis(Fixtures.SPOT_ID, "de")
         assertThat(second).isSameInstanceAs(first)
-        assertThat(repo.state(Fixtures.SPOT_ID, OnDemandKind.AI_ANALYSIS).first()).isEqualTo(OnDemandState.Running)
+        assertThat(repo.analysisStates(Fixtures.SPOT_ID).first()["de"]).isEqualTo(OnDemandState.Running)
         assertThat(first.await().isSuccess).isTrue()
         assertThat(backend.count("/api/v1/spots/${Fixtures.SPOT_ID}/analysis")).isEqualTo(1)
         val spot = spots.observeSpot(Fixtures.SPOT_ID, "gfs").filterNotNull().first()
-        assertThat(spot.aiAnalysisEn!!.text).isEqualTo("Windy weekend")
-        assertThat(repo.state(Fixtures.SPOT_ID, OnDemandKind.AI_ANALYSIS).first()).isEqualTo(OnDemandState.Succeeded)
+        assertThat(spot.aiAnalyses.keys).containsExactly("de")
+        assertThat(spot.aiAnalyses.getValue("de").text).isEqualTo("Windiges Wochenende")
+        assertThat(repo.analysisStates(Fixtures.SPOT_ID).first()["de"]).isEqualTo(OnDemandState.Succeeded)
     }
 
     @Test
     fun paidCallFailureIsReportedNotRetried() = runBlocking<Unit> {
         backend.overrides["/api/v1/spots/${Fixtures.SPOT_ID}/analysis"] = { MockResponse.Builder().code(503).build() }
         val repo = NetworkOnDemandRepository(backend.dataSource, db.spotDao(), CoroutineScope(SupervisorJob() + Dispatchers.IO))
-        val result = repo.generateAnalysis(Fixtures.SPOT_ID, "en").await()
+        val result = repo.generateAnalysis(Fixtures.SPOT_ID, "de").await()
         assertThat(result.exceptionOrNull()).isInstanceOf(DataError.Unavailable::class.java)
         assertThat(backend.count("/api/v1/spots/${Fixtures.SPOT_ID}/analysis")).isEqualTo(1)
-        assertThat(repo.state(Fixtures.SPOT_ID, OnDemandKind.AI_ANALYSIS).first()).isInstanceOf(OnDemandState.Failed::class.java)
+        assertThat(repo.analysisStates(Fixtures.SPOT_ID).first()["de"]).isInstanceOf(OnDemandState.Failed::class.java)
     }
 
     @Test

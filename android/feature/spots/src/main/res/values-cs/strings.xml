@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spoty</string>
+    <string name="favourites_title">Oblíbené</string>
+    <string name="search_hint">Hledat spoty…</string>
+
+    <string name="country_all">Všechny země</string>
+    <string name="country_all_short">Vše</string>
+    <string name="country_sheet_title">Země</string>
+    <string name="country_search_hint">Najít zemi</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="few">%d spoty</item>
+        <item quantity="many">%d spotu</item>
+        <item quantity="other">%d spotů</item>
+    </plurals>
+
+    <string name="sort_label">Řadit</string>
+    <string name="sort_firing">Teď fouká</string>
+    <string name="sort_name">Název</string>
+    <string name="sort_windiest_today">Dnes nejvíc fouká</string>
+    <string name="sort_distance">Vzdálenost</string>
+    <string name="filter_live">Jen live</string>
+
+    <string name="no_favourites_title">Zatím žádné oblíbené</string>
+    <string name="no_favourites_message">Klepni na ☆ u spotu a přidáš si ho do oblíbených.</string>
+    <string name="no_spots_title">Žádné spoty nenalezeny</string>
+    <string name="no_spots_message">Zkus jinou zemi nebo vypni některý filtr.</string>
+    <string name="clear_filters">Zrušit filtry</string>
+    <string name="offline_empty_title">Bez připojení</string>
+    <string name="offline_empty_message">Připoj se jednou k internetu, aby se spoty načetly - potom zůstanou dostupné i offline.</string>
+    <string name="loading_spots">Hledáme vítr…</string>
+
+    <string name="reorder">Změnit pořadí</string>
+    <string name="reorder_done">Hotovo</string>
+    <string name="drag_handle">Přetažením změníš pořadí: %1$s</string>
+    <string name="move_up">Posunout nahoru</string>
+    <string name="move_down">Posunout dolů</string>
+    <string name="sponsors_title">Sponzoři</string>
+    <string name="favourite_missing">Tento spot už neexistuje</string>
+    <string name="remove">Odebrat</string>
+</resources>

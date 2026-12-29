@@ -18,6 +18,8 @@ import surf.varun.app.navigation.DeepLink
 import surf.varun.app.navigation.DeepLinks
 import surf.varun.app.ui.VarunApp
 import surf.varun.core.navigation.TopLevel
+import surf.varun.core.ui.appLanguageCode
+import surf.varun.widget.WidgetWork
 
 @AndroidEntryPoint
 class MainActivity : AppCompatActivity() {
@@ -30,6 +32,10 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        // Picking another language recreates the activity; the widgets have to be told
+        val previousLanguage = savedInstanceState?.getString(STATE_LANGUAGE)
+        if (previousLanguage != null && previousLanguage != appLanguageCode()) WidgetWork.refreshNow(this)
 
         if (savedInstanceState == null) pendingLink = DeepLinks.parse(intent)
         lifecycleScope.launch { startTab = viewModel.startTab() }
@@ -50,8 +56,17 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString(STATE_LANGUAGE, appLanguageCode())
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         DeepLinks.parse(intent)?.let { pendingLink = it }
+    }
+
+    private companion object {
+        const val STATE_LANGUAGE = "language"
     }
 }

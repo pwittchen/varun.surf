@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Sök spots</string>
+    <string name="map_search_clear">Rensa</string>
+    <string name="map_search_no_results">Inga spots hittades på kartan</string>
+    <string name="map_filter_country_all">Alla länder</string>
+    <string name="map_filter_favourites">Favoriter</string>
+    <string name="map_filter_live">Livestationer</string>
+    <string name="map_country_sheet_title">Land</string>
+    <string name="map_country_search">Filtrera länder</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="map_my_location">Min plats</string>
+    <string name="map_layers">Kartlager</string>
+    <string name="map_zoom_in">Zooma in</string>
+    <string name="map_zoom_out">Zooma ut</string>
+    <string name="map_reset_view">Återställ vyn</string>
+    <string name="map_controls_show">Visa kartkontroller</string>
+    <string name="map_controls_hide">Dölj kartkontroller</string>
+    <string name="map_no_favourites">Inga favoriter med plats än</string>
+    <string name="map_location_unavailable">Kunde inte hitta din plats</string>
+    <string name="map_locating">Hämtar din plats…</string>
+    <string name="map_wind_field">Vindfält</string>
+    <string name="map_spots_layer">Spots</string>
+    <string name="map_timeline_layer">Vindtidslinje</string>
+    <string name="map_satellite">Satellit</string>
+    <string name="map_globe">Jordglobsvy</string>
+    <string name="map_globe_spin">Rotera jordgloben</string>
+    <string name="map_loading">Laddar karta…</string>
+    <string name="map_wind_field_disclaimer">Interpolerat från spotdata</string>
+
+    <string name="timeline_title">Vindprognos</string>
+    <string name="timeline_now">Nu</string>
+    <string name="timeline_play">Spela upp prognosen</string>
+    <string name="timeline_pause">Pausa</string>
+    <string name="timeline_prev_hour">Föregående timme</string>
+    <string name="timeline_next_hour">Nästa timme</string>
+    <string name="timeline_go_now">Tillbaka till nu</string>
+    <string name="timeline_unavailable">Prognosens tidslinje är inte tillgänglig</string>
+
+    <string name="map_sheet_open_spot">Öppna spotten</string>
+    <string name="map_sheet_live_now">Live nu</string>
+    <string name="map_sheet_no_wind">Ingen prognos för den här timmen</string>
+    <string name="map_sheet_close">Stäng</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

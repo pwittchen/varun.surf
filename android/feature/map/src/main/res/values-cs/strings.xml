@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Hledat spoty</string>
+    <string name="map_search_clear">Vymazat</string>
+    <string name="map_search_no_results">Na mapě nebyly nalezeny žádné spoty</string>
+    <string name="map_filter_country_all">Všechny země</string>
+    <string name="map_filter_favourites">Oblíbené</string>
+    <string name="map_filter_live">Live stanice</string>
+    <string name="map_country_sheet_title">Země</string>
+    <string name="map_country_search">Filtrovat země</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="few">%d spoty</item>
+        <item quantity="many">%d spotu</item>
+        <item quantity="other">%d spotů</item>
+    </plurals>
+
+    <string name="map_my_location">Moje poloha</string>
+    <string name="map_layers">Vrstvy mapy</string>
+    <string name="map_zoom_in">Přiblížit</string>
+    <string name="map_zoom_out">Oddálit</string>
+    <string name="map_reset_view">Obnovit pohled</string>
+    <string name="map_controls_show">Zobrazit ovládání mapy</string>
+    <string name="map_controls_hide">Skrýt ovládání mapy</string>
+    <string name="map_no_favourites">Zatím žádné oblíbené spoty s polohou</string>
+    <string name="map_location_unavailable">Tvoji polohu se nepodařilo zjistit</string>
+    <string name="map_locating">Zjišťujeme tvoji polohu…</string>
+    <string name="map_wind_field">Pole větru</string>
+    <string name="map_spots_layer">Spoty</string>
+    <string name="map_timeline_layer">Časová osa větru</string>
+    <string name="map_satellite">Satelit</string>
+    <string name="map_globe">Zobrazení glóbu</string>
+    <string name="map_globe_spin">Otáčet glóbem</string>
+    <string name="map_loading">Načítání mapy…</string>
+    <string name="map_wind_field_disclaimer">Interpolováno z dat spotů</string>
+
+    <string name="timeline_title">Předpověď větru</string>
+    <string name="timeline_now">Teď</string>
+    <string name="timeline_play">Přehrát předpověď</string>
+    <string name="timeline_pause">Pozastavit</string>
+    <string name="timeline_prev_hour">Předchozí hodina</string>
+    <string name="timeline_next_hour">Další hodina</string>
+    <string name="timeline_go_now">Zpět na teď</string>
+    <string name="timeline_unavailable">Časová osa předpovědi není k dispozici</string>
+
+    <string name="map_sheet_open_spot">Otevřít spot</string>
+    <string name="map_sheet_live_now">Teď live</string>
+    <string name="map_sheet_no_wind">Pro tuto hodinu není předpověď</string>
+    <string name="map_sheet_close">Zavřít</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

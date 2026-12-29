@@ -29,8 +29,6 @@ import surf.varun.core.model.WindAlert
 import java.time.Instant
 import java.time.LocalDateTime
 
-internal const val LANG_EN = "en"
-internal const val LANG_PL = "pl"
 
 // --- model -> entity -------------------------------------------------------------
 
@@ -97,10 +95,10 @@ internal fun ForecastEntry.toDailyEntity(wgId: Int, position: Int) = DailyForeca
 internal fun ForecastEntry.toHourlyEntity(wgId: Int, model: String) =
     time?.let { HourlyForecastEntity(wgId, model, it.toString(), toColumns()) }
 
-internal fun Spot.analysisEntities(): List<AiAnalysisEntity> = listOfNotNull(
-    aiAnalysisEn?.let { AiAnalysisEntity(wgId, LANG_EN, it.text, it.createdAt?.toEpochMilli()) },
-    aiAnalysisPl?.let { AiAnalysisEntity(wgId, LANG_PL, it.text, it.createdAt?.toEpochMilli()) },
-)
+internal fun Spot.analysisEntities(): List<AiAnalysisEntity> = 
+    aiAnalyses.map { (language, analysis) ->
+        AiAnalysisEntity(wgId, language, analysis.text, analysis.createdAt?.toEpochMilli())
+    }
 
 internal fun Spot.modelEntities(): List<AvailableModelEntity> =
     availableModels.mapIndexed { index, model -> AvailableModelEntity(wgId, model.key, model.name, index) }
@@ -162,8 +160,8 @@ internal fun DailyForecastEntity.toModel() = values.toEntry(null)
 
 internal fun HourlyForecastEntity.toModel() = values.toEntry(parseLocal(time))
 
-internal fun List<AiAnalysisEntity>.analysis(lang: String): AiAnalysis? =
-    firstOrNull { it.lang == lang }?.let { AiAnalysis(it.text, it.createdAt?.let(Instant::ofEpochMilli)) }
+internal fun List<AiAnalysisEntity>.byLanguage(): Map<String, AiAnalysis> =
+    associate { it.lang to AiAnalysis(it.text, it.createdAt?.let(Instant::ofEpochMilli)) }
 
 internal fun AvailableModelEntity.toModel() = ForecastModelOption(key, name)
 

@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import surf.varun.core.domain.Countries
 import surf.varun.core.domain.Units
+import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.DayLabel
 import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.Spot
@@ -48,7 +49,15 @@ object Format {
             if (unit == TemperatureUnit.CELSIUS) R.string.unit_celsius else R.string.unit_fahrenheit,
         )
 
-    fun locale(context: Context): Locale = context.resources.configuration.locales[0] ?: Locale.getDefault()
+    /**
+     * The locale of the strings on screen, with the user's region when it is theirs: a phone in a
+     * language the app doesn't have shows English text, and its dates have to be English as well.
+     */
+    fun locale(context: Context): Locale {
+        val language = AppLanguage.fromTag(context.appLanguageCode()) ?: AppLanguage.ENGLISH
+        return context.resources.configuration.locales[0]?.takeIf { AppLanguage.fromTag(it.toLanguageTag()) == language }
+            ?: Locale.forLanguageTag(language.tag)
+    }
 
     /**
      * "Today", "Tomorrow", then weekdays. The server sends "Day 3" onwards; with the
@@ -114,7 +123,7 @@ object Format {
     }
 
     fun countryName(context: Context, country: String): String =
-        Countries.of(country).localizedName(context.isPolish())
+        Countries.of(country).localizedName(context.appLanguageCode())
 
     fun distanceKm(context: Context, km: Double): String =
         context.getString(R.string.km_away, if (km < 10) "%.1f".format(locale(context), km) else km.toInt().toString())
@@ -148,20 +157,12 @@ fun countryName(country: String): String {
 /** `spotInfoPL` in Polish, `spotInfo` otherwise, falling back to whichever exists. */
 @Composable
 @ReadOnlyComposable
-fun Spot.localizedInfo(): SpotInfo? = if (isPolish()) infoPl ?: info else info ?: infoPl
+fun Spot.localizedInfo(): SpotInfo? = if (appLanguageCode() == AppLanguage.POLISH.code) infoPl ?: info else info ?: infoPl
 
-/**
- * Spec 4.5: the analysis in the app language; the other one, flagged, when only
- * that exists. Second value is true when the text is in the other language.
- */
+/** Spec 4.5: the analysis in the app language. Another language's doesn't count: this one can be generated. */
 @Composable
 @ReadOnlyComposable
-fun Spot.localizedAnalysis(): Pair<AiAnalysis, Boolean>? {
-    val polish = isPolish()
-    val preferred = if (polish) aiAnalysisPl else aiAnalysisEn
-    val other = if (polish) aiAnalysisEn else aiAnalysisPl
-    return preferred?.let { it to false } ?: other?.let { it to true }
-}
+fun Spot.localizedAnalysis(): AiAnalysis? = aiAnalyses[appLanguageCode()]
 
 @Composable
 fun updatedAgoText(lastSuccess: Instant?, now: Instant): String {

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Vindalarmer</string>
+    <string name="alerts_empty_title">Ingen vindalarmer endnu</string>
+    <string name="alerts_empty_message">Få en notifikation, når et spot får den vind, du ønsker - live fra stationen eller i prognosen.</string>
+    <string name="alerts_create">Ny alarm</string>
+    <string name="alerts_enabled_description">Alarm for %1$s slået til</string>
+    <string name="alerts_delete">Slet alarm</string>
+    <string name="alerts_deleted">Alarmen er slettet</string>
+    <string name="alerts_undo">Fortryd</string>
+    <string name="alerts_muted_until">På pause til %1$s</string>
+    <string name="alerts_notifications_off">Notifikationer er slået fra for varun.surf, så alarmerne kan ikke nå dig. Slå dem til i systemindstillingerne.</string>
+    <string name="alerts_open_settings">Indstillinger</string>
+    <string name="back">Tilbage</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">alle retninger</string>
+    <string name="alert_trigger_live">livestation</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">prognose, næste %d dag</item>
+        <item quantity="other">prognose, næste %d dage</item>
+    </plurals>
+
+    <string name="editor_new_title">Ny vindalarm</string>
+    <string name="editor_edit_title">Rediger vindalarm</string>
+    <string name="editor_save">Gem</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Søg efter et spot</string>
+    <string name="editor_change_spot">Skift</string>
+    <string name="editor_min_wind">Mindste vind: %1$s</string>
+    <string name="editor_max_wind_toggle">Øvre grænse</string>
+    <string name="editor_max_wind">Højeste vind: %1$s</string>
+    <string name="editor_directions">Vindretninger</string>
+    <string name="editor_directions_hint">Vælger du ingen, gælder alle retninger. Udfyldt på forhånd med spottets bedste vind.</string>
+    <string name="editor_any">Alle</string>
+    <string name="editor_trigger">Giv besked ud fra</string>
+    <string name="editor_trigger_forecast">Prognose</string>
+    <string name="editor_trigger_live">Livestation</string>
+    <string name="editor_trigger_forecast_hint">Enhver time i dagslys (06:00-21:00 på spottet) i prognoseperioden, hvor vinden opfylder kravene længe nok. Højst én notifikation om dagen.</string>
+    <string name="editor_trigger_live_hint">Spottets vejrstation måler vinden lige nu. Tjekkes hvert 15. minut, højst én notifikation hver 3. time.</string>
+    <string name="editor_no_live_station">Dette spot har ingen livestation - brug en alarm ud fra prognosen.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Næste %d dag</item>
+        <item quantity="other">Næste %d dage</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">I mindst %d time</item>
+        <item quantity="other">I mindst %d timer i træk</item>
+    </plurals>
+    <string name="editor_quiet_hours">Stilletid</string>
+    <string name="editor_quiet_from">Fra</string>
+    <string name="editor_quiet_to">Til</string>
+    <string name="editor_decrease">Sænk</string>
+    <string name="editor_increase">Øg</string>
+    <string name="editor_error_spot">Vælg et spot først</string>
+    <string name="editor_error_range">Den højeste vind må ikke være lavere end den mindste</string>
+    <string name="editor_permission_title">Notifikationer er blokeret</string>
+    <string name="editor_permission_message">Alarmen er gemt, men Android viser ikke dens notifikationer, før du tillader dem for varun.surf i systemindstillingerne.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Vindalarmer</string>
+    <string name="alert_channel_description">Når et spot får den vind, du har sat en alarm til</string>
+    <string name="alert_live_title">Det blæser på %1$s</string>
+    <string name="alert_forecast_title">Vindvindue på %1$s</string>
+    <string name="alert_live_body">Det blæser på %1$s - %2$s %3$s %4$s (vindstød %5$s)</string>
+    <string name="alert_forecast_body">Vindvindue %1$s %2$s-%3$s på %4$s, op til %5$s %6$s</string>
+    <string name="alert_mute_today">Sæt på pause i dag</string>
+</resources>

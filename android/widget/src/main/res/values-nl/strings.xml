@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Wind op de spot</string>
+    <string name="widget_spot_description">Livewind op één spot, met de voorspelling voor de komende uren als er ruimte is</string>
+    <string name="widget_favourites_name">Favorieten</string>
+    <string name="widget_favourites_description">Je favoriete spots, de hardste wind eerst</string>
+    <string name="widget_favourites_title">Favorieten</string>
+    <string name="widget_config_title">Kies een spot voor de widget</string>
+    <string name="widget_config_search">Spots zoeken</string>
+    <string name="widget_refresh">Vernieuwen</string>
+    <string name="widget_no_spot">Voeg in de app een spot toe aan je favorieten of kies er een voor deze widget</string>
+    <string name="widget_no_favourites">Tik in de app op ☆ bij een spot om die hier te zien</string>
+    <string name="widget_no_data">Nog geen data</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">voorspelling</string>
+    <string name="widget_just_now">zojuist</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">%d min geleden</item>
+        <item quantity="other">%d min geleden</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">%d uur geleden</item>
+        <item quantity="other">%d uur geleden</item>
+    </plurals>
+</resources>

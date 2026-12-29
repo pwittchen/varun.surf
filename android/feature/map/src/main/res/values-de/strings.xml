@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Spots suchen</string>
+    <string name="map_search_clear">Löschen</string>
+    <string name="map_search_no_results">Keine Spots auf der Karte gefunden</string>
+    <string name="map_filter_country_all">Alle Länder</string>
+    <string name="map_filter_favourites">Favoriten</string>
+    <string name="map_filter_live">Live-Stationen</string>
+    <string name="map_country_sheet_title">Land</string>
+    <string name="map_country_search">Länder filtern</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d Spot</item>
+        <item quantity="other">%d Spots</item>
+    </plurals>
+
+    <string name="map_my_location">Mein Standort</string>
+    <string name="map_layers">Kartenebenen</string>
+    <string name="map_zoom_in">Vergrößern</string>
+    <string name="map_zoom_out">Verkleinern</string>
+    <string name="map_reset_view">Ansicht zurücksetzen</string>
+    <string name="map_controls_show">Kartensteuerung einblenden</string>
+    <string name="map_controls_hide">Kartensteuerung ausblenden</string>
+    <string name="map_no_favourites">Noch keine Favoriten mit Standort</string>
+    <string name="map_location_unavailable">Dein Standort konnte nicht ermittelt werden</string>
+    <string name="map_locating">Standort wird ermittelt…</string>
+    <string name="map_wind_field">Windfeld</string>
+    <string name="map_spots_layer">Spots</string>
+    <string name="map_timeline_layer">Wind-Zeitleiste</string>
+    <string name="map_satellite">Satellit</string>
+    <string name="map_globe">Globusansicht</string>
+    <string name="map_globe_spin">Globus drehen</string>
+    <string name="map_loading">Karte wird geladen…</string>
+    <string name="map_wind_field_disclaimer">Aus Spot-Daten interpoliert</string>
+
+    <string name="timeline_title">Windvorhersage</string>
+    <string name="timeline_now">Jetzt</string>
+    <string name="timeline_play">Vorhersage abspielen</string>
+    <string name="timeline_pause">Pause</string>
+    <string name="timeline_prev_hour">Vorherige Stunde</string>
+    <string name="timeline_next_hour">Nächste Stunde</string>
+    <string name="timeline_go_now">Zurück zu jetzt</string>
+    <string name="timeline_unavailable">Zeitleiste der Vorhersage nicht verfügbar</string>
+
+    <string name="map_sheet_open_spot">Spot öffnen</string>
+    <string name="map_sheet_live_now">Jetzt live</string>
+    <string name="map_sheet_no_wind">Keine Vorhersage für diese Stunde</string>
+    <string name="map_sheet_close">Schließen</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

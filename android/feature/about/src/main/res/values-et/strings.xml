@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Äpist</string>
+    <string name="back">Tagasi</string>
+    <string name="about_description">VARUN.SURF koondab lohesurfispotid, ilmaprognoosid ja reaalajas tuuleolud lohesurfaritele üle maailma. Projekti eesmärk on edendada veesporti ja liikumist ning innustada inimesi avastama uusi kohti.</string>
+    <string name="app_version">Äpi versioon</string>
+    <string name="section_status">Teenuse olek</string>
+    <string name="status_up">Kõik süsteemid töötavad</string>
+    <string name="status_down">Teenuses on tõrkeid</string>
+    <string name="status_unreachable">Ühendus puudub</string>
+    <string name="backend_version">Serveri versioon</string>
+    <string name="uptime">Tööaeg</string>
+    <string name="started">Käivitatud</string>
+    <string name="spots_count">Spotid</string>
+    <string name="countries_count">Riigid</string>
+    <string name="live_stations_count">Ilmajaamad</string>
+    <string name="forecast_sweep">Prognooside uuendamine</string>
+    <string name="forecast_sweep_running">Käib: %1$d / %2$d spotti</string>
+    <string name="forecast_sweep_done">Viimati lõpetatud %1$s</string>
+    <string name="section_sources">Andmeallikad</string>
+    <string name="sources_forecasts">Prognoosid</string>
+    <string name="sources_live">Ilmajaamad</string>
+    <string name="sources_spots">Spotiandmed</string>
+    <string name="section_sponsors">Sponsorid</string>
+    <string name="section_contact">Kontakt ja projekt</string>
+    <string name="author">Tehtud 🇵🇱, autor Piotr Wittchen</string>
+    <string name="github">Lähtekood GitHubis</string>
+    <string name="suggest_spot">Soovita uut lohesurfispotti</string>
+    <string name="suggest_spot_subject">Uue lohesurfispoti soovitus</string>
+    <string name="website">varun.surf veebis</string>
+    <string name="section_privacy">Privaatsus</string>
+    <string name="privacy_policy">Privaatsuspoliitika</string>
+    <string name="privacy_text">Äpp ei kogu isikuandmeid: pole kontosid, analüütikat, reklaame ega krahhiaruandeid. Lemmikud, teavitused ja seaded jäävad sellesse telefoni. Sinu asukohta kasutatakse, kui sa seda lubad, ainult telefonis kauguste arvutamiseks ja seda ei saadeta kunagi kuhugi. Server väljastab tööks vajaliku seansiküpsise, mis sind ei tuvasta.</string>
+    <string name="licences">Avatud lähtekoodi litsentsid</string>
+    <string name="licences_summary">Teegid, mille abil see äpp on tehtud</string>
+    <string name="map_data">Kaardiandmed © OpenStreetMapi kaastöölised, kaardipaanid: OpenFreeMap</string>
+</resources>

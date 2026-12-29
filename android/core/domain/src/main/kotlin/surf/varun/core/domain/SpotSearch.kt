@@ -4,8 +4,10 @@ import surf.varun.core.model.Spot
 import java.text.Normalizer
 
 /**
- * Local, instant spot search: name and country (English and Polish names), with
- * diacritics folded so "Leba" finds "Łeba".
+ * Local, instant spot search: name and country, with diacritics folded so "Leba"
+ * finds "Łeba". A country is found by its name in any app language, as the reader may type any of
+ * them; other than the English one only from the start of a word, so that fifteen names per country
+ * don't match every few letters.
  */
 object SpotSearch {
     private val MARKS = Regex("\\p{M}+")
@@ -17,14 +19,19 @@ object SpotSearch {
         return MARKS.replace(Normalizer.normalize(replaced, Normalizer.Form.NFD), "")
     }
 
-    data class Index(val entries: List<Pair<Spot, String>>)
+    /** @property countryWords the country's translated names, each word preceded by a space */
+    data class Entry(val spot: Spot, val haystack: String, val countryWords: String) {
+        fun matches(word: String) = haystack.contains(word) || countryWords.contains(" $word")
+    }
 
-    fun index(spots: List<Spot>): Index = Index(
-        spots.map { spot ->
-            val country = Countries.of(spot.country)
-            spot to fold("${spot.name} ${country.name} ${country.namePl}")
-        },
-    )
+    data class Index(val entries: List<Entry>)
+
+    fun index(spots: List<Spot>): Index {
+        val countryWords = spots.map { it.country }.distinct().associateWith { country ->
+            Countries.of(country).translations.joinToString("") { " " + fold(it) }
+        }
+        return Index(spots.map { Entry(it, fold("${it.name} ${it.country}"), countryWords.getValue(it.country)) })
+    }
 
     /**
      * Spots matching every word of [query]. Name matches rank before country-only
@@ -34,18 +41,18 @@ object SpotSearch {
         val words = fold(query).split(Regex("\\s+")).filter { it.isNotBlank() }
         if (words.isEmpty()) return emptyList()
         return index.entries
-            .filter { (_, haystack) -> words.all { haystack.contains(it) } }
+            .filter { entry -> words.all(entry::matches) }
             .sortedWith(
-                compareBy<Pair<Spot, String>> { (spot, _) ->
+                compareBy<Entry> { (spot) ->
                     val name = fold(spot.name)
                     when {
                         name.startsWith(words.first()) -> 0
                         words.all { name.contains(it) } -> 1
                         else -> 2
                     }
-                }.thenBy { it.first.name },
+                }.thenBy { it.spot.name },
             )
             .take(limit)
-            .map { it.first }
+            .map { it.spot }
     }
 }

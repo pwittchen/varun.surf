@@ -10,7 +10,6 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import surf.varun.core.data.repository.AlertsRepository
 import surf.varun.core.data.repository.FavouritesRepository
-import surf.varun.core.data.repository.OnDemandKind
 import surf.varun.core.data.repository.OnDemandRepository
 import surf.varun.core.data.repository.OnDemandState
 import surf.varun.core.data.repository.RecentsRepository
@@ -18,7 +17,6 @@ import surf.varun.core.data.repository.SettingsRepository
 import surf.varun.core.data.repository.SpotsRepository
 import surf.varun.core.data.util.ConnectivityMonitor
 import surf.varun.core.data.util.SyncStatus
-import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.ForecastModelOption
@@ -91,22 +89,20 @@ class FakeSettingsRepository(var model: String = ForecastModelOption.DEFAULT_KEY
     override suspend fun update(transform: (UserSettings) -> UserSettings) = state.update(transform)
     override val calculatorInputs: Flow<CalculatorInputs> = flowOf(CalculatorInputs())
     override suspend fun setCalculatorInputs(inputs: CalculatorInputs) = Unit
-    override val language: Flow<AppLanguage> = flowOf(AppLanguage.SYSTEM)
-    override suspend fun setLanguage(language: AppLanguage) = Unit
     override suspend fun modelFor(wgId: Int): String = remembered[wgId] ?: model
     override suspend fun rememberModel(wgId: Int, model: String) { remembered[wgId] = model }
 }
 
 class FakeOnDemandRepository : OnDemandRepository {
-    val states = MutableStateFlow<Map<OnDemandKind, OnDemandState>>(emptyMap())
+    val states = MutableStateFlow<Map<String, OnDemandState>>(emptyMap())
     val analysisCalls = mutableListOf<String>()
 
-    override fun state(wgId: Int, kind: OnDemandKind): Flow<OnDemandState> = states.map { it[kind] ?: OnDemandState.Idle }
+    override fun analysisStates(wgId: Int): Flow<Map<String, OnDemandState>> = states
     override fun generateAnalysis(wgId: Int, language: String): Deferred<Result<Spot>> {
         analysisCalls += language
         return CompletableDeferred(Result.failure(IllegalStateException()))
     }
-    override fun acknowledge(wgId: Int, kind: OnDemandKind) = Unit
+    override fun acknowledge(wgId: Int, language: String) = Unit
 }
 
 class FakeConnectivity(online: Boolean = true) : ConnectivityMonitor {

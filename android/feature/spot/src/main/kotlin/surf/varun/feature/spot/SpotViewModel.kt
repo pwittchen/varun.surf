@@ -23,7 +23,6 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import surf.varun.core.data.repository.AlertsRepository
 import surf.varun.core.data.repository.FavouritesRepository
-import surf.varun.core.data.repository.OnDemandKind
 import surf.varun.core.data.repository.OnDemandRepository
 import surf.varun.core.data.repository.OnDemandState
 import surf.varun.core.data.repository.RecentsRepository
@@ -62,7 +61,8 @@ data class SpotUiState(
     val days: List<ForecastDays.Day> = emptyList(),
     /** Hourly data exists but the windy-days filter hid every day. */
     val noWindyDays: Boolean = false,
-    val analysisState: OnDemandState = OnDemandState.Idle,
+    /** AI analyses being generated, by language code: each language has its own button. */
+    val analysisStates: Map<String, OnDemandState> = emptyMap(),
     val pendingConfirm: PendingConfirm? = null,
     val focusTime: LocalDateTime? = null,
     val removedEverywhere: Boolean = false,
@@ -128,7 +128,7 @@ class SpotViewModel @AssistedInject constructor(
         detail,
         favouritesRepository.favouriteIds,
         settingsRepository.settings,
-        combine(connectivity.isOnline, onDemandRepository.state(wgId, OnDemandKind.AI_ANALYSIS), local) { online, od, l -> Triple(online, od, l) },
+        combine(connectivity.isOnline, onDemandRepository.analysisStates(wgId), local) { online, od, l -> Triple(online, od, l) },
         settingsRepository.calculatorInputs,
     ) { d, favourites, settings, (online, od, l), calculator ->
         val days = d.spot?.let { ForecastDays.daytimeDays(it.hourly, settings.filterWindyDays) }.orEmpty()
@@ -142,7 +142,7 @@ class SpotViewModel @AssistedInject constructor(
             settings = settings,
             days = days,
             noWindyDays = settings.filterWindyDays && days.isEmpty() && d.spot?.hourly?.any(ForecastDays::isDaytime) == true,
-            analysisState = od,
+            analysisStates = od,
             pendingConfirm = l.pendingConfirm,
             focusTime = l.focusTime,
             removedEverywhere = l.removedEverywhere,
@@ -236,16 +236,16 @@ class SpotViewModel @AssistedInject constructor(
     fun dismissConfirm() = local.update { it.copy(pendingConfirm = null) }
 
     /**
-     * The user confirmed. [language] is the language being read ("en"/"pl"); the
-     * backend writes both, the requested one decides the outcome.
+     * The user confirmed. [language] is the code of the language being read, the only one
+     * the analysis is written in.
      */
     fun confirm(language: String) {
         val pending = local.value.pendingConfirm ?: return
         local.update { it.copy(pendingConfirm = null) }
         when (pending) {
             PendingConfirm.AI_ANALYSIS -> {
-                if (uiState.value.analysisState == OnDemandState.Running) return
-                onDemandRepository.acknowledge(wgId, OnDemandKind.AI_ANALYSIS)
+                if (uiState.value.analysisStates[language] == OnDemandState.Running) return
+                onDemandRepository.acknowledge(wgId, language)
                 onDemandRepository.generateAnalysis(wgId, language)
             }
         }

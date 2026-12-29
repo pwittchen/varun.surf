@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Impostazioni</string>
+    <string name="back">Indietro</string>
+
+    <string name="section_appearance">Aspetto</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Predefinito di sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="dynamic_color">Colore dinamico</string>
+    <string name="dynamic_color_summary">Usa i colori del tuo sfondo</string>
+    <string name="language">Lingua</string>
+    <string name="language_system">Predefinita di sistema</string>
+    <string name="density">Densità delle schede</string>
+    <string name="density_comfortable">Comoda</string>
+    <string name="density_compact">Compatta</string>
+    <string name="table_density">Densità della tabella</string>
+    <string name="start_tab">Schermata iniziale</string>
+    <string name="start_auto">Preferiti se ne hai, altrimenti spot</string>
+    <string name="start_spots">Spot</string>
+    <string name="start_favourites">Preferiti</string>
+    <string name="start_map">Mappa</string>
+
+    <string name="section_units">Unità</string>
+    <string name="wind_unit">Vento</string>
+    <string name="wind_knots">Nodi (kts)</string>
+    <string name="wind_ms">Metri al secondo (m/s)</string>
+    <string name="wind_kmh">Chilometri orari (km/h)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatura</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Previsione e mappa</string>
+    <string name="remember_model">Ricorda il modello di previsione</string>
+    <string name="remember_model_summary">Apri ogni spot con l\'ultimo modello scelto</string>
+    <string name="fade_off_direction">Attenua le ore con direzione sfavorevole</string>
+    <string name="fade_off_direction_summary">Attenua le ore della previsione in cui il vento non soffia dalle direzioni migliori dello spot</string>
+    <string name="show_kite_size">Misura kite suggerita</string>
+    <string name="show_kite_size_summary">Una riga nella tabella delle previsioni con la misura del kite per le raffiche di ogni ora, in base al tuo peso nel calcolatore</string>
+    <string name="timeline_reach">Timeline della mappa</string>
+    <string name="timeline_five_days">5 giorni</string>
+    <string name="timeline_full">Tutta la previsione</string>
+    <string name="particles">Particelle del campo di vento</string>
+    <string name="particles_auto">Automatico</string>
+    <string name="particles_low">Poche</string>
+    <string name="particles_high">Molte</string>
+    <string name="particles_off">Disattivate</string>
+
+    <string name="section_privacy">Posizione e notifiche</string>
+    <string name="use_location">Usa la mia posizione</string>
+    <string name="use_location_summary">Distanze e spot vicini. La tua posizione non lascia mai il telefono.</string>
+    <string name="notifications">Notifiche</string>
+    <string name="notifications_summary">Gestisci le notifiche degli avvisi vento nelle impostazioni di sistema</string>
+
+    <string name="section_data">Dati</string>
+    <string name="clear_cache">Svuota cache</string>
+    <string name="clear_cache_summary">Elimina previsioni, immagini e tile delle mappe in cache. Preferiti e avvisi restano.</string>
+    <string name="clear_cache_confirm">Svuotare la cache?</string>
+    <string name="clear_cache_done">Cache svuotata</string>
+    <string name="clear">Svuota</string>
+    <string name="cancel">Annulla</string>
+</resources>

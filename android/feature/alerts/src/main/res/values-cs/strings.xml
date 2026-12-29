@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Upozornění na vítr</string>
+    <string name="alerts_empty_title">Zatím žádná upozornění na vítr</string>
+    <string name="alerts_empty_message">Dostaneš oznámení, když na spotu fouká tak, jak chceš - live podle stanice, nebo podle předpovědi.</string>
+    <string name="alerts_create">Nové upozornění</string>
+    <string name="alerts_enabled_description">Upozornění pro %1$s zapnuto</string>
+    <string name="alerts_delete">Smazat upozornění</string>
+    <string name="alerts_deleted">Upozornění smazáno</string>
+    <string name="alerts_undo">Vrátit zpět</string>
+    <string name="alerts_muted_until">Ztlumeno do %1$s</string>
+    <string name="alerts_notifications_off">Oznámení jsou pro varun.surf vypnutá, takže se k tobě upozornění nedostanou. Zapni je v nastavení systému.</string>
+    <string name="alerts_open_settings">Nastavení</string>
+    <string name="back">Zpět</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">libovolný směr</string>
+    <string name="alert_trigger_live">live stanice</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">předpověď, nejbližší %d den</item>
+        <item quantity="few">předpověď, nejbližší %d dny</item>
+        <item quantity="many">předpověď, nejbližších %d dne</item>
+        <item quantity="other">předpověď, nejbližších %d dní</item>
+    </plurals>
+
+    <string name="editor_new_title">Nové upozornění na vítr</string>
+    <string name="editor_edit_title">Upravit upozornění na vítr</string>
+    <string name="editor_save">Uložit</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Hledat spot</string>
+    <string name="editor_change_spot">Změnit</string>
+    <string name="editor_min_wind">Minimální vítr: %1$s</string>
+    <string name="editor_max_wind_toggle">Horní hranice</string>
+    <string name="editor_max_wind">Maximální vítr: %1$s</string>
+    <string name="editor_directions">Směry větru</string>
+    <string name="editor_directions_hint">Když nic nevybereš, platí libovolný směr. Předvyplněno podle nejlepšího větru na spotu.</string>
+    <string name="editor_any">Libovolný</string>
+    <string name="editor_trigger">Upozornit podle</string>
+    <string name="editor_trigger_forecast">Předpověď</string>
+    <string name="editor_trigger_live">Live stanice</string>
+    <string name="editor_trigger_forecast_hint">Kterákoli denní hodina (06:00-21:00 na spotu) v období předpovědi, která pravidlo splní na dost dlouho. Nejvýš jedno oznámení denně.</string>
+    <string name="editor_trigger_live_hint">Meteostanice na spotu měří vítr právě teď. Kontroluje se každých 15 minut, nejvýš jedno oznámení za 3 hodiny.</string>
+    <string name="editor_no_live_station">Tento spot nemá live stanici - použij upozornění podle předpovědi.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Nejbližší %d den</item>
+        <item quantity="few">Nejbližší %d dny</item>
+        <item quantity="many">Nejbližších %d dne</item>
+        <item quantity="other">Nejbližších %d dní</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Aspoň %d hodinu</item>
+        <item quantity="few">Aspoň %d hodiny v kuse</item>
+        <item quantity="many">Aspoň %d hodiny v kuse</item>
+        <item quantity="other">Aspoň %d hodin v kuse</item>
+    </plurals>
+    <string name="editor_quiet_hours">Tiché hodiny</string>
+    <string name="editor_quiet_from">Od</string>
+    <string name="editor_quiet_to">Do</string>
+    <string name="editor_decrease">Snížit</string>
+    <string name="editor_increase">Zvýšit</string>
+    <string name="editor_error_spot">Nejdřív vyber spot</string>
+    <string name="editor_error_range">Maximum nesmí být nižší než minimum</string>
+    <string name="editor_permission_title">Oznámení jsou zablokovaná</string>
+    <string name="editor_permission_message">Upozornění je uložené, ale Android jeho oznámení nezobrazí, dokud je pro varun.surf nepovolíš v nastavení systému.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Upozornění na vítr</string>
+    <string name="alert_channel_description">Když vítr na spotu odpovídá některému z tvých upozornění</string>
+    <string name="alert_live_title">%1$s: fouká!</string>
+    <string name="alert_forecast_title">%1$s: bude foukat</string>
+    <string name="alert_live_body">%1$s: fouká - %2$s %3$s %4$s (nárazy %5$s)</string>
+    <string name="alert_forecast_body">%4$s: bude foukat %1$s %2$s-%3$s, až %5$s %6$s</string>
+    <string name="alert_mute_today">Ztlumit pro dnešek</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Ειδοποιήσεις ανέμου</string>
+    <string name="alerts_empty_title">Δεν έχεις ειδοποιήσεις ανέμου ακόμα</string>
+    <string name="alerts_empty_message">Λάβε ειδοποίηση όταν ένα spot φτάσει τον άνεμο που θέλεις - live από τον σταθμό του ή στην πρόγνωση.</string>
+    <string name="alerts_create">Νέα ειδοποίηση</string>
+    <string name="alerts_enabled_description">Η ειδοποίηση για %1$s είναι ενεργή</string>
+    <string name="alerts_delete">Διαγραφή ειδοποίησης</string>
+    <string name="alerts_deleted">Η ειδοποίηση διαγράφηκε</string>
+    <string name="alerts_undo">Αναίρεση</string>
+    <string name="alerts_muted_until">Σε σίγαση έως %1$s</string>
+    <string name="alerts_notifications_off">Οι ειδοποιήσεις του συστήματος είναι απενεργοποιημένες για το varun.surf, οπότε οι ειδοποιήσεις ανέμου δεν φτάνουν σε εσένα. Ενεργοποίησέ τες στις ρυθμίσεις συστήματος.</string>
+    <string name="alerts_open_settings">Ρυθμίσεις</string>
+    <string name="back">Πίσω</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">οποιαδήποτε κατεύθυνση</string>
+    <string name="alert_trigger_live">live σταθμός</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">πρόγνωση, επόμενη %d ημέρα</item>
+        <item quantity="other">πρόγνωση, επόμενες %d ημέρες</item>
+    </plurals>
+
+    <string name="editor_new_title">Νέα ειδοποίηση ανέμου</string>
+    <string name="editor_edit_title">Επεξεργασία ειδοποίησης ανέμου</string>
+    <string name="editor_save">Αποθήκευση</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Αναζήτηση spot</string>
+    <string name="editor_change_spot">Αλλαγή</string>
+    <string name="editor_min_wind">Ελάχιστος άνεμος: %1$s</string>
+    <string name="editor_max_wind_toggle">Ανώτατο όριο</string>
+    <string name="editor_max_wind">Μέγιστος άνεμος: %1$s</string>
+    <string name="editor_directions">Κατευθύνσεις ανέμου</string>
+    <string name="editor_directions_hint">Αν δεν επιλέξεις καμία, ισχύει οποιαδήποτε κατεύθυνση. Προσυμπληρωμένες με τον καλύτερο άνεμο του spot.</string>
+    <string name="editor_any">Όλες</string>
+    <string name="editor_trigger">Ειδοποίηση με βάση</string>
+    <string name="editor_trigger_forecast">Πρόγνωση</string>
+    <string name="editor_trigger_live">Live σταθμός</string>
+    <string name="editor_trigger_forecast_hint">Οποιαδήποτε ώρα της ημέρας (06:00-21:00 στο spot) στο διάστημα της πρόγνωσης που καλύπτει τον κανόνα για αρκετή ώρα. Το πολύ μία ειδοποίηση την ημέρα.</string>
+    <string name="editor_trigger_live_hint">Ο μετεωρολογικός σταθμός του spot μετράει τον άνεμο αυτή τη στιγμή. Έλεγχος κάθε 15 λεπτά, το πολύ μία ειδοποίηση κάθε 3 ώρες.</string>
+    <string name="editor_no_live_station">Αυτό το spot δεν έχει live σταθμό - χρησιμοποίησε ειδοποίηση με βάση την πρόγνωση.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Επόμενη %d ημέρα</item>
+        <item quantity="other">Επόμενες %d ημέρες</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Για τουλάχιστον %d ώρα</item>
+        <item quantity="other">Για τουλάχιστον %d ώρες συνεχόμενα</item>
+    </plurals>
+    <string name="editor_quiet_hours">Ώρες ησυχίας</string>
+    <string name="editor_quiet_from">Από</string>
+    <string name="editor_quiet_to">Έως</string>
+    <string name="editor_decrease">Μείωση</string>
+    <string name="editor_increase">Αύξηση</string>
+    <string name="editor_error_spot">Διάλεξε πρώτα ένα spot</string>
+    <string name="editor_error_range">Το μέγιστο δεν πρέπει να είναι μικρότερο από το ελάχιστο</string>
+    <string name="editor_permission_title">Οι ειδοποιήσεις είναι αποκλεισμένες</string>
+    <string name="editor_permission_message">Η ειδοποίηση ανέμου αποθηκεύτηκε, αλλά το Android δεν θα την εμφανίσει μέχρι να επιτρέψεις τις ειδοποιήσεις για το varun.surf στις ρυθμίσεις συστήματος.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Ειδοποιήσεις ανέμου</string>
+    <string name="alert_channel_description">Όταν ένα spot φτάνει τον άνεμο κάποιας ειδοποίησής σου</string>
+    <string name="alert_live_title">%1$s: φυσάει!</string>
+    <string name="alert_forecast_title">%1$s: θα φυσήξει</string>
+    <string name="alert_live_body">%1$s: φυσάει - %2$s %3$s %4$s (ριπές %5$s)</string>
+    <string name="alert_forecast_body">%4$s: θα φυσήξει %1$s %2$s-%3$s, έως %5$s %6$s</string>
+    <string name="alert_mute_today">Σίγαση για σήμερα</string>
+</resources>

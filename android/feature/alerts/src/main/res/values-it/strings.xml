@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Avvisi vento</string>
+    <string name="alerts_empty_title">Ancora nessun avviso vento</string>
+    <string name="alerts_empty_message">Ricevi una notifica quando uno spot raggiunge il vento che vuoi: live dalla stazione o nella previsione.</string>
+    <string name="alerts_create">Nuovo avviso</string>
+    <string name="alerts_enabled_description">Avviso per %1$s attivo</string>
+    <string name="alerts_delete">Elimina avviso</string>
+    <string name="alerts_deleted">Avviso eliminato</string>
+    <string name="alerts_undo">Annulla</string>
+    <string name="alerts_muted_until">Silenziato fino a %1$s</string>
+    <string name="alerts_notifications_off">Le notifiche di varun.surf sono disattivate, quindi gli avvisi non possono raggiungerti. Attivale nelle impostazioni di sistema.</string>
+    <string name="alerts_open_settings">Impostazioni</string>
+    <string name="back">Indietro</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">qualsiasi direzione</string>
+    <string name="alert_trigger_live">stazione live</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">previsione, entro %d giorno</item>
+        <item quantity="many">previsione, entro %d di giorni</item>
+        <item quantity="other">previsione, entro %d giorni</item>
+    </plurals>
+
+    <string name="editor_new_title">Nuovo avviso vento</string>
+    <string name="editor_edit_title">Modifica avviso vento</string>
+    <string name="editor_save">Salva</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Cerca uno spot</string>
+    <string name="editor_change_spot">Cambia</string>
+    <string name="editor_min_wind">Vento minimo: %1$s</string>
+    <string name="editor_max_wind_toggle">Limite massimo</string>
+    <string name="editor_max_wind">Vento massimo: %1$s</string>
+    <string name="editor_directions">Direzioni del vento</string>
+    <string name="editor_directions_hint">Se non ne scegli nessuna, vale qualsiasi direzione. Precompilato con il vento migliore dello spot.</string>
+    <string name="editor_any">Qualsiasi</string>
+    <string name="editor_trigger">Avvisa in base a</string>
+    <string name="editor_trigger_forecast">Previsione</string>
+    <string name="editor_trigger_live">Stazione live</string>
+    <string name="editor_trigger_forecast_hint">Qualsiasi ora diurna (06:00-21:00 sullo spot) del periodo di previsione che soddisfa la regola abbastanza a lungo. Al massimo una notifica al giorno.</string>
+    <string name="editor_trigger_live_hint">Il vento misurato in questo momento dalla stazione meteo dello spot. Controllo ogni 15 minuti, al massimo una notifica ogni 3 ore.</string>
+    <string name="editor_no_live_station">Questo spot non ha una stazione live: usa un avviso sulla previsione.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Entro %d giorno</item>
+        <item quantity="many">Entro %d di giorni</item>
+        <item quantity="other">Entro %d giorni</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Per almeno %d ora</item>
+        <item quantity="many">Per almeno %d di ore di fila</item>
+        <item quantity="other">Per almeno %d ore di fila</item>
+    </plurals>
+    <string name="editor_quiet_hours">Ore di silenzio</string>
+    <string name="editor_quiet_from">Dalle</string>
+    <string name="editor_quiet_to">Alle</string>
+    <string name="editor_decrease">Riduci</string>
+    <string name="editor_increase">Aumenta</string>
+    <string name="editor_error_spot">Scegli prima uno spot</string>
+    <string name="editor_error_range">Il massimo non può essere inferiore al minimo</string>
+    <string name="editor_permission_title">Notifiche bloccate</string>
+    <string name="editor_permission_message">L\'avviso è salvato, ma Android non mostrerà le notifiche finché non le consenti per varun.surf nelle impostazioni di sistema.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Avvisi vento</string>
+    <string name="alert_channel_description">Quando uno spot raggiunge il vento di uno dei tuoi avvisi</string>
+    <string name="alert_live_title">%1$s: soffia ora</string>
+    <string name="alert_forecast_title">Finestra di vento: %1$s</string>
+    <string name="alert_live_body">%1$s: soffia ora - %2$s %3$s %4$s (raffiche %5$s)</string>
+    <string name="alert_forecast_body">%4$s: finestra di vento %1$s %2$s-%3$s, fino a %5$s %6$s</string>
+    <string name="alert_mute_today">Silenzia per oggi</string>
+</resources>

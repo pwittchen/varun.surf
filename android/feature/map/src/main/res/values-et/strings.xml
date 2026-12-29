@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Otsi spotte</string>
+    <string name="map_search_clear">Tühjenda</string>
+    <string name="map_search_no_results">Kaardilt spotte ei leitud</string>
+    <string name="map_filter_country_all">Kõik riigid</string>
+    <string name="map_filter_favourites">Lemmikud</string>
+    <string name="map_filter_live">Ilmajaamad</string>
+    <string name="map_country_sheet_title">Riik</string>
+    <string name="map_country_search">Filtreeri riike</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spott</item>
+        <item quantity="other">%d spotti</item>
+    </plurals>
+
+    <string name="map_my_location">Minu asukoht</string>
+    <string name="map_layers">Kaardikihid</string>
+    <string name="map_zoom_in">Suurenda</string>
+    <string name="map_zoom_out">Vähenda</string>
+    <string name="map_reset_view">Lähtesta vaade</string>
+    <string name="map_controls_show">Näita kaardinuppe</string>
+    <string name="map_controls_hide">Peida kaardinupud</string>
+    <string name="map_no_favourites">Asukohaga lemmikuid veel pole</string>
+    <string name="map_location_unavailable">Sinu asukohta ei õnnestunud leida</string>
+    <string name="map_locating">Otsin sinu asukohta…</string>
+    <string name="map_wind_field">Tuuleväli</string>
+    <string name="map_spots_layer">Spotid</string>
+    <string name="map_timeline_layer">Tuule ajajoon</string>
+    <string name="map_satellite">Satelliit</string>
+    <string name="map_globe">Gloobusevaade</string>
+    <string name="map_globe_spin">Gloobuse pöörlemine</string>
+    <string name="map_loading">Laadin kaarti…</string>
+    <string name="map_wind_field_disclaimer">Interpoleeritud spottide andmetest</string>
+
+    <string name="timeline_title">Tuuleprognoos</string>
+    <string name="timeline_now">Praegu</string>
+    <string name="timeline_play">Esita prognoos</string>
+    <string name="timeline_pause">Peata</string>
+    <string name="timeline_prev_hour">Eelmine tund</string>
+    <string name="timeline_next_hour">Järgmine tund</string>
+    <string name="timeline_go_now">Tagasi praegusesse</string>
+    <string name="timeline_unavailable">Prognoosi ajajoon pole saadaval</string>
+
+    <string name="map_sheet_open_spot">Ava spott</string>
+    <string name="map_sheet_live_now">Praegu reaalajas</string>
+    <string name="map_sheet_no_wind">Selle tunni kohta prognoosi pole</string>
+    <string name="map_sheet_close">Sulge</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

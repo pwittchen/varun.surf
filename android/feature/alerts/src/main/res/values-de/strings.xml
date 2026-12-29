@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Windalarme</string>
+    <string name="alerts_empty_title">Noch keine Windalarme</string>
+    <string name="alerts_empty_message">Lass dich benachrichtigen, wenn ein Spot deinen Wunschwind erreicht - live von der Station oder in der Vorhersage.</string>
+    <string name="alerts_create">Neuer Alarm</string>
+    <string name="alerts_enabled_description">Alarm für %1$s aktiviert</string>
+    <string name="alerts_delete">Alarm löschen</string>
+    <string name="alerts_deleted">Alarm gelöscht</string>
+    <string name="alerts_undo">Rückgängig</string>
+    <string name="alerts_muted_until">Stumm bis %1$s</string>
+    <string name="alerts_notifications_off">Benachrichtigungen für varun.surf sind ausgeschaltet, Alarme erreichen dich also nicht. Schalte sie in den Systemeinstellungen ein.</string>
+    <string name="alerts_open_settings">Einstellungen</string>
+    <string name="back">Zurück</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">jede Richtung</string>
+    <string name="alert_trigger_live">Live-Station</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">Vorhersage, nächster %d Tag</item>
+        <item quantity="other">Vorhersage, nächste %d Tage</item>
+    </plurals>
+
+    <string name="editor_new_title">Neuer Windalarm</string>
+    <string name="editor_edit_title">Windalarm bearbeiten</string>
+    <string name="editor_save">Speichern</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Spot suchen</string>
+    <string name="editor_change_spot">Ändern</string>
+    <string name="editor_min_wind">Mindestwind: %1$s</string>
+    <string name="editor_max_wind_toggle">Obergrenze</string>
+    <string name="editor_max_wind">Höchstwind: %1$s</string>
+    <string name="editor_directions">Windrichtungen</string>
+    <string name="editor_directions_hint">Keine Auswahl bedeutet jede Richtung. Vorausgefüllt mit dem besten Wind des Spots.</string>
+    <string name="editor_any">Alle</string>
+    <string name="editor_trigger">Benachrichtigen bei</string>
+    <string name="editor_trigger_forecast">Vorhersage</string>
+    <string name="editor_trigger_live">Live-Station</string>
+    <string name="editor_trigger_forecast_hint">Wenn Tagesstunden (06:00-21:00 am Spot) im Vorhersagezeitraum die Bedingung lange genug erfüllen. Höchstens eine Benachrichtigung pro Tag.</string>
+    <string name="editor_trigger_live_hint">Wenn die Wetterstation am Spot den Wind gerade misst. Prüfung alle 15 Minuten, höchstens eine Benachrichtigung alle 3 Stunden.</string>
+    <string name="editor_no_live_station">Dieser Spot hat keine Live-Station - nimm einen Vorhersage-Alarm.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Nächster %d Tag</item>
+        <item quantity="other">Nächste %d Tage</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Mindestens %d Stunde lang</item>
+        <item quantity="other">Mindestens %d Stunden am Stück</item>
+    </plurals>
+    <string name="editor_quiet_hours">Ruhezeiten</string>
+    <string name="editor_quiet_from">Von</string>
+    <string name="editor_quiet_to">Bis</string>
+    <string name="editor_decrease">Verringern</string>
+    <string name="editor_increase">Erhöhen</string>
+    <string name="editor_error_spot">Wähle zuerst einen Spot</string>
+    <string name="editor_error_range">Das Maximum darf nicht unter dem Minimum liegen</string>
+    <string name="editor_permission_title">Benachrichtigungen sind blockiert</string>
+    <string name="editor_permission_message">Der Alarm ist gespeichert, aber Android zeigt keine Benachrichtigungen an, bis du sie in den Systemeinstellungen für varun.surf erlaubst.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Windalarme</string>
+    <string name="alert_channel_description">Wenn ein Spot den Wind aus einem deiner Alarme erreicht</string>
+    <string name="alert_live_title">%1$s: Es ballert!</string>
+    <string name="alert_forecast_title">Windfenster: %1$s</string>
+    <string name="alert_live_body">%1$s ballert gerade - %2$s %3$s %4$s (Böen %5$s)</string>
+    <string name="alert_forecast_body">Windfenster %1$s %2$s-%3$s: %4$s, bis zu %5$s %6$s</string>
+    <string name="alert_mute_today">Heute stumm</string>
+</resources>

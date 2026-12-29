@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spotter</string>
+    <string name="tab_favourites">Favoritter</string>
+    <string name="tab_map">Kart</string>
+    <string name="tab_more">Mer</string>
+    <string name="navigation_expand">Vis navigasjon</string>
+    <string name="navigation_collapse">Skjul navigasjon</string>
+
+    <string name="more_calculator">Kite- og brettkalkulator</string>
+    <string name="more_calculator_summary">Kite- og brettstørrelse ut fra vinden og vekten din</string>
+    <string name="more_alerts">Vindvarslinger</string>
+    <string name="more_alerts_summary">Få beskjed når det blåser på spottene dine</string>
+    <string name="more_settings">Innstillinger</string>
+    <string name="more_settings_summary">Tema, språk, enheter, kart</string>
+    <string name="more_about">Om appen</string>
+    <string name="more_about_summary">Driftsstatus, datakilder, sponsorer</string>
+
+    <string name="shortcut_map_short">Vindkart</string>
+    <string name="shortcut_map_long">Åpne vindkartet</string>
+    <string name="shortcut_search_short">Søk</string>
+    <string name="shortcut_search_long">Søk etter spotter</string>
+</resources>

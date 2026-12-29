@@ -85,7 +85,7 @@ import surf.varun.core.ui.LocalUserSettings
 import surf.varun.core.ui.R as CoreUiR
 import surf.varun.core.ui.SyncBanner
 import surf.varun.core.ui.isCompactHeight
-import surf.varun.core.ui.isPolish
+import surf.varun.core.ui.appLanguageCode
 import surf.varun.core.ui.rememberNow
 import surf.varun.core.ui.shareConditions
 import surf.varun.core.ui.sharedElement
@@ -109,7 +109,7 @@ fun SpotScreen(viewModel: SpotViewModel) {
         }
     }
 
-    val language = if (isPolish()) "pl" else "en"
+    val language = appLanguageCode()
     SpotContent(
         state = state,
         snackbar = snackbar,

@@ -45,8 +45,9 @@ fun SpotDto.toModel(baseUrl: String): Spot? {
         liveHistory = currentConditionsHistory.orEmpty().mapNotNull { it.toModel() },
         daily = forecast.orEmpty().mapNotNull { it.toDaily() },
         hourly = forecastHourly.orEmpty().mapNotNull { it.toHourly() },
-        aiAnalysisEn = aiAnalysisEn.orAbsent()?.let { AiAnalysis(it, parseInstant(aiAnalysisEnCreatedAt)) },
-        aiAnalysisPl = aiAnalysisPl.orAbsent()?.let { AiAnalysis(it, parseInstant(aiAnalysisPlCreatedAt)) },
+        aiAnalyses = aiAnalyses.orEmpty().mapNotNull { (language, analysis) ->
+            analysis?.text.orAbsent()?.let { language to AiAnalysis(it, parseInstant(analysis?.createdAt)) }
+        }.toMap(),
         info = spotInfo?.toModel(),
         infoPl = spotInfoPL?.toModel(),
         sponsors = sponsors.orEmpty().mapNotNull { it.toModel() },

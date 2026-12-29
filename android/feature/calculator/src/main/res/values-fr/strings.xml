@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Taille d\'aile et de planche</string>
+    <string name="back">Retour</string>
+    <string name="wind_speed_label">Vitesse du vent (nœuds)</string>
+    <string name="rider_weight_label">Poids du rider (kg)</string>
+    <string name="skill_level_label">Niveau et conditions</string>
+    <string name="skill_level_placeholder">Choisis ton niveau et les conditions</string>
+    <string name="skill_beginner_flat">Débutant - Eau plate</string>
+    <string name="skill_beginner_small">Débutant - Petites vagues</string>
+    <string name="skill_intermediate_flat">Intermédiaire - Eau plate</string>
+    <string name="skill_intermediate_medium">Intermédiaire - Vagues moyennes</string>
+    <string name="skill_advanced_flat">Avancé - Eau plate</string>
+    <string name="skill_advanced_medium">Avancé - Vagues moyennes</string>
+    <string name="skill_advanced_large">Avancé - Grosses vagues</string>
+    <string name="recommended_equipment">Matériel conseillé</string>
+    <string name="kite_size_label">Taille d\'aile</string>
+    <string name="board_size_label">Taille de planche</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surf / directionnelle)</string>
+    <string name="calc_disclaimer">Ce sont des recommandations générales. Le choix du matériel peut varier selon le modèle d\'aile, le type de planche et tes préférences. Demande toujours conseil à des riders expérimentés ou à des moniteurs pour les conditions locales.</string>
+    <string name="prefilled_from_spot">Vent prérempli d\'après le spot</string>
+
+    <string name="warning_invalid_wind_title">Vitesse du vent invalide</string>
+    <string name="warning_invalid_wind">Indique une vitesse de vent valide, entre 5 et 50 nœuds.</string>
+    <string name="warning_invalid_weight_title">Poids du rider invalide</string>
+    <string name="warning_invalid_weight">Indique un poids valide, entre 40 et 150 kg.</string>
+    <string name="warning_weight_low_title">Poids trop faible</string>
+    <string name="warning_weight_low">Ton poids est trop faible et naviguer peut être dangereux. En kitesurf, il faut un poids suffisant pour garder le contrôle et rester en sécurité.</string>
+    <string name="warning_skill_title">Niveau requis</string>
+    <string name="warning_skill">Choisis ton niveau et les conditions.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Tu devrais peut-être perdre un peu de poids avant d\'aller à l\'eau !</string>
+    <string name="warning_extreme_title">Conditions extrêmes !</string>
+    <string name="warning_extreme">Au-delà de 40 nœuds, le vent est extrêmement dangereux. Nous te déconseillons fortement d\'aller à l\'eau dans ces conditions. Reste en sécurité !</string>
+    <string name="warning_low_wind_title">Vent faible</string>
+    <string name="warning_low_wind">Il n\'y a pas assez de vent pour naviguer avec du matériel classique. Tu peux quand même tenter une session en kitefoil, qui marche super bien dans le vent léger !</string>
+    <string name="warning_waves_title">Vent insuffisant pour les vagues</string>
+    <string name="warning_waves">En dessous de 15 nœuds, le vent ne suffit pas pour naviguer dans des vagues moyennes ou grosses. Les vagues créent une résistance supplémentaire et il faut plus de puissance pour garder vitesse et contrôle. Nous te déconseillons d\'aller à l\'eau dans ces conditions.</string>
+</resources>

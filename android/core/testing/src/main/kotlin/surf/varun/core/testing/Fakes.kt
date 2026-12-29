@@ -10,7 +10,6 @@ import kotlinx.coroutines.flow.update
 import surf.varun.core.data.repository.AlertsRepository
 import surf.varun.core.data.repository.FavouritesRepository
 import surf.varun.core.data.repository.LocationRepository
-import surf.varun.core.data.repository.OnDemandKind
 import surf.varun.core.data.repository.OnDemandRepository
 import surf.varun.core.data.repository.OnDemandState
 import surf.varun.core.data.repository.RecentsRepository
@@ -19,7 +18,6 @@ import surf.varun.core.data.repository.SettingsRepository
 import surf.varun.core.data.repository.SpotsRepository
 import surf.varun.core.data.util.ConnectivityMonitor
 import surf.varun.core.data.util.SyncStatus
-import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.Coordinates
 import surf.varun.core.model.ForecastEntry
@@ -98,7 +96,6 @@ class FakeFavouritesRepository(initial: List<Int> = emptyList()) : FavouritesRep
 class FakeSettingsRepository(initial: UserSettings = UserSettings()) : SettingsRepository {
     val state = MutableStateFlow(initial)
     val inputs = MutableStateFlow(CalculatorInputs())
-    val languageState = MutableStateFlow(AppLanguage.SYSTEM)
     val models = mutableMapOf<Int, String>()
 
     override val settings: Flow<UserSettings> = state
@@ -109,12 +106,6 @@ class FakeSettingsRepository(initial: UserSettings = UserSettings()) : SettingsR
 
     override suspend fun setCalculatorInputs(inputs: CalculatorInputs) {
         this.inputs.value = inputs
-    }
-
-    override val language: Flow<AppLanguage> = languageState
-
-    override suspend fun setLanguage(language: AppLanguage) {
-        languageState.value = language
     }
 
     override suspend fun modelFor(wgId: Int): String = models[wgId] ?: ForecastModelOption.DEFAULT_KEY
@@ -191,22 +182,20 @@ class FakeAlertsRepository : AlertsRepository {
 }
 
 class FakeOnDemandRepository : OnDemandRepository {
-    val states = MutableStateFlow<Map<Pair<Int, OnDemandKind>, OnDemandState>>(emptyMap())
-    val calls = mutableListOf<Pair<Int, OnDemandKind>>()
+    val states = MutableStateFlow<Map<Pair<Int, String>, OnDemandState>>(emptyMap())
+    val calls = mutableListOf<Pair<Int, String>>()
     var result: Result<Spot>? = null
 
-    override fun state(wgId: Int, kind: OnDemandKind): Flow<OnDemandState> =
-        states.map { it[wgId to kind] ?: OnDemandState.Idle }
+    override fun analysisStates(wgId: Int): Flow<Map<String, OnDemandState>> =
+        states.map { all -> all.filterKeys { it.first == wgId }.mapKeys { (key, _) -> key.second } }
 
-    override fun generateAnalysis(wgId: Int, language: String): Deferred<Result<Spot>> = call(wgId, OnDemandKind.AI_ANALYSIS)
-
-
-    override fun acknowledge(wgId: Int, kind: OnDemandKind) = states.update { it - (wgId to kind) }
-
-    private fun call(wgId: Int, kind: OnDemandKind): Deferred<Result<Spot>> {
-        calls += wgId to kind
+    override fun generateAnalysis(wgId: Int, language: String): Deferred<Result<Spot>> {
+        val key = wgId to language
+        calls += key
         val r = result ?: Result.failure(IllegalStateException("no result configured"))
-        states.update { it + ((wgId to kind) to r.fold({ OnDemandState.Succeeded }, { e -> OnDemandState.Failed(e) })) }
+        states.update { it + (key to r.fold({ OnDemandState.Succeeded }, { e -> OnDemandState.Failed(e) })) }
         return CompletableDeferred(r)
     }
+
+    override fun acknowledge(wgId: Int, language: String) = states.update { it - (wgId to language) }
 }

@@ -294,29 +294,36 @@ class MapController(val map: MapLibreMap, private val view: MapView, private val
     }
 
     /**
-     * "118 spots" under a bubble, in the app's language. MapLibre can't read Android plurals,
-     * so the forms are taken from them once and picked by the same rules: English needs only
-     * "other" (a cluster has two spots at least), Polish adds "few" for 2-4 outside 12-14.
+     * "118 spots" under a bubble, in the app's language. MapLibre can't read Android plurals, so
+     * the forms are taken from them once and picked by the same rules. A cluster has two spots at
+     * least, so most languages need a single form. The Slavic ones have another for 2-4: in Polish
+     * and Croatian also when a larger number ends so (22, but not 12), in Czech only for 2-4
+     * themselves. Croatian counts 21 like 1 as well.
      */
     private fun clusterCaption(count: Expression): Expression {
         val res = context.resources
         fun form(n: Int) = res.getQuantityString(R.plurals.map_spots_count, n, n).replace(n.toString(), "").trim()
         val many = form(5)
         val few = form(2)
-        val text = if (few == many) {
-            literal(many)
-        } else {
-            val ones = Expression.mod(count, literal(10))
-            val tens = Expression.mod(count, literal(100))
-            switchCase(
-                all(
-                    Expression.gte(ones, literal(2)),
-                    Expression.lte(ones, literal(4)),
-                    Expression.any(Expression.lt(tens, literal(12)), Expression.gt(tens, literal(14))),
-                ),
-                literal(few),
-                literal(many),
-            )
+        val one = form(21)
+        val text = when {
+            few == many && one == many -> literal(many)
+            form(22) == few -> {
+                val ones = Expression.mod(count, literal(10))
+                val tens = Expression.mod(count, literal(100))
+                switchCase(
+                    all(Expression.eq(ones, literal(1)), Expression.neq(tens, literal(11))),
+                    literal(one),
+                    all(
+                        Expression.gte(ones, literal(2)),
+                        Expression.lte(ones, literal(4)),
+                        Expression.any(Expression.lt(tens, literal(12)), Expression.gt(tens, literal(14))),
+                    ),
+                    literal(few),
+                    literal(many),
+                )
+            }
+            else -> switchCase(Expression.lte(count, literal(4)), literal(few), literal(many))
         }
         return Expression.concat(exprToString(count), literal(" "), text)
     }

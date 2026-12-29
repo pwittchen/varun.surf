@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spotovi</string>
+    <string name="tab_favourites">Favoriti</string>
+    <string name="tab_map">Karta</string>
+    <string name="tab_more">Više</string>
+    <string name="navigation_expand">Prikaži navigaciju</string>
+    <string name="navigation_collapse">Sakrij navigaciju</string>
+
+    <string name="more_calculator">Kalkulator kitea i daske</string>
+    <string name="more_calculator_summary">Veličina kitea i daske prema vjetru i tvojoj težini</string>
+    <string name="more_alerts">Upozorenja na vjetar</string>
+    <string name="more_alerts_summary">Saznaj kad puše na tvojim spotovima</string>
+    <string name="more_settings">Postavke</string>
+    <string name="more_settings_summary">Tema, jezik, jedinice, karta</string>
+    <string name="more_about">O aplikaciji</string>
+    <string name="more_about_summary">Status servisa, izvori podataka, sponzori</string>
+
+    <string name="shortcut_map_short">Karta vjetra</string>
+    <string name="shortcut_map_long">Otvori kartu vjetra</string>
+    <string name="shortcut_search_short">Traži</string>
+    <string name="shortcut_search_long">Traži spotove</string>
+</resources>

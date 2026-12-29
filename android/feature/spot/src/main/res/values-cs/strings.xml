@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Zpět</string>
+    <string name="more_actions">Další akce</string>
+    <string name="kite_size_description">Kalkulačka kitu</string>
+
+    <string name="section_now">Teď</string>
+    <string name="section_forecast">Předpověď</string>
+    <string name="section_ai">AI analýza</string>
+    <string name="section_about">Informace o spotu</string>
+    <string name="section_location">Poloha</string>
+    <string name="section_links">Odkazy</string>
+    <string name="section_sponsors">Sponzoři spotu</string>
+
+    <string name="wind">Vítr</string>
+    <string name="gusts">Nárazy</string>
+    <string name="direction">Směr</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">mimo nejlepší směry větru pro tento spot</string>
+    <string name="off_direction_note">Ve ztlumených hodinách fouká mimo nejlepší směry pro tento spot:</string>
+    <string name="temperature">Tepl.</string>
+    <string name="rain">Déšť</string>
+    <string name="clouds">Oblaka</string>
+    <string name="pressure">Tlak</string>
+    <string name="wave">Vlna</string>
+    <string name="wave_period">Perioda</string>
+    <string name="wave_direction">Směr vln</string>
+    <string name="time">Čas</string>
+    <string name="reading_age">Měřeno %1$s</string>
+    <string name="stale_reading">Neaktuální měření - %1$s</string>
+    <string name="history_title">Posledních 12 hodin</string>
+    <string name="history_description">Live vítr za posledních 12 hodin, od %1$s do %2$s %3$s</string>
+    <string name="history_too_short">Na graf zatím není dost live měření</string>
+    <string name="gusting">v nárazech %1$s</string>
+
+    <string name="model">Model</string>
+    <string name="models_loading">Načítání modelů…</string>
+    <string name="model_sheet_title">Model předpovědi</string>
+    <string name="windy_days">Větrné dny</string>
+    <string name="view_table">Tabulka</string>
+    <string name="view_chart">Graf</string>
+    <string name="no_windy_days">Žádné větrné dny!</string>
+    <string name="no_hourly_forecast">Hodinová předpověď se načítá…</string>
+    <string name="chart_description">Graf větru a nárazů po hodinách</string>
+
+    <string name="ai_disclaimer">⚠️ Tato data vytvořila AI a mohou obsahovat chyby nebo nesprávné informace! Mohou být také neaktuální: kvůli úspoře nákladů se analýza vytváří na vyžádání a platí 24 hodin, zatímco samotná předpověď se aktualizuje každé 3 hodiny.</string>
+    <string name="ai_generated_at">Vytvořeno: %1$s</string>
+    <string name="ai_generate_button">Vytvořit AI analýzu</string>
+    <string name="ai_generating">Vytváří se AI analýza…</string>
+    <string name="ai_error">AI analýzu se nepodařilo vytvořit. Zkus to později.</string>
+    <string name="ai_modal_title">Vytvořit AI analýzu</string>
+    <string name="ai_modal_question">Opravdu chceš analýzu vytvořit?</string>
+    <string name="ai_modal_hint">Každá analýza stojí jedno volání AI, proto se vytváří na vyžádání a platí 24 hodin. Zobrazuje se všem návštěvníkům spotu. Píše se jen v jazyce nastaveném v aplikaci, po změně jazyka si ji můžeš vytvořit znovu. Objeví se tady místo tohoto tlačítka.</string>
+    <string name="ai_report">Nahlásit analýzu</string>
+    <string name="ai_report_subject">Nahlášení: AI analýza pro %1$s</string>
+    <string name="ai_report_body">Co je na této analýze špatně?\n\n\n---\nSpot: %1$s (%2$s)\nVytvořeno: %3$s\n\n%4$s</string>
+    <string name="cancel">Zrušit</string>
+    <string name="generate">Vytvořit</string>
+
+    <string name="info_type">Typ spotu</string>
+    <string name="info_best_wind">Nejlepší vítr</string>
+    <string name="info_water_temp">Teplota vody</string>
+    <string name="info_experience">Úroveň jezdce</string>
+    <string name="info_launch">Místo startu</string>
+    <string name="info_hazards">Nebezpečí</string>
+    <string name="info_season">Sezóna</string>
+
+    <string name="coordinates">Souřadnice</string>
+    <string name="copy_coordinates">Zkopírovat souřadnice</string>
+    <string name="coordinates_copied">Souřadnice zkopírovány</string>
+    <string name="map_attribution">Dlaždice © Esri — Zdroj: Esri, Maxar, Earthstar Geographics a GIS User Community</string>
+    <string name="mini_map_description">Mapa s polohou spotu</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webkamera</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Data aktualizována %1$s</string>
+
+    <string name="not_found_title">Tento spot už neexistuje</string>
+    <string name="not_found_message">Byl odstraněn z varun.surf. Můžeš ho odebrat ze svých oblíbených a upozornění.</string>
+    <string name="not_found_remove">Odebrat z oblíbených a upozornění</string>
+    <string name="not_found_removed">Odebráno</string>
+    <string name="offline_title">Jsi offline</string>
+    <string name="offline_message">Tento spot ještě není v zařízení uložený. Připoj se k internetu a načte se.</string>
+    <string name="error_title">Spot se nepodařilo načíst</string>
+    <string name="error_message">Informace o spotu se nepodařilo načíst. Zkus to za chvíli znovu.</string>
+    <string name="loading">Zjišťujeme podmínky na spotu…</string>
+</resources>

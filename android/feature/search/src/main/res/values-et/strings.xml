@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Otsi spotte või riike</string>
+    <string name="search_back">Tagasi</string>
+    <string name="search_clear">Tühjenda</string>
+    <string name="recent_searches">Hiljutised otsingud</string>
+    <string name="recent_spots">Hiljuti vaadatud</string>
+    <string name="results">Tulemused</string>
+    <string name="clear_history">Kustuta ajalugu</string>
+    <string name="no_results_title">Spotte ei leitud</string>
+    <string name="no_results_message">Otsingule \"%1$s\" ei vasta midagi. Proovi lühemat nime või riiki.</string>
+    <string name="no_spots_cached">Spotid laaditakse, kui internetiühendus on olemas.</string>
+</resources>

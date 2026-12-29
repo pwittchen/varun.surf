@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">βόρεια</string>
+    <string name="direction_ne">βορειοανατολικά</string>
+    <string name="direction_e">ανατολικά</string>
+    <string name="direction_se">νοτιοανατολικά</string>
+    <string name="direction_s">νότια</string>
+    <string name="direction_sw">νοτιοδυτικά</string>
+    <string name="direction_w">δυτικά</string>
+    <string name="direction_nw">βορειοδυτικά</string>
+    <string name="direction_unknown">άγνωστη κατεύθυνση ανέμου</string>
+    <string name="wind_from">άνεμος από %1$s</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spot</string>
+    <string name="favourites_title">Preferiti</string>
+    <string name="search_hint">Cerca spot…</string>
+
+    <string name="country_all">Tutti i paesi</string>
+    <string name="country_all_short">Tutti</string>
+    <string name="country_sheet_title">Paese</string>
+    <string name="country_search_hint">Cerca un paese</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="many">%d di spot</item>
+        <item quantity="other">%d spot</item>
+    </plurals>
+
+    <string name="sort_label">Ordina</string>
+    <string name="sort_firing">Soffia ora</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_windiest_today">Più vento oggi</string>
+    <string name="sort_distance">Distanza</string>
+    <string name="filter_live">Solo live</string>
+
+    <string name="no_favourites_title">Ancora nessun preferito</string>
+    <string name="no_favourites_message">Tocca ☆ su uno spot per aggiungerlo ai preferiti.</string>
+    <string name="no_spots_title">Nessuno spot trovato</string>
+    <string name="no_spots_message">Prova con un altro paese o disattiva un filtro.</string>
+    <string name="clear_filters">Cancella filtri</string>
+    <string name="offline_empty_title">Nessuna connessione</string>
+    <string name="offline_empty_message">Connettiti una volta a internet per caricare gli spot: poi restano disponibili offline.</string>
+    <string name="loading_spots">Cerco il vento…</string>
+
+    <string name="reorder">Riordina</string>
+    <string name="reorder_done">Fatto</string>
+    <string name="drag_handle">Trascina per riordinare %1$s</string>
+    <string name="move_up">Sposta su</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="sponsors_title">Sponsor</string>
+    <string name="favourite_missing">Questo spot non esiste più</string>
+    <string name="remove">Rimuovi</string>
+</resources>

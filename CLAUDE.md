@@ -191,10 +191,10 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
      - `GET /api/v1/spots/{id}/{model}` - single spot with model selection (gfs/ifs)
      - `GET /api/v1/wind?hours=N` - hourly wind for every spot on one shared time grid
      - `GET /api/v1/forecast/{wgId}` - one spot's full hourly forecast on the same grid (404 when unknown)
-     - `POST /api/v1/spots/{id}/analysis?language=<code>` - the website's call: writes the
+     - `POST /api/v1/spots/{id}/analysis?language=<code>` - writes the
        spot's AI analysis in that one language and answers with the spot carrying it (400
        unsupported language, 404 unknown spot, 503 when it could not be written)
-     - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app's call, same path:
+     - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the call of the Android app up to 1.1.2, same path:
        writes English and Polish together (503 when either could not be written)
      - `POST /api/v1/spots/{id}/icm` - fetches the spot's ICM forecast unless it is already
        cached, and answers with the spot carrying ICM among its `availableModels`
@@ -309,8 +309,8 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
   forecastHourly: List<Forecast>,
   currentConditions: CurrentConditions,
   currentConditionsHistory: List<CurrentConditions>,
-  aiAnalyses: Map<String, AiAnalysis(text, createdAt)>, // by language code, read by the website
-  aiAnalysisEn: String,            // the Android app's fields: both languages or neither
+  aiAnalyses: Map<String, AiAnalysis(text, createdAt)>, // by language code
+  aiAnalysisEn: String,            // for the Android app up to 1.1.2: both languages or neither
   aiAnalysisPl: String,
   aiAnalysisEnCreatedAt: String,   // ISO-8601 instant, when the analysis was written
   aiAnalysisPlCreatedAt: String,
@@ -679,14 +679,14 @@ which renders no map - generated once per language, and held for 24 hours:
 
 - `AggregatorService.generateAiAnalysis(wgId, language)` is the only path that
   reaches a model
-- One press on the website writes one language, the one the page is set to. After a
+- One press, on the website or in the Android app, writes one language, the one it is set to. After a
   language switch the page looks as if there were no analysis and offers the button
   again, unless that language is already cached
-- The Android app's call (`lang=`) goes through `generateAiAnalysisInEnglishAndPolish`,
-  which writes both at once: the released app shows whichever of the two it finds and
+- The call of the Android app up to 1.1.2 (`lang=`) goes through `generateAiAnalysisInEnglishAndPolish`,
+  which writes both at once: that app shows whichever of the two it finds and
   offers no button for the other. For the same reason the spot carries `aiAnalysisEn` /
   `aiAnalysisPl` only when both are valid, so an analysis the website wrote in one of
-  them never takes the button away in the app
+  them never takes the button away there
 - Both calls share one path because nginx rate-limits the paid endpoint by it
 - `hasValidAiAnalysis` gates it: a result still inside its
   day is served from the cache without a call, so a reload or a second visitor is
@@ -703,8 +703,7 @@ which renders no map - generated once per language, and held for 24 hours:
   3 hours, so its age is part of reading it
 
 Cost, per generation on gpt-6-luna: an analysis prompt is ~2200 input tokens (EN)
-or ~2500 (PL) plus ~120 output. A press on the website buys one, a press in the app
-two, and each language is bought at most once per spot per day. The bill is
+or ~2500 (PL) plus ~120 output. A press buys one (two in the Android app up to 1.1.2), and each language is bought at most once per spot per day. The bill is
 therefore proportional to how many spots people actually open, not to the size of
 the spot list.
 
@@ -896,6 +895,8 @@ When adding a new kite spot manually, follow this process:
 - CI: `.github/workflows/android.yml` (runs on `android/**` changes; `android-v*` tags upload a
   signed AAB to the Play production track). The backend `ci.yml` ignores `android/**`
 - App Links are verified through `/.well-known/assetlinks.json` (source `src/frontend/assets/assetlinks.json`, copied by `build.ts`; fingerprints from Play Console → Grow users → Deep links)
+- Speaks the website's languages: `AppLanguage` (`android/core/model`) follows `src/frontend/js/common/languages.js`,
+  held together by `LanguagesTest`. Follows the phone's language (English when unsupported) unless one is picked in the settings
 
 ## Command-Line Client (CLI)
 

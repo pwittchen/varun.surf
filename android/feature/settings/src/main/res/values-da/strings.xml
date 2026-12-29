@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Indstillinger</string>
+    <string name="back">Tilbage</string>
+
+    <string name="section_appearance">Udseende</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Lyst</string>
+    <string name="theme_dark">Mørkt</string>
+    <string name="dynamic_color">Dynamiske farver</string>
+    <string name="dynamic_color_summary">Brug farver fra dit baggrundsbillede</string>
+    <string name="language">Sprog</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="density">Tæthed af spotkort</string>
+    <string name="density_comfortable">Luftig</string>
+    <string name="density_compact">Kompakt</string>
+    <string name="table_density">Tabeltæthed</string>
+    <string name="start_tab">Startskærm</string>
+    <string name="start_auto">Favoritter, hvis du har nogen, ellers spots</string>
+    <string name="start_spots">Spots</string>
+    <string name="start_favourites">Favoritter</string>
+    <string name="start_map">Kort</string>
+
+    <string name="section_units">Enheder</string>
+    <string name="wind_unit">Vind</string>
+    <string name="wind_knots">Knob (kts)</string>
+    <string name="wind_ms">Meter i sekundet (m/s)</string>
+    <string name="wind_kmh">Kilometer i timen (km/t)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatur</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Prognose og kort</string>
+    <string name="remember_model">Husk prognosemodel</string>
+    <string name="remember_model_summary">Åbn alle spots med den model, du valgte sidst</string>
+    <string name="fade_off_direction">Nedton timer med forkert vindretning</string>
+    <string name="fade_off_direction_summary">Nedton de timer i prognosen, hvor vinden ikke kommer fra spottets bedste retninger</string>
+    <string name="show_kite_size">Foreslået kitestørrelse</string>
+    <string name="show_kite_size_summary">En række i prognosetabellen med kitestørrelsen til hver times vindstød, ud fra din vægt i beregneren</string>
+    <string name="timeline_reach">Kortets tidslinje</string>
+    <string name="timeline_five_days">5 dage</string>
+    <string name="timeline_full">Hele prognosen</string>
+    <string name="particles">Partikler i vindfeltet</string>
+    <string name="particles_auto">Automatisk</string>
+    <string name="particles_low">Få</string>
+    <string name="particles_high">Mange</string>
+    <string name="particles_off">Fra</string>
+
+    <string name="section_privacy">Placering og notifikationer</string>
+    <string name="use_location">Brug min placering</string>
+    <string name="use_location_summary">Afstande og spots i nærheden. Din placering forlader aldrig telefonen.</string>
+    <string name="notifications">Notifikationer</string>
+    <string name="notifications_summary">Administrer notifikationer om vindalarmer i systemindstillingerne</string>
+
+    <string name="section_data">Data</string>
+    <string name="clear_cache">Ryd cache</string>
+    <string name="clear_cache_summary">Slet gemte prognoser, billeder og kortfliser. Favoritter og alarmer bliver.</string>
+    <string name="clear_cache_confirm">Vil du rydde cachen?</string>
+    <string name="clear_cache_done">Cachen er ryddet</string>
+    <string name="clear">Ryd</string>
+    <string name="cancel">Annuller</string>
+</resources>

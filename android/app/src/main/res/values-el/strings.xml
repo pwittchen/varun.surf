@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spot</string>
+    <string name="tab_favourites">Αγαπημένα</string>
+    <string name="tab_map">Χάρτης</string>
+    <string name="tab_more">Άλλα</string>
+    <string name="navigation_expand">Εμφάνιση πλοήγησης</string>
+    <string name="navigation_collapse">Απόκρυψη πλοήγησης</string>
+
+    <string name="more_calculator">Υπολογισμός kite και σανίδας</string>
+    <string name="more_calculator_summary">Μέγεθος kite και σανίδας για τον άνεμο και το βάρος σου</string>
+    <string name="more_alerts">Ειδοποιήσεις ανέμου</string>
+    <string name="more_alerts_summary">Μάθε πότε φυσάει στα spot σου</string>
+    <string name="more_settings">Ρυθμίσεις</string>
+    <string name="more_settings_summary">Θέμα, γλώσσα, μονάδες, χάρτης</string>
+    <string name="more_about">Σχετικά</string>
+    <string name="more_about_summary">Κατάσταση υπηρεσίας, πηγές δεδομένων, χορηγοί</string>
+
+    <string name="shortcut_map_short">Χάρτης αέρα</string>
+    <string name="shortcut_map_long">Άνοιγμα του χάρτη ανέμου</string>
+    <string name="shortcut_search_short">Αναζήτηση</string>
+    <string name="shortcut_search_long">Αναζήτηση spot</string>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Tagasi</string>
+    <string name="more_actions">Rohkem toiminguid</string>
+    <string name="kite_size_description">Lohekalkulaator</string>
+
+    <string name="section_now">Praegu</string>
+    <string name="section_forecast">Prognoos</string>
+    <string name="section_ai">AI-analüüs</string>
+    <string name="section_about">Spoti info</string>
+    <string name="section_location">Asukoht</string>
+    <string name="section_links">Lingid</string>
+    <string name="section_sponsors">Spoti sponsorid</string>
+
+    <string name="wind">Tuul</string>
+    <string name="gusts">Puhangud</string>
+    <string name="direction">Suund</string>
+    <string name="kite_row">Lohe m²</string>
+    <string name="off_direction">väljaspool spoti parimaid tuulesuundi</string>
+    <string name="off_direction_note">Tuhmistatud tundidel ei puhu tuul spoti parimatest suundadest:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Vihm</string>
+    <string name="clouds">Pilved</string>
+    <string name="pressure">Rõhk</string>
+    <string name="wave">Laine</string>
+    <string name="wave_period">Periood</string>
+    <string name="wave_direction">Laine suund</string>
+    <string name="time">Aeg</string>
+    <string name="reading_age">Mõõdetud %1$s</string>
+    <string name="stale_reading">Vananenud näit - %1$s</string>
+    <string name="history_title">Viimased 12 tundi</string>
+    <string name="history_description">Viimase 12 tunni mõõdetud tuul, %1$s kuni %2$s: %3$s</string>
+    <string name="history_too_short">Graafiku jaoks pole veel piisavalt mõõtmisi</string>
+    <string name="gusting">puhangud %1$s</string>
+
+    <string name="model">Mudel</string>
+    <string name="models_loading">Laadin mudeleid…</string>
+    <string name="model_sheet_title">Prognoosimudel</string>
+    <string name="windy_days">Tuulised päevad</string>
+    <string name="view_table">Tabel</string>
+    <string name="view_chart">Graafik</string>
+    <string name="no_windy_days">Tuuliseid päevi pole!</string>
+    <string name="no_hourly_forecast">Laadin tunniprognoosi…</string>
+    <string name="chart_description">Tuule ja puhangute graafik tundide kaupa</string>
+
+    <string name="ai_disclaimer">⚠️ Need andmed on loonud AI ning neis võib olla vigu või valet infot! Need võivad olla ka vananenud: kulude kokkuhoiuks koostatakse analüüs nõudmisel ja see kehtib 24 tundi, prognoosi ennast uuendatakse aga iga 3 tunni järel.</string>
+    <string name="ai_generated_at">Koostatud: %1$s</string>
+    <string name="ai_generate_button">Koosta AI-analüüs</string>
+    <string name="ai_generating">Koostan AI-analüüsi…</string>
+    <string name="ai_error">AI-analüüsi ei õnnestunud koostada. Proovi hiljem uuesti.</string>
+    <string name="ai_modal_title">Koosta AI-analüüs</string>
+    <string name="ai_modal_question">Kas soovid tõesti analüüsi koostada?</string>
+    <string name="ai_modal_hint">Iga analüüs kulutab ühe AI-päringu, seepärast koostatakse see nõudmisel ja see kehtib 24 tundi. Seda näevad kõik selle spoti külastajad. Analüüs kirjutatakse ainult äpis valitud keeles; pärast keele vahetamist saad selle uuesti koostada. See ilmub siia, selle nupu asemele.</string>
+    <string name="ai_report">Teavita analüüsi veast</string>
+    <string name="ai_report_subject">Teade: AI-analüüs, %1$s</string>
+    <string name="ai_report_body">Mis on selles analüüsis valesti?\n\n\n---\nSpott: %1$s (%2$s)\nKoostatud: %3$s\n\n%4$s</string>
+    <string name="cancel">Loobu</string>
+    <string name="generate">Koosta</string>
+
+    <string name="info_type">Spoti tüüp</string>
+    <string name="info_best_wind">Parim tuul</string>
+    <string name="info_water_temp">Vee temperatuur</string>
+    <string name="info_experience">Oskustase</string>
+    <string name="info_launch">Stardikoht</string>
+    <string name="info_hazards">Ohud</string>
+    <string name="info_season">Hooaeg</string>
+
+    <string name="coordinates">Koordinaadid</string>
+    <string name="copy_coordinates">Kopeeri koordinaadid</string>
+    <string name="coordinates_copied">Koordinaadid kopeeritud</string>
+    <string name="map_attribution">Kaardipaanid © Esri - Allikas: Esri, Maxar, Earthstar Geographics ja GIS User Community</string>
+    <string name="mini_map_description">Spoti asukoha kaart</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Veebikaamera</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Andmed uuendatud %1$s</string>
+
+    <string name="not_found_title">Seda spotti enam pole</string>
+    <string name="not_found_message">See on varun.surfist eemaldatud. Võid selle oma lemmikutest ja teavitustest eemaldada.</string>
+    <string name="not_found_remove">Eemalda lemmikutest ja teavitustest</string>
+    <string name="not_found_removed">Eemaldatud</string>
+    <string name="offline_title">Internetiühendus puudub</string>
+    <string name="offline_message">Seda spotti pole veel seadmesse salvestatud. Laadimiseks loo internetiühendus.</string>
+    <string name="error_title">Spotti ei õnnestunud laadida</string>
+    <string name="error_message">Spoti laadimisel läks midagi valesti. Proovi hetke pärast uuesti.</string>
+    <string name="loading">Kontrollin spoti olusid…</string>
+</resources>

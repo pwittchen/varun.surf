@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Alertas de viento</string>
+    <string name="alerts_empty_title">Aún no tienes alertas de viento</string>
+    <string name="alerts_empty_message">Recibe una notificación cuando un spot alcance el viento que buscas: en directo desde su estación o en la previsión.</string>
+    <string name="alerts_create">Nueva alerta</string>
+    <string name="alerts_enabled_description">Alerta de %1$s activada</string>
+    <string name="alerts_delete">Eliminar alerta</string>
+    <string name="alerts_deleted">Alerta eliminada</string>
+    <string name="alerts_undo">Deshacer</string>
+    <string name="alerts_muted_until">Silenciada hasta %1$s</string>
+    <string name="alerts_notifications_off">Las notificaciones de varun.surf están desactivadas, así que las alertas no te llegarán. Actívalas en los ajustes del sistema.</string>
+    <string name="alerts_open_settings">Ajustes</string>
+    <string name="back">Atrás</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">cualquier dirección</string>
+    <string name="alert_trigger_live">estación en directo</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">previsión, próximo %d día</item>
+        <item quantity="many">previsión, próximos %d de días</item>
+        <item quantity="other">previsión, próximos %d días</item>
+    </plurals>
+
+    <string name="editor_new_title">Nueva alerta de viento</string>
+    <string name="editor_edit_title">Editar alerta de viento</string>
+    <string name="editor_save">Guardar</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Buscar un spot</string>
+    <string name="editor_change_spot">Cambiar</string>
+    <string name="editor_min_wind">Viento mínimo: %1$s</string>
+    <string name="editor_max_wind_toggle">Límite superior</string>
+    <string name="editor_max_wind">Viento máximo: %1$s</string>
+    <string name="editor_directions">Direcciones del viento</string>
+    <string name="editor_directions_hint">Si no eliges ninguna, vale cualquier dirección. Se rellena con el mejor viento del spot.</string>
+    <string name="editor_any">Cualquiera</string>
+    <string name="editor_trigger">Avisar según</string>
+    <string name="editor_trigger_forecast">Previsión</string>
+    <string name="editor_trigger_live">Estación en directo</string>
+    <string name="editor_trigger_forecast_hint">Cualquier hora diurna (06:00-21:00 en el spot) del periodo de previsión que cumpla la condición durante el tiempo suficiente. Como máximo, una notificación al día.</string>
+    <string name="editor_trigger_live_hint">El viento que mide ahora mismo la estación meteorológica del spot. Se comprueba cada 15 minutos, con un máximo de una notificación cada 3 horas.</string>
+    <string name="editor_no_live_station">Este spot no tiene estación en directo: usa una alerta de previsión.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Próximo %d día</item>
+        <item quantity="many">Próximos %d de días</item>
+        <item quantity="other">Próximos %d días</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Durante al menos %d hora</item>
+        <item quantity="many">Durante al menos %d de horas seguidas</item>
+        <item quantity="other">Durante al menos %d horas seguidas</item>
+    </plurals>
+    <string name="editor_quiet_hours">Horas de silencio</string>
+    <string name="editor_quiet_from">Desde</string>
+    <string name="editor_quiet_to">Hasta</string>
+    <string name="editor_decrease">Reducir</string>
+    <string name="editor_increase">Aumentar</string>
+    <string name="editor_error_spot">Elige primero un spot</string>
+    <string name="editor_error_range">El máximo no puede ser menor que el mínimo</string>
+    <string name="editor_permission_title">Notificaciones bloqueadas</string>
+    <string name="editor_permission_message">La alerta está guardada, pero Android no mostrará sus notificaciones hasta que las permitas para varun.surf en los ajustes del sistema.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Alertas de viento</string>
+    <string name="alert_channel_description">Cuando un spot alcanza el viento de una de tus alertas</string>
+    <string name="alert_live_title">Está soplando en %1$s</string>
+    <string name="alert_forecast_title">Ventana de viento en %1$s</string>
+    <string name="alert_live_body">Está soplando en %1$s - %2$s %3$s %4$s (rachas %5$s)</string>
+    <string name="alert_forecast_body">Ventana de viento %1$s %2$s-%3$s en %4$s, hasta %5$s %6$s</string>
+    <string name="alert_mute_today">Silenciar hoy</string>
+</resources>

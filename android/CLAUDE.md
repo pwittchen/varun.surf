@@ -110,8 +110,10 @@ The app consumes the public API only (spec 3): `/api/v1/session`, `/spots`,
 
 Each press can cost an LLM call (spec 6.5):
 
-- Always behind a confirmation dialog, with the web's wording in both languages
-- One request per spot at a time; button disabled while in flight
+- Always behind a confirmation dialog, with the web's wording
+- `?language=<code>` writes one language, the one the app is shown in (`appLanguageCode()`). Another
+  language's analysis is not shown in its place: the button comes back until this one is generated too
+- One request per spot and language at a time; button disabled while in flight
 - Run in the application-scoped coroutine (`@ApplicationScope`) so they survive
   navigation and configuration changes; the result lands in the spot cache
 - **Never** triggered from widgets, workers, alerts or any automatic path
@@ -167,8 +169,13 @@ The design system palette follows the web's theme.
 ## Conventions
 
 - Kotlin official code style; match the surrounding code's naming and comment density
-- Every user-visible string goes into `res/values/strings.xml` **and**
-  `res/values-pl/strings.xml` of the module that uses it. No hardcoded UI text
+- Every user-visible string goes into `res/values/strings.xml` of the module that uses it **and** into
+  every `res/values-<tag>/strings.xml` next to it (lint fails on a missing one). No hardcoded UI text.
+  `values-nn` is a symlink to `values-nb`: Android doesn't fall back from Nynorsk to Bokmål
+- Languages are listed in `AppLanguage` (`core:model`), the same as the website's; `LanguagesTest` names
+  the places a new one is missing from (`localeFilters` in `app/build.gradle.kts` it can't see).
+  Resolve the current one with `appLanguageCode()`, never from the locale, and build text outside an
+  activity (widgets, notifications) from `Context.inAppLanguage()`
 - Accessibility: touch targets ≥ 48 dp, content descriptions on wind arrows, wind
   classes never conveyed by colour alone, layouts that survive 200% font scale
 - Edge-to-edge everywhere; navigation rail from 600 dp. On a window under 480 dp tall (a phone

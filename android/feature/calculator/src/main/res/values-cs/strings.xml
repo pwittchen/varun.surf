@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Velikost kitu a prkna</string>
+    <string name="back">Zpět</string>
+    <string name="wind_speed_label">Rychlost větru (uzly)</string>
+    <string name="rider_weight_label">Váha jezdce (kg)</string>
+    <string name="skill_level_label">Úroveň a podmínky</string>
+    <string name="skill_level_placeholder">Vyber úroveň a podmínky</string>
+    <string name="skill_beginner_flat">Začátečník - klidná voda</string>
+    <string name="skill_beginner_small">Začátečník - malé vlny</string>
+    <string name="skill_intermediate_flat">Mírně pokročilý - klidná voda</string>
+    <string name="skill_intermediate_medium">Mírně pokročilý - střední vlny</string>
+    <string name="skill_advanced_flat">Pokročilý - klidná voda</string>
+    <string name="skill_advanced_medium">Pokročilý - střední vlny</string>
+    <string name="skill_advanced_large">Pokročilý - velké vlny</string>
+    <string name="recommended_equipment">Doporučené vybavení</string>
+    <string name="kite_size_label">Velikost kitu</string>
+    <string name="board_size_label">Velikost prkna</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surf / směrové prkno)</string>
+    <string name="calc_disclaimer">Jde o obecná doporučení. Skutečná volba vybavení závisí na konkrétním modelu kitu, typu prkna a osobních preferencích. Místní podmínky vždy konzultuj se zkušenými kitery nebo instruktory.</string>
+    <string name="prefilled_from_spot">Vítr předvyplněný podle spotu</string>
+
+    <string name="warning_invalid_wind_title">Neplatná rychlost větru</string>
+    <string name="warning_invalid_wind">Zadej prosím rychlost větru od 5 do 50 uzlů.</string>
+    <string name="warning_invalid_weight_title">Neplatná váha jezdce</string>
+    <string name="warning_invalid_weight">Zadej prosím váhu od 40 do 150 kg.</string>
+    <string name="warning_weight_low_title">Příliš nízká váha</string>
+    <string name="warning_weight_low">Tvoje váha je příliš nízká a ježdění může být nebezpečné. Kitesurfing vyžaduje dostatečnou tělesnou hmotnost kvůli kontrole a bezpečnosti.</string>
+    <string name="warning_skill_title">Chybí úroveň</string>
+    <string name="warning_skill">Vyber prosím svou úroveň a podmínky.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Možná by to chtělo před vstupem do vody něco shodit!</string>
+    <string name="warning_extreme_title">Extrémní podmínky!</string>
+    <string name="warning_extreme">Vítr nad 40 uzlů je extrémně nebezpečný. Důrazně doporučujeme v těchto podmínkách na vodu NECHODIT. Dávej na sebe pozor!</string>
+    <string name="warning_low_wind_title">Slabý vítr</string>
+    <string name="warning_low_wind">Na běžné vybavení nefouká dost. Můžeš ale zkusit kitefoil, který ve slabém větru funguje skvěle!</string>
+    <string name="warning_waves_title">Na vlny fouká málo</string>
+    <string name="warning_waves">Vítr pod 15 uzlů na ježdění ve středních nebo velkých vlnách nestačí. Vlny vytvářejí další odpor a k udržení rychlosti a kontroly potřebuješ silnější vítr. Doporučujeme v těchto podmínkách na vodu NECHODIT.</string>
+</resources>

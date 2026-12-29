@@ -13,6 +13,7 @@ import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.WindUnit
 import surf.varun.core.testing.FakeSettingsRepository
@@ -41,9 +42,13 @@ class SettingsViewModelTest {
     }
 
     @Test
-    fun languageIsMirroredForWidgetsAndNotifications() = runTest {
-        vm.setLanguage(AppLanguage.POLISH)
-        assertThat(settings.languageState.value).isEqualTo(AppLanguage.POLISH)
+    @Config(sdk = [32]) // AppCompat keeps the choice itself here; from 33 on the platform does
+    fun languageFollowsTheSystemUntilPicked() {
+        assertThat(vm.language()).isNull()
+        vm.setLanguage(AppLanguage.NORWEGIAN)
+        assertThat(vm.language()).isEqualTo(AppLanguage.NORWEGIAN)
+        vm.setLanguage(null)
+        assertThat(vm.language()).isNull()
     }
 
     @Test

@@ -12,8 +12,6 @@
     <string name="dynamic_color_summary">Kolory z Twojej tapety</string>
     <string name="language">Język</string>
     <string name="language_system">Systemowy</string>
-    <string name="language_en">English</string>
-    <string name="language_pl">Polski</string>
     <string name="density">Gęstość kart</string>
     <string name="density_comfortable">Wygodna</string>
     <string name="density_compact">Kompaktowa</string>

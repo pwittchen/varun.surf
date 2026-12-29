@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spots</string>
+    <string name="favourites_title">Favoritos</string>
+    <string name="search_hint">Procurar spots…</string>
+
+    <string name="country_all">Todos os países</string>
+    <string name="country_all_short">Todos</string>
+    <string name="country_sheet_title">País</string>
+    <string name="country_search_hint">Procurar um país</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="many">%d de spots</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="sort_label">Ordenar</string>
+    <string name="sort_firing">A soprar agora</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_windiest_today">Mais vento hoje</string>
+    <string name="sort_distance">Distância</string>
+    <string name="filter_live">Só ao vivo</string>
+
+    <string name="no_favourites_title">Ainda não tens favoritos</string>
+    <string name="no_favourites_message">Toca em ☆ em qualquer spot para o adicionares aos favoritos.</string>
+    <string name="no_spots_title">Nenhum spot encontrado</string>
+    <string name="no_spots_message">Tenta outro país ou desativa um filtro.</string>
+    <string name="clear_filters">Limpar filtros</string>
+    <string name="offline_empty_title">Sem conexão</string>
+    <string name="offline_empty_message">Liga-te uma vez à internet para carregar os spots; depois ficam disponíveis offline.</string>
+    <string name="loading_spots">À procura do vento…</string>
+
+    <string name="reorder">Reordenar</string>
+    <string name="reorder_done">Concluído</string>
+    <string name="drag_handle">Arrasta para reordenar %1$s</string>
+    <string name="move_up">Mover para cima</string>
+    <string name="move_down">Mover para baixo</string>
+    <string name="sponsors_title">Patrocinadores</string>
+    <string name="favourite_missing">Este spot já não existe</string>
+    <string name="remove">Remover</string>
+</resources>

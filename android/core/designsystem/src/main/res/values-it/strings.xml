@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">nord</string>
+    <string name="direction_ne">nord-est</string>
+    <string name="direction_e">est</string>
+    <string name="direction_se">sud-est</string>
+    <string name="direction_s">sud</string>
+    <string name="direction_sw">sud-ovest</string>
+    <string name="direction_w">ovest</string>
+    <string name="direction_nw">nord-ovest</string>
+    <string name="direction_unknown">direzione del vento sconosciuta</string>
+    <string name="wind_from">vento da %1$s</string>
+</resources>

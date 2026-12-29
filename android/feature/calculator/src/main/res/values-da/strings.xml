@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Kite- og boardstørrelse</string>
+    <string name="back">Tilbage</string>
+    <string name="wind_speed_label">Vindstyrke (knob)</string>
+    <string name="rider_weight_label">Din vægt (kg)</string>
+    <string name="skill_level_label">Niveau og forhold</string>
+    <string name="skill_level_placeholder">Vælg niveau og forhold</string>
+    <string name="skill_beginner_flat">Begynder - fladt vand</string>
+    <string name="skill_beginner_small">Begynder - små bølger</string>
+    <string name="skill_intermediate_flat">Let øvet - fladt vand</string>
+    <string name="skill_intermediate_medium">Let øvet - mellemstore bølger</string>
+    <string name="skill_advanced_flat">Øvet - fladt vand</string>
+    <string name="skill_advanced_medium">Øvet - mellemstore bølger</string>
+    <string name="skill_advanced_large">Øvet - store bølger</string>
+    <string name="recommended_equipment">Anbefalet udstyr</string>
+    <string name="kite_size_label">Kitestørrelse</string>
+    <string name="board_size_label">Boardstørrelse</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twintip)</string>
+    <string name="board_directional">%1$s (surfboard / directional)</string>
+    <string name="calc_disclaimer">Dette er generelle anbefalinger. Det rigtige udstyr afhænger af kitemodel, boardtype og personlige præferencer. Spørg altid erfarne kitere eller instruktører til råds om de lokale forhold.</string>
+    <string name="prefilled_from_spot">Vinden er hentet fra spottet</string>
+
+    <string name="warning_invalid_wind_title">Ugyldig vindstyrke</string>
+    <string name="warning_invalid_wind">Indtast en vindstyrke mellem 5 og 50 knob.</string>
+    <string name="warning_invalid_weight_title">Ugyldig vægt</string>
+    <string name="warning_invalid_weight">Indtast en vægt mellem 40 og 150 kg.</string>
+    <string name="warning_weight_low_title">For lav vægt</string>
+    <string name="warning_weight_low">Din vægt er for lav, og det kan være farligt at kite. Kitesurfing kræver nok kropsvægt til at holde kontrollen og være sikker.</string>
+    <string name="warning_skill_title">Vælg niveau</string>
+    <string name="warning_skill">Vælg dit niveau og forholdene.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Måske skulle du tabe dig lidt, før du tager på vandet!</string>
+    <string name="warning_extreme_title">Ekstreme forhold!</string>
+    <string name="warning_extreme">Vind over 40 knob er ekstremt farlig. Vi fraråder dig på det kraftigste at tage på vandet under disse forhold. Pas på dig selv!</string>
+    <string name="warning_low_wind_title">For lidt vind</string>
+    <string name="warning_low_wind">Der er ikke vind nok til at køre på almindeligt udstyr. Du kan dog prøve med et kitefoilboard, som fungerer rigtig godt i let vind!</string>
+    <string name="warning_waves_title">For lidt vind til bølgerne</string>
+    <string name="warning_waves">Vind under 15 knob er ikke nok til at køre i mellemstore eller store bølger. Bølgerne giver ekstra modstand, og du skal bruge mere vind for at holde fart og kontrol. Vi fraråder dig at tage på vandet under disse forhold.</string>
+</resources>

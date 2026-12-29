@@ -3,7 +3,6 @@ package surf.varun.core.data.repository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import surf.varun.core.datastore.PreferencesDataSource
-import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.ForecastModelOption
 import surf.varun.core.model.UserSettings
@@ -19,10 +18,6 @@ interface SettingsRepository {
     val calculatorInputs: Flow<CalculatorInputs>
 
     suspend fun setCalculatorInputs(inputs: CalculatorInputs)
-
-    val language: Flow<AppLanguage>
-
-    suspend fun setLanguage(language: AppLanguage)
 
     /**
      * The model to open [wgId] with: what was picked for it this app session (the
@@ -47,10 +42,6 @@ class DataStoreSettingsRepository @Inject constructor(
     override val calculatorInputs: Flow<CalculatorInputs> = preferences.calculatorInputs
 
     override suspend fun setCalculatorInputs(inputs: CalculatorInputs) = preferences.setCalculatorInputs(inputs)
-
-    override val language: Flow<AppLanguage> = preferences.language
-
-    override suspend fun setLanguage(language: AppLanguage) = preferences.setLanguage(language)
 
     override suspend fun modelFor(wgId: Int): String {
         sessionModels[wgId]?.let { return it }

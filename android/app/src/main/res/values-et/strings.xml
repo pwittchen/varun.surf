@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spotid</string>
+    <string name="tab_favourites">Lemmikud</string>
+    <string name="tab_map">Kaart</string>
+    <string name="tab_more">Veel</string>
+    <string name="navigation_expand">Näita navigeerimist</string>
+    <string name="navigation_collapse">Peida navigeerimine</string>
+
+    <string name="more_calculator">Lohe ja laua kalkulaator</string>
+    <string name="more_calculator_summary">Lohe ja laua suurus tuule ja sinu kaalu järgi</string>
+    <string name="more_alerts">Tuuleteavitused</string>
+    <string name="more_alerts_summary">Saa teada, kui sinu spottides puhub</string>
+    <string name="more_settings">Seaded</string>
+    <string name="more_settings_summary">Teema, keel, ühikud, kaart</string>
+    <string name="more_about">Äpist</string>
+    <string name="more_about_summary">Teenuse olek, andmeallikad, sponsorid</string>
+
+    <string name="shortcut_map_short">Tuulekaart</string>
+    <string name="shortcut_map_long">Ava tuulekaart</string>
+    <string name="shortcut_search_short">Otsi</string>
+    <string name="shortcut_search_long">Otsi spotte</string>
+</resources>

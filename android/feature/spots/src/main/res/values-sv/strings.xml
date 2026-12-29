@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spots</string>
+    <string name="favourites_title">Favoriter</string>
+    <string name="search_hint">Sök spots…</string>
+
+    <string name="country_all">Alla länder</string>
+    <string name="country_all_short">Alla</string>
+    <string name="country_sheet_title">Land</string>
+    <string name="country_search_hint">Sök ett land</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="sort_label">Sortera</string>
+    <string name="sort_firing">Blåser nu</string>
+    <string name="sort_name">Namn</string>
+    <string name="sort_windiest_today">Blåsigast idag</string>
+    <string name="sort_distance">Avstånd</string>
+    <string name="filter_live">Bara livestationer</string>
+
+    <string name="no_favourites_title">Inga favoriter än</string>
+    <string name="no_favourites_message">Tryck på ☆ vid en spot för att lägga till den i dina favoriter.</string>
+    <string name="no_spots_title">Inga spots hittades</string>
+    <string name="no_spots_message">Prova ett annat land eller stäng av ett filter.</string>
+    <string name="clear_filters">Rensa filter</string>
+    <string name="offline_empty_title">Ingen anslutning</string>
+    <string name="offline_empty_message">Anslut till internet en gång för att ladda alla spots - sedan finns de kvar offline.</string>
+    <string name="loading_spots">Letar efter vinden…</string>
+
+    <string name="reorder">Ändra ordning</string>
+    <string name="reorder_done">Klar</string>
+    <string name="drag_handle">Dra för att flytta %1$s</string>
+    <string name="move_up">Flytta upp</string>
+    <string name="move_down">Flytta ner</string>
+    <string name="sponsors_title">Sponsorer</string>
+    <string name="favourite_missing">Den här spotten finns inte längre</string>
+    <string name="remove">Ta bort</string>
+</resources>

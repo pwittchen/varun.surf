@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Tuuleteavitused</string>
+    <string name="alerts_empty_title">Tuuleteavitusi veel pole</string>
+    <string name="alerts_empty_message">Saa märguanne, kui spotis on soovitud tuul - kas ilmajaama järgi praegu või prognoosis.</string>
+    <string name="alerts_create">Uus teavitus</string>
+    <string name="alerts_enabled_description">Teavitus sees: %1$s</string>
+    <string name="alerts_delete">Kustuta teavitus</string>
+    <string name="alerts_deleted">Teavitus kustutatud</string>
+    <string name="alerts_undo">Võta tagasi</string>
+    <string name="alerts_muted_until">Vaigistatud kuni %1$s</string>
+    <string name="alerts_notifications_off">varun.surfi märguanded on välja lülitatud, seega teavitused sinuni ei jõua. Lülita need süsteemi seadetes sisse.</string>
+    <string name="alerts_open_settings">Seaded</string>
+    <string name="back">Tagasi</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">iga suund</string>
+    <string name="alert_trigger_live">ilmajaam</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">prognoos, järgmine %d päev</item>
+        <item quantity="other">prognoos, järgmised %d päeva</item>
+    </plurals>
+
+    <string name="editor_new_title">Uus tuuleteavitus</string>
+    <string name="editor_edit_title">Muuda tuuleteavitust</string>
+    <string name="editor_save">Salvesta</string>
+    <string name="editor_spot">Spott</string>
+    <string name="editor_spot_search">Otsi spotti</string>
+    <string name="editor_change_spot">Muuda</string>
+    <string name="editor_min_wind">Minimaalne tuul: %1$s</string>
+    <string name="editor_max_wind_toggle">Ülempiir</string>
+    <string name="editor_max_wind">Maksimaalne tuul: %1$s</string>
+    <string name="editor_directions">Tuule suunad</string>
+    <string name="editor_directions_hint">Kui ühtegi pole valitud, sobib iga suund. Eeltäidetud spoti parima tuule järgi.</string>
+    <string name="editor_any">Kõik</string>
+    <string name="editor_trigger">Teavituse alus</string>
+    <string name="editor_trigger_forecast">Prognoos</string>
+    <string name="editor_trigger_live">Ilmajaam</string>
+    <string name="editor_trigger_forecast_hint">Prognoosiperioodi mis tahes päevane tund (06:00-21:00 spoti aja järgi), mil tuul vastab tingimustele piisavalt kaua. Kuni üks märguanne päevas.</string>
+    <string name="editor_trigger_live_hint">Spoti ilmajaam mõõdab tuult praegu. Kontrollitakse iga 15 minuti järel, kuni üks märguanne 3 tunni jooksul.</string>
+    <string name="editor_no_live_station">Sellel spotil pole ilmajaama - kasuta prognoosipõhist teavitust.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Järgmine %d päev</item>
+        <item quantity="other">Järgmised %d päeva</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Vähemalt %d tund</item>
+        <item quantity="other">Vähemalt %d tundi järjest</item>
+    </plurals>
+    <string name="editor_quiet_hours">Vaikne aeg</string>
+    <string name="editor_quiet_from">Alates</string>
+    <string name="editor_quiet_to">Kuni</string>
+    <string name="editor_decrease">Vähenda</string>
+    <string name="editor_increase">Suurenda</string>
+    <string name="editor_error_spot">Vali kõigepealt spott</string>
+    <string name="editor_error_range">Maksimum ei tohi olla miinimumist väiksem</string>
+    <string name="editor_permission_title">Märguanded on blokeeritud</string>
+    <string name="editor_permission_message">Teavitus on salvestatud, kuid Android ei näita selle märguandeid enne, kui lubad need süsteemi seadetes varun.surfi jaoks.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Tuuleteavitused</string>
+    <string name="alert_channel_description">Kui spotis on tuul, mille kohta oled teavituse loonud</string>
+    <string name="alert_live_title">%1$s: praegu puhub</string>
+    <string name="alert_forecast_title">Tuuleaken: %1$s</string>
+    <string name="alert_live_body">%1$s: praegu puhub - %2$s %3$s %4$s (puhangud %5$s)</string>
+    <string name="alert_forecast_body">%4$s: tuuleaken %1$s %2$s-%3$s, kuni %5$s %6$s</string>
+    <string name="alert_mute_today">Vaigista tänaseks</string>
+</resources>

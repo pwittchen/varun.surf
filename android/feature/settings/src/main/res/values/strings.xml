@@ -12,8 +12,6 @@
     <string name="dynamic_color_summary">Use colours from your wallpaper</string>
     <string name="language">Language</string>
     <string name="language_system">System default</string>
-    <string name="language_en">English</string>
-    <string name="language_pl">Polski</string>
     <string name="density">Card density</string>
     <string name="density_comfortable">Comfortable</string>
     <string name="density_compact">Compact</string>

@@ -21,9 +21,12 @@ class SpotSearchTest {
     }
 
     @Test
-    fun matchesCountryInBothLanguagesAndRanksNameMatchesFirst() {
+    fun matchesCountryInAnyLanguageAndRanksNameMatchesFirst() {
         assertThat(SpotSearch.search(index, "hiszpania").map { it.wgId }).containsExactly(4, 3)
         assertThat(SpotSearch.search(index, "polska").map { it.wgId }).containsExactly(2, 1).inOrder()
+        assertThat(SpotSearch.search(index, "osterreich").map { it.wgId }).containsExactly(5)
+        assertThat(SpotSearch.search(index, "ισπανια").map { it.wgId }).containsExactly(4, 3)
+        assertThat(SpotSearch.search(index, "reich")).isEmpty() // translated names match from the start of a word
         assertThat(SpotSearch.search(index, "ta").first().wgId).isEqualTo(3)
     }
 
@@ -37,7 +40,9 @@ class SpotSearchTest {
     @Test
     fun countriesAndSlugs() {
         assertThat(Countries.of("Poland").flag).isEqualTo("🇵🇱")
-        assertThat(Countries.of("Poland").localizedName(true)).isEqualTo("Polska")
+        assertThat(Countries.of("Poland").localizedName("pl")).isEqualTo("Polska")
+        assertThat(Countries.of("Poland").localizedName("en")).isEqualTo("Poland")
+        assertThat(Countries.of("Atlantis").localizedName("pl")).isEqualTo("Atlantis")
         assertThat(Countries.fromSlug("czech-republic", listOf("Poland", "Czech Republic"))).isEqualTo("Czech Republic")
         assertThat(Countries.of("Atlantis").name).isEqualTo("Atlantis")
     }

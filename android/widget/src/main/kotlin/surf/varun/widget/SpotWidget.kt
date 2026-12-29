@@ -37,6 +37,7 @@ import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import surf.varun.core.domain.WindClass
 import surf.varun.core.ui.Format
+import surf.varun.core.ui.inAppLanguage
 
 /**
  * One spot's wind (spec 6.8): 2×1 wind number and arrow; from 3×1 the name, gusts,
@@ -82,7 +83,7 @@ class SpotWidgetReceiver : GlanceAppWidgetReceiver() {
 
 @Composable
 private fun SpotWidgetContent(data: SpotWidgetData) {
-    val context = LocalContext.current
+    val context = LocalContext.current.inAppLanguage()
     val size = LocalSize.current
     val model = data.model
     val unit = Format.windUnitLabel(context, data.windUnit)

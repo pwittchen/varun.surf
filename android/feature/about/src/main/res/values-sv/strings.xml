@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Om appen</string>
+    <string name="back">Tillbaka</string>
+    <string name="about_description">VARUN.SURF samlar kitespots, väderprognoser och aktuella vindförhållanden för kitesurfare i hela världen. Projektet vill främja vattensport och fysisk aktivitet och inspirera dig att upptäcka nya platser.</string>
+    <string name="app_version">Appversion</string>
+    <string name="section_status">Tjänstens status</string>
+    <string name="status_up">Alla system fungerar</string>
+    <string name="status_down">Systemproblem upptäckta</string>
+    <string name="status_unreachable">Kan inte ansluta</string>
+    <string name="backend_version">Serverversion</string>
+    <string name="uptime">Drifttid</string>
+    <string name="started">Startad</string>
+    <string name="spots_count">Spots</string>
+    <string name="countries_count">Länder</string>
+    <string name="live_stations_count">Livestationer</string>
+    <string name="forecast_sweep">Prognosuppdatering</string>
+    <string name="forecast_sweep_running">Pågår: %1$d / %2$d spots</string>
+    <string name="forecast_sweep_done">Senast klar %1$s</string>
+    <string name="section_sources">Datakällor</string>
+    <string name="sources_forecasts">Prognoser</string>
+    <string name="sources_live">Livestationer</string>
+    <string name="sources_spots">Spotdata</string>
+    <string name="section_sponsors">Sponsorer</string>
+    <string name="section_contact">Kontakt och projekt</string>
+    <string name="author">Gjord i 🇵🇱 av Piotr Wittchen</string>
+    <string name="github">Källkod på GitHub</string>
+    <string name="suggest_spot">Föreslå en ny kitespot</string>
+    <string name="suggest_spot_subject">Förslag på ny kitespot</string>
+    <string name="website">varun.surf på webben</string>
+    <string name="section_privacy">Integritet</string>
+    <string name="privacy_policy">Integritetspolicy</string>
+    <string name="privacy_text">Appen samlar inte in några personuppgifter: inga konton, ingen analys, inga annonser och ingen kraschrapportering. Favoriter, larm och inställningar stannar på den här telefonen. Din plats används, om du tillåter det, bara på telefonen för att räkna ut avstånd och skickas aldrig någonstans. Servern delar ut en funktionell sessionscookie som inte identifierar dig.</string>
+    <string name="licences">Licenser för öppen källkod</string>
+    <string name="licences_summary">Bibliotek som appen är byggd med</string>
+    <string name="map_data">Kartdata © OpenStreetMaps bidragsgivare, kartrutor från OpenFreeMap</string>
+</resources>

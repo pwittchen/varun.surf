@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Vjetar na spotu</string>
+    <string name="widget_spot_description">Vjetar uživo na jednom spotu, uz prognozu za sljedeće sate ako ima mjesta</string>
+    <string name="widget_favourites_name">Favoriti</string>
+    <string name="widget_favourites_description">Tvoji omiljeni spotovi, najjači vjetar prvi</string>
+    <string name="widget_favourites_title">Favoriti</string>
+    <string name="widget_config_title">Odaberi spot za widget</string>
+    <string name="widget_config_search">Traži spotove</string>
+    <string name="widget_refresh">Osvježi</string>
+    <string name="widget_no_spot">Dodaj spot u favorite u aplikaciji ili odaberi jedan za ovaj widget</string>
+    <string name="widget_no_favourites">Dodirni ☆ na bilo kojem spotu u aplikaciji da ga vidiš ovdje</string>
+    <string name="widget_no_data">Još nema podataka</string>
+    <string name="widget_live">uživo</string>
+    <string name="widget_forecast">prognoza</string>
+    <string name="widget_just_now">upravo sad</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">prije %d min</item>
+        <item quantity="few">prije %d min</item>
+        <item quantity="other">prije %d min</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">prije %d h</item>
+        <item quantity="few">prije %d h</item>
+        <item quantity="other">prije %d h</item>
+    </plurals>
+</resources>

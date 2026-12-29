@@ -15,7 +15,6 @@ import surf.varun.core.data.repository.SettingsRepository
 import surf.varun.core.data.repository.SpotsRepository
 import surf.varun.core.data.repository.WindTimelineRepository
 import surf.varun.core.data.util.SyncStatus
-import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.Coordinates
 import surf.varun.core.model.ForecastEntry
@@ -64,8 +63,6 @@ internal class FakeSettingsRepository : SettingsRepository {
     override suspend fun update(transform: (UserSettings) -> UserSettings) = state.update(transform)
     override val calculatorInputs: Flow<CalculatorInputs> = flowOf(CalculatorInputs())
     override suspend fun setCalculatorInputs(inputs: CalculatorInputs) = Unit
-    override val language: Flow<AppLanguage> = flowOf(AppLanguage.SYSTEM)
-    override suspend fun setLanguage(language: AppLanguage) = Unit
     override suspend fun modelFor(wgId: Int) = "gfs"
     override suspend fun rememberModel(wgId: Int, model: String) = Unit
 }

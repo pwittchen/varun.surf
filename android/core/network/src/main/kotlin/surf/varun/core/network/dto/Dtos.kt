@@ -23,10 +23,7 @@ data class SpotDto(
     val currentConditionsHistory: List<CurrentConditionsDto>? = null,
     val forecast: List<ForecastDto>? = null,
     val forecastHourly: List<ForecastDto>? = null,
-    val aiAnalysisEn: String? = null,
-    val aiAnalysisPl: String? = null,
-    val aiAnalysisEnCreatedAt: String? = null,
-    val aiAnalysisPlCreatedAt: String? = null,
+    val aiAnalyses: Map<String, AiAnalysisDto?>? = null,
     val spotPhotoUrl: String? = null,
     val coordinates: CoordinatesDto? = null,
     val spotInfo: SpotInfoDto? = null,
@@ -35,6 +32,9 @@ data class SpotDto(
     val availableModels: List<AvailableModelDto>? = null,
     val lastUpdated: String? = null,
 )
+
+@Serializable
+data class AiAnalysisDto(val text: String? = null, val createdAt: String? = null)
 
 @Serializable
 data class CurrentConditionsDto(

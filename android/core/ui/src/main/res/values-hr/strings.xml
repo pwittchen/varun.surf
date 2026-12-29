@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">hr</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Sada</string>
+    <string name="live_label">Uživo</string>
+    <string name="stale_label">zastarjelo</string>
+    <string name="gusts_short">udari %1$s</string>
+
+    <string name="day_today">Danas</string>
+    <string name="day_tomorrow">Sutra</string>
+    <string name="day_n">Dan %1$d</string>
+
+    <string name="just_now">upravo sad</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">prije %d min</item>
+        <item quantity="few">prije %d min</item>
+        <item quantity="other">prije %d min</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">prije %d h</item>
+        <item quantity="few">prije %d h</item>
+        <item quantity="other">prije %d h</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">prije %d dan</item>
+        <item quantity="few">prije %d dana</item>
+        <item quantity="other">prije %d dana</item>
+    </plurals>
+    <string name="updated_ago">Ažurirano %1$s</string>
+    <string name="never_updated">Još nije ažurirano</string>
+
+    <string name="offline_banner">Izvan mreže si - prikazani su spremljeni podaci</string>
+    <string name="refresh_failed_banner">Osvježavanje nije uspjelo - prikazani su spremljeni podaci</string>
+    <string name="retry">Pokušaj ponovno</string>
+    <string name="forecast_progress">Učitavanje prognoza: %1$d / %2$d spotova</string>
+
+    <string name="add_to_favourites">Dodaj u favorite</string>
+    <string name="remove_from_favourites">Ukloni iz favorita</string>
+    <string name="favourite_added">Dodano u favorite</string>
+    <string name="favourite_removed">Uklonjeno iz favorita</string>
+    <string name="share">Podijeli</string>
+    <string name="navigate">Navigiraj</string>
+    <string name="create_alert">Izradi upozorenje na vjetar</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, udari %4$s</string>
+    <string name="no_maps_app">Nema instalirane aplikacije za karte</string>
+    <string name="no_browser">Nijedna aplikacija ne može otvoriti ovu poveznicu</string>
+    <string name="no_email_app">Nema instalirane aplikacije za e-poštu. Piši na %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, udari %3$s, %4$s</string>
+    <string name="no_data">Još nema podataka</string>
+    <string name="km_away">%1$s km</string>
+</resources>

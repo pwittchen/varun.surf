@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Kite- en boardmaat</string>
+    <string name="back">Terug</string>
+    <string name="wind_speed_label">Windsnelheid (knopen)</string>
+    <string name="rider_weight_label">Gewicht rijder (kg)</string>
+    <string name="skill_level_label">Niveau &amp; condities</string>
+    <string name="skill_level_placeholder">Kies niveau &amp; condities</string>
+    <string name="skill_beginner_flat">Beginner - vlak water</string>
+    <string name="skill_beginner_small">Beginner - kleine golven</string>
+    <string name="skill_intermediate_flat">Gemiddeld - vlak water</string>
+    <string name="skill_intermediate_medium">Gemiddeld - middelhoge golven</string>
+    <string name="skill_advanced_flat">Gevorderd - vlak water</string>
+    <string name="skill_advanced_medium">Gevorderd - middelhoge golven</string>
+    <string name="skill_advanced_large">Gevorderd - hoge golven</string>
+    <string name="recommended_equipment">Aanbevolen materiaal</string>
+    <string name="kite_size_label">Kitemaat</string>
+    <string name="board_size_label">Boardmaat</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twintip)</string>
+    <string name="board_directional">%1$s (surfboard / directional)</string>
+    <string name="calc_disclaimer">Dit zijn algemene aanbevelingen. Welk materiaal echt past, hangt af van het kitemodel, het type board en je eigen voorkeur. Vraag altijd ervaren kiters of instructeurs om advies over de lokale condities.</string>
+    <string name="prefilled_from_spot">Wind overgenomen van de spot</string>
+
+    <string name="warning_invalid_wind_title">Ongeldige windsnelheid</string>
+    <string name="warning_invalid_wind">Vul een windsnelheid tussen 5 en 50 knopen in.</string>
+    <string name="warning_invalid_weight_title">Ongeldig gewicht</string>
+    <string name="warning_invalid_weight">Vul een gewicht tussen 40 en 150 kg in.</string>
+    <string name="warning_weight_low_title">Gewicht te laag</string>
+    <string name="warning_weight_low">Je bent te licht en kiten kan gevaarlijk zijn. Voor controle en veiligheid heb je bij het kitesurfen genoeg lichaamsgewicht nodig.</string>
+    <string name="warning_skill_title">Niveau ontbreekt</string>
+    <string name="warning_skill">Kies je niveau en de condities.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Misschien moet je wat afvallen voordat je het water op gaat!</string>
+    <string name="warning_extreme_title">Extreme condities!</string>
+    <string name="warning_extreme">Windsnelheden boven de 40 knopen zijn extreem gevaarlijk. We raden je sterk af om in deze condities het water op te gaan. Doe voorzichtig!</string>
+    <string name="warning_low_wind_title">Weinig wind</string>
+    <string name="warning_low_wind">Er is niet genoeg wind om met een normale set te varen. Je kunt het wel proberen op een kitefoil, dat werkt geweldig met weinig wind!</string>
+    <string name="warning_waves_title">Te weinig wind voor golven</string>
+    <string name="warning_waves">Minder dan 15 knopen wind is niet genoeg om in middelhoge of hoge golven te varen. Golven geven extra weerstand en je hebt meer kracht uit de wind nodig om snelheid en controle te houden. We raden je af om in deze condities het water op te gaan.</string>
+</resources>

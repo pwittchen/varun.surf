@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spot</string>
+    <string name="favourites_title">Αγαπημένα</string>
+    <string name="search_hint">Αναζήτηση spot…</string>
+
+    <string name="country_all">Όλες οι χώρες</string>
+    <string name="country_all_short">Όλες</string>
+    <string name="country_sheet_title">Χώρα</string>
+    <string name="country_search_hint">Βρες μια χώρα</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spot</item>
+    </plurals>
+
+    <string name="sort_label">Ταξινόμηση</string>
+    <string name="sort_firing">Φυσάει τώρα</string>
+    <string name="sort_name">Όνομα</string>
+    <string name="sort_windiest_today">Πιο δυνατός άνεμος σήμερα</string>
+    <string name="sort_distance">Απόσταση</string>
+    <string name="filter_live">Μόνο live</string>
+
+    <string name="no_favourites_title">Δεν έχεις αγαπημένα ακόμα</string>
+    <string name="no_favourites_message">Πάτα ☆ σε ένα spot για να το προσθέσεις στα αγαπημένα σου.</string>
+    <string name="no_spots_title">Δεν βρέθηκαν spot</string>
+    <string name="no_spots_message">Δοκίμασε άλλη χώρα ή απενεργοποίησε κάποιο φίλτρο.</string>
+    <string name="clear_filters">Καθαρισμός φίλτρων</string>
+    <string name="offline_empty_title">Χωρίς σύνδεση</string>
+    <string name="offline_empty_message">Συνδέσου μία φορά στο internet για να φορτωθούν τα spot - μετά μένουν διαθέσιμα και εκτός σύνδεσης.</string>
+    <string name="loading_spots">Ψάχνουμε τον αέρα…</string>
+
+    <string name="reorder">Αλλαγή σειράς</string>
+    <string name="reorder_done">Τέλος</string>
+    <string name="drag_handle">Σύρε για αλλαγή σειράς: %1$s</string>
+    <string name="move_up">Μετακίνηση πάνω</string>
+    <string name="move_down">Μετακίνηση κάτω</string>
+    <string name="sponsors_title">Χορηγοί</string>
+    <string name="favourite_missing">Αυτό το spot δεν υπάρχει πια</string>
+    <string name="remove">Αφαίρεση</string>
+</resources>

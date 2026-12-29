@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Om appen</string>
+    <string name="back">Tilbake</string>
+    <string name="about_description">VARUN.SURF samler kitespotter, værvarsler og vindforhold live for kitere over hele verden. Målet med prosjektet er å fremme vannsport og fysisk aktivitet, og å inspirere folk til å oppdage nye steder.</string>
+    <string name="app_version">Appversjon</string>
+    <string name="section_status">Driftsstatus</string>
+    <string name="status_up">Alle systemer er i drift</string>
+    <string name="status_down">Problemer med tjenesten oppdaget</string>
+    <string name="status_unreachable">Får ikke kontakt</string>
+    <string name="backend_version">Backend-versjon</string>
+    <string name="uptime">Oppetid</string>
+    <string name="started">Startet</string>
+    <string name="spots_count">Spotter</string>
+    <string name="countries_count">Land</string>
+    <string name="live_stations_count">Livestasjoner</string>
+    <string name="forecast_sweep">Oppdatering av varsler</string>
+    <string name="forecast_sweep_running">Pågår: %1$d / %2$d spotter</string>
+    <string name="forecast_sweep_done">Sist fullført %1$s</string>
+    <string name="section_sources">Datakilder</string>
+    <string name="sources_forecasts">Varsler</string>
+    <string name="sources_live">Livestasjoner</string>
+    <string name="sources_spots">Spotdata</string>
+    <string name="section_sponsors">Sponsorer</string>
+    <string name="section_contact">Kontakt og prosjekt</string>
+    <string name="author">Laget i 🇵🇱 av Piotr Wittchen</string>
+    <string name="github">Kildekode på GitHub</string>
+    <string name="suggest_spot">Foreslå en ny kitespot</string>
+    <string name="suggest_spot_subject">Forslag til ny kitespot</string>
+    <string name="website">varun.surf på nettet</string>
+    <string name="section_privacy">Personvern</string>
+    <string name="privacy_policy">Personvernerklæring</string>
+    <string name="privacy_text">Appen samler ikke inn personopplysninger: ingen brukerkontoer, analyse, reklame eller krasjrapportering. Favoritter, varslinger og innstillinger blir på denne telefonen. Posisjonen din brukes, hvis du tillater det, bare på telefonen til å beregne avstander og sendes aldri noe sted. Serveren deler ut en funksjonell øktinformasjonskapsel som ikke identifiserer deg.</string>
+    <string name="licences">Lisenser for åpen kildekode</string>
+    <string name="licences_summary">Biblioteker appen er bygget med</string>
+    <string name="map_data">Kartdata © OpenStreetMap-bidragsytere, kartfliser fra OpenFreeMap</string>
+</resources>

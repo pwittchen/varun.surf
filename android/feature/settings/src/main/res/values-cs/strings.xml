@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Nastavení</string>
+    <string name="back">Zpět</string>
+
+    <string name="section_appearance">Vzhled</string>
+    <string name="theme">Motiv</string>
+    <string name="theme_system">Podle systému</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="dynamic_color">Dynamické barvy</string>
+    <string name="dynamic_color_summary">Použít barvy z tvé tapety</string>
+    <string name="language">Jazyk</string>
+    <string name="language_system">Podle systému</string>
+    <string name="density">Hustota karet</string>
+    <string name="density_comfortable">Pohodlná</string>
+    <string name="density_compact">Kompaktní</string>
+    <string name="table_density">Hustota tabulky</string>
+    <string name="start_tab">Úvodní obrazovka</string>
+    <string name="start_auto">Oblíbené, pokud nějaké máš, jinak spoty</string>
+    <string name="start_spots">Spoty</string>
+    <string name="start_favourites">Oblíbené</string>
+    <string name="start_map">Mapa</string>
+
+    <string name="section_units">Jednotky</string>
+    <string name="wind_unit">Vítr</string>
+    <string name="wind_knots">Uzly (kts)</string>
+    <string name="wind_ms">Metry za sekundu (m/s)</string>
+    <string name="wind_kmh">Kilometry za hodinu (km/h)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Teplota</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Předpověď a mapa</string>
+    <string name="remember_model">Pamatovat si model předpovědi</string>
+    <string name="remember_model_summary">Otevírat každý spot s naposledy vybraným modelem</string>
+    <string name="fade_off_direction">Ztlumit hodiny se špatným směrem</string>
+    <string name="fade_off_direction_summary">Ztlumit v předpovědi hodiny, kdy vítr nefouká z nejlepších směrů pro daný spot</string>
+    <string name="show_kite_size">Doporučená velikost kitu</string>
+    <string name="show_kite_size_summary">Řádek v tabulce předpovědi s velikostí kitu podle nárazů v každé hodině a tvé váhy z kalkulačky</string>
+    <string name="timeline_reach">Časová osa mapy</string>
+    <string name="timeline_five_days">5 dní</string>
+    <string name="timeline_full">Celá předpověď</string>
+    <string name="particles">Částice pole větru</string>
+    <string name="particles_auto">Automaticky</string>
+    <string name="particles_low">Málo</string>
+    <string name="particles_high">Hodně</string>
+    <string name="particles_off">Vypnuto</string>
+
+    <string name="section_privacy">Poloha a oznámení</string>
+    <string name="use_location">Používat moji polohu</string>
+    <string name="use_location_summary">Vzdálenosti a spoty v okolí. Tvoje poloha nikdy neopustí telefon.</string>
+    <string name="notifications">Oznámení</string>
+    <string name="notifications_summary">Spravovat oznámení o větru v nastavení systému</string>
+
+    <string name="section_data">Data</string>
+    <string name="clear_cache">Vymazat mezipaměť</string>
+    <string name="clear_cache_summary">Smazat uložené předpovědi, obrázky a mapové dlaždice. Oblíbené spoty a upozornění zůstanou.</string>
+    <string name="clear_cache_confirm">Vymazat mezipaměť?</string>
+    <string name="clear_cache_done">Mezipaměť vymazána</string>
+    <string name="clear">Vymazat</string>
+    <string name="cancel">Zrušit</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">norr</string>
+    <string name="direction_ne">nordost</string>
+    <string name="direction_e">öster</string>
+    <string name="direction_se">sydost</string>
+    <string name="direction_s">söder</string>
+    <string name="direction_sw">sydväst</string>
+    <string name="direction_w">väster</string>
+    <string name="direction_nw">nordväst</string>
+    <string name="direction_unknown">vindriktning okänd</string>
+    <string name="wind_from">vind från %1$s</string>
+</resources>

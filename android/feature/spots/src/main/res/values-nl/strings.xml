@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spots</string>
+    <string name="favourites_title">Favorieten</string>
+    <string name="search_hint">Zoek spots…</string>
+
+    <string name="country_all">Alle landen</string>
+    <string name="country_all_short">Alle</string>
+    <string name="country_sheet_title">Land</string>
+    <string name="country_search_hint">Zoek een land</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="sort_label">Sorteren</string>
+    <string name="sort_firing">Waait nu hard</string>
+    <string name="sort_name">Naam</string>
+    <string name="sort_windiest_today">Meeste wind vandaag</string>
+    <string name="sort_distance">Afstand</string>
+    <string name="filter_live">Alleen livestations</string>
+
+    <string name="no_favourites_title">Nog geen favorieten</string>
+    <string name="no_favourites_message">Tik op ☆ bij een spot om die aan je favorieten toe te voegen.</string>
+    <string name="no_spots_title">Geen spots gevonden</string>
+    <string name="no_spots_message">Probeer een ander land of zet een filter uit.</string>
+    <string name="clear_filters">Filters wissen</string>
+    <string name="offline_empty_title">Geen verbinding</string>
+    <string name="offline_empty_message">Maak één keer verbinding met internet om de spots te laden - daarna blijven ze offline beschikbaar.</string>
+    <string name="loading_spots">Op zoek naar wind…</string>
+
+    <string name="reorder">Volgorde wijzigen</string>
+    <string name="reorder_done">Klaar</string>
+    <string name="drag_handle">Sleep om %1$s te verplaatsen</string>
+    <string name="move_up">Omhoog</string>
+    <string name="move_down">Omlaag</string>
+    <string name="sponsors_title">Sponsors</string>
+    <string name="favourite_missing">Deze spot bestaat niet meer</string>
+    <string name="remove">Verwijderen</string>
+</resources>

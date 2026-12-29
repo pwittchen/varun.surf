@@ -52,6 +52,6 @@ interface VarunApi {
  */
 interface VarunPaidApi {
     @POST("api/v1/spots/{wgId}/analysis")
-    suspend fun generateAnalysis(@Path("wgId") wgId: Int, @Query("lang") lang: String): SpotDto
+    suspend fun generateAnalysis(@Path("wgId") wgId: Int, @Query("language") language: String): SpotDto
 
 }

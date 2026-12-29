@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Natrag</string>
+    <string name="more_actions">Više radnji</string>
+    <string name="kite_size_description">Kalkulator kitea</string>
+
+    <string name="section_now">Sada</string>
+    <string name="section_forecast">Prognoza</string>
+    <string name="section_ai">AI analiza</string>
+    <string name="section_about">Informacije o spotu</string>
+    <string name="section_location">Lokacija</string>
+    <string name="section_links">Poveznice</string>
+    <string name="section_sponsors">Sponzori spota</string>
+
+    <string name="wind">Vjetar</string>
+    <string name="gusts">Udari</string>
+    <string name="direction">Smjer</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">izvan najboljih smjerova vjetra za spot</string>
+    <string name="off_direction_note">U prigušenim satima vjetar ne puše iz najboljih smjerova za ovaj spot:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Kiša</string>
+    <string name="clouds">Oblaci</string>
+    <string name="pressure">Tlak</string>
+    <string name="wave">Val</string>
+    <string name="wave_period">Period</string>
+    <string name="wave_direction">Smjer vala</string>
+    <string name="time">Vrijeme</string>
+    <string name="reading_age">Očitano %1$s</string>
+    <string name="stale_reading">Zastarjelo očitanje - %1$s</string>
+    <string name="history_title">Zadnjih 12 sati</string>
+    <string name="history_description">Vjetar uživo u zadnjih 12 sati, od %1$s do %2$s %3$s</string>
+    <string name="history_too_short">Još nema dovoljno očitanja uživo za grafikon</string>
+    <string name="gusting">udari %1$s</string>
+
+    <string name="model">Model</string>
+    <string name="models_loading">Učitavanje modela…</string>
+    <string name="model_sheet_title">Model prognoze</string>
+    <string name="windy_days">Vjetroviti dani</string>
+    <string name="view_table">Tablica</string>
+    <string name="view_chart">Grafikon</string>
+    <string name="no_windy_days">Nema vjetrovitih dana!</string>
+    <string name="no_hourly_forecast">Satna prognoza se učitava…</string>
+    <string name="chart_description">Grafikon vjetra i udara po satima</string>
+
+    <string name="ai_disclaimer">⚠️ Ove je podatke izradio AI i mogu sadržavati greške ili netočne informacije! Mogu biti i zastarjeli: radi manjih troškova analiza se izrađuje na zahtjev i vrijedi 24 sata, dok se sama prognoza ažurira svaka 3 sata.</string>
+    <string name="ai_generated_at">Izrađeno: %1$s</string>
+    <string name="ai_generate_button">Izradi AI analizu</string>
+    <string name="ai_generating">Izrada AI analize…</string>
+    <string name="ai_error">AI analiza nije uspjela. Pokušaj ponovno kasnije.</string>
+    <string name="ai_modal_title">Izradi AI analizu</string>
+    <string name="ai_modal_question">Stvarno želiš izraditi analizu?</string>
+    <string name="ai_modal_hint">Svaka analiza troši jedan AI poziv, zato se izrađuje na zahtjev i vrijedi 24 sata. Prikazuje se svim posjetiteljima spota. Piše se samo na jeziku odabranom u aplikaciji, a nakon promjene jezika možeš je izraditi ponovno. Pojavit će se ovdje, umjesto ovog gumba.</string>
+    <string name="ai_report">Prijavi analizu</string>
+    <string name="ai_report_subject">Prijava: AI analiza za %1$s</string>
+    <string name="ai_report_body">Što nije u redu s ovom analizom?\n\n\n---\nSpot: %1$s (%2$s)\nIzrađeno: %3$s\n\n%4$s</string>
+    <string name="cancel">Odustani</string>
+    <string name="generate">Izradi</string>
+
+    <string name="info_type">Vrsta spota</string>
+    <string name="info_best_wind">Najbolji vjetar</string>
+    <string name="info_water_temp">Temperatura vode</string>
+    <string name="info_experience">Razina iskustva</string>
+    <string name="info_launch">Mjesto starta</string>
+    <string name="info_hazards">Opasnosti</string>
+    <string name="info_season">Sezona</string>
+
+    <string name="coordinates">Koordinate</string>
+    <string name="copy_coordinates">Kopiraj koordinate</string>
+    <string name="coordinates_copied">Koordinate su kopirane</string>
+    <string name="map_attribution">Pločice © Esri — Izvor: Esri, Maxar, Earthstar Geographics i GIS User Community</string>
+    <string name="mini_map_description">Karta s lokacijom spota</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Web-kamera</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Podaci ažurirani %1$s</string>
+
+    <string name="not_found_title">Ovaj spot više ne postoji</string>
+    <string name="not_found_message">Uklonjen je s varun.surf. Možeš ga ukloniti iz svojih favorita i upozorenja.</string>
+    <string name="not_found_remove">Ukloni iz favorita i upozorenja</string>
+    <string name="not_found_removed">Uklonjeno</string>
+    <string name="offline_title">Izvan mreže si</string>
+    <string name="offline_message">Ovaj spot još nije spremljen na uređaj. Spoji se na internet da se učita.</string>
+    <string name="error_title">Spot se nije uspio učitati</string>
+    <string name="error_message">Informacije o spotu nisu se uspjele učitati. Pokušaj ponovno za koji trenutak.</string>
+    <string name="loading">Provjeravamo uvjete na spotu…</string>
+</resources>

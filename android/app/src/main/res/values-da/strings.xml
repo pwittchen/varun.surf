@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spots</string>
+    <string name="tab_favourites">Favoritter</string>
+    <string name="tab_map">Kort</string>
+    <string name="tab_more">Mere</string>
+    <string name="navigation_expand">Vis navigation</string>
+    <string name="navigation_collapse">Skjul navigation</string>
+
+    <string name="more_calculator">Kite- og boardberegner</string>
+    <string name="more_calculator_summary">Kite- og boardstørrelse ud fra vinden og din vægt</string>
+    <string name="more_alerts">Vindalarmer</string>
+    <string name="more_alerts_summary">Få besked, når det blæser på dine spots</string>
+    <string name="more_settings">Indstillinger</string>
+    <string name="more_settings_summary">Tema, sprog, enheder, kort</string>
+    <string name="more_about">Om appen</string>
+    <string name="more_about_summary">Driftsstatus, datakilder, sponsorer</string>
+
+    <string name="shortcut_map_short">Vindkort</string>
+    <string name="shortcut_map_long">Åbn vindkortet</string>
+    <string name="shortcut_search_short">Søg</string>
+    <string name="shortcut_search_long">Søg efter spots</string>
+</resources>

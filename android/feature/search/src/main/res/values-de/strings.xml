@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Spots oder Länder suchen</string>
+    <string name="search_back">Zurück</string>
+    <string name="search_clear">Löschen</string>
+    <string name="recent_searches">Letzte Suchen</string>
+    <string name="recent_spots">Zuletzt angesehen</string>
+    <string name="results">Ergebnisse</string>
+    <string name="clear_history">Verlauf löschen</string>
+    <string name="no_results_title">Keine Spots gefunden</string>
+    <string name="no_results_message">Nichts passt zu \"%1$s\". Versuch es mit einem kürzeren Namen oder einem Land.</string>
+    <string name="no_spots_cached">Die Spots werden geladen, sobald du online bist.</string>
+</resources>

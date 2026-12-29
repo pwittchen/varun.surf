@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Spots zoeken</string>
+    <string name="map_search_clear">Wissen</string>
+    <string name="map_search_no_results">Geen spots gevonden op de kaart</string>
+    <string name="map_filter_country_all">Alle landen</string>
+    <string name="map_filter_favourites">Favorieten</string>
+    <string name="map_filter_live">Livestations</string>
+    <string name="map_country_sheet_title">Land</string>
+    <string name="map_country_search">Landen filteren</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spots</item>
+    </plurals>
+
+    <string name="map_my_location">Mijn locatie</string>
+    <string name="map_layers">Kaartlagen</string>
+    <string name="map_zoom_in">Inzoomen</string>
+    <string name="map_zoom_out">Uitzoomen</string>
+    <string name="map_reset_view">Weergave herstellen</string>
+    <string name="map_controls_show">Kaartbediening tonen</string>
+    <string name="map_controls_hide">Kaartbediening verbergen</string>
+    <string name="map_no_favourites">Nog geen favorieten met een locatie</string>
+    <string name="map_location_unavailable">Kon je locatie niet vinden</string>
+    <string name="map_locating">Je locatie zoeken…</string>
+    <string name="map_wind_field">Windveld</string>
+    <string name="map_spots_layer">Spots</string>
+    <string name="map_timeline_layer">Windtijdlijn</string>
+    <string name="map_satellite">Satelliet</string>
+    <string name="map_globe">Wereldbolweergave</string>
+    <string name="map_globe_spin">Wereldbol draaien</string>
+    <string name="map_loading">Kaart laden…</string>
+    <string name="map_wind_field_disclaimer">Geïnterpoleerd uit spotdata</string>
+
+    <string name="timeline_title">Windvoorspelling</string>
+    <string name="timeline_now">Nu</string>
+    <string name="timeline_play">Voorspelling afspelen</string>
+    <string name="timeline_pause">Pauze</string>
+    <string name="timeline_prev_hour">Vorig uur</string>
+    <string name="timeline_next_hour">Volgend uur</string>
+    <string name="timeline_go_now">Terug naar nu</string>
+    <string name="timeline_unavailable">Tijdlijn van de voorspelling niet beschikbaar</string>
+
+    <string name="map_sheet_open_spot">Spot openen</string>
+    <string name="map_sheet_live_now">Nu live</string>
+    <string name="map_sheet_no_wind">Geen voorspelling voor dit uur</string>
+    <string name="map_sheet_close">Sluiten</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

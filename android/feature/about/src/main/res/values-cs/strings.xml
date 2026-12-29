@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">O aplikaci</string>
+    <string name="back">Zpět</string>
+    <string name="about_description">VARUN.SURF shromažďuje kitespoty, předpovědi počasí a live vítr pro kitesurfaře z celého světa. Cílem projektu je podpořit vodní sporty a pohyb a motivovat lidi k objevování nových míst.</string>
+    <string name="app_version">Verze aplikace</string>
+    <string name="section_status">Stav služby</string>
+    <string name="status_up">Všechny systémy fungují</string>
+    <string name="status_down">Zjištěny problémy služby</string>
+    <string name="status_unreachable">Nelze se připojit</string>
+    <string name="backend_version">Verze backendu</string>
+    <string name="uptime">Doba běhu</string>
+    <string name="started">Spuštěno</string>
+    <string name="spots_count">Spoty</string>
+    <string name="countries_count">Země</string>
+    <string name="live_stations_count">Live stanice</string>
+    <string name="forecast_sweep">Aktualizace předpovědí</string>
+    <string name="forecast_sweep_running">Probíhá: %1$d / %2$d spotů</string>
+    <string name="forecast_sweep_done">Naposledy dokončeno %1$s</string>
+    <string name="section_sources">Zdroje dat</string>
+    <string name="sources_forecasts">Předpovědi</string>
+    <string name="sources_live">Live stanice</string>
+    <string name="sources_spots">Data o spotech</string>
+    <string name="section_sponsors">Sponzoři</string>
+    <string name="section_contact">Kontakt a projekt</string>
+    <string name="author">V 🇵🇱 vytvořil Piotr Wittchen</string>
+    <string name="github">Zdrojový kód na GitHubu</string>
+    <string name="suggest_spot">Navrhnout nový kitespot</string>
+    <string name="suggest_spot_subject">Návrh nového kitespotu</string>
+    <string name="website">varun.surf na webu</string>
+    <string name="section_privacy">Soukromí</string>
+    <string name="privacy_policy">Zásady ochrany osobních údajů</string>
+    <string name="privacy_text">Aplikace neshromažďuje žádné osobní údaje: žádné účty, analytika, reklamy ani hlášení pádů. Oblíbené spoty, upozornění a nastavení zůstávají v tomto telefonu. Tvoje poloha, pokud ji povolíš, se používá jen v telefonu k výpočtu vzdáleností a nikdy se nikam neposílá. Backend vydává funkční session cookie, která tě neidentifikuje.</string>
+    <string name="licences">Open source licence</string>
+    <string name="licences_summary">Knihovny, na kterých aplikace stojí</string>
+    <string name="map_data">Mapová data © přispěvatelé OpenStreetMap, dlaždice OpenFreeMap</string>
+</resources>

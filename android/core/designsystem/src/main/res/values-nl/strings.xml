@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">noorden</string>
+    <string name="direction_ne">noordoosten</string>
+    <string name="direction_e">oosten</string>
+    <string name="direction_se">zuidoosten</string>
+    <string name="direction_s">zuiden</string>
+    <string name="direction_sw">zuidwesten</string>
+    <string name="direction_w">westen</string>
+    <string name="direction_nw">noordwesten</string>
+    <string name="direction_unknown">windrichting onbekend</string>
+    <string name="wind_from">wind uit het %1$s</string>
+</resources>

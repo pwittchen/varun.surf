@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="back">Πίσω</string>
+
+    <string name="section_appearance">Εμφάνιση</string>
+    <string name="theme">Θέμα</string>
+    <string name="theme_system">Προεπιλογή συστήματος</string>
+    <string name="theme_light">Ανοιχτό</string>
+    <string name="theme_dark">Σκούρο</string>
+    <string name="dynamic_color">Δυναμικά χρώματα</string>
+    <string name="dynamic_color_summary">Χρήση χρωμάτων από την ταπετσαρία σου</string>
+    <string name="language">Γλώσσα</string>
+    <string name="language_system">Προεπιλογή συστήματος</string>
+    <string name="density">Πυκνότητα καρτών</string>
+    <string name="density_comfortable">Άνετη</string>
+    <string name="density_compact">Συμπαγής</string>
+    <string name="table_density">Πυκνότητα πίνακα</string>
+    <string name="start_tab">Οθόνη εκκίνησης</string>
+    <string name="start_auto">Αγαπημένα αν έχεις, αλλιώς spot</string>
+    <string name="start_spots">Spot</string>
+    <string name="start_favourites">Αγαπημένα</string>
+    <string name="start_map">Χάρτης</string>
+
+    <string name="section_units">Μονάδες</string>
+    <string name="wind_unit">Άνεμος</string>
+    <string name="wind_knots">Κόμβοι (kts)</string>
+    <string name="wind_ms">Μέτρα ανά δευτερόλεπτο (m/s)</string>
+    <string name="wind_kmh">Χιλιόμετρα ανά ώρα (km/h)</string>
+    <string name="wind_beaufort">Μποφόρ</string>
+    <string name="temperature_unit">Θερμοκρασία</string>
+    <string name="temperature_c">Κελσίου (°C)</string>
+    <string name="temperature_f">Φαρενάιτ (°F)</string>
+
+    <string name="section_forecast">Πρόγνωση και χάρτης</string>
+    <string name="remember_model">Απομνημόνευση μοντέλου πρόγνωσης</string>
+    <string name="remember_model_summary">Άνοιγμα κάθε spot με το μοντέλο που διάλεξες τελευταία</string>
+    <string name="fade_off_direction">Ξεθώριασμα ωρών με λάθος κατεύθυνση</string>
+    <string name="fade_off_direction_summary">Ξεθώριασμα των ωρών της πρόγνωσης που ο άνεμος δεν φυσάει από τις καλύτερες κατευθύνσεις για το spot</string>
+    <string name="show_kite_size">Προτεινόμενο μέγεθος kite</string>
+    <string name="show_kite_size_summary">Μια γραμμή στον πίνακα πρόγνωσης με το μέγεθος kite για τις ριπές κάθε ώρας, με βάση το βάρος σου στον υπολογισμό</string>
+    <string name="timeline_reach">Χρονολόγιο χάρτη</string>
+    <string name="timeline_five_days">5 ημέρες</string>
+    <string name="timeline_full">Ολόκληρη η πρόγνωση</string>
+    <string name="particles">Σωματίδια πεδίου ανέμου</string>
+    <string name="particles_auto">Αυτόματα</string>
+    <string name="particles_low">Λίγα</string>
+    <string name="particles_high">Πολλά</string>
+    <string name="particles_off">Ανενεργά</string>
+
+    <string name="section_privacy">Τοποθεσία και ειδοποιήσεις</string>
+    <string name="use_location">Χρήση της τοποθεσίας μου</string>
+    <string name="use_location_summary">Αποστάσεις και κοντινά spot. Η τοποθεσία σου δεν φεύγει ποτέ από το κινητό.</string>
+    <string name="notifications">Ειδοποιήσεις</string>
+    <string name="notifications_summary">Διαχείριση των ειδοποιήσεων ανέμου στις ρυθμίσεις συστήματος</string>
+
+    <string name="section_data">Δεδομένα</string>
+    <string name="clear_cache">Εκκαθάριση cache</string>
+    <string name="clear_cache_summary">Διαγραφή αποθηκευμένων προγνώσεων, εικόνων και πλακιδίων χάρτη. Τα αγαπημένα και οι ειδοποιήσεις παραμένουν.</string>
+    <string name="clear_cache_confirm">Εκκαθάριση της cache;</string>
+    <string name="clear_cache_done">Η cache εκκαθαρίστηκε</string>
+    <string name="clear">Εκκαθάριση</string>
+    <string name="cancel">Άκυρο</string>
+</resources>

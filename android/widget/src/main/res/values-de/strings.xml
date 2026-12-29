@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Wind am Spot</string>
+    <string name="widget_spot_description">Live-Wind an einem Spot, bei genug Platz mit der Vorhersage für die nächsten Stunden</string>
+    <string name="widget_favourites_name">Favoriten</string>
+    <string name="widget_favourites_description">Deine Lieblingsspots, der stärkste Wind zuerst</string>
+    <string name="widget_favourites_title">Favoriten</string>
+    <string name="widget_config_title">Spot für das Widget wählen</string>
+    <string name="widget_config_search">Spots suchen</string>
+    <string name="widget_refresh">Aktualisieren</string>
+    <string name="widget_no_spot">Markiere einen Spot in der App als Favorit oder wähle einen für dieses Widget</string>
+    <string name="widget_no_favourites">Tippe in der App bei einem Spot auf ☆, um ihn hier zu sehen</string>
+    <string name="widget_no_data">Noch keine Daten</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">Vorhersage</string>
+    <string name="widget_just_now">gerade eben</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">vor %d Min.</item>
+        <item quantity="other">vor %d Min.</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">vor %d Std.</item>
+        <item quantity="other">vor %d Std.</item>
+    </plurals>
+</resources>

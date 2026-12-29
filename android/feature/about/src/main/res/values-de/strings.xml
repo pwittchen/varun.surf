@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Über die App</string>
+    <string name="back">Zurück</string>
+    <string name="about_description">VARUN.SURF bündelt Kitespots, Wettervorhersagen und Live-Windbedingungen für Kitesurfer weltweit. Das Projekt will Wassersport und Bewegung fördern und dir Lust machen, neue Orte zu entdecken.</string>
+    <string name="app_version">App-Version</string>
+    <string name="section_status">Service-Status</string>
+    <string name="status_up">Alle Systeme in Betrieb</string>
+    <string name="status_down">Systemprobleme erkannt</string>
+    <string name="status_unreachable">Keine Verbindung möglich</string>
+    <string name="backend_version">Server-Version</string>
+    <string name="uptime">Laufzeit</string>
+    <string name="started">Gestartet</string>
+    <string name="spots_count">Spots</string>
+    <string name="countries_count">Länder</string>
+    <string name="live_stations_count">Live-Stationen</string>
+    <string name="forecast_sweep">Aktualisierung der Vorhersagen</string>
+    <string name="forecast_sweep_running">Läuft: %1$d / %2$d Spots</string>
+    <string name="forecast_sweep_done">Zuletzt abgeschlossen %1$s</string>
+    <string name="section_sources">Datenquellen</string>
+    <string name="sources_forecasts">Vorhersagen</string>
+    <string name="sources_live">Live-Stationen</string>
+    <string name="sources_spots">Spot-Daten</string>
+    <string name="section_sponsors">Sponsoren</string>
+    <string name="section_contact">Kontakt &amp; Projekt</string>
+    <string name="author">Gemacht in 🇵🇱 von Piotr Wittchen</string>
+    <string name="github">Quellcode auf GitHub</string>
+    <string name="suggest_spot">Neuen Kitespot vorschlagen</string>
+    <string name="suggest_spot_subject">Vorschlag für einen neuen Kitespot</string>
+    <string name="website">varun.surf im Web</string>
+    <string name="section_privacy">Datenschutz</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="privacy_text">Die App sammelt keine personenbezogenen Daten: keine Konten, keine Analyse, keine Werbung, keine Absturzberichte. Favoriten, Alarme und Einstellungen bleiben auf diesem Handy. Dein Standort wird, wenn du ihn erlaubst, nur auf dem Handy zum Berechnen von Entfernungen verwendet und nie irgendwohin gesendet. Der Server vergibt ein funktionales Session-Cookie, das dich nicht identifiziert.</string>
+    <string name="licences">Open-Source-Lizenzen</string>
+    <string name="licences_summary">Bibliotheken, auf denen diese App aufbaut</string>
+    <string name="map_data">Kartendaten © OpenStreetMap-Mitwirkende, Kacheln von OpenFreeMap</string>
+</resources>

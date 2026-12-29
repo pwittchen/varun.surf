@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Einstellungen</string>
+    <string name="back">Zurück</string>
+
+    <string name="section_appearance">Darstellung</string>
+    <string name="theme">Design</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="dynamic_color">Dynamische Farben</string>
+    <string name="dynamic_color_summary">Farben aus deinem Hintergrundbild verwenden</string>
+    <string name="language">Sprache</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="density">Dichte der Spot-Karten</string>
+    <string name="density_comfortable">Komfortabel</string>
+    <string name="density_compact">Kompakt</string>
+    <string name="table_density">Tabellendichte</string>
+    <string name="start_tab">Startbildschirm</string>
+    <string name="start_auto">Favoriten, falls vorhanden, sonst Spots</string>
+    <string name="start_spots">Spots</string>
+    <string name="start_favourites">Favoriten</string>
+    <string name="start_map">Karte</string>
+
+    <string name="section_units">Einheiten</string>
+    <string name="wind_unit">Wind</string>
+    <string name="wind_knots">Knoten (kts)</string>
+    <string name="wind_ms">Meter pro Sekunde (m/s)</string>
+    <string name="wind_kmh">Kilometer pro Stunde (km/h)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatur</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Vorhersage &amp; Karte</string>
+    <string name="remember_model">Vorhersagemodell merken</string>
+    <string name="remember_model_summary">Jeden Spot mit dem zuletzt gewählten Modell öffnen</string>
+    <string name="fade_off_direction">Stunden mit falscher Richtung abblenden</string>
+    <string name="fade_off_direction_summary">Stunden in der Vorhersage abblenden, in denen der Wind nicht aus den besten Richtungen des Spots kommt</string>
+    <string name="show_kite_size">Empfohlene Kitegröße</string>
+    <string name="show_kite_size_summary">Eine Zeile in der Vorhersagetabelle mit der Kitegröße für die Böen jeder Stunde, passend zu deinem Gewicht aus dem Rechner</string>
+    <string name="timeline_reach">Zeitleiste der Karte</string>
+    <string name="timeline_five_days">5 Tage</string>
+    <string name="timeline_full">Gesamte Vorhersage</string>
+    <string name="particles">Windfeld-Partikel</string>
+    <string name="particles_auto">Automatisch</string>
+    <string name="particles_low">Wenig</string>
+    <string name="particles_high">Viel</string>
+    <string name="particles_off">Aus</string>
+
+    <string name="section_privacy">Standort &amp; Benachrichtigungen</string>
+    <string name="use_location">Meinen Standort verwenden</string>
+    <string name="use_location_summary">Entfernungen und Spots in der Nähe. Dein Standort verlässt nie das Handy.</string>
+    <string name="notifications">Benachrichtigungen</string>
+    <string name="notifications_summary">Benachrichtigungen der Windalarme in den Systemeinstellungen verwalten</string>
+
+    <string name="section_data">Daten</string>
+    <string name="clear_cache">Cache leeren</string>
+    <string name="clear_cache_summary">Löscht gespeicherte Vorhersagen, Bilder und Kartenkacheln. Favoriten und Alarme bleiben.</string>
+    <string name="clear_cache_confirm">Cache leeren?</string>
+    <string name="clear_cache_done">Cache geleert</string>
+    <string name="clear">Leeren</string>
+    <string name="cancel">Abbrechen</string>
+</resources>

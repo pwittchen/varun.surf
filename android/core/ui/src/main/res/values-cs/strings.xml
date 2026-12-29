@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">cs</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Teď</string>
+    <string name="live_label">Live</string>
+    <string name="stale_label">neaktuální</string>
+    <string name="gusts_short">nárazy %1$s</string>
+
+    <string name="day_today">Dnes</string>
+    <string name="day_tomorrow">Zítra</string>
+    <string name="day_n">Den %1$d</string>
+
+    <string name="just_now">právě teď</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">před %d min</item>
+        <item quantity="few">před %d min</item>
+        <item quantity="many">před %d min</item>
+        <item quantity="other">před %d min</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">před %d h</item>
+        <item quantity="few">před %d h</item>
+        <item quantity="many">před %d h</item>
+        <item quantity="other">před %d h</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">před %d dnem</item>
+        <item quantity="few">před %d dny</item>
+        <item quantity="many">před %d dne</item>
+        <item quantity="other">před %d dny</item>
+    </plurals>
+    <string name="updated_ago">Aktualizováno %1$s</string>
+    <string name="never_updated">Zatím neaktualizováno</string>
+
+    <string name="offline_banner">Jsi offline - zobrazují se uložená data</string>
+    <string name="refresh_failed_banner">Obnovení se nezdařilo - zobrazují se uložená data</string>
+    <string name="retry">Zkusit znovu</string>
+    <string name="forecast_progress">Načítání předpovědí: %1$d / %2$d spotů</string>
+
+    <string name="add_to_favourites">Přidat do oblíbených</string>
+    <string name="remove_from_favourites">Odebrat z oblíbených</string>
+    <string name="favourite_added">Přidáno do oblíbených</string>
+    <string name="favourite_removed">Odebráno z oblíbených</string>
+    <string name="share">Sdílet</string>
+    <string name="navigate">Navigovat</string>
+    <string name="create_alert">Vytvořit upozornění na vítr</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, nárazy %4$s</string>
+    <string name="no_maps_app">Není nainstalovaná žádná mapová aplikace</string>
+    <string name="no_browser">Tento odkaz nejde otevřít v žádné aplikaci</string>
+    <string name="no_email_app">Není nainstalovaná žádná e-mailová aplikace. Napiš na %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, v nárazech %3$s, %4$s</string>
+    <string name="no_data">Zatím žádná data</string>
+    <string name="km_away">%1$s km</string>
+</resources>

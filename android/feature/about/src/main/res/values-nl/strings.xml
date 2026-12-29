@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Over de app</string>
+    <string name="back">Terug</string>
+    <string name="about_description">VARUN.SURF bundelt kitespots, weersvoorspellingen en actuele windcondities voor kitesurfers wereldwijd. Het project wil watersport en beweging promoten en je nieuwe plekken laten ontdekken.</string>
+    <string name="app_version">Appversie</string>
+    <string name="section_status">Servicestatus</string>
+    <string name="status_up">Alle systemen werken</string>
+    <string name="status_down">Systeemproblemen gevonden</string>
+    <string name="status_unreachable">Kan geen verbinding maken</string>
+    <string name="backend_version">Serverversie</string>
+    <string name="uptime">Uptime</string>
+    <string name="started">Gestart</string>
+    <string name="spots_count">Spots</string>
+    <string name="countries_count">Landen</string>
+    <string name="live_stations_count">Livestations</string>
+    <string name="forecast_sweep">Voorspellingen vernieuwen</string>
+    <string name="forecast_sweep_running">Bezig: %1$d / %2$d spots</string>
+    <string name="forecast_sweep_done">Laatst voltooid: %1$s</string>
+    <string name="section_sources">Databronnen</string>
+    <string name="sources_forecasts">Voorspellingen</string>
+    <string name="sources_live">Livestations</string>
+    <string name="sources_spots">Spotdata</string>
+    <string name="section_sponsors">Sponsors</string>
+    <string name="section_contact">Contact &amp; project</string>
+    <string name="author">Gemaakt in 🇵🇱 door Piotr Wittchen</string>
+    <string name="github">Broncode op GitHub</string>
+    <string name="suggest_spot">Nieuwe kitespot voorstellen</string>
+    <string name="suggest_spot_subject">Voorstel voor een nieuwe kitespot</string>
+    <string name="website">varun.surf op het web</string>
+    <string name="section_privacy">Privacy</string>
+    <string name="privacy_policy">Privacybeleid</string>
+    <string name="privacy_text">De app verzamelt geen persoonsgegevens: geen accounts, analyse, advertenties of crashrapportage. Favorieten, alarmen en instellingen blijven op deze telefoon. Je locatie wordt, als je dat toestaat, alleen op de telefoon gebruikt om afstanden te berekenen en wordt nooit ergens naartoe gestuurd. De server geeft een functionele sessiecookie uit die je niet identificeert.</string>
+    <string name="licences">Opensourcelicenties</string>
+    <string name="licences_summary">Bibliotheken waarmee deze app is gebouwd</string>
+    <string name="map_data">Kaartdata © OpenStreetMap-bijdragers, tegels van OpenFreeMap</string>
+</resources>

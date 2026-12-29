@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Σχετικά</string>
+    <string name="back">Πίσω</string>
+    <string name="about_description">Το VARUN.SURF συγκεντρώνει kite spot, προγνώσεις καιρού και live συνθήκες ανέμου για kitesurfers σε όλο τον κόσμο. Στόχος του είναι να προωθήσει τα θαλάσσια σπορ και τη σωματική άσκηση και να ενθαρρύνει τον κόσμο να ανακαλύψει νέα μέρη.</string>
+    <string name="app_version">Έκδοση εφαρμογής</string>
+    <string name="section_status">Κατάσταση υπηρεσίας</string>
+    <string name="status_up">Όλα τα συστήματα λειτουργούν</string>
+    <string name="status_down">Εντοπίστηκαν προβλήματα στην υπηρεσία</string>
+    <string name="status_unreachable">Αδυναμία σύνδεσης</string>
+    <string name="backend_version">Έκδοση backend</string>
+    <string name="uptime">Χρόνος λειτουργίας</string>
+    <string name="started">Έναρξη</string>
+    <string name="spots_count">Spot</string>
+    <string name="countries_count">Χώρες</string>
+    <string name="live_stations_count">Live σταθμοί</string>
+    <string name="forecast_sweep">Ανανέωση προγνώσεων</string>
+    <string name="forecast_sweep_running">Σε εξέλιξη: %1$d / %2$d spot</string>
+    <string name="forecast_sweep_done">Ολοκληρώθηκε %1$s</string>
+    <string name="section_sources">Πηγές δεδομένων</string>
+    <string name="sources_forecasts">Προγνώσεις</string>
+    <string name="sources_live">Live σταθμοί</string>
+    <string name="sources_spots">Δεδομένα για τα spot</string>
+    <string name="section_sponsors">Χορηγοί</string>
+    <string name="section_contact">Επικοινωνία και project</string>
+    <string name="author">Φτιαγμένο στην 🇵🇱 από τον Piotr Wittchen</string>
+    <string name="github">Πηγαίος κώδικας στο GitHub</string>
+    <string name="suggest_spot">Πρότεινε ένα νέο kite spot</string>
+    <string name="suggest_spot_subject">Πρόταση για νέο kite spot</string>
+    <string name="website">varun.surf στο web</string>
+    <string name="section_privacy">Απόρρητο</string>
+    <string name="privacy_policy">Πολιτική απορρήτου</string>
+    <string name="privacy_text">Η εφαρμογή δεν συλλέγει προσωπικά δεδομένα: ούτε λογαριασμοί, ούτε στατιστικά χρήσης, ούτε διαφημίσεις, ούτε αναφορές σφαλμάτων. Τα αγαπημένα, οι ειδοποιήσεις και οι ρυθμίσεις μένουν σε αυτό το κινητό. Η τοποθεσία σου, αν την επιτρέψεις, χρησιμοποιείται μόνο στο κινητό για τον υπολογισμό αποστάσεων και δεν στέλνεται ποτέ πουθενά. Το backend εκδίδει ένα λειτουργικό cookie συνεδρίας που δεν σε ταυτοποιεί.</string>
+    <string name="licences">Άδειες ανοιχτού κώδικα</string>
+    <string name="licences_summary">Οι βιβλιοθήκες με τις οποίες φτιάχτηκε η εφαρμογή</string>
+    <string name="map_data">Δεδομένα χάρτη © συνεισφέροντες του OpenStreetMap, πλακίδια από το OpenFreeMap</string>
+</resources>

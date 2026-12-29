@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spotovi</string>
+    <string name="favourites_title">Favoriti</string>
+    <string name="search_hint">Traži spotove…</string>
+
+    <string name="country_all">Sve zemlje</string>
+    <string name="country_all_short">Sve</string>
+    <string name="country_sheet_title">Zemlja</string>
+    <string name="country_search_hint">Pronađi zemlju</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="few">%d spota</item>
+        <item quantity="other">%d spotova</item>
+    </plurals>
+
+    <string name="sort_label">Poredaj</string>
+    <string name="sort_firing">Sad puše</string>
+    <string name="sort_name">Naziv</string>
+    <string name="sort_windiest_today">Danas najviše puše</string>
+    <string name="sort_distance">Udaljenost</string>
+    <string name="filter_live">Samo uživo</string>
+
+    <string name="no_favourites_title">Još nema favorita</string>
+    <string name="no_favourites_message">Dodirni ☆ na bilo kojem spotu da ga dodaš u favorite.</string>
+    <string name="no_spots_title">Nema pronađenih spotova</string>
+    <string name="no_spots_message">Pokušaj s drugom zemljom ili isključi neki filtar.</string>
+    <string name="clear_filters">Očisti filtre</string>
+    <string name="offline_empty_title">Nema veze</string>
+    <string name="offline_empty_message">Spoji se jednom na internet da se spotovi učitaju - poslije ostaju dostupni i izvan mreže.</string>
+    <string name="loading_spots">Tražimo vjetar…</string>
+
+    <string name="reorder">Promijeni redoslijed</string>
+    <string name="reorder_done">Gotovo</string>
+    <string name="drag_handle">Povuci za promjenu redoslijeda: %1$s</string>
+    <string name="move_up">Pomakni gore</string>
+    <string name="move_down">Pomakni dolje</string>
+    <string name="sponsors_title">Sponzori</string>
+    <string name="favourite_missing">Ovaj spot više ne postoji</string>
+    <string name="remove">Ukloni</string>
+</resources>

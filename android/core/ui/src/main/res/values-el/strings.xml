@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">el</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Τώρα</string>
+    <string name="live_label">Live</string>
+    <string name="stale_label">μη επίκαιρα</string>
+    <string name="gusts_short">ριπές %1$s</string>
+
+    <string name="day_today">Σήμερα</string>
+    <string name="day_tomorrow">Αύριο</string>
+    <string name="day_n">Ημέρα %1$d</string>
+
+    <string name="just_now">μόλις τώρα</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">πριν %d λεπτό</item>
+        <item quantity="other">πριν %d λεπτά</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">πριν %d ώρα</item>
+        <item quantity="other">πριν %d ώρες</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">πριν %d ημέρα</item>
+        <item quantity="other">πριν %d ημέρες</item>
+    </plurals>
+    <string name="updated_ago">Ενημερώθηκε %1$s</string>
+    <string name="never_updated">Δεν έχει ενημερωθεί ακόμα</string>
+
+    <string name="offline_banner">Είσαι εκτός σύνδεσης - εμφανίζονται αποθηκευμένα δεδομένα</string>
+    <string name="refresh_failed_banner">Η ανανέωση απέτυχε - εμφανίζονται αποθηκευμένα δεδομένα</string>
+    <string name="retry">Δοκίμασε ξανά</string>
+    <string name="forecast_progress">Φόρτωση προγνώσεων: %1$d / %2$d spot</string>
+
+    <string name="add_to_favourites">Προσθήκη στα αγαπημένα</string>
+    <string name="remove_from_favourites">Αφαίρεση από τα αγαπημένα</string>
+    <string name="favourite_added">Προστέθηκε στα αγαπημένα</string>
+    <string name="favourite_removed">Αφαιρέθηκε από τα αγαπημένα</string>
+    <string name="share">Κοινοποίηση</string>
+    <string name="navigate">Πλοήγηση</string>
+    <string name="create_alert">Δημιουργία ειδοποίησης ανέμου</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, ριπές %4$s</string>
+    <string name="no_maps_app">Δεν υπάρχει εγκατεστημένη εφαρμογή χαρτών</string>
+    <string name="no_browser">Καμία εφαρμογή δεν μπορεί να ανοίξει αυτόν τον σύνδεσμο</string>
+    <string name="no_email_app">Δεν υπάρχει εγκατεστημένη εφαρμογή email. Γράψε στο %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, ριπές %3$s, %4$s</string>
+    <string name="no_data">Δεν υπάρχουν δεδομένα ακόμα</string>
+    <string name="km_away">%1$s km</string>
+</resources>

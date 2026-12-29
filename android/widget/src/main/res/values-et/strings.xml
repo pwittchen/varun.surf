@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Spoti tuul</string>
+    <string name="widget_spot_description">Ühe spoti tuul reaalajas ja lähitundide prognoos, kui ruumi on</string>
+    <string name="widget_favourites_name">Lemmikud</string>
+    <string name="widget_favourites_description">Sinu lemmikspotid, tugevama tuulega eespool</string>
+    <string name="widget_favourites_title">Lemmikud</string>
+    <string name="widget_config_title">Vali vidinale spott</string>
+    <string name="widget_config_search">Otsi spotte</string>
+    <string name="widget_refresh">Värskenda</string>
+    <string name="widget_no_spot">Lisa äpis spott lemmikutesse või vali see vidina jaoks</string>
+    <string name="widget_no_favourites">Puuduta äpis spoti juures ☆, et seda siin näha</string>
+    <string name="widget_no_data">Andmeid veel pole</string>
+    <string name="widget_live">reaalajas</string>
+    <string name="widget_forecast">prognoos</string>
+    <string name="widget_just_now">äsja</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">%d min tagasi</item>
+        <item quantity="other">%d min tagasi</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">%d h tagasi</item>
+        <item quantity="other">%d h tagasi</item>
+    </plurals>
+</resources>

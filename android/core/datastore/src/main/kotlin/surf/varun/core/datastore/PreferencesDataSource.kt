@@ -10,7 +10,6 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
-import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.SkillLevel
 import surf.varun.core.model.UserSettings
@@ -50,7 +49,6 @@ class PreferencesDataSource @Inject constructor(
         val calcWind = doublePreferencesKey("calc_wind")
         val calcWeight = doublePreferencesKey("calc_weight")
         val calcSkill = stringPreferencesKey("calc_skill")
-        val language = stringPreferencesKey("language")
     }
 
     val settings: Flow<UserSettings> = dataStore.data.map { it.toSettings() }.distinctUntilChanged()
@@ -80,16 +78,6 @@ class PreferencesDataSource @Inject constructor(
 
     suspend fun setGlobalModel(model: String?) {
         dataStore.edit { it.putOrRemove(Keys.globalModel, model) }
-    }
-
-    /**
-     * The in-app language choice, mirrored here so a widget or notification built
-     * without an Activity still knows it (the platform keeps the authoritative copy).
-     */
-    val language: Flow<AppLanguage> = dataStore.data.map { enumOr(it[Keys.language], AppLanguage.SYSTEM) }
-
-    suspend fun setLanguage(language: AppLanguage) {
-        dataStore.edit { it[Keys.language] = language.name }
     }
 
     private fun Preferences.toSettings(): UserSettings {

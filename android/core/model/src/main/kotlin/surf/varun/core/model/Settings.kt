@@ -2,8 +2,6 @@ package surf.varun.core.model
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
-enum class AppLanguage(val tag: String?) { SYSTEM(null), ENGLISH("en"), POLISH("pl") }
-
 enum class WindUnit { KNOTS, METERS_PER_SECOND, KILOMETERS_PER_HOUR, BEAUFORT }
 
 enum class TemperatureUnit { CELSIUS, FAHRENHEIT }

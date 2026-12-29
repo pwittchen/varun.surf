@@ -12,9 +12,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import surf.varun.core.data.mapper.LANG_EN
-import surf.varun.core.data.mapper.LANG_PL
-import surf.varun.core.data.mapper.analysis
+import surf.varun.core.data.mapper.byLanguage
 import surf.varun.core.data.mapper.analysisEntities
 import surf.varun.core.data.mapper.modelEntities
 import surf.varun.core.data.mapper.toDailyEntity
@@ -100,8 +98,7 @@ class OfflineFirstSpotsRepository @Inject constructor(
         row?.toModel()?.copy(
             liveHistory = history.map { it.toModel() },
             hourly = hourly.mapNotNull { it.toModel().takeIf { entry -> entry.time != null } },
-            aiAnalysisEn = analysis.analysis(LANG_EN),
-            aiAnalysisPl = analysis.analysis(LANG_PL),
+            aiAnalyses = analysis.byLanguage(),
             availableModels = models.map { it.toModel() },
         )
     }.distinctUntilChanged().flowOn(Dispatchers.Default)

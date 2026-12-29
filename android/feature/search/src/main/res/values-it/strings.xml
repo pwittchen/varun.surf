@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Cerca spot o paesi</string>
+    <string name="search_back">Indietro</string>
+    <string name="search_clear">Cancella</string>
+    <string name="recent_searches">Ricerche recenti</string>
+    <string name="recent_spots">Visti di recente</string>
+    <string name="results">Risultati</string>
+    <string name="clear_history">Cancella cronologia</string>
+    <string name="no_results_title">Nessuno spot trovato</string>
+    <string name="no_results_message">Nessun risultato per \"%1$s\". Prova con un nome più corto o un paese.</string>
+    <string name="no_spots_cached">Gli spot si caricano appena torni online.</string>
+</resources>

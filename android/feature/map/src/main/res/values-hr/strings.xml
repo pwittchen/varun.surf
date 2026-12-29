@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Traži spotove</string>
+    <string name="map_search_clear">Očisti</string>
+    <string name="map_search_no_results">Na karti nema pronađenih spotova</string>
+    <string name="map_filter_country_all">Sve zemlje</string>
+    <string name="map_filter_favourites">Favoriti</string>
+    <string name="map_filter_live">Postaje uživo</string>
+    <string name="map_country_sheet_title">Zemlja</string>
+    <string name="map_country_search">Filtriraj zemlje</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="few">%d spota</item>
+        <item quantity="other">%d spotova</item>
+    </plurals>
+
+    <string name="map_my_location">Moja lokacija</string>
+    <string name="map_layers">Slojevi karte</string>
+    <string name="map_zoom_in">Približi</string>
+    <string name="map_zoom_out">Udalji</string>
+    <string name="map_reset_view">Vrati početni prikaz</string>
+    <string name="map_controls_show">Prikaži kontrole karte</string>
+    <string name="map_controls_hide">Sakrij kontrole karte</string>
+    <string name="map_no_favourites">Još nema favorita s lokacijom</string>
+    <string name="map_location_unavailable">Tvoja lokacija nije pronađena</string>
+    <string name="map_locating">Tražimo tvoju lokaciju…</string>
+    <string name="map_wind_field">Polje vjetra</string>
+    <string name="map_spots_layer">Spotovi</string>
+    <string name="map_timeline_layer">Vremenska crta vjetra</string>
+    <string name="map_satellite">Satelit</string>
+    <string name="map_globe">Prikaz globusa</string>
+    <string name="map_globe_spin">Okreći globus</string>
+    <string name="map_loading">Učitavanje karte…</string>
+    <string name="map_wind_field_disclaimer">Interpolirano iz podataka spotova</string>
+
+    <string name="timeline_title">Prognoza vjetra</string>
+    <string name="timeline_now">Sad</string>
+    <string name="timeline_play">Pokreni prognozu</string>
+    <string name="timeline_pause">Pauza</string>
+    <string name="timeline_prev_hour">Prethodni sat</string>
+    <string name="timeline_next_hour">Sljedeći sat</string>
+    <string name="timeline_go_now">Natrag na sad</string>
+    <string name="timeline_unavailable">Vremenska crta prognoze nije dostupna</string>
+
+    <string name="map_sheet_open_spot">Otvori spot</string>
+    <string name="map_sheet_live_now">Sad uživo</string>
+    <string name="map_sheet_no_wind">Nema prognoze za ovaj sat</string>
+    <string name="map_sheet_close">Zatvori</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

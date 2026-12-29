@@ -106,7 +106,14 @@ fun SettingsScreen(viewModel: SettingsViewModel) {
                 }
             }
             item {
-                ChoiceSetting(R.string.language, AppLanguage.entries, state.language, { it.label() }, viewModel::setLanguage)
+                TextChoiceSetting(
+                    title = R.string.language,
+                    options = listOf(null) + AppLanguage.entries,
+                    // A change recreates the activity, so it needs no observing
+                    selected = viewModel.language(),
+                    label = { it?.let { language -> "${language.flag} ${language.nativeName}" } ?: stringResource(R.string.language_system) },
+                    onSelect = viewModel::setLanguage,
+                )
             }
             item {
                 ChoiceSetting(R.string.density, CardDensity.entries, s.density, { it.label() }) { d -> viewModel.update { it.copy(density = d) } }
@@ -216,12 +223,16 @@ private fun ClickSetting(title: Int, summary: Int, onClick: () -> Unit) {
 
 /** A setting with a handful of options: shows the current one, picks in a dialog. */
 @Composable
-private fun <T> ChoiceSetting(title: Int, options: List<T>, selected: T, label: (T) -> Int, onSelect: (T) -> Unit) {
+private fun <T> ChoiceSetting(title: Int, options: List<T>, selected: T, label: (T) -> Int, onSelect: (T) -> Unit) =
+    TextChoiceSetting(title, options, selected, { stringResource(label(it)) }, onSelect)
+
+@Composable
+private fun <T> TextChoiceSetting(title: Int, options: List<T>, selected: T, label: @Composable (T) -> String, onSelect: (T) -> Unit) {
     var open by remember { mutableStateOf(false) }
     ListItem(
         colors = transparentListItemColors(),
         headlineContent = { Text(stringResource(title)) },
-        supportingContent = { Text(stringResource(label(selected)), color = MaterialTheme.colorScheme.primary) },
+        supportingContent = { Text(label(selected), color = MaterialTheme.colorScheme.primary) },
         modifier = Modifier.clickable { open = true },
     )
     if (open) {
@@ -244,7 +255,7 @@ private fun <T> ChoiceSetting(title: Int, options: List<T>, selected: T, label: 
                                 },
                         ) {
                             RadioButton(selected = option == selected, onClick = null)
-                            Text(stringResource(label(option)), style = MaterialTheme.typography.bodyLarge)
+                            Text(label(option), style = MaterialTheme.typography.bodyLarge)
                         }
                     }
                 }
@@ -267,12 +278,6 @@ private fun ThemeMode.label() = when (this) {
     ThemeMode.SYSTEM -> R.string.theme_system
     ThemeMode.LIGHT -> R.string.theme_light
     ThemeMode.DARK -> R.string.theme_dark
-}
-
-private fun AppLanguage.label() = when (this) {
-    AppLanguage.SYSTEM -> R.string.language_system
-    AppLanguage.ENGLISH -> R.string.language_en
-    AppLanguage.POLISH -> R.string.language_pl
 }
 
 private fun CardDensity.label() = when (this) {

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Αναζήτηση spot</string>
+    <string name="map_search_clear">Καθαρισμός</string>
+    <string name="map_search_no_results">Δεν βρέθηκαν spot στον χάρτη</string>
+    <string name="map_filter_country_all">Όλες οι χώρες</string>
+    <string name="map_filter_favourites">Αγαπημένα</string>
+    <string name="map_filter_live">Live σταθμοί</string>
+    <string name="map_country_sheet_title">Χώρα</string>
+    <string name="map_country_search">Φιλτράρισμα χωρών</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spot</item>
+        <item quantity="other">%d spot</item>
+    </plurals>
+
+    <string name="map_my_location">Η τοποθεσία μου</string>
+    <string name="map_layers">Επίπεδα χάρτη</string>
+    <string name="map_zoom_in">Μεγέθυνση</string>
+    <string name="map_zoom_out">Σμίκρυνση</string>
+    <string name="map_reset_view">Επαναφορά προβολής</string>
+    <string name="map_controls_show">Εμφάνιση χειριστηρίων χάρτη</string>
+    <string name="map_controls_hide">Απόκρυψη χειριστηρίων χάρτη</string>
+    <string name="map_no_favourites">Δεν έχεις ακόμα αγαπημένα με τοποθεσία</string>
+    <string name="map_location_unavailable">Δεν ήταν δυνατός ο εντοπισμός της τοποθεσίας σου</string>
+    <string name="map_locating">Εντοπισμός της τοποθεσίας σου…</string>
+    <string name="map_wind_field">Πεδίο ανέμου</string>
+    <string name="map_spots_layer">Spot</string>
+    <string name="map_timeline_layer">Χρονολόγιο ανέμου</string>
+    <string name="map_satellite">Δορυφόρος</string>
+    <string name="map_globe">Προβολή υδρογείου</string>
+    <string name="map_globe_spin">Περιστροφή υδρογείου</string>
+    <string name="map_loading">Φόρτωση χάρτη…</string>
+    <string name="map_wind_field_disclaimer">Παρεμβολή από δεδομένα των spot</string>
+
+    <string name="timeline_title">Πρόγνωση ανέμου</string>
+    <string name="timeline_now">Τώρα</string>
+    <string name="timeline_play">Αναπαραγωγή πρόγνωσης</string>
+    <string name="timeline_pause">Παύση</string>
+    <string name="timeline_prev_hour">Προηγούμενη ώρα</string>
+    <string name="timeline_next_hour">Επόμενη ώρα</string>
+    <string name="timeline_go_now">Επιστροφή στο τώρα</string>
+    <string name="timeline_unavailable">Το χρονολόγιο της πρόγνωσης δεν είναι διαθέσιμο</string>
+
+    <string name="map_sheet_open_spot">Άνοιγμα του spot</string>
+    <string name="map_sheet_live_now">Live τώρα</string>
+    <string name="map_sheet_no_wind">Δεν υπάρχει πρόγνωση για αυτή την ώρα</string>
+    <string name="map_sheet_close">Κλείσιμο</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

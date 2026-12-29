@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Traži spotove ili zemlje</string>
+    <string name="search_back">Natrag</string>
+    <string name="search_clear">Očisti</string>
+    <string name="recent_searches">Nedavne pretrage</string>
+    <string name="recent_spots">Nedavno pregledano</string>
+    <string name="results">Rezultati</string>
+    <string name="clear_history">Izbriši povijest</string>
+    <string name="no_results_title">Nema pronađenih spotova</string>
+    <string name="no_results_message">Ništa ne odgovara upitu „%1$s“. Pokušaj s kraćim nazivom ili zemljom.</string>
+    <string name="no_spots_cached">Spotovi će se učitati čim budeš na mreži.</string>
+</resources>

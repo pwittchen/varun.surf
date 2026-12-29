@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Zoek spots of landen</string>
+    <string name="search_back">Terug</string>
+    <string name="search_clear">Wissen</string>
+    <string name="recent_searches">Recente zoekopdrachten</string>
+    <string name="recent_spots">Laatst bekeken</string>
+    <string name="results">Resultaten</string>
+    <string name="clear_history">Geschiedenis wissen</string>
+    <string name="no_results_title">Geen spots gevonden</string>
+    <string name="no_results_message">Niets gevonden voor \"%1$s\". Probeer een kortere naam of een land.</string>
+    <string name="no_spots_cached">De spots worden geladen zodra je online bent.</string>
+</resources>

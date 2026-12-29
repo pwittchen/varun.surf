@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Zurück</string>
+    <string name="more_actions">Weitere Aktionen</string>
+    <string name="kite_size_description">Kite-Rechner</string>
+
+    <string name="section_now">Jetzt</string>
+    <string name="section_forecast">Vorhersage</string>
+    <string name="section_ai">KI-Analyse</string>
+    <string name="section_about">Spot-Infos</string>
+    <string name="section_location">Lage</string>
+    <string name="section_links">Links</string>
+    <string name="section_sponsors">Sponsoren des Spots</string>
+
+    <string name="wind">Wind</string>
+    <string name="gusts">Böen</string>
+    <string name="direction">Richtung</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">nicht aus den besten Windrichtungen des Spots</string>
+    <string name="off_direction_note">In den abgeblendeten Stunden kommt der Wind nicht aus den besten Richtungen dieses Spots:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Regen</string>
+    <string name="clouds">Wolken</string>
+    <string name="pressure">Druck</string>
+    <string name="wave">Welle</string>
+    <string name="wave_period">Periode</string>
+    <string name="wave_direction">Wellenricht.</string>
+    <string name="time">Zeit</string>
+    <string name="reading_age">Gemessen %1$s</string>
+    <string name="stale_reading">Veraltete Messung - %1$s</string>
+    <string name="history_title">Letzte 12 Stunden</string>
+    <string name="history_description">Live-Wind der letzten 12 Stunden, von %1$s bis %2$s, %3$s</string>
+    <string name="history_too_short">Noch nicht genug Live-Messungen für ein Diagramm</string>
+    <string name="gusting">in Böen %1$s</string>
+
+    <string name="model">Modell</string>
+    <string name="models_loading">Lade Modelle…</string>
+    <string name="model_sheet_title">Vorhersagemodell</string>
+    <string name="windy_days">Windige Tage</string>
+    <string name="view_table">Tabelle</string>
+    <string name="view_chart">Diagramm</string>
+    <string name="no_windy_days">Keine windigen Tage!</string>
+    <string name="no_hourly_forecast">Stündliche Vorhersage wird geladen…</string>
+    <string name="chart_description">Stündliches Diagramm von Wind und Böen</string>
+
+    <string name="ai_disclaimer">⚠️ Diese Daten wurden von einer KI erstellt und können Fehler oder falsche Angaben enthalten! Sie können auch veraltet sein: Um die Kosten niedrig zu halten, wird die Analyse auf Anfrage erstellt und bleibt 24 Stunden gültig, während die Vorhersage selbst alle 3 Stunden aktualisiert wird.</string>
+    <string name="ai_generated_at">Erstellt: %1$s</string>
+    <string name="ai_generate_button">KI-Analyse erstellen</string>
+    <string name="ai_generating">KI-Analyse wird erstellt…</string>
+    <string name="ai_error">Die KI-Analyse konnte nicht erstellt werden. Versuch es später noch einmal.</string>
+    <string name="ai_modal_title">KI-Analyse erstellen</string>
+    <string name="ai_modal_question">Möchtest du die Analyse wirklich erstellen?</string>
+    <string name="ai_modal_hint">Jede Analyse kostet einen KI-Aufruf, deshalb wird sie auf Anfrage erstellt und bleibt 24 Stunden gültig. Alle Besucher des Spots sehen sie. Sie wird nur in der Sprache geschrieben, die in der App eingestellt ist. Wechselst du die Sprache, kannst du sie erneut erstellen. Sie erscheint hier anstelle dieses Buttons.</string>
+    <string name="ai_report">Analyse melden</string>
+    <string name="ai_report_subject">Meldung: KI-Analyse für %1$s</string>
+    <string name="ai_report_body">Was stimmt an dieser Analyse nicht?\n\n\n---\nSpot: %1$s (%2$s)\nErstellt: %3$s\n\n%4$s</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="generate">Erstellen</string>
+
+    <string name="info_type">Spot-Typ</string>
+    <string name="info_best_wind">Bester Wind</string>
+    <string name="info_water_temp">Wassertemperatur</string>
+    <string name="info_experience">Könnerstufe</string>
+    <string name="info_launch">Startbereich</string>
+    <string name="info_hazards">Gefahren</string>
+    <string name="info_season">Saison</string>
+
+    <string name="coordinates">Koordinaten</string>
+    <string name="copy_coordinates">Koordinaten kopieren</string>
+    <string name="coordinates_copied">Koordinaten kopiert</string>
+    <string name="map_attribution">Kacheln © Esri - Quelle: Esri, Maxar, Earthstar Geographics und die GIS User Community</string>
+    <string name="mini_map_description">Karte mit der Lage des Spots</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webcam</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Daten aktualisiert %1$s</string>
+
+    <string name="not_found_title">Diesen Spot gibt es nicht mehr</string>
+    <string name="not_found_message">Er wurde von varun.surf entfernt. Du kannst ihn aus deinen Favoriten und Alarmen entfernen.</string>
+    <string name="not_found_remove">Aus Favoriten und Alarmen entfernen</string>
+    <string name="not_found_removed">Entfernt</string>
+    <string name="offline_title">Du bist offline</string>
+    <string name="offline_message">Dieser Spot ist noch nicht auf dem Gerät gespeichert. Stell eine Internetverbindung her, um ihn zu laden.</string>
+    <string name="error_title">Spot konnte nicht geladen werden</string>
+    <string name="error_message">Beim Laden dieses Spots ist etwas schiefgelaufen. Versuch es gleich noch einmal.</string>
+    <string name="loading">Bedingungen am Spot werden geprüft…</string>
+</resources>

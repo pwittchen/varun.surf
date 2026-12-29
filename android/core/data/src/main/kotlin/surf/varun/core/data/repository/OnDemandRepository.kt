@@ -19,8 +19,6 @@ import timber.log.Timber
 import javax.inject.Inject
 import javax.inject.Singleton
 
-enum class OnDemandKind { AI_ANALYSIS }
-
 sealed interface OnDemandState {
     data object Idle : OnDemandState
     data object Running : OnDemandState
@@ -30,7 +28,7 @@ sealed interface OnDemandState {
 
 /**
  * The paid operation (spec 6.5), the AI analysis. Each press may cost an LLM call, so:
- * one request per spot and kind at a time (a second press joins the running one),
+ * one request per spot and language at a time (a second press joins the running one),
  * never retried automatically, run in the application scope so leaving the screen
  * or rotating doesn't cancel what may already be billed, and the result written to
  * the database so it shows up wherever the spot is on screen.
@@ -39,13 +37,14 @@ sealed interface OnDemandState {
  * widgets, workers or alerts.
  */
 interface OnDemandRepository {
-    fun state(wgId: Int, kind: OnDemandKind): Flow<OnDemandState>
+    /** State of the spot's generations by language code; a language without one is [OnDemandState.Idle]. */
+    fun analysisStates(wgId: Int): Flow<Map<String, OnDemandState>>
 
-    /** Generate the AI analysis; the backend writes both languages, [language] decides failure. */
+    /** Generate the AI analysis in one language (its backend code); the others stay as they are. */
     fun generateAnalysis(wgId: Int, language: String): Deferred<Result<Spot>>
 
     /** Forget a finished state (e.g. after the error was shown). */
-    fun acknowledge(wgId: Int, kind: OnDemandKind)
+    fun acknowledge(wgId: Int, language: String)
 }
 
 @Singleton
@@ -54,19 +53,19 @@ class NetworkOnDemandRepository @Inject constructor(
     private val dao: SpotDao,
     @param:ApplicationScope private val scope: CoroutineScope,
 ) : OnDemandRepository {
-    private data class Key(val wgId: Int, val kind: OnDemandKind)
+    private data class Key(val wgId: Int, val language: String)
 
     private val states = MutableStateFlow<Map<Key, OnDemandState>>(emptyMap())
     private val running = HashMap<Key, Deferred<Result<Spot>>>()
 
-    override fun state(wgId: Int, kind: OnDemandKind): Flow<OnDemandState> =
-        states.map { it[Key(wgId, kind)] ?: OnDemandState.Idle }.distinctUntilChanged()
+    override fun analysisStates(wgId: Int): Flow<Map<String, OnDemandState>> =
+        states.map { all -> all.filterKeys { it.wgId == wgId }.mapKeys { (key, _) -> key.language } }.distinctUntilChanged()
 
     override fun generateAnalysis(wgId: Int, language: String) =
-        launch(Key(wgId, OnDemandKind.AI_ANALYSIS)) { network.generateAnalysis(wgId, language) }
+        launch(Key(wgId, language)) { network.generateAnalysis(wgId, language) }
 
-    override fun acknowledge(wgId: Int, kind: OnDemandKind) {
-        val key = Key(wgId, kind)
+    override fun acknowledge(wgId: Int, language: String) {
+        val key = Key(wgId, language)
         states.update { if (it[key] == OnDemandState.Running) it else it - key }
     }
 
@@ -84,7 +83,7 @@ class NetworkOnDemandRepository @Inject constructor(
                 }
                 spot
             }
-            result.onFailure { Timber.w(it, "On-demand %s for %d failed", key.kind, key.wgId) }
+            result.onFailure { Timber.w(it, "AI analysis for %d in %s failed", key.wgId, key.language) }
             states.update {
                 it + (key to result.fold({ OnDemandState.Succeeded }, { error -> OnDemandState.Failed(error) }))
             }

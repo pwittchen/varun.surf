@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Tamanho do kite e prancha</string>
+    <string name="back">Voltar</string>
+    <string name="wind_speed_label">Vento (nós)</string>
+    <string name="rider_weight_label">Peso do rider (kg)</string>
+    <string name="skill_level_label">Nível e condições</string>
+    <string name="skill_level_placeholder">Escolhe o nível e as condições</string>
+    <string name="skill_beginner_flat">Iniciante - Água lisa</string>
+    <string name="skill_beginner_small">Iniciante - Ondas pequenas</string>
+    <string name="skill_intermediate_flat">Intermédio - Água lisa</string>
+    <string name="skill_intermediate_medium">Intermédio - Ondas médias</string>
+    <string name="skill_advanced_flat">Avançado - Água lisa</string>
+    <string name="skill_advanced_medium">Avançado - Ondas médias</string>
+    <string name="skill_advanced_large">Avançado - Ondas grandes</string>
+    <string name="recommended_equipment">Equipamento recomendado</string>
+    <string name="kite_size_label">Tamanho do kite</string>
+    <string name="board_size_label">Tamanho da prancha</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (prancha de surf / direcional)</string>
+    <string name="calc_disclaimer">Estas são recomendações gerais. O equipamento certo pode variar com o modelo do kite, o tipo de prancha e as tuas preferências. Consulta sempre riders experientes ou instrutores que conheçam as condições locais.</string>
+    <string name="prefilled_from_spot">Vento preenchido a partir do spot</string>
+
+    <string name="warning_invalid_wind_title">Velocidade do vento inválida</string>
+    <string name="warning_invalid_wind">Indica uma velocidade do vento entre 5 e 50 nós.</string>
+    <string name="warning_invalid_weight_title">Peso inválido</string>
+    <string name="warning_invalid_weight">Indica um peso entre 40 e 150 kg.</string>
+    <string name="warning_weight_low_title">Peso demasiado baixo</string>
+    <string name="warning_weight_low">O teu peso é demasiado baixo e velejar pode ser perigoso. O kitesurf exige peso suficiente para teres controlo e segurança.</string>
+    <string name="warning_skill_title">Falta o nível</string>
+    <string name="warning_skill">Escolhe o teu nível e as condições.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Talvez devesses perder algum peso antes de entrar na água!</string>
+    <string name="warning_extreme_title">Condições extremas!</string>
+    <string name="warning_extreme">Vento acima dos 40 nós é extremamente perigoso. Recomendamos vivamente que NÃO entres na água nestas condições. Protege-te!</string>
+    <string name="warning_low_wind_title">Pouco vento</string>
+    <string name="warning_low_wind">Não há vento suficiente para velejar com equipamento normal. Mas podes experimentar uma prancha de kitefoil, que funciona muito bem com vento fraco!</string>
+    <string name="warning_waves_title">Vento insuficiente para ondas</string>
+    <string name="warning_waves">Menos de 15 nós não chegam para velejar em ondas médias ou grandes. As ondas criam mais resistência e precisas de mais potência para manter a velocidade e o controlo. Recomendamos que não entres na água nestas condições.</string>
+</resources>

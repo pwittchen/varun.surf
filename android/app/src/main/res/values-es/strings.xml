@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_spots">Spots</string>
+    <string name="tab_favourites">Favoritos</string>
+    <string name="tab_map">Mapa</string>
+    <string name="tab_more">Más</string>
+    <string name="navigation_expand">Mostrar navegación</string>
+    <string name="navigation_collapse">Ocultar navegación</string>
+
+    <string name="more_calculator">Calculadora de cometa y tabla</string>
+    <string name="more_calculator_summary">Tamaño de cometa y tabla según el viento y tu peso</string>
+    <string name="more_alerts">Alertas de viento</string>
+    <string name="more_alerts_summary">Te avisamos cuando sople en tus spots</string>
+    <string name="more_settings">Ajustes</string>
+    <string name="more_settings_summary">Tema, idioma, unidades, mapa</string>
+    <string name="more_about">Acerca de</string>
+    <string name="more_about_summary">Estado del servicio, fuentes de datos, patrocinadores</string>
+
+    <string name="shortcut_map_short">Mapa viento</string>
+    <string name="shortcut_map_long">Abrir el mapa de viento</string>
+    <string name="shortcut_search_short">Buscar</string>
+    <string name="shortcut_search_long">Buscar spots</string>
+</resources>

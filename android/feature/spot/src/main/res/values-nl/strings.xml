@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Terug</string>
+    <string name="more_actions">Meer acties</string>
+    <string name="kite_size_description">Kitecalculator</string>
+
+    <string name="section_now">Nu</string>
+    <string name="section_forecast">Voorspelling</string>
+    <string name="section_ai">AI-analyse</string>
+    <string name="section_about">Spotinfo</string>
+    <string name="section_location">Locatie</string>
+    <string name="section_links">Links</string>
+    <string name="section_sponsors">Sponsors van de spot</string>
+
+    <string name="wind">Wind</string>
+    <string name="gusts">Vlagen</string>
+    <string name="direction">Richting</string>
+    <string name="kite_row">Kite m²</string>
+    <string name="off_direction">niet uit de beste windrichtingen voor de spot</string>
+    <string name="off_direction_note">In de vervaagde uren komt de wind niet uit de beste richtingen voor deze spot:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Regen</string>
+    <string name="clouds">Wolken</string>
+    <string name="pressure">Druk</string>
+    <string name="wave">Golf</string>
+    <string name="wave_period">Periode</string>
+    <string name="wave_direction">Golfricht.</string>
+    <string name="time">Tijd</string>
+    <string name="reading_age">Gemeten: %1$s</string>
+    <string name="stale_reading">Verouderde meting - %1$s</string>
+    <string name="history_title">Afgelopen 12 uur</string>
+    <string name="history_description">Livewind van de afgelopen 12 uur, van %1$s tot %2$s, %3$s</string>
+    <string name="history_too_short">Nog niet genoeg livemetingen voor een grafiek</string>
+    <string name="gusting">in vlagen %1$s</string>
+
+    <string name="model">Model</string>
+    <string name="models_loading">Modellen laden…</string>
+    <string name="model_sheet_title">Voorspellingsmodel</string>
+    <string name="windy_days">Dagen met wind</string>
+    <string name="view_table">Tabel</string>
+    <string name="view_chart">Grafiek</string>
+    <string name="no_windy_days">Geen dagen met wind!</string>
+    <string name="no_hourly_forecast">De voorspelling per uur wordt geladen…</string>
+    <string name="chart_description">Grafiek van wind en vlagen per uur</string>
+
+    <string name="ai_disclaimer">⚠️ Deze data is door AI gemaakt en kan fouten of onjuiste informatie bevatten! De data kan ook verouderd zijn: om de kosten laag te houden wordt de analyse op aanvraag gemaakt en blijft die 24 uur geldig, terwijl de voorspelling zelf elke 3 uur wordt bijgewerkt.</string>
+    <string name="ai_generated_at">Gemaakt: %1$s</string>
+    <string name="ai_generate_button">AI-analyse maken</string>
+    <string name="ai_generating">AI-analyse wordt gemaakt…</string>
+    <string name="ai_error">De AI-analyse kon niet worden gemaakt. Probeer het later opnieuw.</string>
+    <string name="ai_modal_title">AI-analyse maken</string>
+    <string name="ai_modal_question">Wil je de analyse echt laten maken?</string>
+    <string name="ai_modal_hint">Elke analyse kost een AI-aanroep, daarom wordt die op aanvraag gemaakt en blijft die 24 uur geldig. Iedereen die de spot bekijkt, ziet dezelfde analyse. De analyse wordt alleen geschreven in de taal die in de app is ingesteld. Wissel je van taal, dan kun je die opnieuw laten maken. Die verschijnt hier, op de plek van deze knop.</string>
+    <string name="ai_report">Analyse melden</string>
+    <string name="ai_report_subject">Melding: AI-analyse voor %1$s</string>
+    <string name="ai_report_body">Wat klopt er niet aan deze analyse?\n\n\n---\nSpot: %1$s (%2$s)\nGemaakt: %3$s\n\n%4$s</string>
+    <string name="cancel">Annuleren</string>
+    <string name="generate">Maken</string>
+
+    <string name="info_type">Type spot</string>
+    <string name="info_best_wind">Beste wind</string>
+    <string name="info_water_temp">Watertemperatuur</string>
+    <string name="info_experience">Ervaringsniveau</string>
+    <string name="info_launch">Opstapplek</string>
+    <string name="info_hazards">Gevaren</string>
+    <string name="info_season">Seizoen</string>
+
+    <string name="coordinates">Coördinaten</string>
+    <string name="copy_coordinates">Coördinaten kopiëren</string>
+    <string name="coordinates_copied">Coördinaten gekopieerd</string>
+    <string name="map_attribution">Tegels © Esri - bron: Esri, Maxar, Earthstar Geographics en de GIS User Community</string>
+    <string name="mini_map_description">Kaart met de locatie van de spot</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webcam</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Data bijgewerkt: %1$s</string>
+
+    <string name="not_found_title">Deze spot bestaat niet meer</string>
+    <string name="not_found_message">De spot is van varun.surf verwijderd. Je kunt de spot uit je favorieten en alarmen verwijderen.</string>
+    <string name="not_found_remove">Verwijderen uit favorieten en alarmen</string>
+    <string name="not_found_removed">Verwijderd</string>
+    <string name="offline_title">Je bent offline</string>
+    <string name="offline_message">Deze spot is nog niet op het apparaat opgeslagen. Maak verbinding met internet om de spot te laden.</string>
+    <string name="error_title">Kon deze spot niet laden</string>
+    <string name="error_message">Er ging iets mis bij het laden van deze spot. Probeer het zo nog eens.</string>
+    <string name="loading">Condities op de spot checken…</string>
+</resources>

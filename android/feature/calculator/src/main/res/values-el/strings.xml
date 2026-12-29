@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Μέγεθος kite και σανίδας</string>
+    <string name="back">Πίσω</string>
+    <string name="wind_speed_label">Ταχύτητα ανέμου (κόμβοι)</string>
+    <string name="rider_weight_label">Βάρος rider (kg)</string>
+    <string name="skill_level_label">Επίπεδο και συνθήκες</string>
+    <string name="skill_level_placeholder">Διάλεξε επίπεδο και συνθήκες</string>
+    <string name="skill_beginner_flat">Αρχάριο - flat νερά</string>
+    <string name="skill_beginner_small">Αρχάριο - μικρό κύμα</string>
+    <string name="skill_intermediate_flat">Μεσαίο - flat νερά</string>
+    <string name="skill_intermediate_medium">Μεσαίο - μέτριο κύμα</string>
+    <string name="skill_advanced_flat">Προχωρημένο - flat νερά</string>
+    <string name="skill_advanced_medium">Προχωρημένο - μέτριο κύμα</string>
+    <string name="skill_advanced_large">Προχωρημένο - μεγάλο κύμα</string>
+    <string name="recommended_equipment">Προτεινόμενος εξοπλισμός</string>
+    <string name="kite_size_label">Μέγεθος kite</string>
+    <string name="board_size_label">Μέγεθος σανίδας</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surfboard / directional)</string>
+    <string name="calc_disclaimer">Αυτές είναι γενικές συστάσεις. Ο εξοπλισμός που σου ταιριάζει εξαρτάται από το μοντέλο του kite, τον τύπο της σανίδας και τις προτιμήσεις σου. Για τις τοπικές συνθήκες ρώτα πάντα έμπειρους riders ή εκπαιδευτές.</string>
+    <string name="prefilled_from_spot">Ο άνεμος συμπληρώθηκε από το spot</string>
+
+    <string name="warning_invalid_wind_title">Μη έγκυρη ταχύτητα ανέμου</string>
+    <string name="warning_invalid_wind">Βάλε μια ταχύτητα ανέμου από 5 έως 50 κόμβους.</string>
+    <string name="warning_invalid_weight_title">Μη έγκυρο βάρος</string>
+    <string name="warning_invalid_weight">Βάλε ένα βάρος από 40 έως 150 kg.</string>
+    <string name="warning_weight_low_title">Πολύ μικρό βάρος</string>
+    <string name="warning_weight_low">Το βάρος σου είναι πολύ μικρό και το kite μπορεί να είναι επικίνδυνο για σένα. Το kitesurf απαιτεί αρκετό σωματικό βάρος για έλεγχο και ασφάλεια.</string>
+    <string name="warning_skill_title">Δεν έχεις επιλέξει επίπεδο</string>
+    <string name="warning_skill">Διάλεξε το επίπεδό σου και τις συνθήκες.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Ίσως θα έπρεπε να χάσεις λίγα κιλά πριν μπεις στο νερό!</string>
+    <string name="warning_extreme_title">Ακραίες συνθήκες!</string>
+    <string name="warning_extreme">Άνεμος πάνω από 40 κόμβους είναι εξαιρετικά επικίνδυνος. Σου συνιστούμε έντονα να ΜΗΝ μπεις στο νερό με αυτές τις συνθήκες. Να προσέχεις!</string>
+    <string name="warning_low_wind_title">Λίγος αέρας</string>
+    <string name="warning_low_wind">Ο αέρας δεν φτάνει για κανονικό εξοπλισμό. Μπορείς όμως να δοκιμάσεις με kite foil, που δουλεύει τέλεια με λίγο αέρα!</string>
+    <string name="warning_waves_title">Δεν φτάνει ο αέρας για κύμα</string>
+    <string name="warning_waves">Κάτω από 15 κόμβους ο αέρας δεν αρκεί για μέτριο ή μεγάλο κύμα. Τα κύματα δημιουργούν επιπλέον αντίσταση και χρειάζεσαι περισσότερη δύναμη από τον αέρα για να κρατάς ταχύτητα και έλεγχο. Σου συνιστούμε να ΜΗΝ μπεις στο νερό με αυτές τις συνθήκες.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Vent du spot</string>
+    <string name="widget_spot_description">Le vent en direct sur un spot, avec la prévision des prochaines heures s\'il y a la place</string>
+    <string name="widget_favourites_name">Favoris</string>
+    <string name="widget_favourites_description">Tes spots favoris, du plus venté au moins venté</string>
+    <string name="widget_favourites_title">Favoris</string>
+    <string name="widget_config_title">Choisis un spot pour le widget</string>
+    <string name="widget_config_search">Chercher un spot</string>
+    <string name="widget_refresh">Actualiser</string>
+    <string name="widget_no_spot">Ajoute un spot aux favoris dans l\'appli ou choisis-en un pour ce widget</string>
+    <string name="widget_no_favourites">Appuie sur ☆ sur un spot dans l\'appli pour le voir ici</string>
+    <string name="widget_no_data">Pas encore de données</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">prévision</string>
+    <string name="widget_just_now">à l\'instant</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">il y a %d min</item>
+        <item quantity="many">il y a %d min</item>
+        <item quantity="other">il y a %d min</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">il y a %d h</item>
+        <item quantity="many">il y a %d h</item>
+        <item quantity="other">il y a %d h</item>
+    </plurals>
+</resources>

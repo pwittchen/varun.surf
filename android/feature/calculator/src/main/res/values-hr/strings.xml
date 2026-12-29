@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Veličina kitea i daske</string>
+    <string name="back">Natrag</string>
+    <string name="wind_speed_label">Brzina vjetra (čvorovi)</string>
+    <string name="rider_weight_label">Težina ridera (kg)</string>
+    <string name="skill_level_label">Razina znanja i uvjeti</string>
+    <string name="skill_level_placeholder">Odaberi razinu znanja i uvjete</string>
+    <string name="skill_beginner_flat">Početna razina - ravna voda</string>
+    <string name="skill_beginner_small">Početna razina - mali valovi</string>
+    <string name="skill_intermediate_flat">Srednja razina - ravna voda</string>
+    <string name="skill_intermediate_medium">Srednja razina - srednji valovi</string>
+    <string name="skill_advanced_flat">Napredna razina - ravna voda</string>
+    <string name="skill_advanced_medium">Napredna razina - srednji valovi</string>
+    <string name="skill_advanced_large">Napredna razina - veliki valovi</string>
+    <string name="recommended_equipment">Preporučena oprema</string>
+    <string name="kite_size_label">Veličina kitea</string>
+    <string name="board_size_label">Veličina daske</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (surf / usmjerena daska)</string>
+    <string name="calc_disclaimer">Ovo su općenite preporuke. Stvarni izbor opreme ovisi o modelu kitea, vrsti daske i osobnim željama. Za lokalne uvjete uvijek se posavjetuj s iskusnim kiterima ili instruktorima.</string>
+    <string name="prefilled_from_spot">Vjetar preuzet sa spota</string>
+
+    <string name="warning_invalid_wind_title">Neispravna brzina vjetra</string>
+    <string name="warning_invalid_wind">Unesi brzinu vjetra između 5 i 50 čvorova.</string>
+    <string name="warning_invalid_weight_title">Neispravna težina ridera</string>
+    <string name="warning_invalid_weight">Unesi težinu između 40 i 150 kg.</string>
+    <string name="warning_weight_low_title">Premala težina</string>
+    <string name="warning_weight_low">Tvoja je težina premala i vožnja može biti opasna. Kitesurfing traži dovoljnu tjelesnu težinu radi kontrole i sigurnosti.</string>
+    <string name="warning_skill_title">Nedostaje razina znanja</string>
+    <string name="warning_skill">Odaberi svoju razinu znanja i uvjete.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Možda ne bi bilo loše skinuti koju kilu prije izlaska na vodu!</string>
+    <string name="warning_extreme_title">Ekstremni uvjeti!</string>
+    <string name="warning_extreme">Vjetar iznad 40 čvorova iznimno je opasan. Izričito preporučujemo da u ovim uvjetima NE izlaziš na vodu. Čuvaj se!</string>
+    <string name="warning_low_wind_title">Slab vjetar</string>
+    <string name="warning_low_wind">Nema dovoljno vjetra za vožnju s klasičnom opremom. Ipak, možeš probati kite foil, koji odlično radi po slabom vjetru!</string>
+    <string name="warning_waves_title">Premalo vjetra za valove</string>
+    <string name="warning_waves">Vjetar ispod 15 čvorova nije dovoljan za vožnju po srednjim ili velikim valovima. Valovi stvaraju dodatni otpor i treba ti više snage vjetra da zadržiš brzinu i kontrolu. Preporučujemo da u ovim uvjetima NE izlaziš na vodu.</string>
+</resources>

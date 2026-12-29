@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Retour</string>
+    <string name="more_actions">Plus d\'actions</string>
+    <string name="kite_size_description">Calculateur d\'aile</string>
+
+    <string name="section_now">En ce moment</string>
+    <string name="section_forecast">Prévision</string>
+    <string name="section_ai">Analyse IA</string>
+    <string name="section_about">Infos sur le spot</string>
+    <string name="section_location">Emplacement</string>
+    <string name="section_links">Liens</string>
+    <string name="section_sponsors">Sponsors du spot</string>
+
+    <string name="wind">Vent</string>
+    <string name="gusts">Rafales</string>
+    <string name="direction">Direction</string>
+    <string name="kite_row">Aile m²</string>
+    <string name="off_direction">hors des meilleures directions de vent du spot</string>
+    <string name="off_direction_note">Les heures estompées : vent hors des meilleures directions de ce spot :</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Pluie</string>
+    <string name="clouds">Nuages</string>
+    <string name="pressure">Pression</string>
+    <string name="wave">Vagues</string>
+    <string name="wave_period">Période</string>
+    <string name="wave_direction">Dir. vagues</string>
+    <string name="time">Heure</string>
+    <string name="reading_age">Relevé %1$s</string>
+    <string name="stale_reading">Relevé pas à jour - %1$s</string>
+    <string name="history_title">Les 12 dernières heures</string>
+    <string name="history_description">Vent en direct sur les 12 dernières heures, de %1$s à %2$s %3$s</string>
+    <string name="history_too_short">Pas encore assez de relevés live pour un graphique</string>
+    <string name="gusting">rafales à %1$s</string>
+
+    <string name="model">Modèle</string>
+    <string name="models_loading">Chargement des modèles…</string>
+    <string name="model_sheet_title">Modèle de prévision</string>
+    <string name="windy_days">Jours ventés</string>
+    <string name="view_table">Tableau</string>
+    <string name="view_chart">Graphique</string>
+    <string name="no_windy_days">Aucun jour venté !</string>
+    <string name="no_hourly_forecast">Chargement de la prévision heure par heure…</string>
+    <string name="chart_description">Graphique du vent et des rafales heure par heure</string>
+
+    <string name="ai_disclaimer">⚠️ Ces données sont générées par une IA et peuvent contenir des erreurs ou des informations incorrectes ! Elles peuvent aussi ne plus être à jour : pour limiter les coûts, l\'analyse est générée à la demande et reste valable 24 heures, alors que la prévision est mise à jour toutes les 3 heures.</string>
+    <string name="ai_generated_at">Générée : %1$s</string>
+    <string name="ai_generate_button">Générer l\'analyse IA</string>
+    <string name="ai_generating">Génération de l\'analyse IA…</string>
+    <string name="ai_error">Impossible de générer l\'analyse IA. Réessaie plus tard.</string>
+    <string name="ai_modal_title">Générer l\'analyse IA</string>
+    <string name="ai_modal_question">Tu veux vraiment générer l\'analyse ?</string>
+    <string name="ai_modal_hint">Rédiger l\'analyse coûte un appel à l\'IA, elle est donc générée à la demande et reste valable 24 heures. Elle est partagée avec tous les visiteurs du spot. Elle est rédigée uniquement dans la langue choisie dans l\'appli : si tu changes de langue, tu peux la générer à nouveau. Elle apparaîtra ici, à la place de ce bouton.</string>
+    <string name="ai_report">Signaler l\'analyse</string>
+    <string name="ai_report_subject">Signalement : analyse IA pour %1$s</string>
+    <string name="ai_report_body">Quel est le problème avec cette analyse ?\n\n\n---\nSpot : %1$s (%2$s)\nGénérée : %3$s\n\n%4$s</string>
+    <string name="cancel">Annuler</string>
+    <string name="generate">Générer</string>
+
+    <string name="info_type">Type de spot</string>
+    <string name="info_best_wind">Meilleur vent</string>
+    <string name="info_water_temp">Température de l\'eau</string>
+    <string name="info_experience">Niveau requis</string>
+    <string name="info_launch">Mise à l\'eau</string>
+    <string name="info_hazards">Dangers</string>
+    <string name="info_season">Saison</string>
+
+    <string name="coordinates">Coordonnées</string>
+    <string name="copy_coordinates">Copier les coordonnées</string>
+    <string name="coordinates_copied">Coordonnées copiées</string>
+    <string name="map_attribution">Tuiles © Esri — Source : Esri, Maxar, Earthstar Geographics et la GIS User Community</string>
+    <string name="mini_map_description">Carte de l\'emplacement du spot</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Webcam</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Données mises à jour %1$s</string>
+
+    <string name="not_found_title">Ce spot n\'existe plus</string>
+    <string name="not_found_message">Il a été retiré de varun.surf. Tu peux le retirer de tes favoris et de tes alertes.</string>
+    <string name="not_found_remove">Retirer des favoris et des alertes</string>
+    <string name="not_found_removed">Retiré</string>
+    <string name="offline_title">Tu es hors ligne</string>
+    <string name="offline_message">Ce spot n\'a pas encore été enregistré sur l\'appareil. Connecte-toi à internet pour le charger.</string>
+    <string name="error_title">Impossible de charger le spot</string>
+    <string name="error_message">Impossible de charger les infos du spot. Réessaie dans un instant.</string>
+    <string name="loading">On vérifie les conditions sur le spot…</string>
+</resources>

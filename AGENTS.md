@@ -402,7 +402,7 @@ public record Spot(
     CurrentConditions currentConditions,
     List<CurrentConditions> currentConditionsHistory,
     Map<String, AiAnalysis> aiAnalyses, // by language code, read by the website
-    String aiAnalysisEn,            // the Android app's fields: both languages or neither
+    String aiAnalysisEn,            // for the Android app up to 1.1.2: both languages or neither
     String aiAnalysisPl,
     String aiAnalysisEnCreatedAt,   // ISO-8601 instant, when the analysis was written
     String aiAnalysisPlCreatedAt,
@@ -833,8 +833,8 @@ opened. (ICM used to be the second one, a vision model reading the meteogram
 image; it is now read for free from the meteo.pl API - see ForecastService.)
 
 **Entry points** (`AggregatorService`):
-- `generateAiAnalysis(wgId, language)` - one language, what the website's call uses
-- `generateAiAnalysisInEnglishAndPolish(wgId, language)` - the Android app's call: both
+- `generateAiAnalysis(wgId, language)` - one language, what the website and the Android app use
+- `generateAiAnalysisInEnglishAndPolish(wgId, language)` - the call of the Android app up to 1.1.2: both
   at once, failing when either fails
 - `hasValidAiAnalysis(wgId, language)` - whether a result is present and still
   inside its 24 hours
@@ -844,19 +844,19 @@ image; it is now read for free from the meteo.pl API - see ForecastService.)
 **Behaviour**:
 - A result still inside its day is served from the cache without reaching a model,
   so a reload or a second visitor costs nothing - per language
-- On the website a press writes only the language the page is set to; in a language
+- A press writes only the language the page (or the Android app) is set to; in a language
   with no analysis yet the page shows the button, whatever the others have
-- The spot carries `aiAnalysisEn` / `aiAnalysisPl` (the app's fields) only as a pair:
-  finding one, the released app shows it and offers no button for the other
+- The spot carries `aiAnalysisEn` / `aiAnalysisPl` (for the Android app up to 1.1.2) only as a pair:
+  finding one, that app shows it and offers no button for the other
 - Concurrent callers for the same spot share one generation (`aiAnalysisInFlight`
   holds a `.cache()`d Mono)
 - `evictExpiredOnDemandData()` runs hourly; validity is also checked on read, so an
   expired result stops being served immediately rather than at the next sweep
 
 **REST**:
-- `POST /api/v1/spots/{id}/analysis?language=<code>` - the website: one language (400
+- `POST /api/v1/spots/{id}/analysis?language=<code>` - the website and the Android app: one language (400
   when unsupported)
-- `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app: English and Polish
+- `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app up to 1.1.2: English and Polish
 - `POST /api/v1/spots/{id}/icm` - kept for the Android app's ICM button; the web
   page no longer has one, since opening a spot fetches ICM anyway
 
@@ -876,8 +876,8 @@ names where the result will turn up, which differs by layout
 because the card is rebuilt from scratch every minute by the background refresh.
 
 **Cost per generation on gpt-6-luna**: an analysis prompt is ~2200 input tokens
-(EN) or ~2500 (PL) plus ~120 output. A press on the website buys one language, a
-press in the Android app two. The bill is
+(EN) or ~2500 (PL) plus ~120 output. A press buys one language (two in the Android
+app up to 1.1.2). The bill is
 proportional to how many spots people open, not to the size of the spot list.
 
 ## AI Analysis Feature Details

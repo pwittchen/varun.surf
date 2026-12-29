@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Seaded</string>
+    <string name="back">Tagasi</string>
+
+    <string name="section_appearance">Välimus</string>
+    <string name="theme">Teema</string>
+    <string name="theme_system">Süsteemi vaikeseade</string>
+    <string name="theme_light">Hele</string>
+    <string name="theme_dark">Tume</string>
+    <string name="dynamic_color">Dünaamilised värvid</string>
+    <string name="dynamic_color_summary">Kasuta oma taustapildi värve</string>
+    <string name="language">Keel</string>
+    <string name="language_system">Süsteemi vaikeseade</string>
+    <string name="density">Spotikaartide tihedus</string>
+    <string name="density_comfortable">Avar</string>
+    <string name="density_compact">Kompaktne</string>
+    <string name="table_density">Tabeli tihedus</string>
+    <string name="start_tab">Avakuva</string>
+    <string name="start_auto">Lemmikud, kui neid on, muidu spotid</string>
+    <string name="start_spots">Spotid</string>
+    <string name="start_favourites">Lemmikud</string>
+    <string name="start_map">Kaart</string>
+
+    <string name="section_units">Ühikud</string>
+    <string name="wind_unit">Tuul</string>
+    <string name="wind_knots">Sõlmed (kts)</string>
+    <string name="wind_ms">Meetrit sekundis (m/s)</string>
+    <string name="wind_kmh">Kilomeetrit tunnis (km/h)</string>
+    <string name="wind_beaufort">Beaufort</string>
+    <string name="temperature_unit">Temperatuur</string>
+    <string name="temperature_c">Celsius (°C)</string>
+    <string name="temperature_f">Fahrenheit (°F)</string>
+
+    <string name="section_forecast">Prognoos ja kaart</string>
+    <string name="remember_model">Jäta prognoosimudel meelde</string>
+    <string name="remember_model_summary">Ava iga spott viimati valitud mudeliga</string>
+    <string name="fade_off_direction">Tuhmista vale tuulesuunaga tunnid</string>
+    <string name="fade_off_direction_summary">Tuhmista prognoosis tunnid, mil tuul ei puhu spoti parimatest suundadest</string>
+    <string name="show_kite_size">Soovitatav lohe suurus</string>
+    <string name="show_kite_size_summary">Prognoositabeli rida, kus on lohe suurus iga tunni puhangute järgi, arvestades kalkulaatorisse sisestatud kaalu</string>
+    <string name="timeline_reach">Kaardi ajajoon</string>
+    <string name="timeline_five_days">5 päeva</string>
+    <string name="timeline_full">Kogu prognoos</string>
+    <string name="particles">Tuulevälja osakesed</string>
+    <string name="particles_auto">Automaatne</string>
+    <string name="particles_low">Vähe</string>
+    <string name="particles_high">Palju</string>
+    <string name="particles_off">Väljas</string>
+
+    <string name="section_privacy">Asukoht ja märguanded</string>
+    <string name="use_location">Kasuta minu asukohta</string>
+    <string name="use_location_summary">Kaugused ja lähedal asuvad spotid. Sinu asukoht ei lahku kunagi telefonist.</string>
+    <string name="notifications">Märguanded</string>
+    <string name="notifications_summary">Halda tuuleteavituste märguandeid süsteemi seadetes</string>
+
+    <string name="section_data">Andmed</string>
+    <string name="clear_cache">Tühjenda vahemälu</string>
+    <string name="clear_cache_summary">Kustuta salvestatud prognoosid, pildid ja kaardipaanid. Lemmikud ja teavitused jäävad alles.</string>
+    <string name="clear_cache_confirm">Kas tühjendada vahemälu?</string>
+    <string name="clear_cache_done">Vahemälu tühjendatud</string>
+    <string name="clear">Tühjenda</string>
+    <string name="cancel">Loobu</string>
+</resources>

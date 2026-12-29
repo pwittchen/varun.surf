@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Hledat spoty nebo země</string>
+    <string name="search_back">Zpět</string>
+    <string name="search_clear">Vymazat</string>
+    <string name="recent_searches">Nedávná hledání</string>
+    <string name="recent_spots">Nedávno zobrazené</string>
+    <string name="results">Výsledky</string>
+    <string name="clear_history">Vymazat historii</string>
+    <string name="no_results_title">Žádné spoty nenalezeny</string>
+    <string name="no_results_message">Hledání „%1$s“ nic neodpovídá. Zkus kratší název nebo zemi.</string>
+    <string name="no_spots_cached">Spoty se načtou, jakmile budeš online.</string>
+</resources>

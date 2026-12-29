@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">nl</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/u</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Nu</string>
+    <string name="live_label">Live</string>
+    <string name="stale_label">verouderd</string>
+    <string name="gusts_short">vlagen %1$s</string>
+
+    <string name="day_today">Vandaag</string>
+    <string name="day_tomorrow">Morgen</string>
+    <string name="day_n">Dag %1$d</string>
+
+    <string name="just_now">zojuist</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">%d min geleden</item>
+        <item quantity="other">%d min geleden</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">%d uur geleden</item>
+        <item quantity="other">%d uur geleden</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">%d dag geleden</item>
+        <item quantity="other">%d dagen geleden</item>
+    </plurals>
+    <string name="updated_ago">Bijgewerkt: %1$s</string>
+    <string name="never_updated">Nog niet bijgewerkt</string>
+
+    <string name="offline_banner">Je bent offline - opgeslagen data wordt getoond</string>
+    <string name="refresh_failed_banner">Vernieuwen mislukt - opgeslagen data wordt getoond</string>
+    <string name="retry">Opnieuw proberen</string>
+    <string name="forecast_progress">Voorspellingen laden: %1$d / %2$d spots</string>
+
+    <string name="add_to_favourites">Toevoegen aan favorieten</string>
+    <string name="remove_from_favourites">Verwijderen uit favorieten</string>
+    <string name="favourite_added">Toegevoegd aan favorieten</string>
+    <string name="favourite_removed">Verwijderd uit favorieten</string>
+    <string name="share">Delen</string>
+    <string name="navigate">Navigeren</string>
+    <string name="create_alert">Windalarm maken</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, vlagen %4$s</string>
+    <string name="no_maps_app">Geen kaartenapp geïnstalleerd</string>
+    <string name="no_browser">Geen enkele app kan deze link openen</string>
+    <string name="no_email_app">Geen e-mailapp geïnstalleerd. Mail naar %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, in vlagen %3$s, %4$s</string>
+    <string name="no_data">Nog geen data</string>
+    <string name="km_away">%1$s km</string>
+</resources>

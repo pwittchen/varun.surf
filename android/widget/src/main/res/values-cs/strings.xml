@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Vítr na spotu</string>
+    <string name="widget_spot_description">Live vítr na jednom spotu a předpověď na další hodiny, pokud je na ni místo</string>
+    <string name="widget_favourites_name">Oblíbené</string>
+    <string name="widget_favourites_description">Tvoje oblíbené spoty, nejsilnější vítr první</string>
+    <string name="widget_favourites_title">Oblíbené</string>
+    <string name="widget_config_title">Vyber spot pro widget</string>
+    <string name="widget_config_search">Hledat spoty</string>
+    <string name="widget_refresh">Obnovit</string>
+    <string name="widget_no_spot">Přidej si v aplikaci spot do oblíbených nebo vyber jeden pro tento widget</string>
+    <string name="widget_no_favourites">Klepni v aplikaci na ☆ u spotu a uvidíš ho tady</string>
+    <string name="widget_no_data">Zatím žádná data</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">předpověď</string>
+    <string name="widget_just_now">právě teď</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">před %d min</item>
+        <item quantity="few">před %d min</item>
+        <item quantity="many">před %d min</item>
+        <item quantity="other">před %d min</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">před %d h</item>
+        <item quantity="few">před %d h</item>
+        <item quantity="many">před %d h</item>
+        <item quantity="other">před %d h</item>
+    </plurals>
+</resources>

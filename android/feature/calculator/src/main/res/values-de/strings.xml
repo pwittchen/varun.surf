@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Kite- &amp; Boardgröße</string>
+    <string name="back">Zurück</string>
+    <string name="wind_speed_label">Windgeschwindigkeit (Knoten)</string>
+    <string name="rider_weight_label">Fahrergewicht (kg)</string>
+    <string name="skill_level_label">Könnerstufe &amp; Bedingungen</string>
+    <string name="skill_level_placeholder">Könnerstufe &amp; Bedingungen wählen</string>
+    <string name="skill_beginner_flat">Einsteiger - Flachwasser</string>
+    <string name="skill_beginner_small">Einsteiger - kleine Wellen</string>
+    <string name="skill_intermediate_flat">Fortgeschritten - Flachwasser</string>
+    <string name="skill_intermediate_medium">Fortgeschritten - mittlere Wellen</string>
+    <string name="skill_advanced_flat">Könner - Flachwasser</string>
+    <string name="skill_advanced_medium">Könner - mittlere Wellen</string>
+    <string name="skill_advanced_large">Könner - große Wellen</string>
+    <string name="recommended_equipment">Empfohlenes Material</string>
+    <string name="kite_size_label">Kitegröße</string>
+    <string name="board_size_label">Boardgröße</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (Twintip)</string>
+    <string name="board_directional">%1$s (Surfboard / Directional)</string>
+    <string name="calc_disclaimer">Das sind allgemeine Empfehlungen. Welches Material wirklich passt, hängt vom Kitemodell, vom Boardtyp und von deinen Vorlieben ab. Frag für die Bedingungen vor Ort immer erfahrene Kiter oder Kitelehrer.</string>
+    <string name="prefilled_from_spot">Wind vom Spot übernommen</string>
+
+    <string name="warning_invalid_wind_title">Ungültige Windgeschwindigkeit</string>
+    <string name="warning_invalid_wind">Bitte gib eine Windgeschwindigkeit zwischen 5 und 50 Knoten ein.</string>
+    <string name="warning_invalid_weight_title">Ungültiges Fahrergewicht</string>
+    <string name="warning_invalid_weight">Bitte gib ein Gewicht zwischen 40 und 150 kg ein.</string>
+    <string name="warning_weight_low_title">Gewicht zu niedrig</string>
+    <string name="warning_weight_low">Du bist zu leicht, Kiten kann für dich gefährlich sein. Für Kontrolle und Sicherheit braucht man beim Kitesurfen genug Körpergewicht.</string>
+    <string name="warning_skill_title">Könnerstufe fehlt</string>
+    <string name="warning_skill">Bitte wähle deine Könnerstufe und die Bedingungen.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Vielleicht solltest du etwas abnehmen, bevor du aufs Wasser gehst!</string>
+    <string name="warning_extreme_title">Extreme Bedingungen!</string>
+    <string name="warning_extreme">Windgeschwindigkeiten über 40 Knoten sind extrem gefährlich. Wir raten dringend davon ab, bei diesen Bedingungen aufs Wasser zu gehen. Pass auf dich auf!</string>
+    <string name="warning_low_wind_title">Wenig Wind</string>
+    <string name="warning_low_wind">Für normales Material reicht der Wind nicht. Du könntest es aber mit einem Kitefoil versuchen, das bei Leichtwind super funktioniert!</string>
+    <string name="warning_waves_title">Zu wenig Wind für Wellen</string>
+    <string name="warning_waves">Unter 15 Knoten reicht der Wind nicht, um in mittleren oder großen Wellen zu fahren. Wellen erzeugen zusätzlichen Widerstand, und du brauchst mehr Winddruck, um Geschwindigkeit und Kontrolle zu halten. Wir raten davon ab, bei diesen Bedingungen aufs Wasser zu gehen.</string>
+</resources>

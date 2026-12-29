@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Άνεμος στο spot</string>
+    <string name="widget_spot_description">Live άνεμος σε ένα spot, με την πρόγνωση για τις επόμενες ώρες όταν υπάρχει χώρος</string>
+    <string name="widget_favourites_name">Αγαπημένα</string>
+    <string name="widget_favourites_description">Τα αγαπημένα σου spot, με τον πιο δυνατό άνεμο πρώτα</string>
+    <string name="widget_favourites_title">Αγαπημένα</string>
+    <string name="widget_config_title">Διάλεξε spot για το widget</string>
+    <string name="widget_config_search">Αναζήτηση spot</string>
+    <string name="widget_refresh">Ανανέωση</string>
+    <string name="widget_no_spot">Βάλε ένα spot στα αγαπημένα στην εφαρμογή ή διάλεξε ένα για αυτό το widget</string>
+    <string name="widget_no_favourites">Πάτα ☆ σε ένα spot στην εφαρμογή για να το δεις εδώ</string>
+    <string name="widget_no_data">Δεν υπάρχουν δεδομένα ακόμα</string>
+    <string name="widget_live">live</string>
+    <string name="widget_forecast">πρόγνωση</string>
+    <string name="widget_just_now">μόλις τώρα</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">πριν %d λεπτό</item>
+        <item quantity="other">πριν %d λεπτά</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">πριν %d ώρα</item>
+        <item quantity="other">πριν %d ώρες</item>
+    </plurals>
+</resources>

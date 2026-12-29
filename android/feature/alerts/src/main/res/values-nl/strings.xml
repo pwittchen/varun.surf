@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Windalarmen</string>
+    <string name="alerts_empty_title">Nog geen windalarmen</string>
+    <string name="alerts_empty_message">Krijg een melding als een spot de wind haalt die jij wilt - live van het station of in de voorspelling.</string>
+    <string name="alerts_create">Nieuw alarm</string>
+    <string name="alerts_enabled_description">Alarm voor %1$s ingeschakeld</string>
+    <string name="alerts_delete">Alarm verwijderen</string>
+    <string name="alerts_deleted">Alarm verwijderd</string>
+    <string name="alerts_undo">Ongedaan maken</string>
+    <string name="alerts_muted_until">Gedempt tot %1$s</string>
+    <string name="alerts_notifications_off">Meldingen staan uit voor varun.surf, dus alarmen bereiken je niet. Zet ze aan in de systeeminstellingen.</string>
+    <string name="alerts_open_settings">Instellingen</string>
+    <string name="back">Terug</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">elke richting</string>
+    <string name="alert_trigger_live">livestation</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">voorspelling, komende %d dag</item>
+        <item quantity="other">voorspelling, komende %d dagen</item>
+    </plurals>
+
+    <string name="editor_new_title">Nieuw windalarm</string>
+    <string name="editor_edit_title">Windalarm bewerken</string>
+    <string name="editor_save">Opslaan</string>
+    <string name="editor_spot">Spot</string>
+    <string name="editor_spot_search">Spot zoeken</string>
+    <string name="editor_change_spot">Wijzigen</string>
+    <string name="editor_min_wind">Minimale wind: %1$s</string>
+    <string name="editor_max_wind_toggle">Bovengrens</string>
+    <string name="editor_max_wind">Maximale wind: %1$s</string>
+    <string name="editor_directions">Windrichtingen</string>
+    <string name="editor_directions_hint">Niets geselecteerd betekent elke richting. Vooraf ingevuld met de beste wind van de spot.</string>
+    <string name="editor_any">Alle</string>
+    <string name="editor_trigger">Melden bij</string>
+    <string name="editor_trigger_forecast">Voorspelling</string>
+    <string name="editor_trigger_live">Livestation</string>
+    <string name="editor_trigger_forecast_hint">Als uren overdag (06:00-21:00 op de spot) binnen de voorspellingsperiode lang genoeg aan de voorwaarde voldoen. Hooguit één melding per dag.</string>
+    <string name="editor_trigger_live_hint">Als het weerstation op de spot deze wind nu meet. Elke 15 minuten gecontroleerd, hooguit één melding per 3 uur.</string>
+    <string name="editor_no_live_station">Deze spot heeft geen livestation - gebruik een alarm op basis van de voorspelling.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Komende %d dag</item>
+        <item quantity="other">Komende %d dagen</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Minstens %d uur lang</item>
+        <item quantity="other">Minstens %d uur achter elkaar</item>
+    </plurals>
+    <string name="editor_quiet_hours">Stille uren</string>
+    <string name="editor_quiet_from">Van</string>
+    <string name="editor_quiet_to">Tot</string>
+    <string name="editor_decrease">Verlagen</string>
+    <string name="editor_increase">Verhogen</string>
+    <string name="editor_error_spot">Kies eerst een spot</string>
+    <string name="editor_error_range">Het maximum mag niet lager zijn dan het minimum</string>
+    <string name="editor_permission_title">Meldingen zijn geblokkeerd</string>
+    <string name="editor_permission_message">Het alarm is opgeslagen, maar Android toont de meldingen pas als je ze in de systeeminstellingen toestaat voor varun.surf.</string>
+    <string name="editor_ok">OK</string>
+
+    <string name="alert_channel_name">Windalarmen</string>
+    <string name="alert_channel_description">Als een spot de wind van een van je alarmen haalt</string>
+    <string name="alert_live_title">Het waait op %1$s!</string>
+    <string name="alert_forecast_title">Windvenster: %1$s</string>
+    <string name="alert_live_body">Het waait nu op %1$s - %2$s %3$s %4$s (vlagen %5$s)</string>
+    <string name="alert_forecast_body">Windvenster %1$s %2$s-%3$s op %4$s, tot %5$s %6$s</string>
+    <string name="alert_mute_today">Vandaag dempen</string>
+</resources>

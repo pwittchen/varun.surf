@@ -48,7 +48,14 @@ android {
 
     androidResources {
         generateLocaleConfig = false
+        // The app's own languages only (AppLanguage; nn reuses nb). The libraries are translated into
+        // dozens more, and with those in the APK Android would settle for the first language on the
+        // user's list that some library has, showing English to someone whose second one we do speak
+        localeFilters += listOf("en", "pl", "de", "es", "pt", "it", "fr", "da", "sv", "nl", "cs", "nb", "nn", "el", "hr", "et")
     }
+
+    // Play would deliver only the languages of the phone, and the app's language can be any of them
+    bundle.language.enableSplit = false
 
     packaging {
         resources.excludes += setOf("/META-INF/{AL2.0,LGPL2.1}", "/META-INF/versions/9/OSGI-INF/MANIFEST.MF")

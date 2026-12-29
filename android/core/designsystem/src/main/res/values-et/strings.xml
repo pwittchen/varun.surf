@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">põhjast</string>
+    <string name="direction_ne">kirdest</string>
+    <string name="direction_e">idast</string>
+    <string name="direction_se">kagust</string>
+    <string name="direction_s">lõunast</string>
+    <string name="direction_sw">edelast</string>
+    <string name="direction_w">läänest</string>
+    <string name="direction_nw">loodest</string>
+    <string name="direction_unknown">tuule suund teadmata</string>
+    <string name="wind_from">tuul puhub %1$s</string>
+</resources>
