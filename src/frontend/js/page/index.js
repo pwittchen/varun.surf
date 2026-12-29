@@ -840,7 +840,7 @@ function populateCountryDropdown(data) {
         const countryFlag = flags.getCountryFlag(country);
         const isSelected = savedCountry === country ? 'selected' : '';
         const countryName = translations.t(country.replace(/\s+/g, ''));
-        dropdownHTML += `<div class="dropdown-option ${isSelected}" data-country="${country}">${countryFlag} <span class="dropdown-option-name">${countryName.toUpperCase()}</span></div>`;
+        dropdownHTML += `<div class="dropdown-option ${isSelected}" data-country="${country}">${countryFlag} <span class="dropdown-option-name">${countryName}</span></div>`;
     });
 
     dropdownMenu.innerHTML = dropdownHTML;
@@ -910,7 +910,7 @@ function updateSelectedCountryLabel(countryKey) {
 
     const countryFlag = flags.getCountryFlag(countryKey);
     const countryName = translations.t(countryKey.replace(/\s+/g, ''));
-    selectedCountry.textContent = `${countryFlag} ${countryName.toUpperCase()}`;
+    selectedCountry.textContent = `${countryFlag} ${countryName}`;
 }
 
 function setupDropdownEvents() {
