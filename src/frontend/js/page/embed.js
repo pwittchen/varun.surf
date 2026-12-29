@@ -9,7 +9,8 @@
 import * as flags from '../common/flags.js';
 import * as map from '../common/map.js';
 import * as weather from '../common/weather.js';
-import { translations as appTranslations } from '../common/translations.js';
+import { resolveLanguage } from '../common/languages.js';
+import { loadLanguage, translations as appTranslations } from '../common/translations.js';
 
 // Parse URL parameters
 const params = new URLSearchParams(window.location.search);
@@ -18,13 +19,14 @@ const paramTheme = (params.get('theme') || 'dark').toLowerCase();
 const theme = paramTheme === 'light' ? 'light' : 'dark';
 const rawView = (params.get('view') || 'conditions').toLowerCase();
 const view = ['forecast', 'map'].includes(rawView) ? rawView : 'conditions';
-const paramLang = (params.get('lang') || 'en').toLowerCase();
-const lang = paramLang === 'pl' ? 'pl' : 'en';
+const lang = resolveLanguage(params.get('lang'));
 const rawMapStyle = (params.get('mapStyle') || 'satellite').toLowerCase();
 // Widgets embedded before the dark basemap was dropped still carry mapStyle=dark;
 // an unknown style falls back to satellite rather than to a blank map.
 const mapStyle = rawMapStyle === 'light' ? 'light' : 'satellite';
 
+// English and Polish; the other languages carry theirs as `embedWidget` in their
+// own dictionary, fetched only when the widget is set to one of them
 const translations = {
     en: {
         loadingSpotData: 'Loading spot data...',
@@ -70,77 +72,10 @@ const translations = {
     }
 };
 
-// Country names in Polish, keyed by the English name with spaces removed
-// (same convention as translations.js used by the main app)
-const countriesPl = {
-    Poland: 'Polska',
-    CzechRepublic: 'Czechy',
-    Austria: 'Austria',
-    Belgium: 'Belgia',
-    Switzerland: 'Szwajcaria',
-    Latvia: 'Łotwa',
-    Lithuania: 'Litwa',
-    Estonia: 'Estonia',
-    Denmark: 'Dania',
-    Sweden: 'Szwecja',
-    Norway: 'Norwegia',
-    Iceland: 'Islandia',
-    Spain: 'Hiszpania',
-    Portugal: 'Portugalia',
-    Italy: 'Włochy',
-    Greece: 'Grecja',
-    France: 'Francja',
-    Germany: 'Niemcy',
-    Netherlands: 'Holandia',
-    Croatia: 'Chorwacja',
-    Slovenia: 'Słowenia',
-    Serbia: 'Serbia',
-    Montenegro: 'Czarnogóra',
-    Albania: 'Albania',
-    Macedonia: 'Macedonia',
-    Bulgaria: 'Bułgaria',
-    Romania: 'Rumunia',
-    Malta: 'Malta',
-    Ireland: 'Irlandia',
-    UnitedKingdom: 'Wielka Brytania',
-    UK: 'Anglia',
-    Turkey: 'Turcja',
-    Morocco: 'Maroko',
-    Egypt: 'Egipt',
-    CapeVerde: 'Cabo Verde',
-    Madagascar: 'Madagaskar',
-    Mauritius: 'Mauritius',
-    Brazil: 'Brazylia',
-    Peru: 'Peru',
-    Chile: 'Chile',
-    USA: 'USA',
-    Namibia: 'Namibia',
-    Mexico: 'Meksyk',
-    CostaRica: 'Kostaryka',
-    SouthAfrica: 'RPA',
-    Tanzania: 'Tanzania',
-    SriLanka: 'Sri Lanka',
-    Vietnam: 'Wietnam',
-    TurksandCaicos: 'Turks and Caicos',
-    Philippines: 'Filipiny',
-    Thailand: 'Tajlandia',
-    Indonesia: 'Indonezja',
-    Taiwan: 'Tajwan',
-    India: 'Indie',
-    Oman: 'Oman',
-    UnitedArabEmirates: 'Zjednoczone Emiraty Arabskie',
-    Canada: 'Kanada',
-    DominicanRepublic: 'Dominikana',
-    Aruba: 'Aruba',
-    Colombia: 'Kolumbia',
-    Venezuela: 'Wenezuela',
-    Ecuador: 'Ekwador',
-    Argentina: 'Argentyna',
-    Australia: 'Australia'
-};
+await loadLanguage(lang);
 
 function t(key) {
-    const dict = translations[lang] || translations.en;
+    const dict = translations[lang] || appTranslations[lang]?.embedWidget || translations.en;
     return dict[key] || translations.en[key] || key;
 }
 
@@ -159,10 +94,7 @@ function translateTimeline(key) {
 }
 
 function translateCountry(country) {
-    if (!country || lang !== 'pl') {
-        return country || '';
-    }
-    return countriesPl[country.replace(/\s+/g, '')] || country;
+    return appTranslations[lang]?.[(country || '').replace(/\s+/g, '')] || country || '';
 }
 
 const apiBase = (window.location && window.location.origin && window.location.origin.startsWith('http'))

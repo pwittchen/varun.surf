@@ -774,7 +774,7 @@ function renderAll() {
 }
 
 async function initializeMetrics() {
-    toolsPage.setup({ onLanguageChange: renderAll });
+    await toolsPage.setup({ onLanguageChange: renderAll });
 
     document.getElementById('toggle-refresh').addEventListener('click', toggleAutoRefresh);
 

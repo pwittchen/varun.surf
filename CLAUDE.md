@@ -89,9 +89,8 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
      - forecastCache: Map<Integer, ForecastData(daily, Map<ForecastModel, List<Forecast>>)>
      - currentConditions: Map<Integer, CurrentConditions>
      - currentConditionsHistory: Map<Integer, EvictingQueue<CurrentConditions>> (12h history)
-     - aiAnalysisEn/aiAnalysisPl: Map<Integer, String> (language-specific, 24h TTL)
-     - aiAnalysisEnCreatedAt/aiAnalysisPlCreatedAt: Map<Integer, Long>
-       (when each analysis was generated, which is what makes it expire)
+     - aiAnalyses: Map<AnalysisLanguage, Map<Integer, GeneratedAnalysis(text, createdAtMs)>>
+       (one cache per language, 24h TTL)
      - hourlyForecastCacheTimestamps: Map<Integer, Long> (3h TTL)
      - locationCoordinates: Map<Integer, Coordinates>
      - spotPhotos: Map<Integer, String>
@@ -139,7 +138,10 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 
 4. **AiService** (`service/ai/AiService.java`, `AiServiceEn.java`, `AiServicePl.java`)
    - Optional feature (disabled by default via feature flag)
-   - Language-specific implementations (English and Polish)
+   - Writes in every website language (`AnalysisLanguage`, kept in sync with
+     `common/languages.js` by a test): English and Polish have prompts of their own,
+     the others use the English one plus an instruction to answer in that language
+     (`AiServiceEn.fetchAiAnalysisIn`)
    - Generates AI-powered forecast summaries using Spring AI ChatClient
    - Uses OpenAI (gpt-6-luna) as the LLM provider
    - Professional kitesurfing analyst prompt with kite size recommendations:
@@ -189,10 +191,11 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
      - `GET /api/v1/spots/{id}/{model}` - single spot with model selection (gfs/ifs)
      - `GET /api/v1/wind?hours=N` - hourly wind for every spot on one shared time grid
      - `GET /api/v1/forecast/{wgId}` - one spot's full hourly forecast on the same grid (404 when unknown)
-     - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - writes the spot's AI analysis in
-       both languages and answers with the spot carrying them (404 unknown spot, 503 when
-       the analysis in the requested language could not be written); `lang` is the language
-       being read, and only decides whose failure is reported
+     - `POST /api/v1/spots/{id}/analysis?language=<code>` - the website's call: writes the
+       spot's AI analysis in that one language and answers with the spot carrying it (400
+       unsupported language, 404 unknown spot, 503 when it could not be written)
+     - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app's call, same path:
+       writes English and Polish together (503 when either could not be written)
      - `POST /api/v1/spots/{id}/icm` - fetches the spot's ICM forecast unless it is already
        cached, and answers with the spot carrying ICM among its `availableModels`
        (404 unknown spot, 503 when ICM does not cover the spot or nothing was fetched).
@@ -306,7 +309,8 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
   forecastHourly: List<Forecast>,
   currentConditions: CurrentConditions,
   currentConditionsHistory: List<CurrentConditions>,
-  aiAnalysisEn: String,
+  aiAnalyses: Map<String, AiAnalysis(text, createdAt)>, // by language code, read by the website
+  aiAnalysisEn: String,            // the Android app's fields: both languages or neither
   aiAnalysisPl: String,
   aiAnalysisEnCreatedAt: String,   // ISO-8601 instant, when the analysis was written
   aiAnalysisPlCreatedAt: String,
@@ -582,7 +586,7 @@ src/main/java/com/github/pwittchen/varun/
 - [x] 2-column / 3-column view toggle
 - [x] Mobile-friendly UI
 - [x] Kite and board size calculator
-- [x] AI forecast analysis (optional, disabled by default, supports EN/PL),
+- [x] AI forecast analysis (optional, disabled by default, in every website language),
       generated on demand from a button under the spot map, written in both
       languages on one press, and valid for 24 hours
 - [x] ICM UM 4 km forecast (Poland, Czech Republic) in the model dropdown, read
@@ -601,14 +605,18 @@ src/main/java/com/github/pwittchen/varun/
 - [x] MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command, JSON config
       and llms.txt; /tools redirects to it
 - [x] CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
-- [x] Privacy policy page (/privacy, EN/PL) covering the website and the Android app,
+- [x] Privacy policy page (/privacy) covering the website and the Android app,
       linked from the info modal, the app's About screen and the Play listing
 - [x] Short link /android redirecting to the app's Google Play listing (`WebConfig`)
 - [x] Health check history (90 data points, 1-minute intervals)
 - [x] Session cookie authentication (API access gated behind SESSION cookie)
 - [x] Dynamic multi-model forecast support (40+ Windguru models)
-- [x] Automatic language detection from browser settings
-- [x] EN/PL translations across every page, the status, sources, MCP, CLI and
+- [x] Automatic language detection from browser settings, English when the browser's
+      language is not supported
+- [x] Translations in 15 languages (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET; the list is
+      `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
+      `common/translations/`; spot descriptions stay EN/PL, other
+      languages show the English ones) across every page, the status, sources, MCP, CLI and
       metrics pages included (markup copy via `data-i18n`, rendered copy via
       the `toolsPage.setup({onLanguageChange})` callback)
 - [x] Stale live conditions indicators (yellow for outdated data)
@@ -667,16 +675,19 @@ now reads the numbers from the meteogram API for free, with the other models.)
 
 It is now triggered by a button on the single spot page - under the map on the
 desktop layout, under the forecast model dropdown in the header on the mobile one,
-which renders no map - generated once, and held for 24 hours:
+which renders no map - generated once per language, and held for 24 hours:
 
 - `AggregatorService.generateAiAnalysis(wgId, language)` is the only path that
   reaches a model
-- The analysis endpoint calls `generateAiAnalysisInAllLanguages(wgId, language)`,
-  which runs the per-language generation for Polish and English concurrently: the
-  page has a language switch, so writing only the language on screen would leave
-  the other half of the switch empty for the rest of the day. The requested
-  language decides the outcome, the other one is best effort, and a language
-  already cached is not written again
+- One press on the website writes one language, the one the page is set to. After a
+  language switch the page looks as if there were no analysis and offers the button
+  again, unless that language is already cached
+- The Android app's call (`lang=`) goes through `generateAiAnalysisInEnglishAndPolish`,
+  which writes both at once: the released app shows whichever of the two it finds and
+  offers no button for the other. For the same reason the spot carries `aiAnalysisEn` /
+  `aiAnalysisPl` only when both are valid, so an analysis the website wrote in one of
+  them never takes the button away in the app
+- Both calls share one path because nginx rate-limits the paid endpoint by it
 - `hasValidAiAnalysis` gates it: a result still inside its
   day is served from the cache without a call, so a reload or a second visitor is
   free
@@ -686,15 +697,14 @@ which renders no map - generated once, and held for 24 hours:
 - `evictExpiredOnDemandData()` runs hourly and drops what has outlived its day.
   Validity is also checked on read, so an expired result stops being served
   immediately rather than at the next sweep
-- The analysis is dated: the spot carries `aiAnalysisEnCreatedAt` /
-  `aiAnalysisPlCreatedAt` (ISO-8601 instants taken from the same `*CreatedAt` maps
-  that decide expiry), and the frontend prints the generation time under the
-  paragraph in the reader's own time zone. An analysis is held for a day while the
-  forecast under it is refreshed every 3 hours, so its age is part of reading it
+- The analysis is dated: each entry of `aiAnalyses` carries `createdAt` (an ISO-8601
+  instant), and the frontend prints it under the paragraph in the reader's own time
+  zone. An analysis is held for a day while the forecast under it is refreshed every
+  3 hours, so its age is part of reading it
 
 Cost, per generation on gpt-6-luna: an analysis prompt is ~2200 input tokens (EN)
-or ~2500 (PL) plus ~120 output, and a button press buys both - so ~4700 input plus
-~240 output per spot per day. The bill is
+or ~2500 (PL) plus ~120 output. A press on the website buys one, a press in the app
+two, and each language is bought at most once per spot per day. The bill is
 therefore proportional to how many spots people actually open, not to the size of
 the spot list.
 
@@ -742,7 +752,8 @@ Lower `AiService.DETAILED_HOURS`, raise `COARSE_STRIDE`, or narrow the
 10. **AI Analysis**:
     - Disabled by default via feature flag
     - Generated on demand only, never on a schedule - see On-Demand Generation above
-    - Language-specific services: `AiServiceEn` and `AiServicePl`
+    - Prompts: `AiServicePl` for Polish, `AiServiceEn` for English and, with an added
+      instruction, for every other website language
     - Streams content with Spring AI ChatClient
     - Supports optional per-spot context via `SpotInfo.llmComment`, taken from the
       `SpotInfo` matching the analysis language (`spotInfo` / `spotInfoPL`)

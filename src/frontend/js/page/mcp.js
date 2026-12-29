@@ -32,8 +32,8 @@ function initMcpConfig() {
 // INITIALIZATION
 // ============================================================================
 
-document.addEventListener('DOMContentLoaded', () => {
-    toolsPage.setup();
+document.addEventListener('DOMContentLoaded', async () => {
+    await toolsPage.setup();
 
     initMcpConfig();
     copyButtons.setupCopyButtons();

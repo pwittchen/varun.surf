@@ -95,7 +95,10 @@ async function bundleJavaScript(): Promise<Map<string, string>> {
     const result = await Bun.build({
       entrypoints: [entry],
       outdir: join(OUTPUT_DIR, "assets"),
-      naming: `${entryName}.[hash].js`,
+      // Dynamically imported modules (the translations of the less common
+      // languages) become files of their own, fetched only when needed
+      splitting: true,
+      naming: { entry: `${entryName}.[hash].js`, chunk: "[name].[hash].js" },
       minify: true,
       sourcemap: "none",
       target: "browser",
@@ -111,6 +114,7 @@ async function bundleJavaScript(): Promise<Map<string, string>> {
 
     // Get the output file name
     for (const output of result.outputs) {
+      if (output.kind !== "entry-point") continue;
       const outputName = basename(output.path);
       results.set(entryName, `/assets/${outputName}`);
       console.log(`  ${entryName}.js -> assets/${outputName}`);

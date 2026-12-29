@@ -8,6 +8,7 @@
 // ============================================================================
 
 import * as flags from './flags.js';
+import { LANGUAGES } from './languages.js';
 import * as routing from './routing.js';
 import * as spotSearch from './spotSearch.js';
 import * as state from './state.js';
@@ -32,7 +33,6 @@ const COMMANDS = [
     {button: 'kiteSizeToggle', label: 'kiteSizeToggleTooltip'},
     {button: 'randomSpotToggle', label: 'randomSpotTooltip'},
     {button: 'themeToggle', label: 'themeToggleTooltip'},
-    {button: 'languageToggle', label: 'languageToggleTooltip'},
     {button: 'statusLink', label: 'sidebarStatus'},
     {button: 'sourcesLink', label: 'sidebarSources'},
     {button: 'mcpLink', label: 'mcpLinkTooltip'},
@@ -69,6 +69,23 @@ function commandItems(query) {
             run: () => pressable(command.button)?.click()
         }))
         .filter(item => query === '' || normalizeForSearch(item.label).includes(query));
+}
+
+// One command per language, once something is typed: nine more rows would bury
+// the rest of the untouched list
+function languageItems(query) {
+    if (query === '' || !document.getElementById('languageToggle')) {
+        return [];
+    }
+    return LANGUAGES
+        .filter(({code}) => code !== state.getLanguage())
+        .map(({code, name, flag}) => ({
+            icon: flag,
+            label: `${translations.t('settingsLanguage')}: ${name}`,
+            keys: [],
+            run: () => document.querySelector(`#languageToggle [data-value="${code}"]`).click()
+        }))
+        .filter(item => normalizeForSearch(item.label).includes(query));
 }
 
 function spotItem(spot) {
@@ -168,7 +185,7 @@ function renderGroups(groups) {
 
 async function render() {
     const query = normalizeForSearch(input.value.trim());
-    const commands = {title: 'paletteCommands', items: commandItems(query)};
+    const commands = {title: 'paletteCommands', items: [...commandItems(query), ...languageItems(query)]};
     const held = options.getSpots ? options.getSpots() : [];
     const paint = spots => {
         const found = [

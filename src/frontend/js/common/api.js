@@ -63,27 +63,38 @@ export async function fetchSpot(spotId, model = null) {
 }
 
 /**
- * Ask the server to write this spot's AI analysis, in both languages.
+ * The spot's AI analysis in one language, and only that one.
+ *
+ * There is deliberately no fallback to another language: each is written on its own
+ * request, so a reader whose language has none yet gets the button to write it.
+ *
+ * @param {Object} spot
+ * @param {string} language - code from languages.js
+ * @returns {{text: string, createdAt: string}|null}
+ */
+export function getAiAnalysis(spot, language) {
+    const analysis = spot?.aiAnalyses?.[language];
+    return analysis?.text?.trim() ? analysis : null;
+}
+
+/**
+ * Ask the server to write this spot's AI analysis, in one language.
  *
  * Nothing generates one in the background any more - an analysis costs an LLM
  * call, so it is written only when a visitor presses the button and then held for
- * 24 hours. A spot that already has a valid one is answered from that cache, so
- * calling this twice within the day is free, and so is the language already
- * written by an earlier press.
+ * 24 hours. A language that already has a valid one is answered from that cache,
+ * so calling this twice within the day is free.
  *
- * Both languages are written on one press because the page has a language switch:
- * the spot comes back carrying `aiAnalysisEn` and `aiAnalysisPl`, so flipping it
- * shows the analysis in the language on screen rather than the one it was
- * generated under.
+ * The parameter is `language`, not `lang`: the latter is the Android app's, and has
+ * the server write English and Polish together.
  *
  * @param {string|number} spotId - Windguru id of the spot
- * @param {string} language - 'pl' or 'en'; the language being read, whose failure
- *                            is the one reported back
- * @returns {Promise<Object>} the spot, with the analysis filled in
+ * @param {string} language - code from languages.js
+ * @returns {Promise<Object>} the spot, with every analysis it has in `aiAnalyses`
  * @throws {Error} carrying `status` when the server refused or failed
  */
 export async function generateAiAnalysis(spotId, language) {
-    const url = `${API_ENDPOINT_SPOTS}/${spotId}/analysis?lang=${encodeURIComponent(language || 'en')}`;
+    const url = `${API_ENDPOINT_SPOTS}/${spotId}/analysis?language=${encodeURIComponent(language)}`;
     const response = await fetch(url, { method: 'POST', credentials: 'same-origin' });
 
     if (!response.ok) {

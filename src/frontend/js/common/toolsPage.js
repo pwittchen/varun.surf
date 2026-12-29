@@ -58,7 +58,6 @@ function markCurrentPage() {
 function updateTranslations() {
     const t = translations.t;
 
-    document.documentElement.lang = state.getLanguage();
     translations.applyStaticTranslations();
 
     // "Status - VARUN.SURF" in the tab, "Status" in the header
@@ -81,17 +80,7 @@ function updateTranslations() {
     sideMenu.updateTranslations(t);
     calculator.updateTranslations(t);
 
-    const langCode = document.getElementById('langCode');
-    if (langCode) {
-        langCode.textContent = t('langCode');
-    }
-
-    appShell.updateLanguageSwitch(state.getLanguage());
-
-    const languageToggle = document.getElementById('languageToggle');
-    if (languageToggle) {
-        languageToggle.title = t('languageToggleTooltip');
-    }
+    appShell.updateLanguageSwitch();
 
     if (onLanguageChange) {
         onLanguageChange(t);
@@ -113,14 +102,7 @@ function setupTheme() {
 
 function setupLanguage() {
     updateTranslations();
-
-    const languageToggle = document.getElementById('languageToggle');
-    if (languageToggle) {
-        languageToggle.addEventListener('click', () => {
-            state.toggleLanguage();
-            updateTranslations();
-        });
-    }
+    appShell.setupLanguageSwitch(updateTranslations);
 }
 
 // The calculator modal brings its own close/escape handling (calculator.js)
@@ -149,8 +131,8 @@ function setupInfoModal() {
 // Build the chrome and wire it up. Call first thing on load, before the page
 // fills in its own content. `options.onLanguageChange` is a callback the page
 // uses to redraw the copy it renders itself; it runs once here and again on
-// every language switch.
-export function setup(options = {}) {
+// every language switch. Resolves once the page's language is loaded and applied.
+export async function setup(options = {}) {
     onLanguageChange = options.onLanguageChange || null;
 
     state.applyTheme(state.getTheme());
@@ -158,6 +140,8 @@ export function setup(options = {}) {
     appShell.renderSidebar();
     appShell.renderMinimalHeader();
     appShell.renderModals();
+
+    await translations.loadLanguage(state.getLanguage());
 
     markCurrentPage();
 

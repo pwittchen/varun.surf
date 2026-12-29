@@ -1417,113 +1417,83 @@ body.sidebar-collapsed .sidebar-collapse .icon {
     transition: transform var(--t-panel);
 }
 
-/* Language Toggle */
-#languageToggle {
-    width: auto;
-    min-width: 68px;
-    padding: 8px 14px;
+/* Language select: the flag and the code where room is short (mobile drawer, TV),
+   the flag and the full name in the desktop settings menu */
+.language-select {
+    position: relative;
 }
 
-#languageToggle #langCode {
-    font-size: var(--text-md);
+.language-button {
+    gap: 8px;
+}
+
+.language-code {
     font-weight: 600;
     letter-spacing: 0.02em;
 }
 
-/* The two-language track belongs to the desktop header alone; in the mobile
-   drawer the control stays the globe + code button it has always been. */
-.lang-track {
+.language-select .language-name,
+.language-select .dropdown-arrow {
     display: none;
 }
 
-/* ----------------------------------------------------------------------------
-   Language switch (desktop header)
+.language-select .dropdown-menu {
+    right: auto;
+    min-width: 180px;
+}
 
-   A globe next to "EN" left it to the visitor to work out that the other
-   language exists at all, and which of the two the code named. Here both
-   languages are on screen at once and the one in use carries the fill, so the
-   control reads as a two-state switch: EN or PL, this or that.
+/* Visible at once: a list still hidden by its own transition takes no focus */
+.language-select .dropdown-menu.open {
+    transition: opacity var(--t-fast), transform var(--t-panel), visibility 0s;
+}
 
-   Still the same single button — a click flips the language whichever half it
-   lands on — so nothing that listens for it has to know about the halves.
-   ---------------------------------------------------------------------------- */
-@media (min-width: 930px) {
-    #languageToggle {
-        position: relative;
-        min-width: 0;
-        /* The 1px the button's own border leaves, so the filled half sits flush
-           inside it rather than floating in a ring of background */
-        padding: 3px;
-        gap: 0;
-    }
+.language-select .dropdown-option:focus {
+    outline: none;
+    background: var(--overlay-light);
+}
 
-    /* The labels say what the globe said, and say it in words */
-    #languageToggle .icon {
-        display: none;
-    }
+/* The button sits in the corner of the TV view */
+#tvLanguageToggle .dropdown-menu {
+    left: auto;
+    right: 0;
+}
 
-    /* The pages write the current language in here on every switch, and it is
-       what names the button to a screen reader. Out of the layout, not out of
-       the tree. */
-    #languageToggle #langCode {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-    }
+.settings-menu .language-button {
+    width: auto;
+    min-width: 0;
+    height: 28px;
+    padding: 0 6px 0 10px;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--text-primary);
+}
 
-    .lang-track {
-        position: relative;
-        display: flex;
-        align-items: center;
-    }
+.settings-menu .language-name {
+    display: block;
+}
 
-    /* The state: a filled half sliding between the two labels */
-    .lang-track::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 50%;
-        height: 100%;
-        border-radius: var(--radius-sm);
-        /* The darkened accent, for the reason the buttons use it: the plain
-           cyan cannot hold white text (~2.1:1), and this is a label made of
-           two letters — there is nothing else on it to read. */
-        background: var(--button-accent-bg);
-        transition: transform var(--t-panel);
-    }
+.settings-menu .language-code {
+    display: none;
+}
 
-    #languageToggle[data-lang="pl"] .lang-track::before {
-        transform: translateX(100%);
-    }
+/* Points up, where the list opens */
+.settings-menu .language-button .dropdown-arrow {
+    display: flex;
+    transform: rotate(180deg);
+}
 
-    .lang-option {
-        position: relative;
-        z-index: 1;
-        width: 34px;
-        line-height: 28px;
-        text-align: center;
-        font-size: var(--text-sm);
-        font-weight: 600;
-        letter-spacing: 0.04em;
-        color: var(--text-secondary);
-        transition: color var(--t-fast);
-    }
+/* The settings menu stands at the bottom of the window, so the list opens up */
+.settings-menu .language-select .dropdown-menu {
+    top: auto;
+    bottom: 100%;
+    left: auto;
+    right: 0;
+    margin: 0 0 6px;
+    transform: translateY(4px);
+}
 
-    #languageToggle[data-lang="en"] .lang-option[data-lang="en"],
-    #languageToggle[data-lang="pl"] .lang-option[data-lang="pl"] {
-        color: var(--text-white);
-    }
-
-    /* Only the half a click would move you to answers the pointer; the one
-       already filled stays as it is. */
-    #languageToggle[data-lang="en"]:hover .lang-option[data-lang="pl"],
-    #languageToggle[data-lang="pl"]:hover .lang-option[data-lang="en"] {
-        color: var(--text-primary);
-    }
+.settings-menu .language-select .dropdown-menu.open {
+    transform: translateY(0);
 }
 
 /* ---------------------------------------------------------------------------
@@ -7230,7 +7200,12 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
         padding: 10px 14px;
     }
 
-    #languageToggle       { order: 1; }
+    #languageToggle       { order: 1; padding: 0; }
+
+    #languageToggle .language-button {
+        width: 100%;
+    }
+
     #themeToggle          { order: 2; }
     #favoritesToggle      { order: 3; }
     #listViewBtn          { order: 4; }
@@ -7694,8 +7669,8 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 }
 
 /* On a phone these pages are read, not configured: the header is left with the
-   wordmark alone, which leads back to the dashboard. Their content is in
-   English either way, so the language switch has nothing to offer here. */
+   wordmark alone, which leads back to the dashboard. They follow the language
+   picked on the main page, or the browser's. */
 @media (max-width: 929px) {
     body.tools-page .header-actions {
         display: none;
@@ -7876,7 +7851,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     box-shadow: var(--shadow-overlay);
 }
 
-.settings-menu .theme-toggle:not(#languageToggle),
+.settings-menu .theme-toggle:not(.language-button),
 .settings-row {
     display: flex;
     align-items: center;
@@ -7891,11 +7866,11 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     font-weight: 500;
 }
 
-.settings-menu .theme-toggle:not(#languageToggle) {
+.settings-menu .theme-toggle:not(.language-button) {
     justify-content: flex-start;
 }
 
-.settings-menu .theme-toggle:not(#languageToggle):hover {
+.settings-menu .theme-toggle:not(.language-button):hover {
     background: var(--overlay-light);
 }
 
@@ -7913,13 +7888,26 @@ body.sidebar-collapsed .settings-menu .sidebar-label {
     justify-content: space-between;
 }
 
-.settings-menu #languageToggle {
-    height: 26px;
-    padding: 2px;
+/* The language and theme in use, at the end of the closed Settings row */
+.settings-hints {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.6;
 }
 
-.settings-menu .lang-option {
-    line-height: 20px;
+.side-menu .settings-hints .icon {
+    flex-basis: 14px;
+    width: 14px;
+    height: 14px;
+}
+
+body.sidebar-collapsed .settings-hints,
+#settingsToggle[aria-expanded="true"] .settings-hints,
+[data-theme="light"] .settings-hints .theme-hint-dark,
+:root:not([data-theme="light"]) .settings-hints .theme-hint-light {
+    display: none;
 }
 
 /* Reads as a search field, opens the palette */

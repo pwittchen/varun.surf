@@ -5,6 +5,6 @@ import * as toolsPage from '../common/toolsPage.js';
 // ============================================================================
 
 // All of the page's copy comes from data-i18n-html, which toolsPage applies
-document.addEventListener('DOMContentLoaded', () => {
-    toolsPage.setup();
+document.addEventListener('DOMContentLoaded', async () => {
+    await toolsPage.setup();
 });

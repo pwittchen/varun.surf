@@ -14,8 +14,8 @@ function initCliInstall() {
 // INITIALIZATION
 // ============================================================================
 
-document.addEventListener('DOMContentLoaded', () => {
-    toolsPage.setup();
+document.addEventListener('DOMContentLoaded', async () => {
+    await toolsPage.setup();
 
     initCliInstall();
     copyButtons.setupCopyButtons();

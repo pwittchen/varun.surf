@@ -53,7 +53,7 @@ VARUN.SURF is a comprehensive kitesurfing and windsurfing weather dashboard that
    - Custom spot ordering (drag-and-drop)
    - Kite and board size calculator
    - Dark/light theme toggle
-   - Multi-language support (EN, PL, DE, ES, PT, etc.)
+   - Multi-language support (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET)
    - 2-column / 3-column view toggle
    - Spot information (water type, best wind, hazards, season)
 
@@ -89,7 +89,7 @@ Each spot contains:
 - locationUrl: Google Maps link (string)
 - forecast: Array of hourly forecasts (see below)
 - currentConditions: Real-time wind data (see below)
-- aiAnalysis: AI-generated forecast summary (string, optional)
+- aiAnalyses: AI-generated forecast summaries by language code (object of {text, createdAt}, optional)
 - spotInfo: Detailed spot information (see below)
 
 ### Forecast Object:

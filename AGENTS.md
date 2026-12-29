@@ -96,16 +96,14 @@ is generated only when a visitor presses a button - see On-Demand Generation bel
 1. `forecastCache: Map<Integer, ForecastData>` - daily, Map<ForecastModel, List<Forecast>> hourly
 2. `currentConditions: Map<Integer, CurrentConditions>` - latest wind data
 3. `currentConditionsHistory: Map<Integer, EvictingQueue<CurrentConditions>>` - 12h history
-4. `aiAnalysisEn: Map<Integer, String>` - AI summaries (English), 24h TTL
-5. `aiAnalysisPl: Map<Integer, String>` - AI summaries (Polish), 24h TTL
-6. `aiAnalysisEnCreatedAt` / `aiAnalysisPlCreatedAt: Map<Integer, Long>`
-   - when each analysis was generated, which is what makes it expire
-7. `aiAnalysisInFlight: Map<String, Mono<String>>`
+4. `aiAnalyses: Map<AnalysisLanguage, Map<Integer, GeneratedAnalysis>>` - AI summaries,
+   one cache per website language, each entry with its generation time, 24h TTL
+5. `aiAnalysisInFlight: Map<String, Mono<String>>`
    - single-flight, so concurrent callers share one generation
-8. `hourlyForecastCacheTimestamps: Map<Integer, Long>` - 3h TTL for IFS
-9. `locationCoordinates: Map<Integer, Coordinates>` - parsed GPS coordinates
-10. `spotPhotos: Map<Integer, String>` - spot photo URLs
-11. `spots: ConcurrentMap<Integer, Spot>` - loaded at startup
+6. `hourlyForecastCacheTimestamps: Map<Integer, Long>` - 3h TTL for IFS
+7. `locationCoordinates: Map<Integer, Coordinates>` - parsed GPS coordinates
+8. `spotPhotos: Map<Integer, String>` - spot photo URLs
+9. `spots: ConcurrentMap<Integer, Spot>` - loaded at startup
 
 **On-Demand Multi-Model Discovery**:
 - When `/api/v1/spots/{id}` is accessed, triggers async `fetchForecastsForAllModels()`
@@ -186,7 +184,8 @@ is generated only when a visitor presses a button - see On-Demand Generation bel
 **Purpose**: Generate AI-powered forecast summaries (optional, experimental feature).
 
 **Language-Specific Implementations**:
-- `AiServiceEn` - English language summaries
+- `AiServiceEn` - English summaries, and every other website language through
+  `fetchAiAnalysisIn(language, ...)` (the English prompt plus an instruction)
 - `AiServicePl` - Polish language summaries
 - Both extend abstract `AiService` base class
 
@@ -402,7 +401,8 @@ public record Spot(
     List<Forecast> forecastHourly,
     CurrentConditions currentConditions,
     List<CurrentConditions> currentConditionsHistory,
-    String aiAnalysisEn,
+    Map<String, AiAnalysis> aiAnalyses, // by language code, read by the website
+    String aiAnalysisEn,            // the Android app's fields: both languages or neither
     String aiAnalysisPl,
     String aiAnalysisEnCreatedAt,   // ISO-8601 instant, when the analysis was written
     String aiAnalysisPlCreatedAt,
@@ -772,7 +772,7 @@ Implemented features (complete):
 - Mobile-responsive design
 - Kite size calculator (based on weight and wind speed)
 - Board size calculator
-- AI forecast analysis (experimental, disabled by default, supports EN/PL)
+- AI forecast analysis (experimental, disabled by default, in every website language)
 - Prometheus metrics export (/actuator/prometheus)
 - Custom metrics dashboard (/api/v1/metrics)
 - Status page with uptime and stats, linking to the metrics page and the GitHub repository
@@ -784,8 +784,12 @@ Implemented features (complete):
 - Health check history (90 data points, 1-minute intervals)
 - Session cookie authentication (API access gated behind SESSION cookie)
 - Dynamic multi-model forecast support (40+ Windguru models)
-- Automatic language detection from browser settings
-- EN/PL translations across every page, the status, sources, MCP, CLI and
+- Automatic language detection from browser settings, English when the browser's
+  language is not supported
+- Translations in 15 languages (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET; the list is
+  `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
+  `common/translations/`; spot descriptions stay EN/PL, other
+  languages show the English ones) across every page, the status, sources, MCP, CLI and
   metrics pages included (markup copy via `data-i18n`, rendered copy via
   the `toolsPage.setup({onLanguageChange})` callback)
 - Stale live conditions indicators (yellow for outdated data, >=1 hour old)
@@ -829,10 +833,9 @@ opened. (ICM used to be the second one, a vision model reading the meteogram
 image; it is now read for free from the meteo.pl API - see ForecastService.)
 
 **Entry points** (`AggregatorService`):
-- `generateAiAnalysisInAllLanguages(wgId, language)` - what the endpoint calls: runs
-  the per-language generation for Polish and English concurrently, answers with the
-  requested language, and treats the other one as best effort
-- `generateAiAnalysis(wgId, language)` - the per-language primitive underneath it
+- `generateAiAnalysis(wgId, language)` - one language, what the website's call uses
+- `generateAiAnalysisInEnglishAndPolish(wgId, language)` - the Android app's call: both
+  at once, failing when either fails
 - `hasValidAiAnalysis(wgId, language)` - whether a result is present and still
   inside its 24 hours
 - `generateIcmForecast(wgId)` - not a paid generation any more: fetches ICM from
@@ -840,19 +843,20 @@ image; it is now read for free from the meteo.pl API - see ForecastService.)
 
 **Behaviour**:
 - A result still inside its day is served from the cache without reaching a model,
-  so a reload or a second visitor costs nothing - and so does a language an earlier
-  press already wrote
-- An analysis is written in both languages on one press: the page has a language
-  switch, and one language only would leave the other half of it empty until the
-  next day, or show a paragraph in the language the visitor just switched away from
+  so a reload or a second visitor costs nothing - per language
+- On the website a press writes only the language the page is set to; in a language
+  with no analysis yet the page shows the button, whatever the others have
+- The spot carries `aiAnalysisEn` / `aiAnalysisPl` (the app's fields) only as a pair:
+  finding one, the released app shows it and offers no button for the other
 - Concurrent callers for the same spot share one generation (`aiAnalysisInFlight`
   holds a `.cache()`d Mono)
 - `evictExpiredOnDemandData()` runs hourly; validity is also checked on read, so an
   expired result stops being served immediately rather than at the next sweep
 
 **REST**:
-- `POST /api/v1/spots/{id}/analysis?lang=en|pl` - `lang` is the language being read,
-  and only decides whose failure is reported; both are written
+- `POST /api/v1/spots/{id}/analysis?language=<code>` - the website: one language (400
+  when unsupported)
+- `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app: English and Polish
 - `POST /api/v1/spots/{id}/icm` - kept for the Android app's ICM button; the web
   page no longer has one, since opening a spot fetches ICM anyway
 
@@ -872,8 +876,8 @@ names where the result will turn up, which differs by layout
 because the card is rebuilt from scratch every minute by the background refresh.
 
 **Cost per generation on gpt-6-luna**: an analysis prompt is ~2200 input tokens
-(EN) or ~2500 (PL) plus ~120 output, and a press buys both - ~4700 input plus ~240
-output per spot per day. The bill is
+(EN) or ~2500 (PL) plus ~120 output. A press on the website buys one language, a
+press in the Android app two. The bill is
 proportional to how many spots people open, not to the size of the spot list.
 
 ## AI Analysis Feature Details
@@ -881,7 +885,7 @@ proportional to how many spots people open, not to the size of the spot list.
 **Status**: Experimental, disabled by default
 
 **Language Support**:
-- English summaries via `AiServiceEn`
+- English summaries via `AiServiceEn`, which also writes the other website languages
 - Polish summaries via `AiServicePl`
 
 **Rationale for default-off**:
@@ -948,9 +952,8 @@ public Spot getSpot(int id) {
 - Current conditions history: 12h rolling window (via `EvictingQueue`)
 - ICM forecast: fetched with the other models when a spot is opened, 3h TTL
 - AI analysis: generated on demand, 24h TTL, evicted hourly
-  (language-specific caches aiAnalysisEn / aiAnalysisPl, dated by the *CreatedAt maps,
-  whose instants also travel to the frontend as `aiAnalysisEnCreatedAt` /
-  `aiAnalysisPlCreatedAt` and are printed under the analysis)
+  (one cache per website language; the generation time travels to the frontend as
+  `aiAnalyses[code].createdAt` and is printed under the analysis)
 - Location coordinates: Cached after first access
 - Metrics history: Rolling window via `MetricsHistoryService`
 

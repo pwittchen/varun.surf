@@ -28,7 +28,10 @@ varun.surf/
 │   ├── js/                        # JavaScript files
 │   │   ├── common/
 │   │   │   ├── state.js           # Centralized state management (localStorage/sessionStorage)
-│   │   │   ├── translations.js    # i18n configuration
+│   │   │   ├── languages.js       # supported languages, browser language matching
+│   │   │   ├── languageSelect.js  # the language dropdown
+│   │   │   ├── translations.js    # i18n: EN/PL dictionaries, lookups, lazy loading
+│   │   │   ├── translations/      # the other languages, one lazy-loaded file each
 │   │   │   ├── flags.js           # Shared emoji flags helper
 │   │   │   ├── api.js             # Fetch helpers for the REST API
 │   │   │   ├── appShell.js        # Shared page shell (header, sidebar wiring)
@@ -200,8 +203,9 @@ DOM Manipulation (vanilla JS)
   - AI analysis: one slot with three states - the analysis, a spinner while it is
     being written, or the button offering to write one. The heading only appears
     with the text it labels; a failed generation puts a warning beside the button.
-    Under the paragraph sits the generation time (`aiAnalysisEnCreatedAt` /
-    `aiAnalysisPlCreatedAt`, an ISO-8601 instant formatted by `date.formatInstant`
+    It shows the analysis in the page's language only (`api.getAiAnalysis`), so a
+    language without one gets the button. Under the paragraph sits the generation
+    time (`createdAt`, an ISO-8601 instant formatted by `date.formatInstant`
     in the browser's own time zone), and the disclaimer under that
   - The button opens a confirmation modal first (`#aiGenerateModal`), since the
     click is what spends the money
@@ -416,7 +420,7 @@ Exports functions for all localStorage/sessionStorage operations.
 
 **Exported Functions**:
 - Theme: `getTheme()`, `setTheme()`, `applyTheme()`, `getCurrentTheme()`, `toggleTheme()`
-- Language: `getLanguage()` (auto-detects from browser), `setLanguage()`, `toggleLanguage()`
+- Language: `getLanguage()` (the visitor's pick, else the browser's language, else English), `setLanguage()`
 - Favorites: `getFavorites()`, `saveFavorites()`, `isFavorite()`, `toggleFavorite()`
 - Country: `getSelectedCountry()`, `setSelectedCountry()`
 - View: `getDesktopViewMode()`, `setDesktopViewMode()`
@@ -428,17 +432,25 @@ Exports functions for all localStorage/sessionStorage operations.
 const translations = {
     en: { /* English translations */ },
     pl: { /* Polish translations */ }
+    // de, es, pt, it, fr, da, sv, nl, cs, no, el, hr, et: added by loadLanguage(lang)
 };
 
 function t(key) {
     const lang = getLanguage(); // auto-detects from browser if not stored
-    return translations[lang][key] || translations.en[key] || key;
+    return translations[lang]?.[key] || translations.en[key] || key;
 }
 ```
 
 **Features**:
-- 200+ translation keys
-- Fallback mechanism: PL → EN → key
+- ~500 translation keys in 15 languages, listed in `common/languages.js`
+- English and Polish are bundled with every page; the others are one file each in
+  `common/translations/`, which `build.ts` splits into chunks of their own. Pages
+  `await loadLanguage(state.getLanguage())` before writing their copy
+- Adding a language: an entry in `languages.js`, a dictionary with the keys of `en`
+  plus `embedWidget` (the /embed wording), and its loader in `translations.js`
+- Spot descriptions exist in English and Polish only; the
+  other languages show the English ones
+- Fallback mechanism: language → EN → key
 - Dynamic UI updates on language change
 - Covers all UI text, errors, labels, tooltips
 
@@ -449,11 +461,11 @@ function t(key) {
   `<title>` carries one too, so the browser tab follows the language switch.
   Pages keeping their wording in HTML use this instead of listing element ids
   one by one.
-- `plural(count, key)` - Polish takes three forms, so the base key holds the
-  "many" form and `${key}One` / `${key}Few` the other two (few = counts ending
-  in 2-4 except 12-14). A missing variant falls back to the base key, which is
-  how English gets by with just the singular and the plural.
-- `locale()` - `pl-PL` or `en-GB`, for `toLocaleString()` and friends. It
+- `plural(count, key)` - Slavic languages take three forms, so the base key holds the
+  "many" form and `${key}One` / `${key}Few` the other two; `Intl.PluralRules`
+  picks the form for the language in use. A missing variant falls back to the base key, which is
+  how the other languages get by with just the singular and the plural.
+- `locale()` - the language's locale from `languages.js`, for `toLocaleString()` and friends. It
   follows the language switch rather than the machine the page runs on;
   otherwise an English page prints Polish month names on a Polish desktop.
 
@@ -480,7 +492,7 @@ let autoRefreshInterval = null;       // Auto-refresh timer
 **State Management**:
 ```javascript
 let currentSpot = null;               // Loaded spot data
-let currentSpotId = null;             // Spot ID from URL (a string - see spotKey())
+let currentSpotId = null;             // Spot ID from URL (a string)
 let selectedModel = 'gfs';            // Forecast model (GFS/IFS)
 let forecastPollIntervalId = null;    // IFS polling timer
 let backgroundRefreshIntervalId = null; // Auto-refresh timer
@@ -488,13 +500,12 @@ let backgroundRefreshIntervalId = null; // Auto-refresh timer
 // Which analysis generations are running, kept here rather than in the DOM: the
 // card is rebuilt from scratch every minute by the background refresh, so a
 // spinner living only in the markup would vanish mid-generation.
-const aiAnalysisGenerating = new Set();  // keys: wgId (one press writes both languages)
-const aiAnalysisErrors = new Map();      // last failure per spot
+const aiAnalysisGenerating = new Set();  // keys: wgId:language, see analysisKey()
+const aiAnalysisErrors = new Set();      // last failures, same keys
 ```
 
-`spotKey(wgId)` coerces to Number before touching either of those: the route
-hands over a string while the spot object carries a number, and Set/Map compare by
-identity, so mixing the two would silently lose every lookup.
+`analysisKey(wgId)` joins the spot and the current language: each language is
+generated, and fails, on its own.
 
 **Key Functions**:
 - **Data Fetching**: `fetchSpotData(spotId)`, `hasForecastData(spot)`
@@ -502,8 +513,7 @@ identity, so mixing the two would silently lose every lookup.
 - **Rendering**: `displaySpot()`, `renderForecastTable()`, `renderWindguruView()`, `renderCurrentConditionsCard()`
 - **Forecast Views**: `switchToTableView()`, `switchToWindguruView()` (desktop only)
 - **On-demand generation**: `requestAiAnalysis(wgId)` (one press writes the analysis
-  in Polish and English, so the language switch keeps working for the rest of the
-  day), `setupOnDemandGenerationButtons()` (re-wired after every card rebuild),
+  in the page's language only), `setupOnDemandGenerationButtons()` (re-wired after every card rebuild),
   `openAiGenerateModal()` / `closeAiGenerateModal()`,
   `updateConfirmModalTranslations(ids)` (each element id doubles as its key)
 - **Helpers**: `getWindArrow()`, `getWindRotation()`, `translateDayName()`, `formatForecastDateLabel()`
@@ -687,7 +697,7 @@ identity, so mixing the two would silently lose every lookup.
 | Key | Type | Description |
 |-----|------|-------------|
 | `theme` | string | `'dark'` or `'light'` |
-| `language` | string | `'en'` or `'pl'` |
+| `language` | string | Language code from `languages.js`, set once the visitor picks one |
 | `favoriteSpots` | JSON array | List of favorite spot names |
 | `spotOrder` | JSON array | Custom spot ordering (spot IDs) |
 | `selectedCountry` | string | Last selected country filter |
@@ -991,7 +1001,7 @@ body {
 ```javascript
 function t(key) {
     const lang = getLanguage(); // auto-detects from browser if not stored
-    return translations[lang][key] || translations.en[key] || key;
+    return translations[lang]?.[key] || translations.en[key] || key;
 }
 ```
 
@@ -1007,15 +1017,10 @@ displayError('errorLoadingSpot');
 searchInput.placeholder = t('searchPlaceholder');
 ```
 
-### Language Toggle
-```javascript
-languageToggle.addEventListener('click', () => {
-    const currentLang = localStorage.getItem('language') || 'en';
-    const newLang = currentLang === 'en' ? 'pl' : 'en';
-    localStorage.setItem('language', newLang);
-    updateUITranslations(); // Re-render all text elements
-});
-```
+### Language Switch
+`languageSelect.js` fills `#languageToggle` with a dropdown of flags and language
+names from `languages.js`, in the style of the country dropdown. `appShell.setupLanguageSwitch(onChange)` wires it up: a pick loads the
+dictionary, is stored and then hands over to the page's `onChange` to redraw its copy.
 
 ### Translation Coverage
 - **UI Elements**: Buttons, labels, placeholders, tooltips
@@ -1070,6 +1075,8 @@ languageToggle.addEventListener('click', () => {
 ### 5. Theme Switching
 **Dark/Light Mode**:
 - "Theme" in Settings, at the bottom of the sidebar (in the drawer on mobile)
+- The closed Settings row of the expanded sidebar shows the language flag and the
+  theme icon in use (`.settings-hints`); hidden while the menu is open and on the rail
 - Instant switch via CSS variables
 - Persists in `localStorage`
 - Initial theme from user preference

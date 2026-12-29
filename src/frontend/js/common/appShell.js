@@ -8,6 +8,11 @@
 
 import * as api from './api.js';
 import { PLAY_STORE_URL } from './androidApp.js';
+import { THEME_ICON_MOON, THEME_ICON_SUN } from './constants.js';
+import { LANGUAGES } from './languages.js';
+import { setupLanguageSelect } from './languageSelect.js';
+import * as state from './state.js';
+import * as translations from './translations.js';
 
 // The Google Play mark, in its own four colours in both themes
 const PLAY_ICON_SVG = `<svg class="icon play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
@@ -136,6 +141,12 @@ const SIDEBAR_HTML = `
             <circle cx="8" cy="17" r="2.5"/>
         </svg>
         <span class="sidebar-label" id="settingsToggleSidebarLabel">Settings</span>
+        <!-- What is set now; steps aside while the menu itself shows it -->
+        <span class="settings-hints" aria-hidden="true">
+            <span id="settingsLanguageHint"></span>
+            <svg class="icon theme-hint-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">${THEME_ICON_MOON}</svg>
+            <svg class="icon theme-hint-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">${THEME_ICON_SUN}</svg>
+        </span>
     </button>
     <button class="theme-toggle sidebar-collapse" id="sidebarCollapse" aria-label="Collapse menu">
         <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
@@ -178,7 +189,7 @@ const MODALS_HTML = `
             </div>
             <div class="modal-section">
                 <h3 id="appInfoContactTitle">Contact</h3>
-                <p id="appInfoContactText">Questions, a missing kite spot, or an idea for collaboration or advertising? Email <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
+                <p id="appInfoContactText">Questions, a bug you found, a missing kite spot, or an idea for collaboration or advertising? Email <a href="mailto:hello@varun.surf" class="modal-link">hello@varun.surf</a>.</p>
             </div>
             <div class="modal-section">
                 <h3 id="appInfoDevTitle">Developers</h3>
@@ -190,7 +201,7 @@ const MODALS_HTML = `
             </div>
             <div class="modal-section">
                 <h3 id="appInfoAuthorTitle">Author</h3>
-                <p id="appInfoAuthorText">Made in 🇵🇱 by <a href="https://wittchen.io" class="modal-link" target="_blank" rel="noopener">Piotr Wittchen</a>.</p>
+                <p id="appInfoAuthorText">Made in Poland 🇵🇱 by <a href="https://wittchen.io" class="modal-link" target="_blank" rel="noopener">Piotr Wittchen</a>.</p>
             </div>
         </div>
     </div>
@@ -285,17 +296,8 @@ const MINIMAL_HEADER_HTML = `
 <div class="header-content">
     <h2 class="page-title" id="pageTitle"></h2>
     <div class="header-actions">
-        <button class="theme-toggle" id="languageToggle" title="Change language" data-lang="en">
-            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
-            <!-- Desktop: both languages on screen at once, the one in use
-                 filled. Hidden in the mobile drawer, where the globe above
-                 plus the code below is the whole control. -->
-            <span class="lang-track" aria-hidden="true">
-                <span class="lang-option" data-lang="en">EN</span>
-                <span class="lang-option" data-lang="pl">PL</span>
-            </span>
-            <span id="langCode">EN</span>
-        </button>
+        <!-- Filled by languageSelect.js -->
+        <div class="language-select" id="languageToggle"></div>
     </div>
 </div>
 `;
@@ -393,13 +395,27 @@ export function renderMinimalHeader() {
     document.body.insertBefore(header, document.body.firstChild);
 }
 
-// Mark which half of the language switch is the live one. The pages already
-// write the current code into #langCode on every switch — this is the same
-// update for the desktop form of the control, which shows both languages and
-// fills the one in use.
-export function updateLanguageSwitch(lang) {
-    const languageToggle = document.getElementById('languageToggle');
-    if (languageToggle) {
-        languageToggle.dataset.lang = lang;
+// Fill in the language switch of the header. `onChange` redraws the page's copy
+// once the picked language is in place.
+export function setupLanguageSwitch(onChange) {
+    setupLanguageSelect(document.getElementById('languageToggle'), onChange);
+    updateLanguageSwitch();
+}
+
+// The parts of the language switch, and of the document, that are written in the
+// language in use. The pages call it from the same place they redraw the rest of
+// their copy, the first time before the switch is there.
+export function updateLanguageSwitch() {
+    const language = state.getLanguage();
+    document.documentElement.lang = language;
+
+    const hint = document.getElementById('settingsLanguageHint');
+    if (hint) {
+        hint.textContent = LANGUAGES.find(({code}) => code === language).flag;
+    }
+
+    const button = document.querySelector('#languageToggle .language-button');
+    if (button) {
+        button.title = translations.t('languageToggleTooltip');
     }
 }

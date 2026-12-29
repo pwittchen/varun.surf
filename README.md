@@ -396,7 +396,7 @@ Skill definitions are located in `.claude/skills/`.
 - possibility to switch between a list view and a grid view
 - mobile-friendly UI
 - kite and board size calculator
-- AI forecast analysis, generated on demand from a button under the spot map, written in Polish and English at once so the language switch keeps working, and valid for 24 hours
+- AI forecast analysis, generated on demand from a button under the spot map, written in the language the site is set to, and valid for 24 hours
 - ICM UM 4 km forecast for Polish and Czech spots in the model dropdown, read from the meteo.pl meteogram API, with
   the ICM link opening the spot's meteogram on app.meteo.pl
 - on a phone, where the spot page renders no map, the generate button sits under the
@@ -421,7 +421,7 @@ Skill definitions are located in `.claude/skills/`.
 - embeddable HTML widget with current conditions, forecast or a map with the wind field
   and a 5-day forecast slider for the spot
 - session cookie authentication for API access (prevents direct API scraping without visiting the site)
-- automatic language detection from browser settings
+- interface in 15 languages (English, Polish, German, Spanish, Portuguese, Italian, French, Danish, Swedish, Dutch, Czech, Norwegian, Greek, Croatian, Estonian), picked from the browser settings with English as the fallback; spot descriptions exist in English and Polish only
 - stale live conditions indicators (yellow for outdated data)
 - fallback weather station mechanism (automatic switch when primary returns stale data)
 - LLM-friendly Markdown endpoints at `/llms/*.md` (public, no session cookie) for AI crawlers and agents

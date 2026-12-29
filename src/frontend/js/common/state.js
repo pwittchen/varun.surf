@@ -1,3 +1,5 @@
+import { resolveLanguage } from './languages.js';
+
 // ============================================================================
 // STATE MANAGEMENT MODULE
 // ============================================================================
@@ -95,22 +97,14 @@ export function toggleTheme(isTvMode = false) {
 
 export function getLanguage(isTvMode = false) {
     const key = isTvMode ? STORAGE_KEYS.TV_LANGUAGE : STORAGE_KEYS.LANGUAGE;
-    const stored = localStorage.getItem(key);
-    if (stored) return stored;
-    const browserLang = (navigator.language || '').toLowerCase();
-    return browserLang.startsWith('pl') ? 'pl' : 'en';
+    // The visitor's own pick first, then the browser's language, English when
+    // the app does not speak it
+    return resolveLanguage(localStorage.getItem(key) || navigator.language);
 }
 
 export function setLanguage(lang, isTvMode = false) {
     const key = isTvMode ? STORAGE_KEYS.TV_LANGUAGE : STORAGE_KEYS.LANGUAGE;
     localStorage.setItem(key, lang);
-}
-
-export function toggleLanguage(isTvMode = false) {
-    const current = getLanguage(isTvMode);
-    const newLang = current === 'en' ? 'pl' : 'en';
-    setLanguage(newLang, isTvMode);
-    return newLang;
 }
 
 // ============================================================================

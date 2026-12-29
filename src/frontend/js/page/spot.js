@@ -6,6 +6,7 @@ import * as date from '../common/date.js';
 import * as api from '../common/api.js';
 import * as routing from '../common/routing.js';
 import * as map from '../common/map.js';
+import { LANGUAGES } from '../common/languages.js';
 import * as state from '../common/state.js';
 import * as modals from '../common/modals.js';
 import * as appShell from '../common/appShell.js';
@@ -39,14 +40,13 @@ let currentLoadingKey = 'loadingSpotData';
 // minute), so a spinner living only in the markup would vanish mid-generation and
 // the button would come back offering to buy the same thing again.
 //
-// Keyed by plain wgId in both cases. One press writes the analysis in both
-// languages, so the spinner belongs to the spot rather than to the language that
-// happens to be on screen while it runs.
+// Keyed by spot and language in both cases (see analysisKey): one press writes one
+// language, so switching to another while it runs shows that language's own button.
 const aiAnalysisGenerating = new Set();
 
-// The last failed generation per spot, so the card can say so instead of silently
+// The last failed generations, so the card can say so instead of silently
 // showing the button again. Cleared as soon as another attempt starts.
-const aiAnalysisErrors = new Map();
+const aiAnalysisErrors = new Set();
 
 // Polling and refresh interval IDs
 let forecastPollIntervalId = null;
@@ -378,34 +378,18 @@ function getCurrentLanguageCode() {
     return currentLanguage || state.getLanguage();
 }
 
-// The AI analysis in the language currently on screen, and only that one.
-//
-// There is deliberately no fallback to the other language: an analysis is written
-// in both at once, so the only way one is missing is that its generation failed,
-// and a Polish reader is better served by the generate button than by a paragraph
-// of English they did not ask for.
+// The AI analysis in the language currently on screen, and only that one: without
+// it the page offers the button to write it, whatever other languages already have.
 function getAiAnalysisForCurrentLanguage(spot) {
-    if (!spot) return '';
-
-    const analysis = getCurrentLanguageCode() === 'pl' ? spot.aiAnalysisPl : spot.aiAnalysisEn;
-
-    return typeof analysis === 'string' && analysis.trim().length > 0 ? analysis : '';
+    return api.getAiAnalysis(spot, getCurrentLanguageCode())?.text ?? '';
 }
 
 // The line printed under the analysis saying when it was written, in the reader's
 // own time zone. An analysis is held for 24 hours while the forecast under it is
 // refreshed every 3, so how old the paragraph is decides how much of it still
 // holds - which is worth saying rather than leaving to be guessed.
-//
-// Empty for an analysis with no timestamp: one generated before this existed, and
-// still inside its day, is better shown undated than with a made-up date.
 function getAiAnalysisTimestampHtml(spot) {
-    if (!spot) return '';
-
-    const createdAt = getCurrentLanguageCode() === 'pl'
-        ? spot.aiAnalysisPlCreatedAt
-        : spot.aiAnalysisEnCreatedAt;
-
+    const createdAt = api.getAiAnalysis(spot, getCurrentLanguageCode())?.createdAt;
     const formatted = date.formatInstant(createdAt, translations.locale());
     if (!formatted) return '';
 
@@ -423,11 +407,10 @@ function getAiAnalysisTimestampHtml(spot) {
 
 // The two sides of this feature name the same spot differently: the route hands
 // over a string (currentSpotId comes straight out of the URL) while the spot
-// object carries a number. Set and Map compare keys by identity, so mixing the two
-// silently loses every lookup - the spinner would never come up. Everything below
-// goes through here first.
-function spotKey(wgId) {
-    return Number(wgId);
+// object carries a number. Both read the same inside this string, which also carries
+// the language: each one is generated, and fails, on its own.
+function analysisKey(wgId) {
+    return `${wgId}:${getCurrentLanguageCode()}`;
 }
 
 // The one breakpoint the whole page splits on: below it the card drops the map,
@@ -438,16 +421,13 @@ function isDesktopLayout() {
 }
 
 function isAiAnalysisGenerating(wgId) {
-    return aiAnalysisGenerating.has(spotKey(wgId));
+    return aiAnalysisGenerating.has(analysisKey(wgId));
 }
 
-// One press writes the analysis in both languages - the language passed on is only
-// the one being read, which is the one whose failure the server reports back. That
-// is what keeps the language switch working for the rest of the day: switching to
-// Polish after generating in English finds the Polish paragraph already there,
-// rather than an English one under a Polish interface.
+// One press writes the analysis in the language on screen, and no other. The key is
+// taken once, up front: the reader may switch languages while the request runs.
 async function requestAiAnalysis(wgId) {
-    const key = spotKey(wgId);
+    const key = analysisKey(wgId);
     if (aiAnalysisGenerating.has(key)) {
         return;
     }
@@ -468,7 +448,7 @@ async function requestAiAnalysis(wgId) {
     } catch (error) {
         console.error('Failed to generate AI analysis:', error);
         aiAnalysisGenerating.delete(key);
-        aiAnalysisErrors.set(key, true);
+        aiAnalysisErrors.add(key);
         if (currentSpot) {
             displaySpot(currentSpot);
         }
@@ -510,7 +490,7 @@ function updateOnDemandGenerationControls(spot) {
             generating: isAiAnalysisGenerating(spot.wgId),
             generatingLabel: translations.t('generatingAiAnalysis'),
             buttonLabel: translations.t('generateAiAnalysisButton'),
-            error: aiAnalysisErrors.has(spotKey(spot.wgId)) ? translations.t('generateAiAnalysisError') : '',
+            error: aiAnalysisErrors.has(analysisKey(spot.wgId)) ? translations.t('generateAiAnalysisError') : '',
             onClick: openAiGenerateModal
         }));
     }
@@ -934,7 +914,7 @@ function updateEmbedDropdownOptionsText(menuId) {
 // Every embed option is a dropdown with the same shape, so the setup, the
 // translation refresh and the selected-state sync all walk the same list. The
 // language one is also driven from outside the dialog: the page language
-// toggle picks the embed language too, so its button has to be re-synced here
+// switch picks the embed language too, so its button has to be re-synced here
 // and not only when it is clicked.
 const embedDropdownConfigs = [
     {
@@ -1001,6 +981,14 @@ function setupEmbedDropdowns() {
     }
 
     embedDropdownsInitialized = true;
+
+    // Each language under its own name, so the options need no translation
+    const languageMenu = document.getElementById('embedLanguageDropdownMenu');
+    if (languageMenu) {
+        languageMenu.innerHTML = LANGUAGES
+            .map(({code, name, flag}) => `<div class="dropdown-option" data-value="${code}">${flag} ${name}</div>`)
+            .join('');
+    }
 
     embedDropdownConfigs.forEach(config => {
         const button = document.getElementById(config.buttonId);
@@ -2953,7 +2941,7 @@ function createSpotCard(spot) {
                 </div>
             `;
         } else {
-            const error = aiAnalysisErrors.get(spotKey(spot.wgId));
+            const error = aiAnalysisErrors.has(analysisKey(spot.wgId));
             aiAnalysisCardHtml = `
                 <div class="ai-analysis-card">
                     <div class="ai-analysis-generate">
@@ -3347,6 +3335,8 @@ function initTheme() {
 
 // Update all UI translations
 function updateUITranslations() {
+    appShell.updateLanguageSwitch();
+
     // Update app info modal
     const appInfoModalTitle = document.getElementById('appInfoModalTitle');
     if (appInfoModalTitle) {
@@ -3480,37 +3470,24 @@ function initLanguage() {
     currentLanguage = savedLang;
     embedLanguageSelection = savedLang;
 
-    const languageToggle = document.getElementById('languageToggle');
-    const langCode = document.getElementById('langCode');
-
-    // Update UI translations on init
     updateUITranslations();
 
-    if (languageToggle && langCode) {
-        langCode.textContent = savedLang.toUpperCase();
-        appShell.updateLanguageSwitch(savedLang);
+    appShell.setupLanguageSwitch(newLang => {
+        currentLanguage = newLang;
+        embedLanguageSelection = newLang;
 
-        languageToggle.addEventListener('click', () => {
-            // Toggle between EN and PL only
-            const newLang = currentLanguage === 'en' ? 'pl' : 'en';
+        updateUITranslations();
 
-            currentLanguage = newLang;
-            embedLanguageSelection = newLang;
-            langCode.textContent = newLang.toUpperCase();
-            appShell.updateLanguageSwitch(newLang);
-            state.setLanguage(newLang);
+        // An open analysis is in the language just left behind
+        closeAIModal();
 
-            // Update UI translations
-            updateUITranslations();
+        // Reload the spot to apply translations
+        if (currentSpot) {
+            displaySpot(currentSpot);
+        }
 
-            // Reload the spot to apply translations
-            if (currentSpot) {
-                displaySpot(currentSpot);
-            }
-
-            updateEmbedCode();
-        });
-    }
+        updateEmbedCode();
+    });
 }
 
 // ============================================================================
@@ -3950,6 +3927,7 @@ document.addEventListener('DOMContentLoaded', async function () {
     appShell.renderModals();
 
     initTheme();
+    await translations.loadLanguage(state.getLanguage());
     initLanguage();
     setupModals();
     setupEmbedModal();

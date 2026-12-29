@@ -6,6 +6,7 @@ import * as date from '../common/date.js';
 import * as api from '../common/api.js';
 import * as routing from '../common/routing.js';
 import * as state from '../common/state.js';
+import { setupLanguageSelect } from '../common/languageSelect.js';
 
 // ============================================================================
 // GLOBAL STATE
@@ -21,7 +22,7 @@ let currentLanguage = 'en';
 // ============================================================================
 
 function t(key) {
-    return translations.translations[currentLanguage]?.[key] || key;
+    return translations.translations[currentLanguage]?.[key] || translations.translations.en[key] || key;
 }
 
 // ============================================================================
@@ -214,15 +215,11 @@ function initTheme() {
 
 function initLanguage() {
     const savedLang = state.getLanguage(true); // isTvMode = true
-    const languageToggle = document.getElementById('tvLanguageToggle');
-    const langCode = document.getElementById('tvLangCode');
 
     function updateLanguageUI(lang) {
         currentLanguage = lang;
 
-        if (langCode) {
-            langCode.textContent = lang.toUpperCase();
-        }
+        document.documentElement.lang = lang;
 
         // Re-render the current spot with new language
         if (currentSpot) {
@@ -233,14 +230,10 @@ function initLanguage() {
     // Set initial language
     updateLanguageUI(savedLang);
 
-    // Language toggle event
-    if (languageToggle) {
-        languageToggle.addEventListener('click', () => {
-            const newLang = currentLanguage === 'en' ? 'pl' : 'en';
-            state.setLanguage(newLang, true); // isTvMode = true
-            updateLanguageUI(newLang);
-        });
-    }
+    setupLanguageSelect(document.getElementById('tvLanguageToggle'), updateLanguageUI, {
+        isTvMode: true,
+        buttonClass: 'tv-theme-toggle'
+    });
 }
 
 // ============================================================================
@@ -296,8 +289,9 @@ async function setupTvView() {
 // START APPLICATION
 // ============================================================================
 
-document.addEventListener('DOMContentLoaded', function () {
+document.addEventListener('DOMContentLoaded', async function () {
     initTheme();
+    await translations.loadLanguage(state.getLanguage(true)); // isTvMode = true
     initLanguage();
     setupTvView();
 });

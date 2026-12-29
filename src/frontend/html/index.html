@@ -142,7 +142,7 @@
                 <li>Country-based filtering and spot search functionality</li>
                 <li>Favorites system for quick access to your preferred kite spots</li>
                 <li>Dark and light theme support with automatic system preference detection</li>
-                <li>Multi-language support (English, Polish, German, Spanish, Portuguese, French, Italian, Dutch, Czech)</li>
+                <li>Multi-language support (English, Polish, German, Spanish, Portuguese, Italian, French, Danish, Swedish, Dutch, Czech, Norwegian, Greek, Croatian, Estonian)</li>
                 <li>Responsive design optimized for mobile, tablet, and desktop devices</li>
                 <li>Custom spot ordering with drag-and-drop functionality</li>
                 <li>Direct links to Windguru, Windfinder, ICM forecasts, webcams, and location maps</li>
@@ -327,17 +327,8 @@
                  buttons here at <=929px; on desktop they live in #sideMenu -->
             <div class="header-icons" id="headerIcons"></div>
             <span class="header-stats" id="headerStats"></span>
-            <button class="theme-toggle" id="languageToggle" title="Change language" data-lang="en">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
-                <!-- Desktop: both languages on screen at once, the one in use
-                     filled. Hidden in the mobile drawer, where the globe above
-                     plus the code below is the whole control. -->
-                <span class="lang-track" aria-hidden="true">
-                    <span class="lang-option" data-lang="en">EN</span>
-                    <span class="lang-option" data-lang="pl">PL</span>
-                </span>
-                <span id="langCode">EN</span>
-            </button>
+            <!-- Filled by languageSelect.js -->
+            <div class="language-select" id="languageToggle"></div>
             <div class="search-container" id="searchContainer">
                 <input type="text"
                        class="search-input"

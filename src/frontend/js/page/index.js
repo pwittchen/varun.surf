@@ -380,14 +380,6 @@ function initTheme() {
 // ============================================================================
 
 function initLanguage() {
-    const savedLanguage = state.getLanguage();
-    const languageToggle = document.getElementById('languageToggle');
-
-    function updateLanguageUI(lang) {
-        // Update all UI elements with translations
-        updateUITranslations();
-    }
-
     function updateUITranslations() {
         // Update page title with current country
         updatePageTitle(state.getSelectedCountry());
@@ -413,17 +405,7 @@ function initLanguage() {
             liveStationsFilter.title = translations.t('liveStationsOnly');
         }
 
-        if (languageToggle) {
-            languageToggle.title = translations.t('languageToggleTooltip');
-        }
-
-        // Update language code text
-        const langCode = document.getElementById('langCode');
-        if (langCode) {
-            langCode.textContent = translations.t('langCode');
-        }
-
-        appShell.updateLanguageSwitch(state.getLanguage());
+        appShell.updateLanguageSwitch();
 
         // Update "All" in the dropdown if selected
         if (globalWeatherData.length > 0) {
@@ -556,15 +538,8 @@ function initLanguage() {
     }
 
     // Set initial language and update UI
-    updateLanguageUI(savedLanguage);
-
-    // Language toggle event
-    languageToggle.addEventListener('click', () => {
-        const currentLang = state.getLanguage();
-        const newLang = currentLang === 'en' ? 'pl' : 'en';
-        state.setLanguage(newLang);
-        updateLanguageUI(newLang);
-    });
+    updateUITranslations();
+    appShell.setupLanguageSwitch(updateUITranslations);
 }
 
 // ============================================================================
@@ -1036,9 +1011,9 @@ function closeAppInfoModal() {
 
 function openAIModal(spotName) {
     const spot = globalWeatherData.find(spot => spot.name === spotName);
-    const aiAnalysis = state.getLanguage() === 'pl' ? spot.aiAnalysisPl : spot.aiAnalysisEn;
+    const aiAnalysis = api.getAiAnalysis(spot, state.getLanguage());
 
-    if (!spot || !aiAnalysis) return;
+    if (!aiAnalysis) return;
 
     const modalSpotName = document.getElementById('modalSpotName');
     const aiAnalysisContent = document.getElementById('aiAnalysisContent');
@@ -1046,14 +1021,13 @@ function openAIModal(spotName) {
 
     // When it was written, in the reader's own time zone: the analysis is held for
     // 24 hours while the forecast under it is refreshed every 3, so its age is part
-    // of how much of it still holds. Left out when the spot carries no timestamp.
-    const createdAt = state.getLanguage() === 'pl' ? spot.aiAnalysisPlCreatedAt : spot.aiAnalysisEnCreatedAt;
-    const generatedAt = date.formatInstant(createdAt, translations.locale());
+    // of how much of it still holds.
+    const generatedAt = date.formatInstant(aiAnalysis.createdAt, translations.locale());
 
     modalSpotName.textContent = `${translations.t('aiAnalysisTitle')} - ${spotName}`;
     aiAnalysisContent.innerHTML = generatedAt
-        ? `${aiAnalysis.trim()}<div class="ai-analysis-timestamp">${translations.t('aiAnalysisGeneratedAt')} ${generatedAt}</div>`
-        : aiAnalysis.trim();
+        ? `${aiAnalysis.text.trim()}<div class="ai-analysis-timestamp">${translations.t('aiAnalysisGeneratedAt')} ${generatedAt}</div>`
+        : aiAnalysis.text.trim();
     aiModalDisclaimer.textContent = translations.t('aiDisclaimer');
 
     modals.openModal('aiModal');
@@ -1261,7 +1235,7 @@ function buildExternalLinks(spot) {
                     ${spot.icmUrl ? `<a href="${spot.icmUrl}" target="_blank" class="external-link">ICM</a>` : ''}
                     ${spot.webcamUrl ? `<a href="${spot.webcamUrl}" target="_blank" class="external-link webcam-link">${translations.t('camLinkLabel')}</a>` : ''}
                     ${spot.locationUrl ? `<a href="${spot.locationUrl}" target="_blank" class="external-link location-link">${translations.t('mapLinkLabel')}</a>` : ''}
-                    ${(state.getLanguage() === 'pl' ? spot.aiAnalysisPl : spot.aiAnalysisEn) ? `<span class="external-link ai-link" onclick="openAIModal('${spot.name}')">AI</span>` : ''}
+                    ${api.getAiAnalysis(spot, state.getLanguage()) ? `<span class="external-link ai-link" onclick="openAIModal('${spot.name}')">AI</span>` : ''}
                 </div>
             `;
 }
@@ -4020,12 +3994,13 @@ window.openMapSidePeek = openMapSidePeek;
 // MAIN INITIALIZATION
 // ============================================================================
 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
     // The sidebar and its modals are shared markup; everything below wires them up
     appShell.renderSidebar();
     appShell.renderModals();
 
     initTheme();
+    await translations.loadLanguage(state.getLanguage());
     initLanguage();
     setupHeaderTitle();
     setupDropdown();

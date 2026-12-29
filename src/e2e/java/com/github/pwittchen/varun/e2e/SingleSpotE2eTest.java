@@ -2,9 +2,13 @@ package com.github.pwittchen.varun.e2e;
 
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
+import com.microsoft.playwright.Route;
 import com.microsoft.playwright.options.WaitForSelectorState;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+
+import java.util.ArrayList;
+import java.util.List;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -377,6 +381,44 @@ class SingleSpotE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should write the AI analysis only in the language of the page")
+    void shouldWriteAiAnalysisOnlyInTheLanguageOfThePage() {
+        // Answered here rather than by the server: a real generation is a paid call
+        List<String> requested = new ArrayList<>();
+        page.route("**/api/v1/spots/*/analysis*", route -> {
+            requested.add(route.request().url().replaceAll(".*\\?", ""));
+            String spot = page.request().get(route.request().url().replaceAll("/analysis.*", "")).text();
+            route.fulfill(new Route.FulfillOptions()
+                    .setContentType("application/json")
+                    .setBody("{\"aiAnalyses\":{\"en\":{\"text\":\"English analysis\","
+                            + "\"createdAt\":\"2026-01-01T12:00:00Z\"}}," + spot.substring(1)));
+        });
+
+        navigateToSpotPage();
+        waitForSpotToLoad();
+        page.locator("#generateAiAnalysisButton").click();
+        page.locator("#aiGenerateModalConfirm").click();
+
+        Locator analysis = page.locator(".ai-analysis-card .ai-analysis");
+        analysis.waitFor();
+        assertThat(analysis.textContent()).contains("English analysis");
+        assertThat(requested).containsExactly("language=en");
+
+        // in another language the page looks as if there were no analysis
+        page.locator("#settingsToggle").click();
+        page.locator("#languageToggle .language-button").click();
+        page.locator("#languageToggle [data-value='de']").click();
+        page.locator("#generateAiAnalysisButton").waitFor();
+        assertThat(analysis.count()).isEqualTo(0);
+
+        // and the first one is still there after switching back
+        page.locator("#languageToggle .language-button").click();
+        page.locator("#languageToggle [data-value='en']").click();
+        analysis.waitFor();
+        assertThat(requested).hasSize(1);
+    }
+
+    @Test
     @DisplayName("Should explain that a spot does not exist and link back to the list")
     void shouldExplainThatASpotDoesNotExist() {
         page.navigate(BASE_URL + "/spot/99999999");
@@ -395,19 +437,15 @@ class SingleSpotE2eTest extends BaseE2eTest {
         navigateToSpotPage();
         waitForPageLoad();
 
-        Locator languageToggle = page.locator("#languageToggle");
-        Locator langCode = page.locator("#langCode");
-
-        String initialLang = langCode.textContent();
-
+        Locator hints = page.locator("#settingsToggle .settings-hints");
+        assertThat(hints.isVisible()).isTrue();
         page.locator("#settingsToggle").click();
-        languageToggle.click();
-        page.waitForTimeout(1000);
+        assertThat(hints.isVisible()).isFalse();
+        page.locator("#languageToggle .language-button").click();
+        page.locator("#languageToggle [data-value='de']").click();
+        page.waitForFunction("document.documentElement.lang === 'de'");
 
-        String newLang = langCode.textContent();
-        assertThat(newLang).isNotEqualTo(initialLang);
-        // The desktop switch fills the half of the language in use, so the two
-        // have to agree on which one that is
-        assertThat(languageToggle.getAttribute("data-lang")).isEqualTo(newLang.toLowerCase());
+        assertThat(page.locator("#languageToggle .language-code").textContent()).isEqualTo("DE");
+        assertThat(page.locator("#settingsLanguageLabel").textContent()).isEqualTo("Sprache");
     }
 }

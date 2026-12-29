@@ -242,8 +242,8 @@ function renderAll() {
 // INITIALIZATION
 // ============================================================================
 
-document.addEventListener('DOMContentLoaded', () => {
-    toolsPage.setup({ onLanguageChange: renderAll });
+document.addEventListener('DOMContentLoaded', async () => {
+    await toolsPage.setup({ onLanguageChange: renderAll });
 
     // Initial load
     refreshStatus();

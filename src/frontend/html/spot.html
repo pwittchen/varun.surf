@@ -41,17 +41,8 @@
                  buttons here at <=929px; on desktop they live in #sideMenu -->
             <div class="header-icons" id="headerIcons"></div>
 
-            <button class="theme-toggle" id="languageToggle" title="Change language" data-lang="en">
-                <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
-                <!-- Desktop: both languages on screen at once, the one in use
-                     filled. Hidden in the mobile drawer, where the globe above
-                     plus the code below is the whole control. -->
-                <span class="lang-track" aria-hidden="true">
-                    <span class="lang-option" data-lang="en">EN</span>
-                    <span class="lang-option" data-lang="pl">PL</span>
-                </span>
-                <span id="langCode">EN</span>
-            </button>
+            <!-- Filled by languageSelect.js -->
+            <div class="language-select" id="languageToggle"></div>
 
             <!-- Jump to another spot without going back to the list. Desktop
                  only: hidden by CSS on the drawer layout, where the header has
@@ -203,8 +194,7 @@
                             <span class="dropdown-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
                         </button>
                         <div class="dropdown-menu" id="embedLanguageDropdownMenu" role="listbox">
-                            <div class="dropdown-option selected" data-value="en" data-label-key="embedLanguageEnLabel">English</div>
-                            <div class="dropdown-option" data-value="pl" data-label-key="embedLanguagePlLabel">Polish</div>
+                            <!-- Filled from languages.js -->
                         </div>
                     </div>
 
