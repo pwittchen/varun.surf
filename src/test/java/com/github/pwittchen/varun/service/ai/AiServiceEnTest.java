@@ -58,6 +58,21 @@ class AiServiceEnTest {
     }
 
     @Test
+    void shouldAskForAnAnswerInAnotherLanguage() {
+        // given
+        mockChatResponse("KI-Analyse");
+
+        // when
+        var result = aiServiceEn.fetchAiAnalysisIn(
+                AnalysisLanguage.DE, createSpot("Hel", "Poland"), createHourlyForecast());
+
+        // then
+        StepVerifier.create(result).expectNext("KI-Analyse").verifyComplete();
+        verify(requestSpec).user((String) argThat(prompt ->
+                prompt.toString().contains("Write the whole answer in German")));
+    }
+
+    @Test
     void shouldReturnEmptyWhenSpotNameIsEmpty() {
         // given
         var spot = createSpot("", "Poland");

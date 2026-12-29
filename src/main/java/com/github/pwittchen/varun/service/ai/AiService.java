@@ -46,6 +46,13 @@ public abstract class AiService {
      *               gets no analysis at all rather than one written from a name
      */
     public Mono<String> fetchAiAnalysis(Spot spot, HourlyForecast hourly) {
+        return fetchAiAnalysis(spot, hourly, "");
+    }
+
+    /**
+     * @param instruction appended to the prompt as it is, e.g. the language to write in
+     */
+    protected Mono<String> fetchAiAnalysis(Spot spot, HourlyForecast hourly, String instruction) {
         if (spot.name().isEmpty() || spot.country().isEmpty()) {
             return Mono.empty();
         }
@@ -55,7 +62,7 @@ public abstract class AiService {
             return Mono.empty();
         }
 
-        String prompt = buildPrompt(spot, rows);
+        String prompt = buildPrompt(spot, rows) + instruction;
 
         // The chunks are collected into one string, so nothing downstream sees the
         // stream: a delay between them only ever added wall-clock time. It cost

@@ -1,9 +1,11 @@
 package com.github.pwittchen.varun.service.ai;
 
+import com.github.pwittchen.varun.model.forecast.HourlyForecast;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.model.spot.SpotInfo;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
+import reactor.core.publisher.Mono;
 
 @Service
 public class AiServiceEn extends AiService {
@@ -72,8 +74,23 @@ public class AiServiceEn extends AiService {
     private static final String COLUMNS_WITHOUT_WAVES =
             "time|wind|gust|dir|temp|rain|cloud|pressure";
 
+    private static final String PROMPT_PART_LANGUAGE = """
+
+            Write the whole answer in %s, in the natural wording kitesurfers use in that
+            language, weekday names included. Keep numbers, units (kts, °C, m, m²) and
+            compass letters (N, NE, E, SE, S, SW, W, NW) exactly as they are above.
+            """;
+
     public AiServiceEn(ChatClient chatClient) {
         super(chatClient);
+    }
+
+    /**
+     * Summarise a spot's conditions in a language that has no prompt of its own: the
+     * English one, with the instruction to answer in that language.
+     */
+    public Mono<String> fetchAiAnalysisIn(AnalysisLanguage language, Spot spot, HourlyForecast hourly) {
+        return fetchAiAnalysis(spot, hourly, String.format(PROMPT_PART_LANGUAGE, language.promptName()));
     }
 
     @Override

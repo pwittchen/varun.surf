@@ -71,17 +71,8 @@
                  -> strategy pattern: WiatrKadyny, Podersdorf, etc.
                  -> updates currentConditions{spotId -> CurrentConditions}
 
-  every 24h -> fetchAiForecastAnalysisEn() + fetchAiForecastAnalysisPl() (if enabled via feature flag)
-                 -> uses StructuredTaskScope with virtual threads (separate scopes for EN and PL)
-                 -> semaphore limits to 16 concurrent requests
-                 -> for each Spot -> getHourlyForecast(wgId) [the spot's hourly forecast]
-                 -> AiServiceEn.fetchAiAnalysis(spot, hourly) + AiServicePl.fetchAiAnalysis(spot, hourly)
-                 -> prompt carries the full hourly forecast (no daily averages),
-                    so the summary names hour ranges instead of whole days
-                 -> hourly for the first 48h, every 3h after that (~72 rows over 5 days)
-                 -> a spot without an hourly forecast is skipped, not summarised from its name
-                 -> Spring AI ChatClient -> OpenAI
-                 -> updates aiAnalysisEn{spotId -> String} and aiAnalysisPl{spotId -> String}
+  (nothing scheduled calls an LLM - the AI analysis is written on request, see the
+   POST /api/v1/spots/{id}/analysis flow below)
 
 [Session Authentication Flow]
   Browser: GET /  →  SessionFilter creates session  →  Set-Cookie: SESSION=abc
@@ -122,14 +113,16 @@
     -> triggers async fetchForecastsForAllModels(id)
     -> returns Mono<Spot>
 
-  POST /api/v1/spots/{id}/analysis?lang=en|pl
-    -> SpotsController.generateAiAnalysis(id, lang)
-    -> AggregatorService.generateAiAnalysisInAllLanguages(id, language)
-    -> AggregatorService.generateAiAnalysis(id, "en") and (id, "pl"), concurrently
+  POST /api/v1/spots/{id}/analysis?language=<code>   (website: one language)
+  POST /api/v1/spots/{id}/analysis?lang=en|pl        (Android app: EN and PL together)
+    -> SpotsController.generateAiAnalysis(id, language, lang)
+    -> AggregatorService.generateAiAnalysis(id, language)
+       or generateAiAnalysisInEnglishAndPolish(id, lang)
        [cached and still inside its 24h -> returned without reaching the model]
-       [otherwise AiServiceEn/AiServicePl over the spot's hourly forecast]
+       [otherwise AiServiceEn/AiServicePl over the spot's hourly forecast; languages
+        other than EN and PL use the English prompt plus the language to answer in]
     -> caches each text and dates it, then re-reads the spot
-    -> returns Mono<Spot> [503 when nothing was written in the requested language]
+    -> returns Mono<Spot> [400 unsupported language, 503 when it could not be written]
 
   POST /api/v1/spots/{id}/icm   (the Android app's button; the web page has none)
     -> SpotsController.generateIcmForecast(id)
@@ -183,8 +176,9 @@ Spot
 ├─ forecastHourly : List<Forecast> (48-hour hourly forecast, GFS or IFS)
 ├─ currentConditions : CurrentConditions
 ├─ currentConditionsHistory : List<CurrentConditions> (12-hour history, 1-min intervals)
-├─ aiAnalysisEn : String (optional, AI-generated forecast summary in English)
-├─ aiAnalysisPl : String (optional, AI-generated forecast summary in Polish)
+├─ aiAnalyses : Map<String, AiAnalysis(text, createdAt)> (by language code, read by the website)
+├─ aiAnalysisEn : String (optional, English summary for the Android app; EN and PL come as a pair or not at all)
+├─ aiAnalysisPl : String (optional, Polish summary for the Android app)
 ├─ aiAnalysisEnCreatedAt : String (optional, ISO-8601 instant the English analysis was written at)
 ├─ aiAnalysisPlCreatedAt : String (optional, ISO-8601 instant the Polish analysis was written at)
 ├─ spotPhotoUrl : String (optional, spot photo from /images/spots/{wgId}.jpg)
@@ -287,7 +281,7 @@ Sponsor
    - ChatClient for AI-powered forecast analysis
    - Enabled via app.feature.ai.forecast.analysis.enabled, model under spring.ai.openai
    - Multi-language support:
-     - AiServiceEn: English prompts and analysis
+     - AiServiceEn: English prompts and analysis, and the other website languages
      - AiServicePl: Polish prompts and analysis
      - Separate caches for each language
    - Generated on demand only (POST /api/v1/spots/{id}/analysis), never on a timer
@@ -321,17 +315,16 @@ Outgoing proxy (optional, OxylabsProxy)
 
 ```
 Backend (Java):
-  - Spot model includes aiAnalysisEn and aiAnalysisPl fields
+  - Spot model includes aiAnalyses, keyed by language code
   - SpotInfo and SpotInfoPL for translated spot descriptions
   - AiServiceEn and AiServicePl with language-specific prompts
-  - Separate scheduled tasks: fetchAiForecastAnalysisEn() and fetchAiForecastAnalysisPl()
-  - Separate in-memory caches: aiAnalysisEn and aiAnalysisPl
+  - AnalysisLanguage lists the website languages; one in-memory cache for each
 
 Frontend (JavaScript):
   - translations.js contains EN and PL strings for all UI elements
   - Language stored in localStorage with key 'language'
   - Dynamic content switching:
-    - AI analysis: displays aiAnalysisEn or aiAnalysisPl based on current language
+    - AI analysis: displays aiAnalyses[language], or the button when there is none
     - Spot info: displays spotInfo or spotInfoPL
     - Modal titles: aiAnalysisTitle
     - Disclaimers: aiDisclaimer
@@ -341,14 +334,15 @@ Frontend (JavaScript):
     - spot.html (single spot view) via js/page/spot.js
 
 Supported Languages:
-  - English (EN) - default
-  - Polish (PL)
+  - Spot descriptions: English (EN) - default, Polish (PL)
+  - Frontend interface: also DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, which show the English descriptions
+  - AI analysis: every interface language, each written on its own request
 
 Translation Pattern:
   - Backend: language-specific service classes with template method pattern
   - Frontend: centralized translations.js with t() function lookup
   - Content selection: ternary operators based on localStorage.getItem('language')
-  - Example: currentLang === 'pl' ? spot.aiAnalysisPl : spot.aiAnalysisEn
+  - Example: currentLang === 'pl' ? spot.spotInfoPL : spot.spotInfo
 ```
 
 ### Deployment/Build
@@ -401,51 +395,39 @@ In-Memory Caches (ConcurrentHashMap):
      - Updated: every 1 minute along with currentConditions
      - Used for: wind trend charts on single spot page
 
-  4. aiAnalysisEn: Map<Integer, String>
-     - Key: spotId (wgId)
-     - Value: AI-generated forecast summary in English
+  4. aiAnalyses: Map<AnalysisLanguage, Map<Integer, GeneratedAnalysis>>
+     - Key: website language, then spotId (wgId)
+     - Value: the analysis and when it was generated (epoch millis), which is what
+       makes it expire
      - Written: on demand, when a visitor presses the button on a spot page
-     - Lifetime: 24 hours, then evicted; validity also checked on read
+     - Lifetime: 24 hours, then evicted hourly; validity also checked on read
      - Conditional: only enabled if feature flag is true
 
-  5. aiAnalysisPl: Map<Integer, String>
-     - Key: spotId (wgId)
-     - Value: AI-generated forecast summary in Polish
-     - Written: on demand, same as the English one but a separate generation
-     - Lifetime: 24 hours, then evicted
-     - Conditional: only enabled if feature flag is true
-
-  5b. aiAnalysisEnCreatedAt / aiAnalysisPlCreatedAt: Map<Integer, Long>
-     - Key: spotId (wgId)
-     - Value: when the analysis was generated (epoch millis)
-     - This is what makes it expire; the hourly eviction sweep reads it, and so
-       does every read of the analysis
-
-  6. locationCoordinates: Map<Integer, Coordinates>
+  5. locationCoordinates: Map<Integer, Coordinates>
      - Key: spotId (wgId)
      - Value: Coordinates (lat, lon)
      - Updated: lazy-loaded on first request
      - Lifetime: persists until application restart
      - Frontend uses coordinates to generate embedded map iframe
 
-  7. spotPhotos: Map<Integer, String>
+  6. spotPhotos: Map<Integer, String>
      - Key: spotId (wgId)
      - Value: URL path to spot photo (/images/spots/{id}.jpg or .png)
      - Loaded: on first spot access, checks classpath resources
      - Lifetime: persists until application restart
 
-  8. hourlyForecastCacheTimestamps: Map<Integer, Long>
+  7. hourlyForecastCacheTimestamps: Map<Integer, Long>
      - Key: spotId (wgId)
      - Value: timestamp (milliseconds)
      - Purpose: prevent redundant multi-model fetches
      - TTL: 3 hours
 
-  9. spots: ConcurrentMap<Integer, Spot>
+  8. spots: ConcurrentMap<Integer, Spot>
      - Loaded once at startup from spots.json
      - Immutable data (name, country, URLs, spotInfo)
      - Enriched on-demand with cached data
 
-  10. forecastModelsLocks: Map<Integer, Object>
+  9. forecastModelsLocks: Map<Integer, Object>
       - Key: spotId (wgId)
       - Value: lock object for synchronizing forecast model fetches
       - Purpose: prevent concurrent fetches for same spot
@@ -522,12 +504,12 @@ Spots:
     - Triggers async discovery of all forecast models if not cached
     - Response: Mono<Spot>
 
+  POST /api/v1/spots/{id}/analysis?language=<code>
+    - The website's call: writes the spot's AI analysis in that one language and
+      answers with the spot carrying it in aiAnalyses; 400 for an unsupported code
   POST /api/v1/spots/{id}/analysis?lang=en|pl
-    - Writes the spot's AI analysis in Polish and English, and answers with the
-      spot carrying both - the page it serves has a language switch, so one
-      language only would leave the other half of it empty until the next day
-    - lang is the language being read: it decides whose failure is reported, the
-      other one is best effort
+    - The Android app's call: writes English and Polish together, 503 when either
+      fails. Its fields (aiAnalysisEn / aiAnalysisPl) are filled only as a pair
     - The only path that spends an LLM call on an analysis; nothing generates one
       in the background
     - A spot whose analysis is still inside its 24 hours is answered from the
@@ -877,7 +859,7 @@ Test Classes:
     - Info modal on spot page
     - Theme toggle on spot page
     - Navigation back to main page via logo
-    - Language toggle (#languageToggle)
+    - Language switch (#languageToggle)
 
   StatusPageE2eTest (8 tests)
     - Status page loading (/status)

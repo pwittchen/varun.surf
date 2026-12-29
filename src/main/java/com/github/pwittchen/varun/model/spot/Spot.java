@@ -13,6 +13,7 @@ import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.LinkedList;
 import java.util.List;
+import java.util.Map;
 
 public record Spot(
         String name,
@@ -42,6 +43,11 @@ public record Spot(
         String aiAnalysisEnCreatedAt,
         @JsonInclude(JsonInclude.Include.NON_EMPTY)
         String aiAnalysisPlCreatedAt,
+        // Every valid analysis by language code, which is what the website reads.
+        // The four fields above are the Android app's: they come as a pair or not
+        // at all, see AggregatorService.
+        @JsonInclude(JsonInclude.Include.NON_EMPTY)
+        Map<String, AiAnalysis> aiAnalyses,
         @JsonInclude(JsonInclude.Include.NON_EMPTY)
         String spotPhotoUrl,
         @JsonInclude(JsonInclude.Include.NON_NULL)
@@ -60,6 +66,7 @@ public record Spot(
         forecast = forecast == null ? new LinkedList<>() : new LinkedList<>(forecast);
         forecastHourly = forecastHourly == null ? new LinkedList<>() : new LinkedList<>(forecastHourly);
         sponsors = sponsors == null ? new LinkedList<>() : new LinkedList<>(sponsors);
+        aiAnalyses = aiAnalyses == null ? Map.of() : Map.copyOf(aiAnalyses);
         availableModels = availableModels == null ? List.of() : List.copyOf(availableModels);
     }
 
@@ -125,6 +132,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -153,6 +161,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -188,6 +197,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 createdAtIso,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -222,6 +232,7 @@ public record Spot(
                 aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 createdAtIso,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -252,6 +263,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -280,6 +292,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -329,6 +342,7 @@ public record Spot(
                 forecastHourly,
                 aiAnalysisEn,
                 aiAnalysisPl,
+                null,
                 null,
                 null,
                 null,
@@ -384,6 +398,7 @@ public record Spot(
                 aiAnalysisPl,
                 null,
                 null,
+                null,
                 spotPhotoUrl,
                 coordinates,
                 spotInfo,
@@ -391,6 +406,35 @@ public record Spot(
                 sponsors,
                 availableModels,
                 lastUpdated
+        );
+    }
+
+    public Spot withAiAnalyses(Map<String, AiAnalysis> aiAnalyses) {
+        return new Spot(
+                this.name,
+                this.country,
+                this.windguruUrl,
+                this.windguruFallbackUrl,
+                this.windfinderUrl,
+                this.icmUrl,
+                this.webcamUrl,
+                this.locationUrl,
+                this.currentConditions,
+                this.currentConditionsHistory,
+                this.forecast,
+                this.forecastHourly,
+                this.aiAnalysisEn,
+                this.aiAnalysisPl,
+                this.aiAnalysisEnCreatedAt,
+                this.aiAnalysisPlCreatedAt,
+                aiAnalyses,
+                this.spotPhotoUrl,
+                this.coordinates,
+                this.spotInfo,
+                this.spotInfoPL,
+                this.sponsors,
+                this.availableModels,
+                this.lastUpdated
         );
     }
 
@@ -412,6 +456,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -440,6 +485,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 coordinates,
                 this.spotInfo,
@@ -468,6 +514,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -496,6 +543,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -524,6 +572,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -552,6 +601,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,
@@ -580,6 +630,7 @@ public record Spot(
                 this.aiAnalysisPl,
                 this.aiAnalysisEnCreatedAt,
                 this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
                 this.spotPhotoUrl,
                 this.coordinates,
                 this.spotInfo,

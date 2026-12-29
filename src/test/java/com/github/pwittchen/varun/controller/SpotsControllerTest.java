@@ -560,15 +560,14 @@ class SpotsControllerTest {
     }
 
     @Test
-    void shouldGenerateAiAnalysisInAllLanguagesAndAnswerWithTheSpot() {
-        // The endpoint writes both languages on one press, so the language switch on
-        // the page it serves keeps working for the rest of the day
+    void shouldGenerateEnglishAndPolishAnalysisForTheAndroidApp() {
+        // Released app versions send `lang` and expect both texts from one press
         Spot spot = createMockSpotWithCompleteData();
         when(aggregatorService.getSpotById(500760)).thenReturn(Optional.of(spot));
-        when(aggregatorService.generateAiAnalysisInAllLanguages(500760, "pl"))
+        when(aggregatorService.generateAiAnalysisInEnglishAndPolish(500760, "pl"))
                 .thenReturn(Mono.just("Polska analiza AI"));
 
-        StepVerifier.create(controller.generateAiAnalysis(500760, "pl"))
+        StepVerifier.create(controller.generateAiAnalysis(500760, null, "pl"))
                 .assertNext(response -> {
                     assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
                     assertThat(response.getBody()).isEqualTo(spot);
@@ -579,22 +578,44 @@ class SpotsControllerTest {
     }
 
     @Test
+    void shouldGenerateAiAnalysisOnlyInTheLanguageOfTheWebsite() {
+        Spot spot = createMockSpotWithCompleteData();
+        when(aggregatorService.getSpotById(500760)).thenReturn(Optional.of(spot));
+        when(aggregatorService.generateAiAnalysis(500760, "de")).thenReturn(Mono.just("KI-Analyse"));
+
+        StepVerifier.create(controller.generateAiAnalysis(500760, "de", "en"))
+                .assertNext(response -> assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK))
+                .verifyComplete();
+
+        verify(aggregatorService, never()).generateAiAnalysisInEnglishAndPolish(anyInt(), anyString());
+    }
+
+    @Test
+    void shouldRejectAnAnalysisInAnUnsupportedLanguage() {
+        StepVerifier.create(controller.generateAiAnalysis(500760, "ja", "en"))
+                .assertNext(response -> assertThat(response.getStatusCode()).isEqualTo(HttpStatus.BAD_REQUEST))
+                .verifyComplete();
+
+        verify(aggregatorService, never()).generateAiAnalysis(anyInt(), anyString());
+    }
+
+    @Test
     void shouldReturn404WhenGeneratingAnAnalysisForUnknownSpot() {
         when(aggregatorService.getSpotById(999999)).thenReturn(Optional.empty());
 
-        StepVerifier.create(controller.generateAiAnalysis(999999, "en"))
+        StepVerifier.create(controller.generateAiAnalysis(999999, null, "en"))
                 .assertNext(response -> assertThat(response.getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND))
                 .verifyComplete();
 
-        verify(aggregatorService, never()).generateAiAnalysisInAllLanguages(anyInt(), anyString());
+        verify(aggregatorService, never()).generateAiAnalysisInEnglishAndPolish(anyInt(), anyString());
     }
 
     @Test
     void shouldReturn503WhenTheAnalysisCouldNotBeWritten() {
         when(aggregatorService.getSpotById(500760)).thenReturn(Optional.of(createMockSpotWithCompleteData()));
-        when(aggregatorService.generateAiAnalysisInAllLanguages(500760, "en")).thenReturn(Mono.empty());
+        when(aggregatorService.generateAiAnalysisInEnglishAndPolish(500760, "en")).thenReturn(Mono.empty());
 
-        StepVerifier.create(controller.generateAiAnalysis(500760, "en"))
+        StepVerifier.create(controller.generateAiAnalysis(500760, null, "en"))
                 .assertNext(response ->
                         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.SERVICE_UNAVAILABLE))
                 .verifyComplete();

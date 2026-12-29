@@ -17,10 +17,11 @@ import com.github.pwittchen.varun.model.live.CurrentConditions;
 import com.github.pwittchen.varun.model.live.filter.CurrentConditionsEmptyFilter;
 import com.github.pwittchen.varun.model.map.Coordinates;
 import com.github.pwittchen.varun.model.sponsor.Sponsor;
+import com.github.pwittchen.varun.model.spot.AiAnalysis;
 import com.github.pwittchen.varun.model.spot.Spot;
-import com.github.pwittchen.varun.service.ai.AiService;
 import com.github.pwittchen.varun.service.ai.AiServiceEn;
 import com.github.pwittchen.varun.service.ai.AiServicePl;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.github.pwittchen.varun.service.forecast.ForecastAverageCalculator;
 import com.github.pwittchen.varun.service.forecast.ForecastService;
 import com.github.pwittchen.varun.service.forecast.IcmForecastService;
@@ -57,9 +58,9 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.List;
-import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
@@ -144,13 +145,9 @@ public class AggregatorService {
     private final ConcurrentMap<Integer, ForecastData> forecastCache;
     private final ConcurrentMap<Integer, CurrentConditions> currentConditions;
     private final ConcurrentMap<Integer, EvictingQueue<CurrentConditions>> currentConditionsHistory;
-    private final ConcurrentMap<Integer, String> aiAnalysisEn;
-    private final ConcurrentMap<Integer, String> aiAnalysisPl;
-    // When each on-demand result was generated, which is what makes it expire. Kept
-    // beside the value rather than inside it so the analysis caches stay plain
-    // strings for everything that only reads them.
-    private final ConcurrentMap<Integer, Long> aiAnalysisEnCreatedAt;
-    private final ConcurrentMap<Integer, Long> aiAnalysisPlCreatedAt;
+    // One cache per language the website speaks, each keyed by spot. All of them exist
+    // from the start, so an analysis in any language always has a place to go.
+    private final Map<AnalysisLanguage, ConcurrentMap<Integer, GeneratedAnalysis>> aiAnalyses;
     private final ConcurrentMap<Integer, Long> hourlyForecastCacheTimestamps;
     private final ConcurrentMap<Integer, Coordinates> locationCoordinates;
     private final ConcurrentMap<Integer, String> spotPhotos;
@@ -204,10 +201,10 @@ public class AggregatorService {
         this.forecastCache = new ConcurrentHashMap<>();
         this.currentConditions = new ConcurrentHashMap<>();
         this.currentConditionsHistory = new ConcurrentHashMap<>();
-        this.aiAnalysisEn = new ConcurrentHashMap<>();
-        this.aiAnalysisPl = new ConcurrentHashMap<>();
-        this.aiAnalysisEnCreatedAt = new ConcurrentHashMap<>();
-        this.aiAnalysisPlCreatedAt = new ConcurrentHashMap<>();
+        this.aiAnalyses = new EnumMap<>(AnalysisLanguage.class);
+        for (AnalysisLanguage language : AnalysisLanguage.values()) {
+            this.aiAnalyses.put(language, new ConcurrentHashMap<>());
+        }
         this.aiAnalysisInFlight = new ConcurrentHashMap<>();
         this.hourlyForecastCacheTimestamps = new ConcurrentHashMap<>();
         this.locationCoordinatesFetchSubscriptions = new ConcurrentHashMap<>();
@@ -457,16 +454,22 @@ public class AggregatorService {
         // the eviction sweep, but a spot read between expiry and the next sweep must
         // not carry it either, or the generate button would stay hidden behind text
         // the frontend already considers stale.
-        var analysisEn = aiAnalysisEn.get(spot.wgId());
-        if (analysisEn != null && hasValidAiAnalysis(spot.wgId(), "en")) {
-            enrichedSpot = enrichedSpot.withAiAnalysisEn(
-                    analysisEn, toIsoTimestamp(aiAnalysisEnCreatedAt.get(spot.wgId())));
+        Map<String, AiAnalysis> analyses = validAnalyses(spot.wgId());
+        if (!analyses.isEmpty()) {
+            enrichedSpot = enrichedSpot.withAiAnalyses(analyses);
         }
 
-        var analysisPl = aiAnalysisPl.get(spot.wgId());
-        if (analysisPl != null && hasValidAiAnalysis(spot.wgId(), "pl")) {
-            enrichedSpot = enrichedSpot.withAiAnalysisPl(
-                    analysisPl, toIsoTimestamp(aiAnalysisPlCreatedAt.get(spot.wgId())));
+        // The Android app reads these two fields and has its analyses written in both
+        // languages at once. Finding only one of them, it shows that one whatever the
+        // reader's language and offers no button to write the other. The website writes
+        // one language at a time, so half a pair is left out here: the app then shows
+        // its button, and a press pays only for the missing half.
+        AiAnalysis english = analyses.get(AnalysisLanguage.EN.code());
+        AiAnalysis polish = analyses.get(AnalysisLanguage.PL.code());
+        if (english != null && polish != null) {
+            enrichedSpot = enrichedSpot
+                    .withAiAnalysisEn(english.text(), english.createdAt())
+                    .withAiAnalysisPl(polish.text(), polish.createdAt());
         }
 
         var spotPhotoUrl = spotPhotos.computeIfAbsent(spot.wgId(), this::loadSpotPhotoPath);
@@ -1157,46 +1160,36 @@ public class AggregatorService {
      * a reloaded page, or a second visitor, from paying for the same paragraph.
      */
     public boolean hasValidAiAnalysis(int wgId, String language) {
-        return isOnDemandEntryValid(aiAnalysisCreatedAt(language).get(wgId));
+        return isOnDemandEntryValid(aiAnalyses.get(analysisLanguage(language)).get(wgId));
     }
 
     /**
-     * Generates one spot's AI analysis in both languages at once, and answers with
+     * Generates one spot's AI analysis in English and Polish at once, and answers with
      * the one written in the language that was asked for.
      *
-     * The two languages are two separate generations - the model writes Polish and
-     * English from two different prompts - but a visitor presses the button once and
-     * then expects the language switch to keep working. Producing only the language
-     * on screen would leave the other half of the switch empty for the rest of the
-     * day, or (worse) showing a paragraph in the language the visitor just switched
-     * away from. So one press buys both.
+     * This is the Android app's contract: it carries both texts and its language can
+     * change without another press. The website asks for one language at a time through
+     * {@link #generateAiAnalysis(int, String)}.
      *
-     * They are generated concurrently, and each goes through {@link
-     * #generateAiAnalysis(int, String)}, so a language already cached from an earlier
-     * press is not written a second time: pressing the button when only the English
-     * one has expired costs one call, not two.
-     *
-     * The requested language decides the outcome. The other one is best effort: if
-     * the model writes the English text and fails on the Polish one, the visitor
-     * still gets what they asked for, and the button comes back for the language
-     * that is missing.
+     * A language that is still cached is not written again. The two succeed or fail
+     * together, because the spot only carries them as a pair; whichever was written is
+     * kept, so another attempt pays for the missing one alone.
      *
      * @return the analysis in the requested language, or an empty Mono when the spot
-     * is unknown, the feature is switched off, or the model returned nothing to say
+     * is unknown, the feature is switched off, or either text could not be written
      */
-    public Mono<String> generateAiAnalysisInAllLanguages(int wgId, String language) {
-        String requested = languageCode(language);
-        String other = isPolish(requested) ? "en" : "pl";
-
-        // Optionals rather than the bare Monos: an empty Mono would make zip discard
-        // the pair wholesale, and a failed Polish generation would then swallow a
-        // perfectly good English one.
+    public Mono<String> generateAiAnalysisInEnglishAndPolish(int wgId, String language) {
+        // Optionals rather than the bare Monos, so that zip waits for both instead of
+        // giving up on the first empty one
         return Mono
                 .zip(
-                        generateAiAnalysis(wgId, requested).map(Optional::of).defaultIfEmpty(Optional.empty()),
-                        generateAiAnalysis(wgId, other).map(Optional::of).defaultIfEmpty(Optional.empty())
+                        generateAiAnalysis(wgId, "en").map(Optional::of).defaultIfEmpty(Optional.empty()),
+                        generateAiAnalysis(wgId, "pl").map(Optional::of).defaultIfEmpty(Optional.empty())
                 )
-                .flatMap(both -> Mono.justOrEmpty(both.getT1()));
+                .filter(both -> both.getT1().isPresent() && both.getT2().isPresent())
+                .map(both -> analysisLanguage(language) == AnalysisLanguage.PL
+                        ? both.getT2().get()
+                        : both.getT1().get());
     }
 
     /**
@@ -1207,9 +1200,7 @@ public class AggregatorService {
      * is returned as it is. Concurrent callers for the same spot and language share
      * a single generation rather than each starting their own.
      *
-     * Callers serving the frontend want {@link #generateAiAnalysisInAllLanguages}
-     * instead - a visitor who can flip the language switch needs both.
-     *
+     * @param language a language code; an unsupported one is read as English
      * @return the analysis, or an empty Mono when the spot is unknown, the feature
      * is switched off, or the model returned nothing to say
      */
@@ -1223,23 +1214,23 @@ public class AggregatorService {
             return Mono.empty();
         }
 
-        ConcurrentMap<Integer, String> cache = aiAnalysisCache(language);
-        if (hasValidAiAnalysis(wgId, language)) {
-            log.info("AI analysis for spot {} ({}) is still valid, serving the cached one", wgId, language);
-            return Mono.justOrEmpty(cache.get(wgId));
+        AnalysisLanguage analysisLanguage = analysisLanguage(language);
+        GeneratedAnalysis cached = aiAnalyses.get(analysisLanguage).get(wgId);
+        if (isOnDemandEntryValid(cached)) {
+            log.info("AI analysis for spot {} ({}) is still valid, serving the cached one",
+                    wgId, analysisLanguage.code());
+            return Mono.just(cached.text());
         }
 
-        String key = wgId + ":" + languageCode(language);
+        String key = wgId + ":" + analysisLanguage.code();
         return aiAnalysisInFlight
-                .computeIfAbsent(key, _ -> generateAiAnalysisOnce(wgId, language)
+                .computeIfAbsent(key, _ -> generateAiAnalysisOnce(wgId, analysisLanguage)
                         .doFinally(_ -> aiAnalysisInFlight.remove(key))
                         .cache());
     }
 
-    private Mono<String> generateAiAnalysisOnce(int wgId, String language) {
-        AiService aiService = isPolish(language) ? aiServicePl : aiServiceEn;
-        ConcurrentMap<Integer, String> cache = aiAnalysisCache(language);
-        String languageCode = languageCode(language);
+    private Mono<String> generateAiAnalysisOnce(int wgId, AnalysisLanguage language) {
+        String languageCode = language.code();
         AtomicLong startedAt = new AtomicLong();
 
         return Mono
@@ -1251,7 +1242,11 @@ public class AggregatorService {
                     // what lets the summary name hours instead of days.
                     HourlyForecast hourly = getHourlyForecast(wgId)
                             .orElseGet(() -> new HourlyForecast(wgId, List.of()));
-                    return aiService.fetchAiAnalysis(spot, hourly);
+                    return switch (language) {
+                        case EN -> aiServiceEn.fetchAiAnalysis(spot, hourly);
+                        case PL -> aiServicePl.fetchAiAnalysis(spot, hourly);
+                        default -> aiServiceEn.fetchAiAnalysisIn(language, spot, hourly);
+                    };
                 })
                 .subscribeOn(Schedulers.boundedElastic())
                 .doOnSubscribe(_ -> {
@@ -1261,8 +1256,8 @@ public class AggregatorService {
                 })
                 .filter(analysis -> analysis != null && !analysis.isBlank())
                 .doOnNext(analysis -> {
-                    cache.put(wgId, analysis);
-                    aiAnalysisCreatedAt(language).put(wgId, System.currentTimeMillis());
+                    aiAnalyses.get(language)
+                            .put(wgId, new GeneratedAnalysis(analysis, System.currentTimeMillis()));
                     log.info("AI analysis for spot {} ({}) generated", wgId, languageCode);
                     metricsService.incrementAiAnalysisSuccessCounter();
                 })
@@ -1318,23 +1313,18 @@ public class AggregatorService {
      */
     @Scheduled(fixedRate = ON_DEMAND_EVICTION_INTERVAL_MS, initialDelay = ON_DEMAND_EVICTION_INTERVAL_MS)
     public void evictExpiredOnDemandData() {
-        int analyses = evictExpiredAnalyses(aiAnalysisEn, aiAnalysisEnCreatedAt)
-                + evictExpiredAnalyses(aiAnalysisPl, aiAnalysisPlCreatedAt);
+        int analyses = aiAnalyses.values().stream().mapToInt(this::evictExpiredAnalyses).sum();
 
         if (analyses > 0) {
             log.info("Evicted {} expired AI analyses", analyses);
         }
     }
 
-    private int evictExpiredAnalyses(
-            ConcurrentMap<Integer, String> cache,
-            ConcurrentMap<Integer, Long> createdAt
-    ) {
+    private int evictExpiredAnalyses(ConcurrentMap<Integer, GeneratedAnalysis> cache) {
         int evicted = 0;
-        for (Integer wgId : List.copyOf(createdAt.keySet())) {
-            if (!isOnDemandEntryValid(createdAt.get(wgId))) {
-                createdAt.remove(wgId);
-                cache.remove(wgId);
+        for (Map.Entry<Integer, GeneratedAnalysis> entry : cache.entrySet()) {
+            // Two-argument remove: an analysis rewritten in the meantime stays
+            if (!isOnDemandEntryValid(entry.getValue()) && cache.remove(entry.getKey(), entry.getValue())) {
                 evicted++;
             }
         }
@@ -1342,33 +1332,36 @@ public class AggregatorService {
     }
 
     /**
-     * The generation time as an ISO-8601 instant, which is what the spot carries to
-     * the frontend. An instant rather than a formatted date on purpose: the server
-     * runs in one time zone and its visitors read in several, so the formatting is
-     * left to the browser that knows which one it is in.
+     * The spot's analyses that are still valid, by language code. The generation time
+     * travels as an ISO-8601 instant rather than a formatted date: the server runs in
+     * one time zone and its visitors read in several, so the formatting is left to the
+     * browser that knows which one it is in.
      */
-    private static String toIsoTimestamp(Long createdAtMs) {
-        return createdAtMs == null ? null : Instant.ofEpochMilli(createdAtMs).toString();
+    private Map<String, AiAnalysis> validAnalyses(int wgId) {
+        Map<String, AiAnalysis> valid = new HashMap<>();
+        aiAnalyses.forEach((language, cache) -> {
+            GeneratedAnalysis analysis = cache.get(wgId);
+            if (isOnDemandEntryValid(analysis)) {
+                valid.put(language.code(), new AiAnalysis(
+                        analysis.text(), Instant.ofEpochMilli(analysis.createdAtMs()).toString()));
+            }
+        });
+        return valid;
     }
 
-    private boolean isOnDemandEntryValid(Long createdAtMs) {
-        return createdAtMs != null && System.currentTimeMillis() - createdAtMs < ON_DEMAND_TTL_MS;
+    private static boolean isOnDemandEntryValid(GeneratedAnalysis analysis) {
+        return analysis != null && System.currentTimeMillis() - analysis.createdAtMs() < ON_DEMAND_TTL_MS;
     }
 
-    private static boolean isPolish(String language) {
-        return language != null && language.toLowerCase(Locale.ROOT).startsWith("pl");
+    private static AnalysisLanguage analysisLanguage(String language) {
+        return AnalysisLanguage.fromTag(language).orElse(AnalysisLanguage.EN);
     }
 
-    private static String languageCode(String language) {
-        return isPolish(language) ? "pl" : "en";
-    }
-
-    private ConcurrentMap<Integer, String> aiAnalysisCache(String language) {
-        return isPolish(language) ? aiAnalysisPl : aiAnalysisEn;
-    }
-
-    private ConcurrentMap<Integer, Long> aiAnalysisCreatedAt(String language) {
-        return isPolish(language) ? aiAnalysisPlCreatedAt : aiAnalysisEnCreatedAt;
+    /**
+     * An analysis as it is cached, with the time it was generated at, which is what
+     * makes it expire.
+     */
+    record GeneratedAnalysis(String text, long createdAtMs) {
     }
 
     private static <T> StructuredTaskScope<T, Void> openScope(String name) {

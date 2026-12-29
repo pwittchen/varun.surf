@@ -14,6 +14,7 @@ import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.data.spots.SpotsDataProvider;
 import com.github.pwittchen.varun.service.ai.AiServiceEn;
 import com.github.pwittchen.varun.service.ai.AiServicePl;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.github.pwittchen.varun.service.forecast.IcmForecastService;
 import com.github.pwittchen.varun.service.live.CurrentConditionsService;
 import com.github.pwittchen.varun.service.forecast.ForecastService;
@@ -675,12 +676,9 @@ class AggregatorServiceTest {
         assertThat(analysis).isEqualTo("AI analysis result");
         assertThat(aggregatorService.hasValidAiAnalysis(123, "en")).isTrue();
 
-        @SuppressWarnings("unchecked")
-        var cache = (Map<Integer, String>) ReflectionTestUtils.getField(aggregatorService, "aiAnalysisEn");
-        assertThat(cache.get(123)).isEqualTo("AI analysis result");
-
         // and the spot carries it
-        assertThat(aggregatorService.getSpots().get(0).aiAnalysisEn()).isEqualTo("AI analysis result");
+        assertThat(aggregatorService.getSpots().get(0).aiAnalyses().get("en").text())
+                .isEqualTo("AI analysis result");
     }
 
     @Test
@@ -724,7 +722,8 @@ class AggregatorServiceTest {
         assertThat(aggregatorService.hasValidAiAnalysis(123, "pl")).isTrue();
         assertThat(aggregatorService.hasValidAiAnalysis(123, "en")).isFalse();
         verify(aiServiceEn, never()).fetchAiAnalysis(any(), any());
-        assertThat(aggregatorService.getSpots().get(0).aiAnalysisPl()).isEqualTo("Analiza AI");
+        assertThat(aggregatorService.getSpots().get(0).aiAnalyses().keySet()).containsExactly("pl");
+        assertThat(aggregatorService.getSpots().get(0).aiAnalyses().get("pl").text()).isEqualTo("Analiza AI");
     }
 
     @Test
@@ -782,22 +781,72 @@ class AggregatorServiceTest {
         aggregatorService.generateAiAnalysis(123, "en").block();
 
         // when - the analysis is backdated past its 24 hour lifetime
-        @SuppressWarnings("unchecked")
-        var createdAt = (Map<Integer, Long>)
-                ReflectionTestUtils.getField(aggregatorService, "aiAnalysisEnCreatedAt");
-        createdAt.put(123, System.currentTimeMillis() - Duration.ofHours(25).toMillis());
+        var cache = analysisCache(AnalysisLanguage.EN);
+        cache.put(123, new AggregatorService.GeneratedAnalysis(
+                "AI analysis result", System.currentTimeMillis() - Duration.ofHours(25).toMillis()));
 
         // then - the spot stops carrying it even before the eviction sweep runs
         assertThat(aggregatorService.hasValidAiAnalysis(123, "en")).isFalse();
-        assertThat(aggregatorService.getSpots().get(0).aiAnalysisEn()).isNull();
+        assertThat(aggregatorService.getSpots().get(0).aiAnalyses()).isEmpty();
 
         // and the sweep clears it out
         aggregatorService.evictExpiredOnDemandData();
-
-        @SuppressWarnings("unchecked")
-        var cache = (Map<Integer, String>) ReflectionTestUtils.getField(aggregatorService, "aiAnalysisEn");
         assertThat(cache).doesNotContainKey(123);
-        assertThat(createdAt).doesNotContainKey(123);
+    }
+
+    @SuppressWarnings("unchecked")
+    private Map<Integer, AggregatorService.GeneratedAnalysis> analysisCache(AnalysisLanguage language) {
+        var caches = (Map<AnalysisLanguage, Map<Integer, AggregatorService.GeneratedAnalysis>>)
+                ReflectionTestUtils.getField(aggregatorService, "aiAnalyses");
+        return caches.get(language);
+    }
+
+    @Test
+    void shouldHoldAnAnalysisInEveryLanguageOfTheWebsite() {
+        // given
+        var spot = createTestSpot(123, "Test Spot");
+        ReflectionTestUtils.setField(aggregatorService, "aiForecastAnalysisEnabled", true);
+
+        when(spotsDataProvider.getSpots()).thenReturn(Flux.just(spot));
+        when(aiServiceEn.fetchAiAnalysis(any(), any())).thenReturn(Mono.just("Analysis in EN"));
+        when(aiServicePl.fetchAiAnalysis(any(), any())).thenReturn(Mono.just("Analysis in PL"));
+        when(aiServiceEn.fetchAiAnalysisIn(any(), any(), any()))
+                .thenAnswer(call -> Mono.just("Analysis in " + call.getArgument(0)));
+
+        aggregatorService.init();
+        awaitSpotsLoaded(1);
+
+        // when
+        for (AnalysisLanguage language : AnalysisLanguage.values()) {
+            aggregatorService.generateAiAnalysis(123, language.code()).block();
+        }
+
+        // then - each one is kept beside the others
+        var analyses = aggregatorService.getSpots().get(0).aiAnalyses();
+        assertThat(analyses).hasSize(AnalysisLanguage.values().length);
+        for (AnalysisLanguage language : AnalysisLanguage.values()) {
+            assertThat(analyses.get(language.code()).text()).isEqualTo("Analysis in " + language);
+        }
+    }
+
+    @Test
+    void shouldNotGiveTheAndroidAppHalfOfItsPair() {
+        // given - the website wrote English only
+        var spot = createTestSpot(123, "Test Spot");
+        ReflectionTestUtils.setField(aggregatorService, "aiForecastAnalysisEnabled", true);
+
+        when(spotsDataProvider.getSpots()).thenReturn(Flux.just(spot));
+        when(aiServiceEn.fetchAiAnalysis(any(), any())).thenReturn(Mono.just("English AI analysis"));
+
+        aggregatorService.init();
+        awaitSpotsLoaded(1);
+        aggregatorService.generateAiAnalysis(123, "en").block();
+
+        // then - the app would show it to a Polish reader with no way to get a Polish one
+        var enriched = aggregatorService.getSpots().get(0);
+        assertThat(enriched.aiAnalyses().keySet()).containsExactly("en");
+        assertThat(enriched.aiAnalysisEn()).isNull();
+        assertThat(enriched.aiAnalysisEnCreatedAt()).isNull();
     }
 
     @Test
@@ -853,14 +902,6 @@ class AggregatorServiceTest {
         aggregatorService.generateAiAnalysis(123, "pl").block();
 
         // then
-        @SuppressWarnings("unchecked")
-        var cacheEn = (Map<Integer, String>) ReflectionTestUtils.getField(aggregatorService, "aiAnalysisEn");
-        @SuppressWarnings("unchecked")
-        var cachePl = (Map<Integer, String>) ReflectionTestUtils.getField(aggregatorService, "aiAnalysisPl");
-
-        assertThat(cacheEn.get(123)).isEqualTo("English AI analysis");
-        assertThat(cachePl.get(123)).isEqualTo("Polska analiza AI");
-
         var enriched = aggregatorService.getSpots().get(0);
         assertThat(enriched.aiAnalysisEn()).isEqualTo("English AI analysis");
         assertThat(enriched.aiAnalysisPl()).isEqualTo("Polska analiza AI");
@@ -884,7 +925,7 @@ class AggregatorServiceTest {
         var before = Instant.now().truncatedTo(ChronoUnit.MILLIS);
 
         // when
-        aggregatorService.generateAiAnalysisInAllLanguages(123, "en").block();
+        aggregatorService.generateAiAnalysisInEnglishAndPolish(123, "en").block();
 
         // then - an instant the browser can format, taken at generation time
         var enriched = aggregatorService.getSpots().get(0);
@@ -921,10 +962,10 @@ class AggregatorServiceTest {
         aggregatorService.init();
         awaitSpotsLoaded(1);
 
-        // when - one press, made while reading the page in Polish
-        var analysis = aggregatorService.generateAiAnalysisInAllLanguages(123, "pl").block();
+        // when - one press in the app, made while reading in Polish
+        var analysis = aggregatorService.generateAiAnalysisInEnglishAndPolish(123, "pl").block();
 
-        // then - the reader gets Polish, and the language switch has English waiting
+        // then - the app gets Polish, and has English waiting for a language change
         assertThat(analysis).isEqualTo("Polska analiza AI");
         assertThat(aggregatorService.hasValidAiAnalysis(123, "pl")).isTrue();
         assertThat(aggregatorService.hasValidAiAnalysis(123, "en")).isTrue();
@@ -949,7 +990,7 @@ class AggregatorServiceTest {
         aggregatorService.generateAiAnalysis(123, "en").block();
 
         // when
-        var analysis = aggregatorService.generateAiAnalysisInAllLanguages(123, "en").block();
+        var analysis = aggregatorService.generateAiAnalysisInEnglishAndPolish(123, "en").block();
 
         // then - only the missing language costs a call
         assertThat(analysis).isEqualTo("English AI analysis");
@@ -958,32 +999,8 @@ class AggregatorServiceTest {
     }
 
     @Test
-    void shouldServeTheRequestedLanguageWhenTheOtherOneFails() {
-        // given - the Polish generation is the one that breaks
-        var spot = createTestSpot(123, "Test Spot");
-        ReflectionTestUtils.setField(aggregatorService, "aiForecastAnalysisEnabled", true);
-
-        when(spotsDataProvider.getSpots()).thenReturn(Flux.just(spot));
-        when(aiServiceEn.fetchAiAnalysis(any(), any())).thenReturn(Mono.just("English AI analysis"));
-        when(aiServicePl.fetchAiAnalysis(any(), any()))
-                .thenReturn(Mono.error(new RuntimeException("model unavailable")));
-
-        aggregatorService.init();
-        awaitSpotsLoaded(1);
-
-        // when
-        var analysis = aggregatorService.generateAiAnalysisInAllLanguages(123, "en").block();
-
-        // then - the reader still gets what they asked for, and Polish stays missing
-        // so its own button comes back rather than showing them English
-        assertThat(analysis).isEqualTo("English AI analysis");
-        assertThat(aggregatorService.hasValidAiAnalysis(123, "en")).isTrue();
-        assertThat(aggregatorService.hasValidAiAnalysis(123, "pl")).isFalse();
-    }
-
-    @Test
-    void shouldReportNothingWhenTheRequestedLanguageFails() {
-        // given - the language being read is the one that breaks
+    void shouldReportNothingWhenEitherLanguageOfThePairFails() {
+        // given - one of the two breaks
         var spot = createTestSpot(123, "Test Spot");
         ReflectionTestUtils.setField(aggregatorService, "aiForecastAnalysisEnabled", true);
 
@@ -996,7 +1013,7 @@ class AggregatorServiceTest {
         awaitSpotsLoaded(1);
 
         // when
-        var analysis = aggregatorService.generateAiAnalysisInAllLanguages(123, "en").block();
+        var analysis = aggregatorService.generateAiAnalysisInEnglishAndPolish(123, "pl").block();
 
         // then - an empty answer, which the endpoint turns into a 503, even though
         // the Polish one was written and is kept

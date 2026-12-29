@@ -5,6 +5,7 @@ import com.github.pwittchen.varun.model.forecast.HourlyForecast;
 import com.github.pwittchen.varun.model.forecast.WindTimeline;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.service.AggregatorService;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -93,38 +94,45 @@ public class SpotsController {
     }
 
     /**
-     * Writes one spot's AI analysis in both languages, and answers with the spot
-     * carrying them.
+     * Writes one spot's AI analysis, and answers with the spot carrying it.
      *
      * This is the only thing that spends an LLM call on an analysis: nothing
-     * generates one in the background any more. A spot whose analysis is still
-     * inside its day-long lifetime is answered from the cache without reaching the
-     * model, so a reload - or a second visitor - costs nothing, and a language that
-     * is already cached is not written again.
+     * generates one in the background any more. An analysis still inside its day-long
+     * lifetime is answered from the cache without reaching the model, so a reload - or
+     * a second visitor - costs nothing.
      *
-     * Both languages are written because the page they are written for has a
-     * language switch: an analysis in one language only would leave the other half
-     * of the switch empty until the next day.
+     * There are two ways to ask. The website sends {@code language} and gets that one
+     * language written. The Android app sends {@code lang} and gets English and Polish
+     * written together, which is what its released versions expect. Both share one path
+     * because nginx rate-limits the paid endpoint by it.
      *
-     * @param id   Windguru id of the spot
-     * @param lang language the caller is reading in ("pl", anything else is English);
-     *             it decides whose failure is reported, the other one is best effort
+     * @param id       Windguru id of the spot
+     * @param language the one language to write, as a code the website supports
+     * @param lang     the language the app is reading in ("pl", anything else is English)
      * @return the spot as {@code GET spots/{id}} would serve it, with the analysis
-     * filled in; 404 for an unknown spot, 503 when the analysis in the requested
-     * language could not be written
+     * filled in; 400 for an unsupported {@code language}, 404 for an unknown spot, 503
+     * when the analysis could not be written
      */
     @PostMapping("spots/{id}/analysis")
     public Mono<ResponseEntity<Spot>> generateAiAnalysis(
             @PathVariable int id,
+            @RequestParam(value = "language", required = false) String language,
             @RequestParam(value = "lang", required = false, defaultValue = "en") String lang) {
         metrics.incrementAiAnalysisRequestCounter();
+
+        if (language != null && AnalysisLanguage.fromTag(language).isEmpty()) {
+            return Mono.just(ResponseEntity.badRequest().build());
+        }
 
         if (aggregatorService.getSpotById(id).isEmpty()) {
             return Mono.just(ResponseEntity.notFound().build());
         }
 
-        return aggregatorService
-                .generateAiAnalysisInAllLanguages(id, lang)
+        Mono<String> analysis = language != null
+                ? aggregatorService.generateAiAnalysis(id, language)
+                : aggregatorService.generateAiAnalysisInEnglishAndPolish(id, lang);
+
+        return analysis
                 .map(_ -> aggregatorService
                         .getSpotById(id)
                         .map(ResponseEntity::ok)
