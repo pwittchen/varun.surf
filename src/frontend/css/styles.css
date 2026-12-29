@@ -221,6 +221,7 @@
 
     /* Overlay Colors */
     --overlay-dark: rgba(0, 0, 0, 0.6);
+    --overlay-faint: rgba(255, 255, 255, 0.03);
     --overlay-light: rgba(255, 255, 255, 0.06);
     --overlay-accent: rgba(34, 195, 230, 0.1);
 
@@ -346,6 +347,7 @@
 
     /* Overlay Colors */
     --overlay-dark: rgba(15, 15, 15, 0.4);
+    --overlay-faint: rgba(55, 53, 47, 0.03);
     --overlay-light: rgba(55, 53, 47, 0.06);
 }
 
@@ -8215,6 +8217,16 @@ body.sidebar-collapsed .palette-toggle-key {
 
 .forecast-compact .wind-arrow {
     font-size: var(--text-md);
+}
+
+/* A grid shows dozens of these tables at once, so the row under the pointer is
+   tinted at half the strength used for a table that stands alone */
+.spots-grid .forecast-compact tbody tr {
+    transition: background-color var(--t-fast);
+}
+
+.spots-grid .forecast-compact tbody tr:hover {
+    background: var(--overlay-faint);
 }
 
 .spot-footer {
