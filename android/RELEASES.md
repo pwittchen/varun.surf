@@ -8,6 +8,17 @@ built the tag (`.github/workflows/android.yml`). Dates are when the release was 
 
 Maintained by the `release-notes-android` skill.
 
+## 1.1.3
+
+- Version name: `1.1.3`
+- Version code: `pending`
+- Date: 2026-12-29 21:45 +01:00
+- Tag: `android-v1.1.3`
+
+**EN:** The app now speaks 15 languages, including German, Spanish, French, Italian, Dutch, Czech and Greek. It follows your phone's language, and you can pick another one in Settings. The AI analysis of a spot is written in the language you use: after switching to another one, you can generate it again. Countries can be searched by their name in any of these languages, and widgets and notifications follow the language you picked.
+
+**PL:** Aplikacja mówi teraz w 15 językach, m.in. po niemiecku, hiszpańsku, francusku, włosku, niderlandzku, czesku i grecku. Dopasowuje się do języka telefonu, a inny wybierzesz w Ustawieniach. Analiza AI spotu powstaje w języku, którego używasz - po zmianie na inny możesz wygenerować ją ponownie. Kraje znajdziesz po nazwie w każdym z tych języków, a widżety i powiadomienia trzymają się wybranego języka.
+
 ## 1.1.2
 
 - Version name: `1.1.2`
