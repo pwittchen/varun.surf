@@ -5,7 +5,7 @@
     <string name="about_description">VARUN.SURF riunisce spot, previsioni meteo e vento live per kitesurfer di tutto il mondo. L\'obiettivo del progetto è promuovere gli sport acquatici e l\'attività fisica e invogliare le persone a scoprire posti nuovi.</string>
     <string name="app_version">Versione dell\'app</string>
     <string name="section_status">Stato del servizio</string>
-    <string name="status_up">Tutti i sistemi operativi</string>
+    <string name="status_up">Tutti i sistemi funzionano</string>
     <string name="status_down">Rilevati problemi nel servizio</string>
     <string name="status_unreachable">Connessione non riuscita</string>
     <string name="backend_version">Versione del server</string>

@@ -411,7 +411,7 @@ export default {
     view3dNoWind: "Geen winddata",
     mapLayerOsm: "Kaart",
     mapLayerSatellite: "Satelliet",
-    mapResetView: "Navigeer naar spot",
+    mapResetView: "Ga naar de spot",
     windOverlayShow: "Windveld tonen",
     windOverlayHide: "Windveld verbergen",
     windOverlayDisclaimer: "Geïnterpoleerd uit spotdata",

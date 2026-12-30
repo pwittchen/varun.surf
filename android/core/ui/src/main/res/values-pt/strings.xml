@@ -38,7 +38,7 @@
     <string name="updated_ago">Atualizado %1$s</string>
     <string name="never_updated">Ainda não atualizado</string>
 
-    <string name="offline_banner">Sem conexão - a mostrar os dados guardados</string>
+    <string name="offline_banner">Sem ligação - a mostrar os dados guardados</string>
     <string name="refresh_failed_banner">Não foi possível atualizar - a mostrar os dados guardados</string>
     <string name="retry">Tentar de novo</string>
     <string name="forecast_progress">A carregar previsões: %1$d / %2$d spots</string>

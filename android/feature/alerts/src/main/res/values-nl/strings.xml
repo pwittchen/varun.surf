@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Windalarmen</string>
     <string name="alert_channel_description">Als een spot de wind van een van je alarmen haalt</string>
     <string name="alert_live_title">Het waait op %1$s!</string>
-    <string name="alert_forecast_title">Windvenster: %1$s</string>
+    <string name="alert_forecast_title">Wind op komst: %1$s</string>
     <string name="alert_live_body">Het waait nu op %1$s - %2$s %3$s %4$s (vlagen %5$s)</string>
-    <string name="alert_forecast_body">Windvenster %1$s %2$s-%3$s op %4$s, tot %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: wind %1$s %2$s-%3$s, tot %5$s %6$s</string>
     <string name="alert_mute_today">Vandaag dempen</string>
 </resources>

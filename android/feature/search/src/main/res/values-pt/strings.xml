@@ -9,5 +9,5 @@
     <string name="clear_history">Limpar histórico</string>
     <string name="no_results_title">Nenhum spot encontrado</string>
     <string name="no_results_message">Nada corresponde a \"%1$s\". Tenta um nome mais curto ou um país.</string>
-    <string name="no_spots_cached">Os spots são carregados quando tiveres conexão.</string>
+    <string name="no_spots_cached">Os spots são carregados quando tiveres ligação à internet.</string>
 </resources>

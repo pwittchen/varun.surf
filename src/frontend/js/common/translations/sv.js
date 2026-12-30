@@ -365,7 +365,7 @@ export default {
     androidAppModalCancel: "Inte nu",
     androidAppModalConfirmLabel: "Hämta på Google Play",
     appInfoModalTitle: "Om VARUN.SURF",
-    appInfoDescription: "Kitespots, prognoser och livevind för kitesurfare i hela världen, skapad för att främja vattensport och hjälpa dig att upptäcka nya platser.",
+    appInfoDescription: "Kitespots, prognoser och livevind för kitesurfare i hela världen, skapade för att främja vattensport och hjälpa dig att upptäcka nya platser.",
     appInfoVideoTitle: "Promovideo",
     appInfoVideoText: "Se varun.surf i aktion i en <a href=\"https://www.youtube.com/watch?v=lb8X-2_qyp4\" class=\"modal-link\" target=\"_blank\" rel=\"noopener\">video på en minut</a> på YouTube.",
     appInfoContactTitle: "Kontakt",

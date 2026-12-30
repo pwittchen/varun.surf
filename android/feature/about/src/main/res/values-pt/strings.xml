@@ -7,7 +7,7 @@
     <string name="section_status">Estado do serviço</string>
     <string name="status_up">Todos os sistemas operacionais</string>
     <string name="status_down">Problemas detetados no serviço</string>
-    <string name="status_unreachable">Não foi possível conectar</string>
+    <string name="status_unreachable">Não foi possível ligar</string>
     <string name="backend_version">Versão do servidor</string>
     <string name="uptime">Tempo ativo</string>
     <string name="started">Iniciado</string>

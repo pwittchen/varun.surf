@@ -43,7 +43,7 @@
 
     <string name="map_sheet_open_spot">Åpne spoten</string>
     <string name="map_sheet_live_now">Live nå</string>
-    <string name="map_sheet_no_wind">Ingen varsel for denne timen</string>
+    <string name="map_sheet_no_wind">Ikke noe varsel for denne timen</string>
     <string name="map_sheet_close">Lukk</string>
     <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
 </resources>

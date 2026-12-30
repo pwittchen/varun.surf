@@ -17,7 +17,7 @@
     <string name="direction">Direction</string>
     <string name="kite_row">Aile m²</string>
     <string name="off_direction">hors des meilleures directions de vent du spot</string>
-    <string name="off_direction_note">Les heures estompées : vent hors des meilleures directions de ce spot :</string>
+    <string name="off_direction_note">Aux heures estompées, le vent ne vient pas des meilleures directions de ce spot :</string>
     <string name="temperature">Temp</string>
     <string name="rain">Pluie</string>
     <string name="clouds">Nuages</string>

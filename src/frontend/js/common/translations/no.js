@@ -354,7 +354,7 @@ export default {
     aiGenerateModalQuestion: "Vil du virkelig lage analysen?",
     aiGenerateModalHint: "Hver analyse koster et KI-kall, så den lages på forespørsel og gjelder i 24 timer. Den skrives bare på språket som er valgt på nettstedet, og bytter du språk, kan du lage den på nytt. Den dukker opp her, i stedet for denne knappen.",
     // Mobile layout: the analysis turns up behind the AI button on the spot card
-    aiGenerateModalHintMobile: "Hver analyse koster et KI-kall, så den lages på forespørsel og gjelder i 24 timer. Den skrives bare på språket som er valgt på nettstedet, og bytter du språk, kan du lage den på nytt. Du finner den bak KI-knappen på spotkortet.",
+    aiGenerateModalHintMobile: "Hver analyse koster et KI-kall, så den lages på forespørsel og gjelder i 24 timer. Den skrives bare på språket som er valgt på nettstedet, og bytter du språk, kan du lage den på nytt. Du finner den bak AI-knappen på spotkortet.",
     aiGenerateModalCancel: "Avbryt",
     aiGenerateModalConfirm: "Lag",
     generatingAiAnalysis: "Lager KI-analyse...",
@@ -480,7 +480,7 @@ export default {
     recommendedEquipment: "Anbefalt utstyr",
     kiteSizeLabel: "Kitestørrelse",
     boardSizeLabel: "Brettstørrelse",
-    calcDisclaimer: "⚠️ Dette er generelle anbefalinger. Hvilket utstyr som passer, avhenger av kitemodell, bretttype og hva du selv foretrekker. Rådfør deg alltid med erfarne kitere eller instruktører om de lokale forholdene.",
+    calcDisclaimer: "⚠️ Dette er generelle anbefalinger. Hvilket utstyr som passer, avhenger av kitemodell, brettype og hva du selv foretrekker. Rådfør deg alltid med erfarne kitere eller instruktører om de lokale forholdene.",
 
     // Calculator warnings
     warningInvalidWindSpeed: "⚠️ <strong>UGYLDIG VINDSTYRKE</strong><br><br>Skriv inn en vindstyrke mellom 5 og 50 knop.",

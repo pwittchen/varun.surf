@@ -65,8 +65,8 @@
     <string name="alert_channel_name">Alertas de vento</string>
     <string name="alert_channel_description">Quando um spot atinge o vento de um dos teus alertas</string>
     <string name="alert_live_title">Está a soprar em %1$s</string>
-    <string name="alert_forecast_title">Janela de vento em %1$s</string>
+    <string name="alert_forecast_title">Vento a caminho: %1$s</string>
     <string name="alert_live_body">Está a soprar em %1$s - %2$s %3$s %4$s (rajadas %5$s)</string>
-    <string name="alert_forecast_body">Janela de vento %1$s %2$s-%3$s em %4$s, até %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: vento %1$s %2$s-%3$s, até %5$s %6$s</string>
     <string name="alert_mute_today">Silenciar hoje</string>
 </resources>

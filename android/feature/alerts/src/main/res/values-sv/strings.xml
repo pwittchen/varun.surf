@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Vindlarm</string>
     <string name="alert_channel_description">När en spot når vinden i något av dina larm</string>
     <string name="alert_live_title">Det blåser på %1$s!</string>
-    <string name="alert_forecast_title">Vindfönster: %1$s</string>
+    <string name="alert_forecast_title">Vind på väg: %1$s</string>
     <string name="alert_live_body">Det blåser nu på %1$s - %2$s %3$s %4$s (byar %5$s)</string>
-    <string name="alert_forecast_body">Vindfönster %1$s %2$s-%3$s på %4$s, upp till %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: vind %1$s %2$s-%3$s, upp till %5$s %6$s</string>
     <string name="alert_mute_today">Tysta idag</string>
 </resources>

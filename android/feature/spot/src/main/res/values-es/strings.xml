@@ -53,7 +53,7 @@
     <string name="ai_modal_hint">Cada análisis cuesta una llamada a la IA, así que se genera a petición y es válido durante 24 horas. Se comparte con todos los visitantes del spot. Se escribe solo en el idioma elegido en la app; si cambias de idioma, puedes generarlo de nuevo. Aparecerá aquí, en lugar de este botón.</string>
     <string name="ai_report">Denunciar análisis</string>
     <string name="ai_report_subject">Denuncia: análisis con IA de %1$s</string>
-    <string name="ai_report_body">¿Qué hay de malo en este análisis?\n\n\n---\nSpot: %1$s (%2$s)\nGenerado: %3$s\n\n%4$s</string>
+    <string name="ai_report_body">¿Qué está mal en este análisis?\n\n\n---\nSpot: %1$s (%2$s)\nGenerado: %3$s\n\n%4$s</string>
     <string name="cancel">Cancelar</string>
     <string name="generate">Generar</string>
 

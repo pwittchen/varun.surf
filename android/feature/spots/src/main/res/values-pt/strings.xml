@@ -26,7 +26,7 @@
     <string name="no_spots_title">Nenhum spot encontrado</string>
     <string name="no_spots_message">Tenta outro país ou desativa um filtro.</string>
     <string name="clear_filters">Limpar filtros</string>
-    <string name="offline_empty_title">Sem conexão</string>
+    <string name="offline_empty_title">Sem ligação</string>
     <string name="offline_empty_message">Liga-te uma vez à internet para carregar os spots; depois ficam disponíveis offline.</string>
     <string name="loading_spots">À procura do vento…</string>
 

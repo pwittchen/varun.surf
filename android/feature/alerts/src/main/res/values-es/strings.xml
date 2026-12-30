@@ -65,8 +65,8 @@
     <string name="alert_channel_name">Alertas de viento</string>
     <string name="alert_channel_description">Cuando un spot alcanza el viento de una de tus alertas</string>
     <string name="alert_live_title">Está soplando en %1$s</string>
-    <string name="alert_forecast_title">Ventana de viento en %1$s</string>
+    <string name="alert_forecast_title">Viento en camino: %1$s</string>
     <string name="alert_live_body">Está soplando en %1$s - %2$s %3$s %4$s (rachas %5$s)</string>
-    <string name="alert_forecast_body">Ventana de viento %1$s %2$s-%3$s en %4$s, hasta %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: viento %1$s %2$s-%3$s, hasta %5$s %6$s</string>
     <string name="alert_mute_today">Silenciar hoy</string>
 </resources>

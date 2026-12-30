@@ -82,7 +82,7 @@
     <string name="not_found_message">Foi removido do varun.surf. Podes removê-lo dos teus favoritos e alertas.</string>
     <string name="not_found_remove">Remover dos favoritos e alertas</string>
     <string name="not_found_removed">Removido</string>
-    <string name="offline_title">Sem conexão</string>
+    <string name="offline_title">Sem ligação</string>
     <string name="offline_message">Este spot ainda não está guardado no dispositivo. Liga-te à internet para o carregar.</string>
     <string name="error_title">Não foi possível carregar o spot</string>
     <string name="error_message">Algo correu mal ao carregar este spot. Tenta de novo daqui a pouco.</string>

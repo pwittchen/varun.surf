@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Windalarme</string>
     <string name="alert_channel_description">Wenn ein Spot den Wind aus einem deiner Alarme erreicht</string>
     <string name="alert_live_title">%1$s: Es ballert!</string>
-    <string name="alert_forecast_title">Windfenster: %1$s</string>
+    <string name="alert_forecast_title">%1$s: Es wird windig</string>
     <string name="alert_live_body">%1$s ballert gerade - %2$s %3$s %4$s (Böen %5$s)</string>
-    <string name="alert_forecast_body">Windfenster %1$s %2$s-%3$s: %4$s, bis zu %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: Wind %1$s %2$s-%3$s, bis zu %5$s %6$s</string>
     <string name="alert_mute_today">Heute stumm</string>
 </resources>

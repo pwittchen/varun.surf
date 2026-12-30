@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Vindvarslinger</string>
     <string name="alert_channel_description">Når en spot får vinden du har satt opp varsling for</string>
     <string name="alert_live_title">Det blåser på %1$s</string>
-    <string name="alert_forecast_title">Vindvindu på %1$s</string>
+    <string name="alert_forecast_title">Vind på vei: %1$s</string>
     <string name="alert_live_body">Det blåser på %1$s - %2$s %3$s %4$s (kast %5$s)</string>
-    <string name="alert_forecast_body">Vindvindu %1$s %2$s-%3$s på %4$s, opptil %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: vind %1$s %2$s-%3$s, opptil %5$s %6$s</string>
     <string name="alert_mute_today">Demp i dag</string>
 </resources>

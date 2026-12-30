@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Vindalarmer</string>
     <string name="alert_channel_description">Når et spot får den vind, du har sat en alarm til</string>
     <string name="alert_live_title">Det blæser på %1$s</string>
-    <string name="alert_forecast_title">Vindvindue på %1$s</string>
+    <string name="alert_forecast_title">Vind på vej: %1$s</string>
     <string name="alert_live_body">Det blæser på %1$s - %2$s %3$s %4$s (vindstød %5$s)</string>
-    <string name="alert_forecast_body">Vindvindue %1$s %2$s-%3$s på %4$s, op til %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: vind %1$s %2$s-%3$s, op til %5$s %6$s</string>
     <string name="alert_mute_today">Sæt på pause i dag</string>
 </resources>

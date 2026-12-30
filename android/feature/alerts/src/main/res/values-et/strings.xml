@@ -62,8 +62,8 @@
     <string name="alert_channel_name">Tuuleteavitused</string>
     <string name="alert_channel_description">Kui spotis on tuul, mille kohta oled teavituse loonud</string>
     <string name="alert_live_title">%1$s: praegu puhub</string>
-    <string name="alert_forecast_title">Tuuleaken: %1$s</string>
+    <string name="alert_forecast_title">Tuult on oodata: %1$s</string>
     <string name="alert_live_body">%1$s: praegu puhub - %2$s %3$s %4$s (puhangud %5$s)</string>
-    <string name="alert_forecast_body">%4$s: tuuleaken %1$s %2$s-%3$s, kuni %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: tuult on oodata %1$s %2$s-%3$s, kuni %5$s %6$s</string>
     <string name="alert_mute_today">Vaigista tänaseks</string>
 </resources>

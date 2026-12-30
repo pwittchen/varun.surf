@@ -65,8 +65,8 @@
     <string name="alert_channel_name">Avvisi vento</string>
     <string name="alert_channel_description">Quando uno spot raggiunge il vento di uno dei tuoi avvisi</string>
     <string name="alert_live_title">%1$s: soffia ora</string>
-    <string name="alert_forecast_title">Finestra di vento: %1$s</string>
+    <string name="alert_forecast_title">Vento in arrivo: %1$s</string>
     <string name="alert_live_body">%1$s: soffia ora - %2$s %3$s %4$s (raffiche %5$s)</string>
-    <string name="alert_forecast_body">%4$s: finestra di vento %1$s %2$s-%3$s, fino a %5$s %6$s</string>
+    <string name="alert_forecast_body">%4$s: vento %1$s %2$s-%3$s, fino a %5$s %6$s</string>
     <string name="alert_mute_today">Silenzia per oggi</string>
 </resources>

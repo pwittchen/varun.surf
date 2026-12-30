@@ -95,7 +95,7 @@ export default {
     // Status page
     statusPageTitle: "Stato - VARUN.SURF",
     statusLoading: "Caricamento...",
-    statusAllOperational: "Tutti i sistemi operativi",
+    statusAllOperational: "Tutti i sistemi funzionano",
     statusIssuesDetected: "Rilevati problemi nel sistema",
     statusUnableToConnect: "Connessione non riuscita",
     statusLastUpdated: "Ultimo aggiornamento",
