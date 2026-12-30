@@ -26,7 +26,9 @@ export const LANGUAGES = [
     {code: 'no', name: 'Norsk', flag: '🇳🇴', locale: 'nb-NO'},
     {code: 'el', name: 'Ελληνικά', flag: '🇬🇷', locale: 'el-GR'},
     {code: 'hr', name: 'Hrvatski', flag: '🇭🇷', locale: 'hr-HR'},
-    {code: 'et', name: 'Eesti', flag: '🇪🇪', locale: 'et-EE'}
+    {code: 'et', name: 'Eesti', flag: '🇪🇪', locale: 'et-EE'},
+    {code: 'lt', name: 'Lietuvių', flag: '🇱🇹', locale: 'lt-LT'},
+    {code: 'lv', name: 'Latviešu', flag: '🇱🇻', locale: 'lv-LV'}
 ];
 
 // Browsers name Norwegian by its written form, Bokmål or Nynorsk

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Iestatījumi</string>
+    <string name="back">Atpakaļ</string>
+
+    <string name="section_appearance">Izskats</string>
+    <string name="theme">Motīvs</string>
+    <string name="theme_system">Kā sistēmā</string>
+    <string name="theme_light">Gaišs</string>
+    <string name="theme_dark">Tumšs</string>
+    <string name="dynamic_color">Dinamiskās krāsas</string>
+    <string name="dynamic_color_summary">Izmantot ekrāna fona krāsas</string>
+    <string name="language">Valoda</string>
+    <string name="language_system">Kā sistēmā</string>
+    <string name="density">Kartīšu blīvums</string>
+    <string name="density_comfortable">Ērts</string>
+    <string name="density_compact">Kompakts</string>
+    <string name="table_density">Tabulas blīvums</string>
+    <string name="start_tab">Sākuma ekrāns</string>
+    <string name="start_auto">Izlase, ja tā nav tukša, citādi spoti</string>
+    <string name="start_spots">Spoti</string>
+    <string name="start_favourites">Izlase</string>
+    <string name="start_map">Karte</string>
+
+    <string name="section_units">Mērvienības</string>
+    <string name="wind_unit">Vējš</string>
+    <string name="wind_knots">Mezgli (kts)</string>
+    <string name="wind_ms">Metri sekundē (m/s)</string>
+    <string name="wind_kmh">Kilometri stundā (km/h)</string>
+    <string name="wind_beaufort">Boforta skala</string>
+    <string name="temperature_unit">Temperatūra</string>
+    <string name="temperature_c">Celsija (°C)</string>
+    <string name="temperature_f">Fārenheita (°F)</string>
+
+    <string name="section_forecast">Prognoze un karte</string>
+    <string name="remember_model">Atcerēties prognozes modeli</string>
+    <string name="remember_model_summary">Atvērt katru spotu ar pēdējo izvēlēto modeli</string>
+    <string name="fade_off_direction">Pieklusināt nepiemērota virziena stundas</string>
+    <string name="fade_off_direction_summary">Pieklusināt prognozē stundas, kad vējš nepūš no spotam labākajiem virzieniem</string>
+    <string name="show_kite_size">Ieteicamais kaita izmērs</string>
+    <string name="show_kite_size_summary">Prognozes tabulas rinda ar kaita izmēru katras stundas brāzmām pēc tava svara kalkulatorā</string>
+    <string name="timeline_reach">Kartes laika josla</string>
+    <string name="timeline_five_days">5 dienas</string>
+    <string name="timeline_full">Visa prognoze</string>
+    <string name="particles">Vēja lauka daļiņas</string>
+    <string name="particles_auto">Automātiski</string>
+    <string name="particles_low">Maz</string>
+    <string name="particles_high">Daudz</string>
+    <string name="particles_off">Izslēgts</string>
+
+    <string name="section_privacy">Atrašanās vieta un paziņojumi</string>
+    <string name="use_location">Izmantot manu atrašanās vietu</string>
+    <string name="use_location_summary">Attālumi un tuvumā esošie spoti. Tava atrašanās vieta nekad neatstāj tālruni.</string>
+    <string name="notifications">Paziņojumi</string>
+    <string name="notifications_summary">Pārvaldīt vēja brīdinājumu paziņojumus sistēmas iestatījumos</string>
+
+    <string name="section_data">Dati</string>
+    <string name="clear_cache">Notīrīt kešatmiņu</string>
+    <string name="clear_cache_summary">Dzēst saglabātās prognozes, attēlus un kartes flīzes. Izlase un brīdinājumi paliks.</string>
+    <string name="clear_cache_confirm">Vai notīrīt kešatmiņu?</string>
+    <string name="clear_cache_done">Kešatmiņa notīrīta</string>
+    <string name="clear">Notīrīt</string>
+    <string name="cancel">Atcelt</string>
+</resources>

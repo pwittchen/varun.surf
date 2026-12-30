@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Spota vējš</string>
+    <string name="widget_spot_description">Viena spota vējš reāllaikā un, ja pietiek vietas, tuvāko stundu prognoze</string>
+    <string name="widget_favourites_name">Izlase</string>
+    <string name="widget_favourites_description">Tavi izlases spoti, sākot ar stiprāko vēju</string>
+    <string name="widget_favourites_title">Izlase</string>
+    <string name="widget_config_title">Izvēlies logrīka spotu</string>
+    <string name="widget_config_search">Meklēt spotus</string>
+    <string name="widget_refresh">Atsvaidzināt</string>
+    <string name="widget_no_spot">Pievieno spotu izlasei lietotnē vai izvēlies to šim logrīkam</string>
+    <string name="widget_no_favourites">Lietotnē pieskaries ☆ pie spota, lai redzētu to šeit</string>
+    <string name="widget_no_data">Datu vēl nav</string>
+    <string name="widget_live">reāllaikā</string>
+    <string name="widget_forecast">prognoze</string>
+    <string name="widget_just_now">tikko</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="zero">pirms %d min</item>
+        <item quantity="one">pirms %d min</item>
+        <item quantity="other">pirms %d min</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="zero">pirms %d h</item>
+        <item quantity="one">pirms %d h</item>
+        <item quantity="other">pirms %d h</item>
+    </plurals>
+</resources>

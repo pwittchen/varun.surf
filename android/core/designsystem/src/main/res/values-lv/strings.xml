@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">ziemeļu</string>
+    <string name="direction_ne">ziemeļaustrumu</string>
+    <string name="direction_e">austrumu</string>
+    <string name="direction_se">dienvidaustrumu</string>
+    <string name="direction_s">dienvidu</string>
+    <string name="direction_sw">dienvidrietumu</string>
+    <string name="direction_w">rietumu</string>
+    <string name="direction_nw">ziemeļrietumu</string>
+    <string name="direction_unknown">vēja virziens nav zināms</string>
+    <string name="wind_from">%1$s vējš</string>
+</resources>

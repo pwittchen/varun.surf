@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Vėjo įspėjimai</string>
+    <string name="alerts_empty_title">Vėjo įspėjimų dar nėra</string>
+    <string name="alerts_empty_message">Gauk pranešimą, kai vėjas spote pasiekia tavo norimą greitį - realiuoju laiku iš stotelės arba pagal prognozę.</string>
+    <string name="alerts_create">Naujas įspėjimas</string>
+    <string name="alerts_enabled_description">Įspėjimas įjungtas: %1$s</string>
+    <string name="alerts_delete">Ištrinti įspėjimą</string>
+    <string name="alerts_deleted">Įspėjimas ištrintas</string>
+    <string name="alerts_undo">Anuliuoti</string>
+    <string name="alerts_muted_until">Nutildyta iki %1$s</string>
+    <string name="alerts_notifications_off">varun.surf pranešimai išjungti, todėl įspėjimai tavęs nepasieks. Įjunk juos sistemos nustatymuose.</string>
+    <string name="alerts_open_settings">Nustatymai</string>
+    <string name="back">Atgal</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">bet kokia kryptis</string>
+    <string name="alert_trigger_live">stotelė gyvai</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="one">prognozė, artimiausia %d diena</item>
+        <item quantity="few">prognozė, artimiausios %d dienos</item>
+        <item quantity="many">prognozė, artimiausios %d dienos</item>
+        <item quantity="other">prognozė, artimiausios %d dienų</item>
+    </plurals>
+
+    <string name="editor_new_title">Naujas vėjo įspėjimas</string>
+    <string name="editor_edit_title">Redaguoti vėjo įspėjimą</string>
+    <string name="editor_save">Išsaugoti</string>
+    <string name="editor_spot">Spotas</string>
+    <string name="editor_spot_search">Ieškoti spoto</string>
+    <string name="editor_change_spot">Keisti</string>
+    <string name="editor_min_wind">Mažiausias vėjo greitis: %1$s</string>
+    <string name="editor_max_wind_toggle">Viršutinė riba</string>
+    <string name="editor_max_wind">Didžiausias vėjo greitis: %1$s</string>
+    <string name="editor_directions">Vėjo kryptys</string>
+    <string name="editor_directions_hint">Nieko nepasirinkus tinka bet kuri kryptis. Iš anksto užpildyta pagal geriausią spoto vėją.</string>
+    <string name="editor_any">Bet kuri</string>
+    <string name="editor_trigger">Pranešti pagal</string>
+    <string name="editor_trigger_forecast">Prognozė</string>
+    <string name="editor_trigger_live">Stotelė gyvai</string>
+    <string name="editor_trigger_forecast_hint">Bet kuri dienos valanda (06:00-21:00 spoto laiku) prognozės laikotarpiu, kai sąlyga tenkinama pakankamai ilgai. Ne daugiau kaip vienas pranešimas per dieną.</string>
+    <string name="editor_trigger_live_hint">Spoto meteorologijos stotelė matuoja dabartinį vėją. Tikrinama kas 15 minučių, ne daugiau kaip vienas pranešimas kas 3 valandas.</string>
+    <string name="editor_no_live_station">Šis spotas neturi veikiančios stotelės - naudok įspėjimą pagal prognozę.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="one">Artimiausia %d diena</item>
+        <item quantity="few">Artimiausios %d dienos</item>
+        <item quantity="many">Artimiausios %d dienos</item>
+        <item quantity="other">Artimiausios %d dienų</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="one">Bent %d valandą</item>
+        <item quantity="few">Bent %d valandas iš eilės</item>
+        <item quantity="many">Bent %d valandos iš eilės</item>
+        <item quantity="other">Bent %d valandų iš eilės</item>
+    </plurals>
+    <string name="editor_quiet_hours">Tylos valandos</string>
+    <string name="editor_quiet_from">Nuo</string>
+    <string name="editor_quiet_to">Iki</string>
+    <string name="editor_decrease">Sumažinti</string>
+    <string name="editor_increase">Padidinti</string>
+    <string name="editor_error_spot">Pirmiausia pasirink spotą</string>
+    <string name="editor_error_range">Didžiausia reikšmė negali būti mažesnė už mažiausią</string>
+    <string name="editor_permission_title">Pranešimai užblokuoti</string>
+    <string name="editor_permission_message">Įspėjimas išsaugotas, bet Android nerodys jo pranešimų, kol neleisi jų varun.surf sistemos nustatymuose.</string>
+    <string name="editor_ok">Gerai</string>
+
+    <string name="alert_channel_name">Vėjo įspėjimai</string>
+    <string name="alert_channel_description">Kai vėjas spote atitinka vieną iš tavo įspėjimų</string>
+    <string name="alert_live_title">%1$s: pučia!</string>
+    <string name="alert_forecast_title">%1$s: pūs</string>
+    <string name="alert_live_body">%1$s: pučia - %2$s %3$s %4$s (gūsiai %5$s)</string>
+    <string name="alert_forecast_body">%4$s: pūs %1$s %2$s-%3$s, iki %5$s %6$s</string>
+    <string name="alert_mute_today">Nutildyti šiandien</string>
+</resources>

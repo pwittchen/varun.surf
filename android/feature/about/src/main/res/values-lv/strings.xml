@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Par lietotni</string>
+    <string name="back">Atpakaļ</string>
+    <string name="about_description">VARUN.SURF apkopo kaitborda spotus, laika prognozes un reāllaika vēja apstākļus kaitotājiem visā pasaulē. Projekta mērķis ir popularizēt ūdenssportu un fiziskās aktivitātes, kā arī mudināt cilvēkus atklāt jaunas vietas.</string>
+    <string name="app_version">Lietotnes versija</string>
+    <string name="section_status">Pakalpojuma statuss</string>
+    <string name="status_up">Visas sistēmas darbojas</string>
+    <string name="status_down">Konstatētas pakalpojuma problēmas</string>
+    <string name="status_unreachable">Neizdevās izveidot savienojumu</string>
+    <string name="backend_version">Servera versija</string>
+    <string name="uptime">Darbības laiks</string>
+    <string name="started">Palaists</string>
+    <string name="spots_count">Spoti</string>
+    <string name="countries_count">Valstis</string>
+    <string name="live_stations_count">Reāllaika stacijas</string>
+    <string name="forecast_sweep">Prognožu atsvaidzināšana</string>
+    <string name="forecast_sweep_running">Notiek: %1$d / %2$d spotiem</string>
+    <string name="forecast_sweep_done">Pēdējoreiz pabeigta %1$s</string>
+    <string name="section_sources">Datu avoti</string>
+    <string name="sources_forecasts">Prognozes</string>
+    <string name="sources_live">Reāllaika stacijas</string>
+    <string name="sources_spots">Spotu dati</string>
+    <string name="section_sponsors">Sponsori</string>
+    <string name="section_contact">Saziņa un projekts</string>
+    <string name="author">Izstrādāja Piotr Wittchen 🇵🇱</string>
+    <string name="github">Pirmkods GitHub</string>
+    <string name="suggest_spot">Ieteikt jaunu kaitborda spotu</string>
+    <string name="suggest_spot_subject">Jauna kaitborda spota ieteikums</string>
+    <string name="website">varun.surf vietne</string>
+    <string name="section_privacy">Privātums</string>
+    <string name="privacy_policy">Privātuma politika</string>
+    <string name="privacy_text">Lietotne nevāc personas datus: nav ne kontu, ne analītikas, ne reklāmu, ne avāriju ziņojumu. Izlase, brīdinājumi un iestatījumi paliek šajā tālrunī. Tava atrašanās vieta, ja to atļauj, tiek izmantota tikai tālrunī attālumu aprēķināšanai un nekad nekur netiek sūtīta. Serveris izsniedz funkcionālu sesijas sīkfailu, kas tevi neidentificē.</string>
+    <string name="licences">Atvērtā pirmkoda licences</string>
+    <string name="licences_summary">Bibliotēkas, ar kurām veidota šī lietotne</string>
+    <string name="map_data">Kartes dati © OpenStreetMap līdzstrādnieki, flīzes – OpenFreeMap</string>
+</resources>

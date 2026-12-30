@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alerts_title">Vēja brīdinājumi</string>
+    <string name="alerts_empty_title">Vēja brīdinājumu vēl nav</string>
+    <string name="alerts_empty_message">Saņem paziņojumu, kad vējš spotā sasniedz tevis vēlēto ātrumu - reāllaikā no stacijas vai pēc prognozes.</string>
+    <string name="alerts_create">Jauns brīdinājums</string>
+    <string name="alerts_enabled_description">Brīdinājums ieslēgts: %1$s</string>
+    <string name="alerts_delete">Dzēst brīdinājumu</string>
+    <string name="alerts_deleted">Brīdinājums dzēsts</string>
+    <string name="alerts_undo">Atsaukt</string>
+    <string name="alerts_muted_until">Apklusināts līdz %1$s</string>
+    <string name="alerts_notifications_off">varun.surf paziņojumi ir izslēgti, tāpēc brīdinājumi tevi nesasniegs. Ieslēdz tos sistēmas iestatījumos.</string>
+    <string name="alerts_open_settings">Iestatījumi</string>
+    <string name="back">Atpakaļ</string>
+
+    <string name="alert_rule_min">≥ %1$s %2$s</string>
+    <string name="alert_rule_range">%1$s-%2$s %3$s</string>
+    <string name="alert_any_direction">jebkurš virziens</string>
+    <string name="alert_trigger_live">reāllaika stacija</string>
+    <plurals name="alert_trigger_forecast_days">
+        <item quantity="zero">prognoze, tuvākās %d dienas</item>
+        <item quantity="one">prognoze, tuvākā %d diena</item>
+        <item quantity="other">prognoze, tuvākās %d dienas</item>
+    </plurals>
+
+    <string name="editor_new_title">Jauns vēja brīdinājums</string>
+    <string name="editor_edit_title">Rediģēt vēja brīdinājumu</string>
+    <string name="editor_save">Saglabāt</string>
+    <string name="editor_spot">Spots</string>
+    <string name="editor_spot_search">Meklēt spotu</string>
+    <string name="editor_change_spot">Mainīt</string>
+    <string name="editor_min_wind">Minimālais vējš: %1$s</string>
+    <string name="editor_max_wind_toggle">Augšējā robeža</string>
+    <string name="editor_max_wind">Maksimālais vējš: %1$s</string>
+    <string name="editor_directions">Vēja virzieni</string>
+    <string name="editor_directions_hint">Ja nekas nav izvēlēts, der jebkurš virziens. Iepriekš aizpildīts pēc spota labākā vēja.</string>
+    <string name="editor_any">Jebkurš</string>
+    <string name="editor_trigger">Paziņot pēc</string>
+    <string name="editor_trigger_forecast">Prognoze</string>
+    <string name="editor_trigger_live">Reāllaika stacija</string>
+    <string name="editor_trigger_forecast_hint">Jebkura dienas stunda (06:00-21:00 pēc spota laika) prognozes periodā, kad nosacījums ir izpildīts pietiekami ilgi. Ne vairāk kā viens paziņojums dienā.</string>
+    <string name="editor_trigger_live_hint">Spota meteostacija mēra pašreizējo vēju. Pārbaude ik pēc 15 minūtēm, ne vairāk kā viens paziņojums ik pēc 3 stundām.</string>
+    <string name="editor_no_live_station">Šim spotam nav reāllaika stacijas - izmanto brīdinājumu pēc prognozes.</string>
+    <plurals name="editor_horizon_days">
+        <item quantity="zero">Tuvākās %d dienas</item>
+        <item quantity="one">Tuvākā %d diena</item>
+        <item quantity="other">Tuvākās %d dienas</item>
+    </plurals>
+    <plurals name="editor_consecutive_hours">
+        <item quantity="zero">Vismaz %d stundas pēc kārtas</item>
+        <item quantity="one">Vismaz %d stundu</item>
+        <item quantity="other">Vismaz %d stundas pēc kārtas</item>
+    </plurals>
+    <string name="editor_quiet_hours">Klusuma stundas</string>
+    <string name="editor_quiet_from">No</string>
+    <string name="editor_quiet_to">Līdz</string>
+    <string name="editor_decrease">Samazināt</string>
+    <string name="editor_increase">Palielināt</string>
+    <string name="editor_error_spot">Vispirms izvēlies spotu</string>
+    <string name="editor_error_range">Maksimums nedrīkst būt mazāks par minimumu</string>
+    <string name="editor_permission_title">Paziņojumi ir bloķēti</string>
+    <string name="editor_permission_message">Brīdinājums ir saglabāts, bet Android nerādīs tā paziņojumus, kamēr neatļausi tos varun.surf sistēmas iestatījumos.</string>
+    <string name="editor_ok">Labi</string>
+
+    <string name="alert_channel_name">Vēja brīdinājumi</string>
+    <string name="alert_channel_description">Kad vējš spotā atbilst kādam no taviem brīdinājumiem</string>
+    <string name="alert_live_title">%1$s: pūš!</string>
+    <string name="alert_forecast_title">%1$s: pūtīs</string>
+    <string name="alert_live_body">%1$s: pūš - %2$s %3$s %4$s (brāzmas %5$s)</string>
+    <string name="alert_forecast_body">%4$s: pūtīs %1$s %2$s-%3$s, līdz %5$s %6$s</string>
+    <string name="alert_mute_today">Apklusināt šodien</string>
+</resources>

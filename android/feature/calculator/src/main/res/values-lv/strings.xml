@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Kaita un dēļa izmērs</string>
+    <string name="back">Atpakaļ</string>
+    <string name="wind_speed_label">Vēja ātrums (mezglos)</string>
+    <string name="rider_weight_label">Kaitotāja svars (kg)</string>
+    <string name="skill_level_label">Prasmju līmenis un apstākļi</string>
+    <string name="skill_level_placeholder">Izvēlies prasmju līmeni un apstākļus</string>
+    <string name="skill_beginner_flat">Iesācējs - gluds ūdens</string>
+    <string name="skill_beginner_small">Iesācējs - mazi viļņi</string>
+    <string name="skill_intermediate_flat">Vidējs līmenis - gluds ūdens</string>
+    <string name="skill_intermediate_medium">Vidējs līmenis - vidēji viļņi</string>
+    <string name="skill_advanced_flat">Pieredzējis - gluds ūdens</string>
+    <string name="skill_advanced_medium">Pieredzējis - vidēji viļņi</string>
+    <string name="skill_advanced_large">Pieredzējis - lieli viļņi</string>
+    <string name="recommended_equipment">Ieteicamais aprīkojums</string>
+    <string name="kite_size_label">Kaita izmērs</string>
+    <string name="board_size_label">Dēļa izmērs</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (sērfa / virziena dēlis)</string>
+    <string name="calc_disclaimer">Šie ir vispārīgi ieteikumi. Faktiskā aprīkojuma izvēle ir atkarīga no kaita modeļa, dēļa veida un personīgajām vēlmēm. Par vietējiem apstākļiem vienmēr konsultējies ar pieredzējušiem kaitotājiem vai instruktoriem.</string>
+    <string name="prefilled_from_spot">Vējš aizpildīts no spota</string>
+
+    <string name="warning_invalid_wind_title">Nederīgs vēja ātrums</string>
+    <string name="warning_invalid_wind">Ievadi vēja ātrumu no 5 līdz 50 mezgliem.</string>
+    <string name="warning_invalid_weight_title">Nederīgs kaitotāja svars</string>
+    <string name="warning_invalid_weight">Ievadi svaru no 40 līdz 150 kg.</string>
+    <string name="warning_weight_low_title">Pārāk mazs svars</string>
+    <string name="warning_weight_low">Tavs svars ir pārāk mazs, un braukšana var būt bīstama. Kaitbordam ir nepieciešams pietiekams ķermeņa svars kontrolei un drošībai.</string>
+    <string name="warning_skill_title">Nav norādīts prasmju līmenis</string>
+    <string name="warning_skill">Izvēlies savu prasmju līmeni un apstākļus.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Varbūt pirms došanās ūdenī vajadzētu nomest pāris kilogramus!</string>
+    <string name="warning_extreme_title">Ekstrēmi apstākļi!</string>
+    <string name="warning_extreme">Vējš virs 40 mezgliem ir ārkārtīgi bīstams. Stingri iesakām šādos apstākļos NEDOTIES ūdenī. Sargā sevi!</string>
+    <string name="warning_low_wind_title">Vājš vējš</string>
+    <string name="warning_low_wind">Vēja nepietiek braukšanai ar parasto aprīkojumu. Tomēr vari pamēģināt kaita foila dēli, kas lieliski darbojas vājā vējā!</string>
+    <string name="warning_waves_title">Pārāk vājš vējš viļņiem</string>
+    <string name="warning_waves">Ar vēju zem 15 mezgliem nepietiek, lai brauktu vidējos vai lielos viļņos. Viļņi rada papildu pretestību, un ātruma un kontroles saglabāšanai vajag vairāk vēja spēka. Iesakām šādos apstākļos NEDOTIES ūdenī.</string>
+</resources>

@@ -298,7 +298,8 @@ class MapController(val map: MapLibreMap, private val view: MapView, private val
      * the forms are taken from them once and picked by the same rules. A cluster has two spots at
      * least, so most languages need a single form. The Slavic ones have another for 2-4: in Polish
      * and Croatian also when a larger number ends so (22, but not 12), in Czech only for 2-4
-     * themselves. Croatian counts 21 like 1 as well.
+     * themselves. Croatian counts 21 like 1 as well. Lithuanian and Latvian do too, and Lithuanian
+     * has one form for 2-9 (also 22-29) and another for 10-20, 30, 40...
      */
     private fun clusterCaption(count: Expression): Expression {
         val res = context.resources
@@ -306,7 +307,22 @@ class MapController(val map: MapLibreMap, private val view: MapView, private val
         val many = form(5)
         val few = form(2)
         val one = form(21)
+        val tens = form(10)
         val text = when {
+            tens != many -> {
+                val lastDigit = Expression.mod(count, literal(10))
+                val lastTwo = Expression.mod(count, literal(100))
+                switchCase(
+                    Expression.any(
+                        Expression.eq(lastDigit, literal(0)),
+                        all(Expression.gte(lastTwo, literal(11)), Expression.lte(lastTwo, literal(19))),
+                    ),
+                    literal(tens),
+                    Expression.eq(lastDigit, literal(1)),
+                    literal(one),
+                    literal(many),
+                )
+            }
             few == many && one == many -> literal(many)
             form(22) == few -> {
                 val ones = Expression.mod(count, literal(10))

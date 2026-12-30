@@ -613,7 +613,7 @@ src/main/java/com/github/pwittchen/varun/
 - [x] Dynamic multi-model forecast support (40+ Windguru models)
 - [x] Automatic language detection from browser settings, English when the browser's
       language is not supported
-- [x] Translations in 15 languages (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET; the list is
+- [x] Translations in 17 languages (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV; the list is
       `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
       `common/translations/`; spot descriptions stay EN/PL, other
       languages show the English ones) across every page, the status, sources, MCP, CLI and

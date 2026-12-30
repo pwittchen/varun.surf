@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">lv</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Tagad</string>
+    <string name="live_label">Reāllaikā</string>
+    <string name="stale_label">novecojis</string>
+    <string name="gusts_short">brāzmas %1$s</string>
+
+    <string name="day_today">Šodien</string>
+    <string name="day_tomorrow">Rīt</string>
+    <string name="day_n">%1$d. diena</string>
+
+    <string name="just_now">tikko</string>
+    <plurals name="minutes_ago">
+        <item quantity="zero">pirms %d min</item>
+        <item quantity="one">pirms %d min</item>
+        <item quantity="other">pirms %d min</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="zero">pirms %d h</item>
+        <item quantity="one">pirms %d h</item>
+        <item quantity="other">pirms %d h</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="zero">pirms %d dienām</item>
+        <item quantity="one">pirms %d dienas</item>
+        <item quantity="other">pirms %d dienām</item>
+    </plurals>
+    <string name="updated_ago">Atjaunināts %1$s</string>
+    <string name="never_updated">Vēl nav atjaunināts</string>
+
+    <string name="offline_banner">Nav interneta savienojuma - tiek rādīti saglabātie dati</string>
+    <string name="refresh_failed_banner">Neizdevās atsvaidzināt - tiek rādīti saglabātie dati</string>
+    <string name="retry">Mēģināt vēlreiz</string>
+    <string name="forecast_progress">Ielādē prognozes: %1$d / %2$d spotiem</string>
+
+    <string name="add_to_favourites">Pievienot izlasei</string>
+    <string name="remove_from_favourites">Noņemt no izlases</string>
+    <string name="favourite_added">Pievienots izlasei</string>
+    <string name="favourite_removed">Noņemts no izlases</string>
+    <string name="share">Kopīgot</string>
+    <string name="navigate">Rādīt ceļu</string>
+    <string name="create_alert">Izveidot vēja brīdinājumu</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, brāzmas %4$s</string>
+    <string name="no_maps_app">Nav instalēta neviena karšu lietotne</string>
+    <string name="no_browser">Neviena lietotne nevar atvērt šo saiti</string>
+    <string name="no_email_app">Nav instalēta neviena e-pasta lietotne. Raksti uz %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, brāzmas %3$s, %4$s</string>
+    <string name="no_data">Datu vēl nav</string>
+    <string name="km_away">%1$s km</string>
+</resources>

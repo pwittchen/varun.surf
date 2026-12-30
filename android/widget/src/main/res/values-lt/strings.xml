@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Spoto vėjas</string>
+    <string name="widget_spot_description">Vieno spoto vėjas realiuoju laiku ir, jei telpa, artimiausių valandų prognozė</string>
+    <string name="widget_favourites_name">Mėgstami</string>
+    <string name="widget_favourites_description">Tavo mėgstami spotai, pradedant stipriausiu vėju</string>
+    <string name="widget_favourites_title">Mėgstami</string>
+    <string name="widget_config_title">Pasirink valdiklio spotą</string>
+    <string name="widget_config_search">Ieškoti spotų</string>
+    <string name="widget_refresh">Atnaujinti</string>
+    <string name="widget_no_spot">Pridėk spotą prie mėgstamų programėlėje arba pasirink jį šiam valdikliui</string>
+    <string name="widget_no_favourites">Programėlėje paliesk ☆ prie spoto, kad matytum jį čia</string>
+    <string name="widget_no_data">Duomenų dar nėra</string>
+    <string name="widget_live">gyvai</string>
+    <string name="widget_forecast">prognozė</string>
+    <string name="widget_just_now">ką tik</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">prieš %d min.</item>
+        <item quantity="few">prieš %d min.</item>
+        <item quantity="many">prieš %d min.</item>
+        <item quantity="other">prieš %d min.</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">prieš %d val.</item>
+        <item quantity="few">prieš %d val.</item>
+        <item quantity="many">prieš %d val.</item>
+        <item quantity="other">prieš %d val.</item>
+    </plurals>
+</resources>

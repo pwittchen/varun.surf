@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="direction_n">šiaurės</string>
+    <string name="direction_ne">šiaurės rytų</string>
+    <string name="direction_e">rytų</string>
+    <string name="direction_se">pietryčių</string>
+    <string name="direction_s">pietų</string>
+    <string name="direction_sw">pietvakarių</string>
+    <string name="direction_w">vakarų</string>
+    <string name="direction_nw">šiaurės vakarų</string>
+    <string name="direction_unknown">vėjo kryptis nežinoma</string>
+    <string name="wind_from">%1$s vėjas</string>
+</resources>

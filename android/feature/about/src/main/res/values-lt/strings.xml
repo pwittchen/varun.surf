@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_title">Apie programėlę</string>
+    <string name="back">Atgal</string>
+    <string name="about_description">VARUN.SURF sujungia kaitavimo spotus, orų prognozes ir vėjo sąlygas realiuoju laiku viso pasaulio kaituotojams. Projekto tikslas – populiarinti vandens sportą ir fizinį aktyvumą bei skatinti žmones atrasti naujas vietas.</string>
+    <string name="app_version">Programėlės versija</string>
+    <string name="section_status">Paslaugos būsena</string>
+    <string name="status_up">Visos sistemos veikia</string>
+    <string name="status_down">Aptikta paslaugos sutrikimų</string>
+    <string name="status_unreachable">Nepavyko prisijungti</string>
+    <string name="backend_version">Serverio versija</string>
+    <string name="uptime">Veikimo laikas</string>
+    <string name="started">Paleista</string>
+    <string name="spots_count">Spotai</string>
+    <string name="countries_count">Šalys</string>
+    <string name="live_stations_count">Stotelės gyvai</string>
+    <string name="forecast_sweep">Prognozių atnaujinimas</string>
+    <string name="forecast_sweep_running">Vykdoma: %1$d / %2$d spotų</string>
+    <string name="forecast_sweep_done">Paskutinį kartą baigta %1$s</string>
+    <string name="section_sources">Duomenų šaltiniai</string>
+    <string name="sources_forecasts">Prognozės</string>
+    <string name="sources_live">Stotelės gyvai</string>
+    <string name="sources_spots">Spotų duomenys</string>
+    <string name="section_sponsors">Rėmėjai</string>
+    <string name="section_contact">Kontaktai ir projektas</string>
+    <string name="author">Sukūrė Piotr Wittchen 🇵🇱</string>
+    <string name="github">Pirminis kodas „GitHub“ platformoje</string>
+    <string name="suggest_spot">Pasiūlyti naują kaitavimo spotą</string>
+    <string name="suggest_spot_subject">Naujo kaitavimo spoto pasiūlymas</string>
+    <string name="website">varun.surf svetainė</string>
+    <string name="section_privacy">Privatumas</string>
+    <string name="privacy_policy">Privatumo politika</string>
+    <string name="privacy_text">Programėlė nerenka asmens duomenų: nėra nei paskyrų, nei analitikos, nei reklamos, nei strigčių pranešimų. Mėgstami spotai, įspėjimai ir nustatymai lieka šiame telefone. Tavo buvimo vieta, jei ją leidi, naudojama tik telefone atstumams skaičiuoti ir niekur nesiunčiama. Serveris išduoda funkcinį seanso slapuką, kuris tavęs neidentifikuoja.</string>
+    <string name="licences">Atvirojo kodo licencijos</string>
+    <string name="licences_summary">Bibliotekos, su kuriomis sukurta ši programėlė</string>
+    <string name="map_data">Žemėlapio duomenys © OpenStreetMap bendradarbiai, plytelės – OpenFreeMap</string>
+</resources>

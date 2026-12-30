@@ -26,6 +26,8 @@ enum class AppLanguage(val code: String, val nativeName: String, val flag: Strin
     GREEK("el", "Ελληνικά", "🇬🇷"),
     CROATIAN("hr", "Hrvatski", "🇭🇷"),
     ESTONIAN("et", "Eesti", "🇪🇪"),
+    LITHUANIAN("lt", "Lietuvių", "🇱🇹"),
+    LATVIAN("lv", "Latviešu", "🇱🇻"),
     ;
 
     companion object {

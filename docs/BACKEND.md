@@ -335,7 +335,7 @@ Frontend (JavaScript):
 
 Supported Languages:
   - Spot descriptions: English (EN) - default, Polish (PL)
-  - Frontend interface: also DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, which show the English descriptions
+  - Frontend interface: also DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV, which show the English descriptions
   - AI analysis: every interface language, each written on its own request
 
 Translation Pattern:

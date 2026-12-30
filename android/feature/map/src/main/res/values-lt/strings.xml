@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Ieškoti spotų</string>
+    <string name="map_search_clear">Išvalyti</string>
+    <string name="map_search_no_results">Žemėlapyje spotų nerasta</string>
+    <string name="map_filter_country_all">Visos šalys</string>
+    <string name="map_filter_favourites">Mėgstami</string>
+    <string name="map_filter_live">Stotelės gyvai</string>
+    <string name="map_country_sheet_title">Šalis</string>
+    <string name="map_country_search">Filtruoti šalis</string>
+    <plurals name="map_spots_count">
+        <item quantity="one">%d spotas</item>
+        <item quantity="few">%d spotai</item>
+        <item quantity="many">%d spoto</item>
+        <item quantity="other">%d spotų</item>
+    </plurals>
+
+    <string name="map_my_location">Mano vieta</string>
+    <string name="map_layers">Žemėlapio sluoksniai</string>
+    <string name="map_zoom_in">Priartinti</string>
+    <string name="map_zoom_out">Nutolinti</string>
+    <string name="map_reset_view">Atkurti vaizdą</string>
+    <string name="map_controls_show">Rodyti žemėlapio valdiklius</string>
+    <string name="map_controls_hide">Slėpti žemėlapio valdiklius</string>
+    <string name="map_no_favourites">Dar nėra mėgstamų spotų su vieta</string>
+    <string name="map_location_unavailable">Nepavyko nustatyti tavo vietos</string>
+    <string name="map_locating">Ieškoma tavo vietos…</string>
+    <string name="map_wind_field">Vėjo laukas</string>
+    <string name="map_spots_layer">Spotai</string>
+    <string name="map_timeline_layer">Vėjo laiko juosta</string>
+    <string name="map_satellite">Palydovas</string>
+    <string name="map_globe">Gaublio rodinys</string>
+    <string name="map_globe_spin">Sukti gaublį</string>
+    <string name="map_loading">Įkeliamas žemėlapis…</string>
+    <string name="map_wind_field_disclaimer">Interpoliuota iš spotų duomenų</string>
+
+    <string name="timeline_title">Vėjo prognozė</string>
+    <string name="timeline_now">Dabar</string>
+    <string name="timeline_play">Leisti prognozę</string>
+    <string name="timeline_pause">Pristabdyti</string>
+    <string name="timeline_prev_hour">Ankstesnė valanda</string>
+    <string name="timeline_next_hour">Kita valanda</string>
+    <string name="timeline_go_now">Grįžti į dabar</string>
+    <string name="timeline_unavailable">Prognozės laiko juosta nepasiekiama</string>
+
+    <string name="map_sheet_open_spot">Atidaryti spotą</string>
+    <string name="map_sheet_live_now">Dabar gyvai</string>
+    <string name="map_sheet_no_wind">Šiai valandai prognozės nėra</string>
+    <string name="map_sheet_close">Uždaryti</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

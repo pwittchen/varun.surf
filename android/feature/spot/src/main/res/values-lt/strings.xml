@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="back">Atgal</string>
+    <string name="more_actions">Daugiau veiksmų</string>
+    <string name="kite_size_description">Aitvaro skaičiuoklė</string>
+
+    <string name="section_now">Dabar</string>
+    <string name="section_forecast">Prognozė</string>
+    <string name="section_ai">DI analizė</string>
+    <string name="section_about">Informacija apie spotą</string>
+    <string name="section_location">Vieta</string>
+    <string name="section_links">Nuorodos</string>
+    <string name="section_sponsors">Spoto rėmėjai</string>
+
+    <string name="wind">Vėjas</string>
+    <string name="gusts">Gūsiai</string>
+    <string name="direction">Kryptis</string>
+    <string name="kite_row">Aitvaras m²</string>
+    <string name="off_direction">ne iš geriausių spoto vėjo krypčių</string>
+    <string name="off_direction_note">Išblukintomis valandomis vėjas pučia ne iš geriausių šio spoto krypčių:</string>
+    <string name="temperature">Temp</string>
+    <string name="rain">Lietus</string>
+    <string name="clouds">Debesys</string>
+    <string name="pressure">Slėgis</string>
+    <string name="wave">Banga</string>
+    <string name="wave_period">Periodas</string>
+    <string name="wave_direction">Bangos kr.</string>
+    <string name="time">Laikas</string>
+    <string name="reading_age">Išmatuota %1$s</string>
+    <string name="stale_reading">Pasenęs matavimas - %1$s</string>
+    <string name="history_title">Paskutinės 12 valandų</string>
+    <string name="history_description">Vėjas realiuoju laiku per paskutines 12 valandų, nuo %1$s iki %2$s %3$s</string>
+    <string name="history_too_short">Diagramai dar trūksta matavimų</string>
+    <string name="gusting">gūsiai %1$s</string>
+
+    <string name="model">Modelis</string>
+    <string name="models_loading">Įkeliami modeliai…</string>
+    <string name="model_sheet_title">Prognozės modelis</string>
+    <string name="windy_days">Vėjuotos dienos</string>
+    <string name="view_table">Lentelė</string>
+    <string name="view_chart">Diagrama</string>
+    <string name="no_windy_days">Vėjuotų dienų nėra!</string>
+    <string name="no_hourly_forecast">Įkeliama valandinė prognozė…</string>
+    <string name="chart_description">Valandinė vėjo ir gūsių diagrama</string>
+
+    <string name="ai_disclaimer">⚠️ Šiuos duomenis sukūrė DI, todėl juose gali būti klaidų ar neteisingos informacijos! Jie taip pat gali būti pasenę: siekiant sumažinti išlaidas, analizė kuriama paprašius ir galioja 24 valandas, o pati prognozė atnaujinama kas 3 valandas.</string>
+    <string name="ai_generated_at">Sukurta: %1$s</string>
+    <string name="ai_generate_button">Sukurti DI analizę</string>
+    <string name="ai_generating">Kuriama DI analizė…</string>
+    <string name="ai_error">Nepavyko sukurti DI analizės. Pabandyk vėliau.</string>
+    <string name="ai_modal_title">Sukurti DI analizę</string>
+    <string name="ai_modal_question">Ar tikrai nori sukurti analizę?</string>
+    <string name="ai_modal_hint">Kiekviena analizė kainuoja vieną DI užklausą, todėl ji kuriama paprašius ir galioja 24 valandas. Ji rodoma visiems spoto lankytojams. Ji parašoma tik programėlėje pasirinkta kalba; pakeitus kalbą, ją galima sukurti iš naujo. Ji atsiras čia, vietoje šio mygtuko.</string>
+    <string name="ai_report">Pranešti apie analizę</string>
+    <string name="ai_report_subject">Pranešimas: DI analizė, %1$s</string>
+    <string name="ai_report_body">Kas negerai su šia analize?\n\n\n---\nSpotas: %1$s (%2$s)\nSukurta: %3$s\n\n%4$s</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="generate">Sukurti</string>
+
+    <string name="info_type">Spoto tipas</string>
+    <string name="info_best_wind">Geriausias vėjas</string>
+    <string name="info_water_temp">Vandens temperatūra</string>
+    <string name="info_experience">Patirties lygis</string>
+    <string name="info_launch">Starto vieta</string>
+    <string name="info_hazards">Pavojai</string>
+    <string name="info_season">Sezonas</string>
+
+    <string name="coordinates">Koordinatės</string>
+    <string name="copy_coordinates">Kopijuoti koordinates</string>
+    <string name="coordinates_copied">Koordinatės nukopijuotos</string>
+    <string name="map_attribution">Plytelės © Esri — Šaltinis: Esri, Maxar, Earthstar Geographics ir GIS User Community</string>
+    <string name="mini_map_description">Žemėlapis su spoto vieta</string>
+
+    <string name="link_windguru">Windguru</string>
+    <string name="link_windfinder">Windfinder</string>
+    <string name="link_webcam">Internetinė kamera</string>
+    <string name="link_location">Google Maps</string>
+
+    <string name="data_updated">Duomenys atnaujinti %1$s</string>
+
+    <string name="not_found_title">Šio spoto nebėra</string>
+    <string name="not_found_message">Jis pašalintas iš varun.surf. Gali pašalinti jį iš mėgstamų ir įspėjimų.</string>
+    <string name="not_found_remove">Pašalinti iš mėgstamų ir įspėjimų</string>
+    <string name="not_found_removed">Pašalinta</string>
+    <string name="offline_title">Nėra interneto ryšio</string>
+    <string name="offline_message">Šis spotas dar neišsaugotas įrenginyje. Prisijunk prie interneto, kad jį įkeltum.</string>
+    <string name="error_title">Nepavyko įkelti spoto</string>
+    <string name="error_message">Nepavyko įkelti informacijos apie spotą. Netrukus pabandyk dar kartą.</string>
+    <string name="loading">Tikriname sąlygas spote…</string>
+</resources>

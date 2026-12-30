@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spotai</string>
+    <string name="favourites_title">Mėgstami</string>
+    <string name="search_hint">Ieškoti spotų…</string>
+
+    <string name="country_all">Visos šalys</string>
+    <string name="country_all_short">Visos</string>
+    <string name="country_sheet_title">Šalis</string>
+    <string name="country_search_hint">Rasti šalį</string>
+    <plurals name="spots_count">
+        <item quantity="one">%d spotas</item>
+        <item quantity="few">%d spotai</item>
+        <item quantity="many">%d spoto</item>
+        <item quantity="other">%d spotų</item>
+    </plurals>
+
+    <string name="sort_label">Rikiuoti</string>
+    <string name="sort_firing">Dabar pučia</string>
+    <string name="sort_name">Pavadinimas</string>
+    <string name="sort_windiest_today">Šiandien vėjuočiausia</string>
+    <string name="sort_distance">Atstumas</string>
+    <string name="filter_live">Tik gyvai</string>
+
+    <string name="no_favourites_title">Mėgstamų spotų dar nėra</string>
+    <string name="no_favourites_message">Paliesk ☆ prie bet kurio spoto, kad pridėtum jį prie mėgstamų.</string>
+    <string name="no_spots_title">Spotų nerasta</string>
+    <string name="no_spots_message">Pabandyk kitą šalį arba išjunk filtrą.</string>
+    <string name="clear_filters">Išvalyti filtrus</string>
+    <string name="offline_empty_title">Nėra ryšio</string>
+    <string name="offline_empty_message">Vieną kartą prisijunk prie interneto, kad būtų įkelti spotai - vėliau jie bus pasiekiami ir neprisijungus.</string>
+    <string name="loading_spots">Ieškome vėjo…</string>
+
+    <string name="reorder">Keisti tvarką</string>
+    <string name="reorder_done">Baigta</string>
+    <string name="drag_handle">Vilk, kad pakeistum tvarką: %1$s</string>
+    <string name="move_up">Perkelti aukštyn</string>
+    <string name="move_down">Perkelti žemyn</string>
+    <string name="sponsors_title">Rėmėjai</string>
+    <string name="favourite_missing">Šio spoto nebėra</string>
+    <string name="remove">Pašalinti</string>
+</resources>

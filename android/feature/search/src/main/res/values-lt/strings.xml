@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Ieškoti spotų ar šalių</string>
+    <string name="search_back">Atgal</string>
+    <string name="search_clear">Išvalyti</string>
+    <string name="recent_searches">Paskutinės paieškos</string>
+    <string name="recent_spots">Neseniai žiūrėti</string>
+    <string name="results">Rezultatai</string>
+    <string name="clear_history">Išvalyti istoriją</string>
+    <string name="no_results_title">Spotų nerasta</string>
+    <string name="no_results_message">Niekas neatitinka užklausos „%1$s“. Pabandyk trumpesnį pavadinimą arba šalį.</string>
+    <string name="no_spots_cached">Spotai bus įkelti, kai prisijungsi prie interneto.</string>
+</resources>

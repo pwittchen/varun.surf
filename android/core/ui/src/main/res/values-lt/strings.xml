@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Code of the language these strings are in: what the AI analysis is asked for (AppLanguage) -->
+    <string name="app_language_code">lt</string>
+
+    <string name="unit_knots">kts</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_beaufort">Bft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+
+    <string name="now_label">Dabar</string>
+    <string name="live_label">Gyvai</string>
+    <string name="stale_label">pasenę</string>
+    <string name="gusts_short">gūsiai %1$s</string>
+
+    <string name="day_today">Šiandien</string>
+    <string name="day_tomorrow">Rytoj</string>
+    <string name="day_n">%1$d diena</string>
+
+    <string name="just_now">ką tik</string>
+    <plurals name="minutes_ago">
+        <item quantity="one">prieš %d min.</item>
+        <item quantity="few">prieš %d min.</item>
+        <item quantity="many">prieš %d min.</item>
+        <item quantity="other">prieš %d min.</item>
+    </plurals>
+    <plurals name="hours_ago">
+        <item quantity="one">prieš %d val.</item>
+        <item quantity="few">prieš %d val.</item>
+        <item quantity="many">prieš %d val.</item>
+        <item quantity="other">prieš %d val.</item>
+    </plurals>
+    <plurals name="days_ago">
+        <item quantity="one">prieš %d dieną</item>
+        <item quantity="few">prieš %d dienas</item>
+        <item quantity="many">prieš %d dienos</item>
+        <item quantity="other">prieš %d dienų</item>
+    </plurals>
+    <string name="updated_ago">Atnaujinta %1$s</string>
+    <string name="never_updated">Dar neatnaujinta</string>
+
+    <string name="offline_banner">Nėra interneto ryšio - rodomi išsaugoti duomenys</string>
+    <string name="refresh_failed_banner">Nepavyko atnaujinti - rodomi išsaugoti duomenys</string>
+    <string name="retry">Bandyti dar kartą</string>
+    <string name="forecast_progress">Įkeliamos prognozės: %1$d / %2$d spotų</string>
+
+    <string name="add_to_favourites">Pridėti prie mėgstamų</string>
+    <string name="remove_from_favourites">Pašalinti iš mėgstamų</string>
+    <string name="favourite_added">Pridėta prie mėgstamų</string>
+    <string name="favourite_removed">Pašalinta iš mėgstamų</string>
+    <string name="share">Bendrinti</string>
+    <string name="navigate">Rodyti kelią</string>
+    <string name="create_alert">Sukurti vėjo įspėjimą</string>
+    <string name="share_text">%1$s: %2$s - varun.surf</string>
+    <string name="share_text_conditions">%1$s %2$s %3$s, gūsiai %4$s</string>
+    <string name="no_maps_app">Neįdiegta jokia žemėlapių programėlė</string>
+    <string name="no_browser">Jokia programėlė negali atidaryti šios nuorodos</string>
+    <string name="no_email_app">Neįdiegta jokia el. pašto programėlė. Rašyk adresu %1$s</string>
+
+    <string name="spot_card_description">%1$s, %2$s, %3$s</string>
+    <string name="conditions_description">%1$s %2$s, gūsiai %3$s, %4$s</string>
+    <string name="no_data">Duomenų dar nėra</string>
+    <string name="km_away">%1$s km</string>
+</resources>

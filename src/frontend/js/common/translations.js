@@ -1159,7 +1159,9 @@ const LOADERS = {
     no: () => import('./translations/no.js'),
     el: () => import('./translations/el.js'),
     hr: () => import('./translations/hr.js'),
-    et: () => import('./translations/et.js')
+    et: () => import('./translations/et.js'),
+    lt: () => import('./translations/lt.js'),
+    lv: () => import('./translations/lv.js')
 };
 
 /**

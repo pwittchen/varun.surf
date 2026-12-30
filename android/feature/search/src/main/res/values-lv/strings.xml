@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Meklēt spotus vai valstis</string>
+    <string name="search_back">Atpakaļ</string>
+    <string name="search_clear">Notīrīt</string>
+    <string name="recent_searches">Pēdējie meklējumi</string>
+    <string name="recent_spots">Nesen skatītie</string>
+    <string name="results">Rezultāti</string>
+    <string name="clear_history">Notīrīt vēsturi</string>
+    <string name="no_results_title">Nav atrasts neviens spots</string>
+    <string name="no_results_message">Nekas neatbilst vaicājumam “%1$s”. Pamēģini īsāku nosaukumu vai valsti.</string>
+    <string name="no_spots_cached">Spoti tiks ielādēti, kad būs interneta savienojums.</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search">Meklēt spotus</string>
+    <string name="map_search_clear">Notīrīt</string>
+    <string name="map_search_no_results">Kartē nav atrasts neviens spots</string>
+    <string name="map_filter_country_all">Visas valstis</string>
+    <string name="map_filter_favourites">Izlase</string>
+    <string name="map_filter_live">Reāllaika stacijas</string>
+    <string name="map_country_sheet_title">Valsts</string>
+    <string name="map_country_search">Filtrēt valstis</string>
+    <plurals name="map_spots_count">
+        <item quantity="zero">%d spoti</item>
+        <item quantity="one">%d spots</item>
+        <item quantity="other">%d spoti</item>
+    </plurals>
+
+    <string name="map_my_location">Mana atrašanās vieta</string>
+    <string name="map_layers">Kartes slāņi</string>
+    <string name="map_zoom_in">Tuvināt</string>
+    <string name="map_zoom_out">Tālināt</string>
+    <string name="map_reset_view">Atiestatīt skatu</string>
+    <string name="map_controls_show">Rādīt kartes vadīklas</string>
+    <string name="map_controls_hide">Paslēpt kartes vadīklas</string>
+    <string name="map_no_favourites">Izlasē vēl nav spotu ar atrašanās vietu</string>
+    <string name="map_location_unavailable">Neizdevās noteikt tavu atrašanās vietu</string>
+    <string name="map_locating">Meklē tavu atrašanās vietu…</string>
+    <string name="map_wind_field">Vēja lauks</string>
+    <string name="map_spots_layer">Spoti</string>
+    <string name="map_timeline_layer">Vēja laika josla</string>
+    <string name="map_satellite">Satelīts</string>
+    <string name="map_globe">Globusa skats</string>
+    <string name="map_globe_spin">Griezt globusu</string>
+    <string name="map_loading">Ielādē karti…</string>
+    <string name="map_wind_field_disclaimer">Interpolēts no spotu datiem</string>
+
+    <string name="timeline_title">Vēja prognoze</string>
+    <string name="timeline_now">Tagad</string>
+    <string name="timeline_play">Atskaņot prognozi</string>
+    <string name="timeline_pause">Pauzēt</string>
+    <string name="timeline_prev_hour">Iepriekšējā stunda</string>
+    <string name="timeline_next_hour">Nākamā stunda</string>
+    <string name="timeline_go_now">Atpakaļ uz tagad</string>
+    <string name="timeline_unavailable">Prognozes laika josla nav pieejama</string>
+
+    <string name="map_sheet_open_spot">Atvērt spotu</string>
+    <string name="map_sheet_live_now">Šobrīd reāllaikā</string>
+    <string name="map_sheet_no_wind">Šai stundai nav prognozes</string>
+    <string name="map_sheet_close">Aizvērt</string>
+    <string name="map_wind_gusts">%1$s / %2$s %3$s</string>
+</resources>

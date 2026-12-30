@@ -551,7 +551,7 @@ free, but the client cannot know). Therefore:
 
 ### 6.9 Localization
 
-- The website's 15 languages (`common/languages.js`), English when the phone's is not among
+- The website's 17 languages (`common/languages.js`), English when the phone's is not among
   them; all strings in `strings.xml` (no hard-coded copy). Port the
   relevant keys from `src/frontend/js/common/translations.js` so wording matches.
 - Country names localized (server sends English names; map them).

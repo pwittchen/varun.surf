@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator_title">Aitvaro ir lentos dydis</string>
+    <string name="back">Atgal</string>
+    <string name="wind_speed_label">Vėjo greitis (mazgais)</string>
+    <string name="rider_weight_label">Kaituotojo svoris (kg)</string>
+    <string name="skill_level_label">Įgūdžių lygis ir sąlygos</string>
+    <string name="skill_level_placeholder">Pasirink įgūdžių lygį ir sąlygas</string>
+    <string name="skill_beginner_flat">Pradedantysis - lygus vanduo</string>
+    <string name="skill_beginner_small">Pradedantysis - mažos bangos</string>
+    <string name="skill_intermediate_flat">Vidutinis lygis - lygus vanduo</string>
+    <string name="skill_intermediate_medium">Vidutinis lygis - vidutinės bangos</string>
+    <string name="skill_advanced_flat">Pažengęs - lygus vanduo</string>
+    <string name="skill_advanced_medium">Pažengęs - vidutinės bangos</string>
+    <string name="skill_advanced_large">Pažengęs - didelės bangos</string>
+    <string name="recommended_equipment">Rekomenduojama įranga</string>
+    <string name="kite_size_label">Aitvaro dydis</string>
+    <string name="board_size_label">Lentos dydis</string>
+    <string name="kite_size_value">%1$d m²</string>
+    <string name="board_twin_tip">%1$d × %2$d cm (twin tip)</string>
+    <string name="board_directional">%1$s (banglentė / kryptinė lenta)</string>
+    <string name="calc_disclaimer">Tai bendro pobūdžio rekomendacijos. Tikrasis įrangos pasirinkimas priklauso nuo aitvaro modelio, lentos tipo ir asmeninių pomėgių. Dėl vietos sąlygų visada pasitark su patyrusiais kaituotojais ar instruktoriais.</string>
+    <string name="prefilled_from_spot">Vėjas paimtas iš spoto</string>
+
+    <string name="warning_invalid_wind_title">Netinkamas vėjo greitis</string>
+    <string name="warning_invalid_wind">Įvesk vėjo greitį nuo 5 iki 50 mazgų.</string>
+    <string name="warning_invalid_weight_title">Netinkamas kaituotojo svoris</string>
+    <string name="warning_invalid_weight">Įvesk svorį nuo 40 iki 150 kg.</string>
+    <string name="warning_weight_low_title">Per mažas svoris</string>
+    <string name="warning_weight_low">Tavo svoris per mažas, todėl plaukti gali būti pavojinga. Kaitavimui reikia pakankamo kūno svorio, kad būtų galima saugiai valdyti aitvarą.</string>
+    <string name="warning_skill_title">Nenurodytas įgūdžių lygis</string>
+    <string name="warning_skill">Pasirink savo įgūdžių lygį ir sąlygas.</string>
+    <string name="warning_weight_high_title">😉</string>
+    <string name="warning_weight_high">Gal prieš lipant į vandenį vertėtų numesti kelis kilogramus!</string>
+    <string name="warning_extreme_title">Ekstremalios sąlygos!</string>
+    <string name="warning_extreme">Stipresnis nei 40 mazgų vėjas yra itin pavojingas. Primygtinai rekomenduojame tokiomis sąlygomis NELIPTI į vandenį. Saugok save!</string>
+    <string name="warning_low_wind_title">Silpnas vėjas</string>
+    <string name="warning_low_wind">Vėjo nepakanka plaukti su įprasta įranga. Tačiau gali pabandyti hidrosparno (foil) lentą, kuri puikiai tinka silpnam vėjui!</string>
+    <string name="warning_waves_title">Per silpnas vėjas bangoms</string>
+    <string name="warning_waves">Silpnesnio nei 15 mazgų vėjo nepakanka plaukti vidutinėse ar didelėse bangose. Bangos sukuria papildomą pasipriešinimą, todėl greičiui ir kontrolei išlaikyti reikia daugiau vėjo jėgos. Rekomenduojame tokiomis sąlygomis NELIPTI į vandenį.</string>
+</resources>

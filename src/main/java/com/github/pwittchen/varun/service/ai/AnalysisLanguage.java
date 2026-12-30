@@ -23,7 +23,9 @@ public enum AnalysisLanguage {
     NO("no", "Norwegian Bokmål"),
     EL("el", "Greek"),
     HR("hr", "Croatian"),
-    ET("et", "Estonian");
+    ET("et", "Estonian"),
+    LT("lt", "Lithuanian"),
+    LV("lv", "Latvian");
 
     private final String code;
     // The name the model is told to write in

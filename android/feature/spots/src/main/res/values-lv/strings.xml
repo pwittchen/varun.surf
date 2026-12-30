@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spots_title">Spoti</string>
+    <string name="favourites_title">Izlase</string>
+    <string name="search_hint">Meklēt spotus…</string>
+
+    <string name="country_all">Visas valstis</string>
+    <string name="country_all_short">Visas</string>
+    <string name="country_sheet_title">Valsts</string>
+    <string name="country_search_hint">Atrast valsti</string>
+    <plurals name="spots_count">
+        <item quantity="zero">%d spoti</item>
+        <item quantity="one">%d spots</item>
+        <item quantity="other">%d spoti</item>
+    </plurals>
+
+    <string name="sort_label">Kārtot</string>
+    <string name="sort_firing">Tagad pūš</string>
+    <string name="sort_name">Nosaukums</string>
+    <string name="sort_windiest_today">Šodien vējainākie</string>
+    <string name="sort_distance">Attālums</string>
+    <string name="filter_live">Tikai reāllaikā</string>
+
+    <string name="no_favourites_title">Izlase vēl ir tukša</string>
+    <string name="no_favourites_message">Pieskaries ☆ pie jebkura spota, lai pievienotu to izlasei.</string>
+    <string name="no_spots_title">Nav atrasts neviens spots</string>
+    <string name="no_spots_message">Pamēģini citu valsti vai izslēdz kādu filtru.</string>
+    <string name="clear_filters">Notīrīt filtrus</string>
+    <string name="offline_empty_title">Nav savienojuma</string>
+    <string name="offline_empty_message">Vienreiz izveido interneta savienojumu, lai ielādētu spotus - pēc tam tie būs pieejami arī bezsaistē.</string>
+    <string name="loading_spots">Meklējam vēju…</string>
+
+    <string name="reorder">Mainīt secību</string>
+    <string name="reorder_done">Gatavs</string>
+    <string name="drag_handle">Velc, lai mainītu secību: %1$s</string>
+    <string name="move_up">Pārvietot augšup</string>
+    <string name="move_down">Pārvietot lejup</string>
+    <string name="sponsors_title">Sponsori</string>
+    <string name="favourite_missing">Šis spots vairs nepastāv</string>
+    <string name="remove">Noņemt</string>
+</resources>

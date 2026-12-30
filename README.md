@@ -421,7 +421,7 @@ Skill definitions are located in `.claude/skills/`.
 - embeddable HTML widget with current conditions, forecast or a map with the wind field
   and a 5-day forecast slider for the spot
 - session cookie authentication for API access (prevents direct API scraping without visiting the site)
-- interface in 15 languages (English, Polish, German, Spanish, Portuguese, Italian, French, Danish, Swedish, Dutch, Czech, Norwegian, Greek, Croatian, Estonian), picked from the browser settings with English as the fallback; spot descriptions exist in English and Polish only
+- interface in 17 languages (English, Polish, German, Spanish, Portuguese, Italian, French, Danish, Swedish, Dutch, Czech, Norwegian, Greek, Croatian, Estonian, Lithuanian, Latvian), picked from the browser settings with English as the fallback; spot descriptions exist in English and Polish only
 - stale live conditions indicators (yellow for outdated data)
 - fallback weather station mechanism (automatic switch when primary returns stale data)
 - LLM-friendly Markdown endpoints at `/llms/*.md` (public, no session cookie) for AI crawlers and agents
