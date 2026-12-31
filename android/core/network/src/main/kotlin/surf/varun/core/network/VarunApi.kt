@@ -10,6 +10,7 @@ import surf.varun.core.network.dto.ForecastProgressDto
 import surf.varun.core.network.dto.HourlyForecastDto
 import surf.varun.core.network.dto.SponsorDto
 import surf.varun.core.network.dto.SpotDto
+import surf.varun.core.network.dto.SpotInfoDto
 import surf.varun.core.network.dto.StatusDto
 import surf.varun.core.network.dto.WindTimelineDto
 
@@ -25,6 +26,10 @@ interface VarunApi {
 
     @GET("api/v1/spots/{wgId}/{model}")
     suspend fun spot(@Path("wgId") wgId: Int, @Path("model") model: String): SpotDto
+
+    /** What the spot is like, in one language: the spot itself only carries English and Polish. */
+    @GET("api/v1/spots/{wgId}/info")
+    suspend fun spotInfo(@Path("wgId") wgId: Int, @Query("language") language: String): SpotInfoDto
 
     @GET("api/v1/forecast/{wgId}")
     suspend fun forecast(@Path("wgId") wgId: Int): HourlyForecastDto

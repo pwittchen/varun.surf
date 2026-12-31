@@ -154,7 +154,7 @@ fun countryName(country: String): String {
     return Format.countryName(LocalContext.current, country)
 }
 
-/** `spotInfoPL` in Polish, `spotInfo` otherwise, falling back to whichever exists. */
+/** The description the spot itself carries: `spotInfoPL` in Polish, `spotInfo` otherwise, falling back to whichever exists. */
 @Composable
 @ReadOnlyComposable
 fun Spot.localizedInfo(): SpotInfo? = if (appLanguageCode() == AppLanguage.POLISH.code) infoPl ?: info else info ?: infoPl

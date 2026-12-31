@@ -15,6 +15,7 @@ import kotlinx.coroutines.sync.withLock
 import surf.varun.core.data.mapper.byLanguage
 import surf.varun.core.data.mapper.analysisEntities
 import surf.varun.core.data.mapper.modelEntities
+import surf.varun.core.data.mapper.toColumns
 import surf.varun.core.data.mapper.toDailyEntity
 import surf.varun.core.data.mapper.toEntity
 import surf.varun.core.data.mapper.toHistoryEntity
@@ -24,9 +25,12 @@ import surf.varun.core.data.util.SyncStatus
 import surf.varun.core.data.util.catching
 import surf.varun.core.database.dao.SpotDao
 import surf.varun.core.database.entity.SpotDetailEntity
+import surf.varun.core.database.entity.SpotInfoTranslationEntity
+import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.ForecastModelOption
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.network.VarunNetworkDataSource
 import timber.log.Timber
 import java.time.Clock
@@ -153,6 +157,16 @@ class OfflineFirstSpotsRepository @Inject constructor(
         dao.trimDetails(KEEP_DETAIL_FOR_SPOTS, spot.wgId, SpotsRepository.GRID_MODEL)
     }
 
+    override fun observeInfo(wgId: Int, language: String): Flow<SpotInfo?> =
+        dao.observeInfo(wgId, language).map { it?.info?.toModel() }.distinctUntilChanged()
+
+    override suspend fun refreshInfo(wgId: Int, language: String): Result<Unit> {
+        if (language in LANGUAGES_OF_THE_SPOT) return Result.success(Unit)
+        return catching {
+            dao.upsertInfo(SpotInfoTranslationEntity(wgId, language, network.spotInfo(wgId, language).toColumns()))
+        }.onFailure { Timber.w(it, "Description of %d in %s failed", wgId, language) }
+    }
+
     override fun observeGridForecast(wgId: Int): Flow<List<ForecastEntry>> =
         dao.observeHourly(wgId, SpotsRepository.GRID_MODEL)
             .distinctUntilChanged()
@@ -184,5 +198,7 @@ class OfflineFirstSpotsRepository @Inject constructor(
     companion object {
         /** Spec 7.4: hourly detail is kept for the 30 most recently opened spots (plus favourites). */
         const val KEEP_DETAIL_FOR_SPOTS = 30
+
+        private val LANGUAGES_OF_THE_SPOT = setOf(AppLanguage.ENGLISH.code, AppLanguage.POLISH.code)
     }
 }

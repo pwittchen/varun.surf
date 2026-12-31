@@ -46,6 +46,14 @@ data class SpotInfoColumns(
     val description: String?,
 )
 
+/** A spot's description in a language [SpotEntity] doesn't carry, kept for reading offline. */
+@Entity(tableName = "spot_info_translation", primaryKeys = ["wgId", "lang"])
+data class SpotInfoTranslationEntity(
+    val wgId: Int,
+    val lang: String,
+    @Embedded val info: SpotInfoColumns,
+)
+
 @Entity(tableName = "live_conditions")
 data class LiveConditionsEntity(
     @PrimaryKey val wgId: Int,

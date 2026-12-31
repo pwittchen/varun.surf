@@ -52,7 +52,7 @@ internal fun Spot.toEntity(serverOrder: Int, fetchedAt: Long) = SpotEntity(
     fetchedAt = fetchedAt,
 )
 
-private fun SpotInfo.toColumns() = SpotInfoColumns(type, bestWind, waterTemp, experience, launch, hazards, season, description)
+internal fun SpotInfo.toColumns() = SpotInfoColumns(type, bestWind, waterTemp, experience, launch, hazards, season, description)
 
 internal fun LiveConditions.toEntity(wgId: Int, fetchedAt: Long) = LiveConditionsEntity(
     wgId = wgId,
@@ -120,7 +120,7 @@ internal fun SpotWithConditions.toModel(): Spot = Spot(
     lastUpdated = spot.lastUpdated,
 )
 
-private fun SpotInfoColumns.toModel() = SpotInfo(type, bestWind, waterTemp, experience, launch, hazards, season, description)
+internal fun SpotInfoColumns.toModel() = SpotInfo(type, bestWind, waterTemp, experience, launch, hazards, season, description)
 
 internal fun LiveConditionsEntity.toModel() = LiveConditions(
     rawDate = rawDate,

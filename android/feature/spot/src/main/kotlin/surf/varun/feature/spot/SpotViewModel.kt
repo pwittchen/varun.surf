@@ -34,10 +34,12 @@ import surf.varun.core.data.util.SyncStatus
 import surf.varun.core.domain.BestWind
 import surf.varun.core.domain.Conditions
 import surf.varun.core.domain.ForecastDays
+import surf.varun.core.model.AppLanguage
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.Direction
 import surf.varun.core.model.ForecastModelOption
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.UserSettings
 import surf.varun.core.navigation.SpotRoute
 import java.time.Clock
@@ -52,6 +54,8 @@ enum class PendingConfirm { AI_ANALYSIS }
 data class SpotUiState(
     val wgId: Int,
     val spot: Spot? = null,
+    /** The spot's description in the language set with [SpotViewModel.setLanguage], null when only the spot's own are at hand. */
+    val translatedInfo: SpotInfo? = null,
     val model: String = ForecastModelOption.DEFAULT_KEY,
     val sync: SyncStatus = SyncStatus(),
     val online: Boolean = true,
@@ -117,11 +121,16 @@ class SpotViewModel @AssistedInject constructor(
         val modelsLoading: Boolean = true,
     )
 
-    private data class Detail(val spot: Spot?, val sync: SyncStatus, val model: String)
+    private data class Detail(val spot: Spot?, val sync: SyncStatus, val model: String, val translatedInfo: SpotInfo?)
+
+    private val language = MutableStateFlow(AppLanguage.ENGLISH.code)
+    private val translatedInfo = language.flatMapLatest { spotsRepository.observeInfo(wgId, it) }
 
     private val detail: Flow<Detail> = model.flatMapLatest { key ->
         val k = key ?: ForecastModelOption.DEFAULT_KEY
-        combine(spotsRepository.observeSpot(wgId, k), spotsRepository.spotSync(wgId, k)) { spot, sync -> Detail(spot, sync, k) }
+        combine(spotsRepository.observeSpot(wgId, k), spotsRepository.spotSync(wgId, k), translatedInfo) { spot, sync, info ->
+            Detail(spot, sync, k, info)
+        }
     }
 
     val uiState: StateFlow<SpotUiState> = combine(
@@ -135,6 +144,7 @@ class SpotViewModel @AssistedInject constructor(
         SpotUiState(
             wgId = wgId,
             spot = d.spot,
+            translatedInfo = d.translatedInfo,
             model = d.model,
             sync = d.sync,
             online = online,
@@ -203,6 +213,12 @@ class SpotViewModel @AssistedInject constructor(
             delay(AUTO_REFRESH.toMillis())
             spotsRepository.refreshSpot(wgId, currentModel(), maxAge = AUTO_REFRESH.minusSeconds(5))
         }
+    }
+
+    /** The language being read, by its backend code: brings the spot's description in it. */
+    fun setLanguage(code: String) {
+        language.value = code
+        viewModelScope.launch { spotsRepository.refreshInfo(wgId, code) }
     }
 
     /** Pull-to-refresh: always goes to the network. */

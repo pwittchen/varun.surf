@@ -5,6 +5,7 @@ import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import surf.varun.core.data.repository.AlertsRepository
@@ -26,6 +27,7 @@ import surf.varun.core.model.ForecastProgress
 import surf.varun.core.model.ServiceStatus
 import surf.varun.core.model.Sponsor
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.UserSettings
 import surf.varun.core.model.WindAlert
 import java.time.Duration
@@ -59,6 +61,8 @@ class FakeSpotsRepository(initial: List<Spot> = emptyList()) : SpotsRepository {
         return refreshResult
     }
 
+    override fun observeInfo(wgId: Int, language: String): Flow<SpotInfo?> = flowOf(null)
+    override suspend fun refreshInfo(wgId: Int, language: String) = Result.success(Unit)
     override fun observeGridForecast(wgId: Int): Flow<List<ForecastEntry>> = MutableStateFlow(emptyList())
 
     override suspend fun refreshGridForecast(wgId: Int, maxAge: Duration): Result<List<ForecastEntry>> = Result.success(emptyList())

@@ -15,6 +15,7 @@ import surf.varun.core.database.entity.LiveConditionsEntity
 import surf.varun.core.database.entity.LiveHistoryEntity
 import surf.varun.core.database.entity.SpotDetailEntity
 import surf.varun.core.database.entity.SpotEntity
+import surf.varun.core.database.entity.SpotInfoTranslationEntity
 import surf.varun.core.database.entity.SpotWithConditions
 
 @Dao
@@ -61,6 +62,12 @@ interface SpotDao {
 
     @Query("SELECT * FROM spot_detail WHERE wgId = :wgId AND model = :model")
     fun observeDetail(wgId: Int, model: String): Flow<SpotDetailEntity?>
+
+    @Query("SELECT * FROM spot_info_translation WHERE wgId = :wgId AND lang = :lang")
+    fun observeInfo(wgId: Int, lang: String): Flow<SpotInfoTranslationEntity?>
+
+    @Upsert
+    suspend fun upsertInfo(info: SpotInfoTranslationEntity)
 
     // --- list refresh -------------------------------------------------------
 
@@ -208,8 +215,12 @@ interface SpotDao {
     @Query("DELETE FROM hourly_forecast")
     suspend fun clearHourly()
 
+    @Query("DELETE FROM spot_info_translation")
+    suspend fun clearInfo()
+
     @Transaction
     suspend fun clearCachedDetails() {
+        clearInfo()
         clearDetails()
         clearHourly()
     }

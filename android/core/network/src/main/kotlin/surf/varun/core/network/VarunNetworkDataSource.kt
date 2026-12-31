@@ -10,6 +10,7 @@ import surf.varun.core.model.ForecastProgress
 import surf.varun.core.model.ServiceStatus
 import surf.varun.core.model.Sponsor
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.WindTimeline
 import surf.varun.core.network.dto.SpotDto
 import surf.varun.core.network.dto.WindTimelineDto
@@ -40,6 +41,8 @@ class VarunNetworkDataSource @Inject constructor(
         withContext(Dispatchers.Default) { dto.toModel(config.baseUrl) }
             ?: throw ApiError.BadData(IllegalStateException("Spot $wgId without id or name"))
     }
+
+    suspend fun spotInfo(wgId: Int, language: String): SpotInfo = apiCall { api.spotInfo(wgId, language).toModel() }
 
     suspend fun hourlyForecast(wgId: Int): List<ForecastEntry> = apiCall {
         val dto = api.forecast(wgId)

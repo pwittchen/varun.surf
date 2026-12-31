@@ -5,6 +5,7 @@ import kotlinx.coroutines.flow.StateFlow
 import surf.varun.core.data.util.SyncStatus
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import java.time.Duration
 
 /**
@@ -27,6 +28,14 @@ interface SpotsRepository {
 
     /** Refresh one spot's detail unless the cached copy is younger than [maxAge]. */
     suspend fun refreshSpot(wgId: Int, model: String, maxAge: Duration = Duration.ZERO): Result<Unit>
+
+    /**
+     * What the spot is like in [language] (its backend code), null until [refreshInfo] brought it.
+     * English and Polish come with the spot itself and are never here.
+     */
+    fun observeInfo(wgId: Int, language: String): Flow<SpotInfo?>
+
+    suspend fun refreshInfo(wgId: Int, language: String): Result<Unit>
 
     /** Grid-aligned hourly forecast (`/api/v1/forecast`), for widgets and alerts. */
     fun observeGridForecast(wgId: Int): Flow<List<ForecastEntry>>

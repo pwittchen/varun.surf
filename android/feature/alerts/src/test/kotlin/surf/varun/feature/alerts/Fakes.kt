@@ -13,6 +13,7 @@ import surf.varun.core.data.util.SyncStatus
 import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.UserSettings
 import surf.varun.core.model.WindAlert
 import java.time.Duration
@@ -58,6 +59,8 @@ class FakeSpotsRepository(spots: List<Spot>) : SpotsRepository {
 
     override suspend fun refreshSpot(wgId: Int, model: String, maxAge: Duration) = Result.success(Unit)
 
+    override fun observeInfo(wgId: Int, language: String): Flow<SpotInfo?> = flowOf(null)
+    override suspend fun refreshInfo(wgId: Int, language: String) = Result.success(Unit)
     override fun observeGridForecast(wgId: Int): Flow<List<ForecastEntry>> = flowOf(emptyList())
 
     override suspend fun refreshGridForecast(wgId: Int, maxAge: Duration) = Result.success(emptyList<ForecastEntry>())

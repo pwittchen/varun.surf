@@ -43,15 +43,16 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.ui.Intents
 import surf.varun.core.ui.localizedInfo
 import java.util.Locale
 import surf.varun.core.ui.R as CoreUiR
 
-/** Section 5: `spotInfo` / `spotInfoPL` in the app language. */
+/** Section 5: the spot's description in the app language, English until [translated] has arrived. */
 @Composable
-internal fun AboutSection(spot: Spot) {
-    val info = spot.localizedInfo() ?: return
+internal fun AboutSection(spot: Spot, translated: SpotInfo?) {
+    val info = translated ?: spot.localizedInfo() ?: return
     SectionCard(stringResource(R.string.section_about)) {
         info.description?.let {
             Text(it, style = MaterialTheme.typography.bodyMedium)

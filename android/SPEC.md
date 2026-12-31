@@ -78,7 +78,7 @@ shape. **Drop** = not built, with the reason. **New** = mobile-only.
 | AI analysis button + confirmation modal | **Keep** | Same flow, confirmation as a `ModalBottomSheet` / dialog (section 6.5) |
 | ICM forecast button + confirmation modal | **Drop** | Removed from the web too: the server fetches ICM with the other models, for free |
 | AI analysis in every app language + generation time | **Keep** | Shown in app language; "generated at HH:mm" in device time zone |
-| Spot info (type, best wind, water temp, hazards, season, description) | **Keep** | Info section with icons; follows app language (`spotInfo` / `spotInfoPL`) |
+| Spot info (type, best wind, water temp, hazards, season, description) | **Keep** | Info section with icons; follows app language (`spotInfo` / `spotInfoPL`, other languages from `/spots/{wgId}/info`) |
 | Embedded map | **Adapt** | Static mini map (MapLibre `MapSnapshotter` image, cached) + "Navigate" button opening any maps app via `geo:` intent |
 | Links (Windguru, Windfinder, ICM, webcam) | **Keep** | Opened in Custom Tabs |
 | Webcam link | **Keep** | Custom Tab; if the URL is a direct image/stream, an inline preview (optional, v1.1) |
@@ -169,6 +169,7 @@ Base URL: `https://varun.surf` (configurable per build type: `debug` may point a
 | `/api/v1/spots/{wgId}/{model}` | GET | Spot screen with selected model | `model` = `AvailableModel.key` (e.g. `gfs`, `ifs`, `icm`, ...) |
 | `/api/v1/forecast/{wgId}` | GET | Grid-aligned hourly forecast (wind, temp, rain, cloud, pressure, waves) | 404 for unknown spot. Used by widgets and alerts worker (smaller than full spot) |
 | `/api/v1/wind?hours=N` | GET | Map timeline + wind field | Default 120 h, max 16 days. ~100 KB gzipped |
+| `/api/v1/spots/{wgId}/info?language=<code>` | GET | The spot's description in one language | English when not translated. 400 unsupported language, 404 unknown |
 | `/api/v1/spots/{wgId}/analysis?language=<code>` | POST | Generate AI analysis in one language | 400 unsupported language, 404 unknown, 503 failed. Costs money - confirmation required |
 | `/api/v1/spots/{wgId}/icm` | POST | Not used | Fetches ICM by name; opening a spot fetches it anyway |
 | `/api/v1/sponsors` | GET | Sponsors row | |
@@ -365,7 +366,8 @@ Sections in order:
      ~15-30 s) → result. Error 503 → "Couldn't generate the analysis, try later".
 4. **ICM forecast** - no section of its own: for Polish and Czech spots it arrives in the
    model selector with the other models.
-5. **About this spot** - `spotInfo`/`spotInfoPL` fields with icons; description.
+5. **About this spot** - `spotInfo`/`spotInfoPL` fields with icons; description. Other languages come from
+   `/spots/{wgId}/info`, are kept in Room, and show English until fetched.
 6. **Location** - static map thumbnail, coordinates (copyable), "Navigate" button.
 7. **Links** - Windguru, Windfinder, webcam (Custom Tabs).
 8. **Sponsors** of the spot, if any.

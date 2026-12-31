@@ -103,6 +103,28 @@ class RepositoriesTest {
     }
 
     @Test
+    fun descriptionIsFetchedPerLanguageAndKeptOffline() = runBlocking<Unit> {
+        val path = "/api/v1/spots/${Fixtures.SPOT_ID}/info"
+        backend.overrides[path] = { backend.ok("""{"type":"Lagune, Flachwasser","season":"Mai-Oktober"}""") }
+        assertThat(spots.observeInfo(Fixtures.SPOT_ID, "de").first()).isNull()
+
+        assertThat(spots.refreshInfo(Fixtures.SPOT_ID, "de").isSuccess).isTrue()
+        assertThat(spots.observeInfo(Fixtures.SPOT_ID, "de").first()!!.type).isEqualTo("Lagune, Flachwasser")
+        assertThat(spots.observeInfo(Fixtures.SPOT_ID, "es").first()).isNull()
+
+        backend.overrides[path] = { MockResponse.Builder().code(500).build() }
+        assertThat(spots.refreshInfo(Fixtures.SPOT_ID, "de").isFailure).isTrue()
+        assertThat(spots.observeInfo(Fixtures.SPOT_ID, "de").first()!!.season).isEqualTo("Mai-Oktober")
+    }
+
+    @Test
+    fun englishAndPolishDescriptionsComeWithTheSpot() = runBlocking<Unit> {
+        spots.refreshInfo(Fixtures.SPOT_ID, "en")
+        spots.refreshInfo(Fixtures.SPOT_ID, "pl")
+        assertThat(backend.count("/api/v1/spots/${Fixtures.SPOT_ID}/info")).isEqualTo(0)
+    }
+
+    @Test
     fun deepLinkedSpotDoesNotMakeTheListLookFresh() = runBlocking<Unit> {
         spots.refreshSpot(Fixtures.SPOT_ID, "gfs")
         spots.refreshSpots(maxAge = Duration.ofMinutes(15))

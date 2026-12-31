@@ -21,6 +21,7 @@ import surf.varun.core.model.CalculatorInputs
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.ForecastModelOption
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.model.UserSettings
 import surf.varun.core.model.WindAlert
 import java.time.Duration
@@ -41,6 +42,14 @@ class FakeSpotsRepository : SpotsRepository {
     override suspend fun refreshSpot(wgId: Int, model: String, maxAge: Duration): Result<Unit> {
         refreshCalls += model to maxAge
         return refreshResult
+    }
+    /** Description per language, and the languages asked for. */
+    val infos = MutableStateFlow<Map<String, SpotInfo>>(emptyMap())
+    val infoCalls = mutableListOf<String>()
+    override fun observeInfo(wgId: Int, language: String): Flow<SpotInfo?> = infos.map { it[language] }
+    override suspend fun refreshInfo(wgId: Int, language: String): Result<Unit> {
+        infoCalls += language
+        return Result.success(Unit)
     }
     override fun observeGridForecast(wgId: Int): Flow<List<ForecastEntry>> = flowOf(emptyList())
     override suspend fun refreshGridForecast(wgId: Int, maxAge: Duration) = Result.success(emptyList<ForecastEntry>())

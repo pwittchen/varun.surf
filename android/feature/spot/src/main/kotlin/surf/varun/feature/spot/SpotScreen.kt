@@ -110,6 +110,7 @@ fun SpotScreen(viewModel: SpotViewModel) {
     }
 
     val language = appLanguageCode()
+    LaunchedEffect(viewModel, language) { viewModel.setLanguage(language) }
     SpotContent(
         state = state,
         snackbar = snackbar,
@@ -218,7 +219,7 @@ private fun SpotBody(state: SpotUiState, actions: SpotActions) {
                     Row(verticalAlignment = Alignment.Top) {
                         Column(Modifier.weight(1f)) {
                             AiSection(state, actions)
-                            Divided { AboutSection(spot) }
+                            Divided { AboutSection(spot, state.translatedInfo) }
                         }
                         Column(Modifier.weight(1f)) {
                             if (spot.coordinates != null) LocationSection(spot)
@@ -230,7 +231,7 @@ private fun SpotBody(state: SpotUiState, actions: SpotActions) {
             }
         } else {
             item(key = "ai") { Divided { AiSection(state, actions) } }
-            item(key = "about") { Divided { AboutSection(spot) } }
+            item(key = "about") { Divided { AboutSection(spot, state.translatedInfo) } }
             if (spot.coordinates != null) item(key = "location") { Divided { LocationSection(spot) } }
             item(key = "links") { Divided { LinksSection(spot) } }
             if (spot.sponsors.isNotEmpty()) item(key = "sponsors") { Divided { SponsorsSection(spot) } }

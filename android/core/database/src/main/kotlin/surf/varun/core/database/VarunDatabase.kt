@@ -1,5 +1,6 @@
 package surf.varun.core.database
 
+import androidx.room.AutoMigration
 import androidx.room.Database
 import androidx.room.RoomDatabase
 import surf.varun.core.database.dao.AlertDao
@@ -18,10 +19,12 @@ import surf.varun.core.database.entity.RecentSearchEntity
 import surf.varun.core.database.entity.RecentSpotEntity
 import surf.varun.core.database.entity.SpotDetailEntity
 import surf.varun.core.database.entity.SpotEntity
+import surf.varun.core.database.entity.SpotInfoTranslationEntity
 
 @Database(
     entities = [
         SpotEntity::class,
+        SpotInfoTranslationEntity::class,
         LiveConditionsEntity::class,
         LiveHistoryEntity::class,
         DailyForecastEntity::class,
@@ -34,7 +37,8 @@ import surf.varun.core.database.entity.SpotEntity
         RecentSpotEntity::class,
         RecentSearchEntity::class,
     ],
-    version = 1,
+    version = 2,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
     exportSchema = true,
 )
 abstract class VarunDatabase : RoomDatabase() {

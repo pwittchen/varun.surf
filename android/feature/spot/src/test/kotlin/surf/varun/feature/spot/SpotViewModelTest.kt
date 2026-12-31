@@ -21,6 +21,7 @@ import surf.varun.core.model.Direction
 import surf.varun.core.model.ForecastEntry
 import surf.varun.core.model.ForecastModelOption
 import surf.varun.core.model.Spot
+import surf.varun.core.model.SpotInfo
 import surf.varun.core.navigation.SpotRoute
 import java.time.Clock
 import java.time.Duration
@@ -60,6 +61,22 @@ class SpotViewModelTest {
         val vm = SpotViewModel(route, spots, favourites, alerts, recents, settings, onDemand, connectivity, Clock.systemUTC())
         backgroundScope.launch(dispatcher) { vm.uiState.collect {} }
         return vm
+    }
+
+    @Test
+    fun descriptionFollowsTheLanguage() = runTest(dispatcher) {
+        val german = SpotInfo(type = "Lagune, Flachwasser")
+        spots.spotsByModel.value = mapOf("gfs" to spot)
+        spots.infos.value = mapOf("de" to german)
+        val vm = viewModel()
+        assertThat(vm.uiState.value.translatedInfo).isNull()
+
+        vm.setLanguage("de")
+        assertThat(spots.infoCalls).containsExactly("de")
+        assertThat(vm.uiState.value.translatedInfo).isEqualTo(german)
+
+        vm.setLanguage("pl")
+        assertThat(vm.uiState.value.translatedInfo).isNull()
     }
 
     @Test
