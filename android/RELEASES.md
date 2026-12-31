@@ -8,10 +8,32 @@ built the tag (`.github/workflows/android.yml`). Dates are when the release was 
 
 Maintained by the `release-notes-android` skill.
 
+## 1.1.5
+
+- Version name: `1.1.5`
+- Version code: `pending`
+- Date: 2026-12-31 17:58 +01:00
+- Tag: `android-v1.1.5`
+
+**EN:** The app now speaks Brazilian Portuguese, with its own wording and country names, separate from European Portuguese. Phones set to Portuguese (Brazil) switch to it on their own, and you can also pick it in Settings. Together with Lithuanian and Latvian, added in the previous update, the app is now available in 18 languages.
+
+**PL:** Aplikacja mówi teraz po portugalsku w wersji brazylijskiej - z własnym słownictwem i nazwami krajów, osobno od portugalskiego europejskiego. Telefony ustawione na portugalski (Brazylia) przełączą się same, a język możesz też wybrać w Ustawieniach. Razem z litewskim i łotewskim, dodanymi w poprzedniej aktualizacji, aplikacja jest dostępna w 18 językach.
+
+## 1.1.4
+
+- Version name: `1.1.4`
+- Version code: `44`
+- Date: 2026-12-30 12:05 +01:00
+- Tag: `android-v1.1.4`
+
+**EN:** The app now speaks 15 languages, including German, Spanish, French, Italian, Dutch, Czech and Greek. It follows your phone's language, and you can pick another one in Settings. The AI analysis of a spot is written in the language you use: after switching to another one, you can generate it again. Countries can be searched by their name in any of these languages, and widgets and notifications follow the language you picked.
+
+**PL:** Aplikacja mówi teraz w 15 językach, m.in. po niemiecku, hiszpańsku, francusku, włosku, niderlandzku, czesku i grecku. Dopasowuje się do języka telefonu, a inny wybierzesz w Ustawieniach. Analiza AI spotu powstaje w języku, którego używasz - po zmianie na inny możesz wygenerować ją ponownie. Kraje znajdziesz po nazwie w każdym z tych języków, a widżety i powiadomienia trzymają się wybranego języka.
+
 ## 1.1.3
 
 - Version name: `1.1.3`
-- Version code: `pending`
+- Version code: `42`
 - Date: 2026-12-29 21:45 +01:00
 - Tag: `android-v1.1.3`
 
