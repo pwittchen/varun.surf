@@ -39,6 +39,7 @@ Spring Boot Backend API (/api/v1/*)
     ├─→ /api/v1/spots (all spots with forecasts)
     ├─→ /api/v1/spots/{id} (single spot, triggers IFS fetch)
     ├─→ /api/v1/spots/{id}/{model} (single spot with GFS or IFS forecast)
+    ├─→ GET /api/v1/spots/{id}/info?language=<code> (the spot's description in one language)
     ├─→ POST /api/v1/spots/{id}/analysis (on-demand AI analysis, cached 24h)
     ├─→ POST /api/v1/spots/{id}/icm (fetch the ICM forecast by name, for the Android app)
     ├─→ /api/v1/wind (hourly wind for all spots on one shared grid, for the maps)
@@ -196,6 +197,9 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
        unsupported language, 404 unknown spot, 503 when it could not be written)
      - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the call of the Android app up to 1.1.2, same path:
        writes English and Polish together (503 when either could not be written)
+     - `GET /api/v1/spots/{id}/info?language=<code>` - the spot's `SpotInfo` in one language, English
+       when it has none (400 unsupported language, 404 unknown spot). `SpotInfoTranslations` reads them
+       from `spot-info/<code>.json`; the spot itself carries only English and Polish
      - `POST /api/v1/spots/{id}/icm` - fetches the spot's ICM forecast unless it is already
        cached, and answers with the spot carrying ICM among its `availableModels`
        (404 unknown spot, 503 when ICM does not cover the spot or nothing was fetched).
@@ -357,6 +361,12 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 - Each spot includes: location, URLs (Windguru, Windfinder, ICM, webcam), spot info (water type, best wind, hazards, season)
 - Loaded on startup by `JsonSpotsDataProvider`
 
+### spot-info/<code>.json
+- Location: `src/main/resources/spot-info/`, one file per website language other than English and Polish
+- The spots' `spotInfo` fields translated, keyed by `wgId` (for a spot with no `windguruUrl` that is the
+  id `Spot.wgId()` derives from its name and country, so renaming such a spot moves its key)
+- Loaded on startup by `SpotInfoTranslations`. A changed English text needs all of them changed too
+
 ### External APIs
 - **micro.windguru.cz**: Text-based forecast exports (parsed with regex)
 - **Weather stations** (14 integrations):
@@ -507,6 +517,7 @@ src/main/java/com/github/pwittchen/varun/
 │   └── SeoController.java     # /spot/{id}, /country/{name}, /sitemap.xml
 ├── data/                      # Data providers
 │   ├── spots/JsonSpotsDataProvider.java
+│   ├── spots/SpotInfoTranslations.java # spot descriptions in the other languages
 │   └── sponsors/JsonSponsorsDataProvider.java
 ├── exception/                 # Custom exceptions
 ├── mapper/                    # Data transformation
@@ -615,8 +626,8 @@ src/main/java/com/github/pwittchen/varun/
       language is not supported
 - [x] Translations in 18 languages (EN, PL, DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV; the list is
       `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
-      `common/translations/`; spot descriptions stay EN/PL, other
-      languages show the English ones) across every page, the status, sources, MCP, CLI and
+      `common/translations/`; spot descriptions other than EN/PL are in
+      `src/main/resources/spot-info/<code>.json`) across every page, the status, sources, MCP, CLI and
       metrics pages included (markup copy via `data-i18n`, rendered copy via
       the `toolsPage.setup({onLanguageChange})` callback)
 - [x] Stale live conditions indicators (yellow for outdated data)
@@ -868,7 +879,7 @@ When adding a new kite spot manually, follow this process:
 1. Research the spot (Windguru URL, coordinates, conditions)
 2. Generate valid JSON following the schema from existing spots in `src/main/resources/spots.json`
 3. Validate all URLs are real and accessible
-4. Include both English (`spotInfo`) and Polish (`spotInfoPL`) translations
+4. Include both English (`spotInfo`) and Polish (`spotInfoPL`) translations, and the other languages in `src/main/resources/spot-info/<code>.json`
 5. Add the new spot to `src/main/resources/spots.json`
 6. Test the application to ensure it loads correctly
 
@@ -877,15 +888,17 @@ When adding a new kite spot manually, follow this process:
 - Windguru URLs must be real (search windguru.cz for actual station IDs)
 - Location URLs should point to the exact launch area
 - Water temperature and best wind directions must be accurate
-- Always provide Polish translations in `spotInfoPL`
+- Always provide Polish translations in `spotInfoPL`, and the other 16 languages in
+  `src/main/resources/spot-info/<code>.json` under the spot's `wgId` (`SpotInfoTranslationsTest`
+  fails when a spot or a field is missing, or when a removed spot is still there)
 
 ## Android App
 
 - Location: `android/` - a separate Gradle build (Kotlin 2.4, AGP 9, Compose, Navigation 3, Hilt,
   Room, MapLibre, WorkManager, Glance). Spec: `android/SPEC.md`; developer notes and module map:
   `android/README.md`
-- Consumes the public API only (`/api/v1/session`, `/spots`, `/spots/{id}[/{model}]`, `/forecast/{id}`,
-  `/wind`, `/status`, `/status/forecast`, `/sponsors`, and the paid AI analysis POST behind a confirmation).
+- Consumes the public API only (`/api/v1/session`, `/spots`, `/spots/{id}[/{model}]`, `/spots/{id}/info`,
+  `/forecast/{id}`, `/wind`, `/status`, `/status/forecast`, `/sponsors`, and the paid AI analysis POST behind a confirmation).
   Sends `X-Client: varun-android/<version>`. Changing these response shapes affects the app: its
   DTOs tolerate missing/extra fields, but renamed fields silently become absent
 - Web domain rules are ported to `android/core/domain` and must stay in sync with

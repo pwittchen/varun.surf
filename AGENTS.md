@@ -41,6 +41,7 @@ REST API Controllers (/api/v1/*)
     ├─→ /api/v1/spots (all spots with forecasts)
     ├─→ /api/v1/spots/{id} (single spot, triggers IFS fetch)
     ├─→ /api/v1/spots/{id}/{model} (GFS or IFS)
+    ├─→ GET /api/v1/spots/{id}/info?language=<code> (the spot's description in one language)
     ├─→ POST /api/v1/spots/{id}/analysis (on-demand AI analysis, cached 24h)
     ├─→ POST /api/v1/spots/{id}/icm (fetch the ICM forecast by name, for the Android app)
     ├─→ /api/v1/wind (hourly wind for all spots on one shared grid, for the maps)
@@ -788,8 +789,8 @@ Implemented features (complete):
   language is not supported
 - Translations in 18 languages (EN, PL, DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV; the list is
   `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
-  `common/translations/`; spot descriptions stay EN/PL, other
-  languages show the English ones) across every page, the status, sources, MCP, CLI and
+  `common/translations/`; spot descriptions other than EN/PL are in
+  `src/main/resources/spot-info/<code>.json`) across every page, the status, sources, MCP, CLI and
   metrics pages included (markup copy via `data-i18n`, rendered copy via
   the `toolsPage.setup({onLanguageChange})` callback)
 - Stale live conditions indicators (yellow for outdated data, >=1 hour old)
@@ -854,6 +855,9 @@ image; it is now read for free from the meteo.pl API - see ForecastService.)
   expired result stops being served immediately rather than at the next sweep
 
 **REST**:
+- `GET /api/v1/spots/{id}/info?language=<code>` - the spot's description in one language, from
+  `spot-info/<code>.json` (`SpotInfoTranslations`), English when it has none (400 unsupported
+  language, 404 unknown spot)
 - `POST /api/v1/spots/{id}/analysis?language=<code>` - the website and the Android app: one language (400
   when unsupported)
 - `POST /api/v1/spots/{id}/analysis?lang=en|pl` - the Android app up to 1.1.2: English and Polish
@@ -1217,7 +1221,9 @@ When adding a new kite spot manually, follow this workflow:
 **Critical Requirements**:
 - **Real Windguru URLs**: Don't invent IDs - search windguru.cz to find actual stations
 - **Accurate coordinates**: locationUrl must point to the launch area (not city center)
-- **Complete translations**: Always include Polish translations in `spotInfoPL`
+- **Complete translations**: Always include Polish translations in `spotInfoPL`, and the other
+  16 languages in `src/main/resources/spot-info/<code>.json` under the spot's `wgId`
+  (`SpotInfoTranslationsTest` fails when one is missing)
 - **Valid JSON**: Test with `cat spots.json | jq .` before running
 - **Realistic data**: Water temp, best wind directions, and hazards must be accurate
 

@@ -15,6 +15,7 @@ import * as appShell from '../common/appShell.js';
 import * as sideMenu from '../common/sideMenu.js';
 import * as androidApp from '../common/androidApp.js';
 import * as spotSearch from '../common/spotSearch.js';
+import * as spotInfo from '../common/spotInfo.js';
 import { createEmptyState } from '../common/emptyState.js';
 import { normalizeForSearch, spotMatchesQuery } from '../common/search.js';
 
@@ -3217,7 +3218,7 @@ let mapSidePeekWgId = null;
 // What the spot is like, in the language on screen. Everything the spot page
 // puts in its info modal except the fields spots.json leaves empty.
 function buildMapSidePeekInfo(spot) {
-    const info = state.getLanguage() === 'pl' ? spot.spotInfoPL : spot.spotInfo;
+    const info = spotInfo.get(spot, state.getLanguage());
     if (!info) {
         return '';
     }
@@ -3254,8 +3255,10 @@ function buildMapSidePeekInfo(spot) {
 }
 
 // The panel's three slots, built from the cached spot the map is already drawn
-// from - so opening the peek costs no request. Which spot is being read stays in
-// the header and the way onto its page in the footer, both out of the scroll.
+// from - so the peek opens without waiting for a request; loadSidePeekInfo then
+// swaps the description for the one in the language on screen. Which spot is
+// being read stays in the header and the way onto its page in the footer, both
+// out of the scroll.
 function buildMapSidePeekContent(spot) {
     const spotUrl = routing.buildSpotUrl(spot.wgId);
     const country = translations.t(spot.country.replace(/\s+/g, '')) || spot.country;
@@ -3282,6 +3285,14 @@ function buildMapSidePeekContent(spot) {
         // hourly forecast, the map and the AI analysis live
         footer: `<a class="map-side-peek-cta" href="${spotUrl}">${translations.t('mapSidePeekOpenSpot')}</a>`
     };
+}
+
+// The panel opens at once with the English description and is rewritten in place
+// when the one in the language on screen arrives
+async function loadSidePeekInfo(wgId) {
+    if (await spotInfo.load(wgId, state.getLanguage())) {
+        redrawSidePeeks();
+    }
 }
 
 // Opened from the marker popup. Called through the global below, so an unknown
@@ -3317,6 +3328,7 @@ function openMapSidePeek(wgId) {
 
     mapSidePeekWgId = id;
     mapSidePeek.open(buildMapSidePeekContent(spot));
+    loadSidePeekInfo(id);
 
     if (spot.coordinates) {
         mapSidePeek.revealPoint(spot.coordinates.lat, spot.coordinates.lon);
@@ -3381,6 +3393,13 @@ function closeMapSidePeek() {
 // or a filter that drops the spot it stands for. The scroll position survives,
 // so a refresh never yanks the table out from under whoever is reading it.
 function refreshMapSidePeek() {
+    redrawSidePeeks();
+
+    // After a language switch the open panel needs its description in the new one
+    [mapSidePeekWgId, globeSidePeekWgId].filter(Boolean).forEach(loadSidePeekInfo);
+}
+
+function redrawSidePeeks() {
     refreshGlobeSidePeek();
 
     if (!mapSidePeek || !mapSidePeek.isOpen()) {
@@ -3709,6 +3728,7 @@ function openGlobeSidePeek(wgId) {
     globeSidePeekWgId = id;
     globeView.setHold(true);
     globeSidePeek.open(buildMapSidePeekContent(spot));
+    loadSidePeekInfo(id);
 
     if (spot.coordinates) {
         globeSidePeek.revealPoint(spot.coordinates.lat, spot.coordinates.lon);

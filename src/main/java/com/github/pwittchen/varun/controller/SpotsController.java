@@ -1,9 +1,11 @@
 package com.github.pwittchen.varun.controller;
 
+import com.github.pwittchen.varun.data.spots.SpotInfoTranslations;
 import com.github.pwittchen.varun.metrics.SpotsControllerMetrics;
 import com.github.pwittchen.varun.model.forecast.HourlyForecast;
 import com.github.pwittchen.varun.model.forecast.WindTimeline;
 import com.github.pwittchen.varun.model.spot.Spot;
+import com.github.pwittchen.varun.model.spot.SpotInfo;
 import com.github.pwittchen.varun.service.AggregatorService;
 import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import org.springframework.http.HttpStatus;
@@ -17,15 +19,22 @@ import org.springframework.web.bind.annotation.RestController;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
+import java.util.Optional;
+
 @RestController
 @RequestMapping("/api/v1/")
 public class SpotsController {
 
     private final AggregatorService aggregatorService;
+    private final SpotInfoTranslations spotInfoTranslations;
     private final SpotsControllerMetrics metrics;
 
-    public SpotsController(AggregatorService aggregatorService, SpotsControllerMetrics metrics) {
+    public SpotsController(
+            AggregatorService aggregatorService,
+            SpotInfoTranslations spotInfoTranslations,
+            SpotsControllerMetrics metrics) {
         this.aggregatorService = aggregatorService;
+        this.spotInfoTranslations = spotInfoTranslations;
         this.metrics = metrics;
     }
 
@@ -91,6 +100,27 @@ public class SpotsController {
                 .map(ResponseEntity::ok)
                 .defaultIfEmpty(ResponseEntity.notFound().build())
                 .doOnSuccess(_ -> aggregatorService.fetchForecastsForAllModels(id));
+    }
+
+    /**
+     * What the spot is like - its type, hazards, season, description - in one language.
+     * The spot itself carries only the English and Polish texts, see {@link SpotInfoTranslations}.
+     *
+     * @param language a code the website supports
+     * @return the description, in English when the spot has none in that language; 400 for
+     * an unsupported {@code language}, 404 for an unknown spot
+     */
+    @GetMapping("spots/{id}/info")
+    public Mono<ResponseEntity<SpotInfo>> spotInfo(@PathVariable int id, @RequestParam("language") String language) {
+        Optional<AnalysisLanguage> supported = AnalysisLanguage.fromTag(language);
+        if (supported.isEmpty()) {
+            return Mono.just(ResponseEntity.badRequest().build());
+        }
+        return Mono
+                .justOrEmpty(aggregatorService.getSpotById(id))
+                .mapNotNull(spot -> spotInfoTranslations.get(spot, supported.get()))
+                .map(ResponseEntity::ok)
+                .defaultIfEmpty(ResponseEntity.notFound().build());
     }
 
     /**

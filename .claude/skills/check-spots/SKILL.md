@@ -47,7 +47,8 @@ Each spot must have `spotInfo` object with:
 - `llmComment` (optional)
 
 ### 6. SpotInfoPL Validation (Polish)
-Each spot must have `spotInfoPL` object with same fields as spotInfo (translations).
+Each spot must have `spotInfoPL` object with same fields as spotInfo (translations), and an entry under
+its `wgId` in every `src/main/resources/spot-info/<code>.json` (checked by `SpotInfoTranslationsTest`).
 
 ### 7. Duplicate Detection
 Check for:

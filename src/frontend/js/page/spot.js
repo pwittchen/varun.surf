@@ -16,6 +16,7 @@ import * as sideMenu from '../common/sideMenu.js';
 import * as androidApp from '../common/androidApp.js';
 import * as calculator from '../common/calculator.js';
 import * as spotSearch from '../common/spotSearch.js';
+import * as spotInfo from '../common/spotInfo.js';
 import * as spot3d from '../common/spot3d.js';
 import { createEmptyState } from '../common/emptyState.js';
 
@@ -98,10 +99,15 @@ function setSelectedModel(model) {
 // API FUNCTIONS
 // ============================================================================
 
-// Fetch single spot data from the API using imported fetchSpot
+// Fetch single spot data from the API using imported fetchSpot, along with its
+// description in the language on screen, so the card is drawn with it at once
 async function fetchSpotData(spotId) {
     const model = getSelectedModel();
-    return api.fetchSpot(spotId, model);
+    const [spot] = await Promise.all([
+        api.fetchSpot(spotId, model),
+        spotInfo.load(spotId, state.getLanguage())
+    ]);
+    return spot;
 }
 
 // ============================================================================
@@ -369,8 +375,7 @@ function formatDayLabel(dateStr) {
 // Get spot info based on the current language
 function getSpotInfo(spot) {
     if (!spot) return null;
-    // Direct access - no fallback, all translations are complete
-    return state.getLanguage() === 'pl' ? spot.spotInfoPL : spot.spotInfo;
+    return spotInfo.get(spot, state.getLanguage());
 }
 
 // Get current language code
@@ -3472,7 +3477,7 @@ function initLanguage() {
 
     updateUITranslations();
 
-    appShell.setupLanguageSwitch(newLang => {
+    appShell.setupLanguageSwitch(async newLang => {
         currentLanguage = newLang;
         embedLanguageSelection = newLang;
 
@@ -3481,12 +3486,14 @@ function initLanguage() {
         // An open analysis is in the language just left behind
         closeAIModal();
 
-        // Reload the spot to apply translations
-        if (currentSpot) {
+        updateEmbedCode();
+
+        // Reload the spot to apply translations, unless another language was picked
+        // while the description was on its way
+        await spotInfo.load(currentSpotId, newLang);
+        if (currentSpot && currentLanguage === newLang) {
             displaySpot(currentSpot);
         }
-
-        updateEmbedCode();
     });
 }
 

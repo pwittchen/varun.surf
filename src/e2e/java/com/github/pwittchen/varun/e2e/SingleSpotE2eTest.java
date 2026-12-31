@@ -448,4 +448,27 @@ class SingleSpotE2eTest extends BaseE2eTest {
         assertThat(page.locator("#languageToggle .language-code").textContent()).isEqualTo("DE");
         assertThat(page.locator("#settingsLanguageLabel").textContent()).isEqualTo("Sprache");
     }
+
+    @Test
+    @DisplayName("Should describe the spot in the language of the page")
+    void shouldDescribeTheSpotInTheLanguageOfThePage() {
+        navigateToSpotPage();
+        Locator description = page.locator(".spot-info-card .info-value").first();
+        description.waitFor();
+        String english = description.textContent();
+
+        page.locator("#settingsToggle").click();
+        page.locator("#languageToggle .language-button").click();
+        page.waitForResponse(
+            response -> response.url().contains("/info?language=de") && response.ok(),
+            () -> page.locator("#languageToggle [data-value='de']").click());
+        page.waitForFunction(
+            "english => document.querySelector('.spot-info-card .info-value').textContent !== english", english);
+        String german = description.textContent();
+
+        // a reload draws the card with the German text at once, the English one never shows
+        page.reload();
+        description.waitFor();
+        assertThat(description.textContent()).isEqualTo(german);
+    }
 }

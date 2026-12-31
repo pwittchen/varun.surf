@@ -63,6 +63,23 @@ export async function fetchSpot(spotId, model = null) {
 }
 
 /**
+ * Fetch what a spot is like (type, hazards, season, description...) in one language
+ * @param {string|number} spotId - Windguru id of the spot
+ * @param {string} language - code from languages.js
+ * @returns {Promise<Object>} the same shape as the spot's own `spotInfo`
+ */
+export async function fetchSpotInfo(spotId, language) {
+    const url = `${API_ENDPOINT_SPOTS}/${spotId}/info?language=${encodeURIComponent(language)}`;
+    const response = await fetch(url, { credentials: 'same-origin' });
+
+    if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+    }
+
+    return await response.json();
+}
+
+/**
  * The spot's AI analysis in one language, and only that one.
  *
  * There is deliberately no fallback to another language: each is written on its own

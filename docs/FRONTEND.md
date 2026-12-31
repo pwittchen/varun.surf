@@ -448,8 +448,8 @@ function t(key) {
   `await loadLanguage(state.getLanguage())` before writing their copy
 - Adding a language: an entry in `languages.js`, a dictionary with the keys of `en`
   plus `embedWidget` (the /embed wording), and its loader in `translations.js`
-- Spot descriptions exist in English and Polish only; the
-  other languages show the English ones
+- Spot descriptions: a spot carries the English and Polish ones; `common/spotInfo.js` fetches
+  the other languages per spot (`/api/v1/spots/{id}/info?language=`) and falls back to English
 - Fallback mechanism: language → EN → key
 - Dynamic UI updates on language change
 - Covers all UI text, errors, labels, tooltips

@@ -1,5 +1,6 @@
 package com.github.pwittchen.varun.controller;
 
+import com.github.pwittchen.varun.data.spots.SpotInfoTranslations;
 import com.github.pwittchen.varun.metrics.SpotsControllerMetrics;
 import com.github.pwittchen.varun.model.live.CurrentConditions;
 import com.github.pwittchen.varun.model.forecast.Forecast;
@@ -8,6 +9,7 @@ import com.github.pwittchen.varun.model.forecast.WindTimeline;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.model.spot.SpotInfo;
 import com.github.pwittchen.varun.service.AggregatorService;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -35,13 +37,47 @@ class SpotsControllerTest {
     private AggregatorService aggregatorService;
 
     @Mock
+    private SpotInfoTranslations spotInfoTranslations;
+
+    @Mock
     private SpotsControllerMetrics metrics;
 
     private SpotsController controller;
 
     @BeforeEach
     void setUp() {
-        controller = new SpotsController(aggregatorService, metrics);
+        controller = new SpotsController(aggregatorService, spotInfoTranslations, metrics);
+    }
+
+    @Test
+    void shouldReturnSpotInfoInRequestedLanguage() {
+        Spot spot = createMockSpots().getFirst();
+        SpotInfo german = new SpotInfo("Strand", "W, SW", "18-22°C", "Mittelstufe", "Sandstrand", "", "Sommer", "Toller Spot", null);
+        when(aggregatorService.getSpotById(1)).thenReturn(Optional.of(spot));
+        when(spotInfoTranslations.get(spot, AnalysisLanguage.DE)).thenReturn(german);
+
+        StepVerifier.create(controller.spotInfo(1, "de"))
+                .assertNext(response -> {
+                    assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
+                    assertThat(response.getBody()).isEqualTo(german);
+                })
+                .verifyComplete();
+    }
+
+    @Test
+    void shouldRejectSpotInfoInUnsupportedLanguage() {
+        StepVerifier.create(controller.spotInfo(1, "xx"))
+                .assertNext(response -> assertThat(response.getStatusCode()).isEqualTo(HttpStatus.BAD_REQUEST))
+                .verifyComplete();
+    }
+
+    @Test
+    void shouldReturnNotFoundForInfoOfUnknownSpot() {
+        when(aggregatorService.getSpotById(1)).thenReturn(Optional.empty());
+
+        StepVerifier.create(controller.spotInfo(1, "de"))
+                .assertNext(response -> assertThat(response.getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND))
+                .verifyComplete();
     }
 
     @Test

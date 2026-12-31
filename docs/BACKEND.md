@@ -113,6 +113,7 @@
     -> triggers async fetchForecastsForAllModels(id)
     -> returns Mono<Spot>
 
+  GET  /api/v1/spots/{id}/info?language=<code>   (spot description in one language)
   POST /api/v1/spots/{id}/analysis?language=<code>   (website: one language)
   POST /api/v1/spots/{id}/analysis?lang=en|pl        (Android app up to 1.1.2: EN and PL together)
     -> SpotsController.generateAiAnalysis(id, language, lang)
@@ -325,7 +326,7 @@ Frontend (JavaScript):
   - Language stored in localStorage with key 'language'
   - Dynamic content switching:
     - AI analysis: displays aiAnalyses[language], or the button when there is none
-    - Spot info: displays spotInfo or spotInfoPL
+    - Spot info: spotInfo (EN), spotInfoPL (PL), otherwise /api/v1/spots/{id}/info via js/common/spotInfo.js
     - Modal titles: aiAnalysisTitle
     - Disclaimers: aiDisclaimer
   - Language toggle button updates all content reactively
@@ -334,15 +335,13 @@ Frontend (JavaScript):
     - spot.html (single spot view) via js/page/spot.js
 
 Supported Languages:
-  - Spot descriptions: English (EN) - default, Polish (PL)
-  - Frontend interface: also DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV, which show the English descriptions
+  - Spot descriptions and frontend interface: English (EN) - default, Polish (PL), DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV
   - AI analysis: every interface language, each written on its own request
 
 Translation Pattern:
   - Backend: language-specific service classes with template method pattern
   - Frontend: centralized translations.js with t() function lookup
-  - Content selection: ternary operators based on localStorage.getItem('language')
-  - Example: currentLang === 'pl' ? spot.spotInfoPL : spot.spotInfo
+  - Spot descriptions: spotInfo.get(spot, state.getLanguage())
 ```
 
 ### Deployment/Build
@@ -503,6 +502,10 @@ Spots:
     - Includes availableModels list for frontend model selector
     - Triggers async discovery of all forecast models if not cached
     - Response: Mono<Spot>
+
+  GET /api/v1/spots/{id}/info?language=<code>
+    → the spot's SpotInfo in one language, from spot-info/<code>.json (SpotInfoTranslations);
+      English when it has none; 400 for an unsupported code, 404 for an unknown spot
 
   POST /api/v1/spots/{id}/analysis?language=<code>
     - The call of the website and the Android app: writes the spot's AI analysis in that one language and
