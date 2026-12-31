@@ -291,7 +291,7 @@
     "webcamUrl": "https://flyresort.pl/",
     "locationUrl": "https://maps.app.goo.gl/qw5HeYgAQs1RPDZQA",
     "spotInfo": {
-      "type": "Otwarte morze, fale",
+      "type": "Open sea, waves",
       "bestWind": "W, NW",
       "waterTemp": "10-18°C",
       "experience": "Advanced",
@@ -3083,8 +3083,8 @@
       "bestWind": "N, NW",
       "waterTemp": "15-22°C",
       "experience": "Beginner to Advanced",
-      "launch": "Piaszczyste plaże",
-      "hazards": "Zmieniające się łachy piasku",
+      "launch": "Sandy beaches",
+      "hazards": "Shifting sandbars",
       "season": "April-October",
       "description": "Flat water lagoon north of Lisbon, very good for freestyle."
     },
@@ -9270,7 +9270,7 @@
       "launch": "Sandy beach with plenty of space; ride only between beach poles 17.6-18.99 and 28.2-32",
       "hazards": "Surf, swell and currents; wide but exposed beach; stay within the marked pole zones (17.6-18.99 and 28.2-32); rip currents possible near sandbanks",
       "season": "Year-round",
-      "description": "Texel's main North Sea kite zone sits on a broad, open Atlantic-facing beach split into two marked stretches, poles 17.6-18.99 and 28.2-32. Expect real surf: breaking waves, swell and current make this a spot for confident riders, with plenty of room for wave riding and freestyle. It works in wind from north, northwest or southwest, and the open exposure keeps it powered even when inland spots go light."
+      "description": "Texel's main North Sea kite zone sits on a broad, open beach split into two marked stretches, poles 17.6-18.99 and 28.2-32. Expect real surf: breaking waves, swell and current make this a spot for confident riders, with plenty of room for wave riding and freestyle. It works in wind from north, northwest or southwest, and the open exposure keeps it powered even when inland spots go light."
     },
     "spotInfoPL": {
       "type": "Morze Północne, fale",
@@ -9280,7 +9280,7 @@
       "launch": "Piaszczysta plaża z dużą ilością miejsca; pływanie wyłącznie między palami plażowymi 17.6-18.99 oraz 28.2-32",
       "hazards": "Fale, przybój i prądy; szeroka, ale odsłonięta plaża; pozostawać w wyznaczonych strefach między palami (17.6-18.99 i 28.2-32); możliwe prądy rozrywające przy mieliznach",
       "season": "Cały rok",
-      "description": "Główna strefa kitesurfingu na Morzu Północnym na Texelu leży na szerokiej, otwartej na Atlantyk plaży podzielonej na dwa wyznaczone odcinki - pale 17.6-18.99 oraz 28.2-32. Trzeba liczyć się z prawdziwym surfem: załamujące się fale, martwa fala i prąd sprawiają, że to miejsce dla pewnych siebie riderów, z dużą przestrzenią do jazdy wave i freestyle. Spot działa przy wietrze z północy, północnego zachodu lub południowego zachodu, a otwarta ekspozycja utrzymuje moc wiatru nawet gdy spoty w głębi lądu mają za mało wiatru."
+      "description": "Główna strefa kitesurfingu na Morzu Północnym na Texelu leży na szerokiej, otwartej plaży podzielonej na dwa wyznaczone odcinki - pale 17.6-18.99 oraz 28.2-32. Trzeba liczyć się z prawdziwym surfem: załamujące się fale, martwa fala i prąd sprawiają, że to miejsce dla pewnych siebie riderów, z dużą przestrzenią do jazdy wave i freestyle. Spot działa przy wietrze z północy, północnego zachodu lub południowego zachodu, a otwarta ekspozycja utrzymuje moc wiatru nawet gdy spoty w głębi lądu mają za mało wiatru."
     }
   },
   {
@@ -23754,7 +23754,7 @@
       "launch": "Beach in front of the hotel, short walk from the promenade",
       "hazards": "Strict parking restrictions with an absolute stopping ban near the former nuclear plant, so read the signs before leaving the car; seagrass in summer, and the wide Bodden means a long swim if gear fails",
       "season": "April-October",
-      "description": "Lubmin lies on the northern shore of the Greifswalder Bodden, the large sheltered bay south of Rügen that serves as the region's escape when the open coast is too strong. Westerly wind builds a short Bodden chop that is ideal for bump-and-jump riding rather than flat-water cruising. Parking is the practical problem here - the restrictions around the old power station site are enforced.",
+      "description": "Lubmin lies on the southern shore of the Greifswalder Bodden, the large sheltered bay south of Rügen that serves as the region's escape when the open coast is too strong. Westerly wind builds a short Bodden chop that is ideal for bump-and-jump riding rather than flat-water cruising. Parking is the practical problem here - the restrictions around the old power station site are enforced.",
       "llmComment": "Lubmin is on the Greifswalder Bodden, the big sheltered bay south of Rügen used as the fallback when the open coast is overpowered. West wind builds a short Bodden chop - bump-and-jump rather than flat water. The main practical constraint is parking: there is an absolute stopping ban near the former nuclear plant and it is enforced. Seagrass in summer. Typical kite 9-13 m."
     },
     "spotInfoPL": {
@@ -23765,7 +23765,7 @@
       "launch": "Plaża przed hotelem, krótkie dojście z promenady",
       "hazards": "Ostre ograniczenia parkowania z bezwzględnym zakazem zatrzymywania przy terenie dawnej elektrowni jądrowej - przeczytaj tablice, zanim zostawisz auto; latem trawa morska, a szeroki Bodden oznacza długi dopływ w razie awarii sprzętu",
       "season": "Kwiecień-Październik",
-      "description": "Lubmin leży na północnym brzegu Greifswalder Bodden - dużej osłoniętej zatoki na południe od Rugii, która jest w tym regionie ucieczką, gdy na otwartym wybrzeżu wieje za mocno. Wiatr zachodni buduje krótki chop boddenowy, idealny raczej pod bump-and-jump niż pod pływanie po płaskim. Praktycznym problemem jest tu parkowanie - ograniczenia wokół terenu dawnej elektrowni są egzekwowane.",
+      "description": "Lubmin leży na południowym brzegu Greifswalder Bodden - dużej osłoniętej zatoki na południe od Rugii, która jest w tym regionie ucieczką, gdy na otwartym wybrzeżu wieje za mocno. Wiatr zachodni buduje krótki chop boddenowy, idealny raczej pod bump-and-jump niż pod pływanie po płaskim. Praktycznym problemem jest tu parkowanie - ograniczenia wokół terenu dawnej elektrowni są egzekwowane.",
       "llmComment": "Lubmin leży nad Greifswalder Bodden, dużą osłoniętą zatoką na południe od Rugii, używaną jako wariant awaryjny, gdy na otwartym wybrzeżu jest przewiewane. Wiatr zachodni buduje krótki chop boddenowy - bump-and-jump, nie płaska woda. Głównym ograniczeniem praktycznym jest parkowanie: przy terenie dawnej elektrowni jądrowej obowiązuje bezwzględny zakaz zatrzymywania i jest egzekwowany. Latem trawa morska. Typowy latawiec 9-13 m."
     }
   },
