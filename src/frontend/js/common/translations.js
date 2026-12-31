@@ -1150,6 +1150,7 @@ const LOADERS = {
     de: () => import('./translations/de.js'),
     es: () => import('./translations/es.js'),
     pt: () => import('./translations/pt.js'),
+    'pt-BR': () => import('./translations/pt-BR.js'),
     it: () => import('./translations/it.js'),
     fr: () => import('./translations/fr.js'),
     da: () => import('./translations/da.js'),

@@ -14,6 +14,7 @@ public enum AnalysisLanguage {
     DE("de", "German"),
     ES("es", "European Spanish"),
     PT("pt", "European Portuguese"),
+    PT_BR("pt-BR", "Brazilian Portuguese"),
     IT("it", "Italian"),
     FR("fr", "French"),
     DA("da", "Danish"),
@@ -45,6 +46,9 @@ public enum AnalysisLanguage {
     }
 
     /**
+     * The regional variant when there is one ("pt-BR"), otherwise the language
+     * whatever its region.
+     *
      * @param tag a language code or tag, e.g. "de" or "de-AT"
      * @return empty when the language is not supported
      */
@@ -52,9 +56,17 @@ public enum AnalysisLanguage {
         if (tag == null) {
             return Optional.empty();
         }
-        String primary = tag.toLowerCase(Locale.ROOT).split("[-_]", 2)[0];
+        String[] subtags = tag.toLowerCase(Locale.ROOT).split("[-_]");
+        String primary = subtags.length > 0 ? subtags[0] : "";
+        Optional<AnalysisLanguage> variant = subtags.length > 1
+                ? fromCode(primary + "-" + subtags[1])
+                : Optional.empty();
+        return variant.or(() -> fromCode(primary));
+    }
+
+    private static Optional<AnalysisLanguage> fromCode(String code) {
         return Arrays.stream(values())
-                .filter(language -> language.code.equals(primary))
+                .filter(language -> language.code.equalsIgnoreCase(code))
                 .findFirst();
     }
 }

@@ -17,6 +17,7 @@ export const LANGUAGES = [
     {code: 'de', name: 'Deutsch', flag: '🇩🇪', locale: 'de-DE'},
     {code: 'es', name: 'Español', flag: '🇪🇸', locale: 'es-ES'},
     {code: 'pt', name: 'Português', flag: '🇵🇹', locale: 'pt-PT'},
+    {code: 'pt-BR', name: 'Português (Brasil)', flag: '🇧🇷', locale: 'pt-BR'},
     {code: 'it', name: 'Italiano', flag: '🇮🇹', locale: 'it-IT'},
     {code: 'fr', name: 'Français', flag: '🇫🇷', locale: 'fr-FR'},
     {code: 'da', name: 'Dansk', flag: '🇩🇰', locale: 'da-DK'},
@@ -35,12 +36,17 @@ export const LANGUAGES = [
 const ALIASES = {nb: 'no', nn: 'no'};
 
 /**
- * The supported language behind a language tag, whatever its region.
+ * The supported language behind a language tag: the regional variant when there is
+ * one ("pt-BR"), otherwise the language whatever its region.
  * @param {string} tag - e.g. "de", "de-AT" or "pt-BR"
  * @returns {string} Language code, English when the language is not supported
  */
 export function resolveLanguage(tag) {
-    const primary = (tag || '').toLowerCase().split('-')[0];
+    const [primary, region] = (tag || '').toLowerCase().split(/[-_]/);
+    const variant = LANGUAGES.find(language => language.code.toLowerCase() === `${primary}-${region}`);
+    if (variant) {
+        return variant.code;
+    }
     const code = ALIASES[primary] || primary;
     return LANGUAGES.some(language => language.code === code) ? code : DEFAULT_LANGUAGE;
 }

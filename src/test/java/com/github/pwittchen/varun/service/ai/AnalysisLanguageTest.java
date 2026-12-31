@@ -16,7 +16,7 @@ class AnalysisLanguageTest {
     void shouldCoverEveryLanguageOfTheWebsite() throws IOException {
         // A language missing here would answer the website's request with a 400
         var source = Files.readString(Path.of("src/frontend/js/common/languages.js"));
-        var websiteCodes = Pattern.compile("\\{code: '(\\w+)'")
+        var websiteCodes = Pattern.compile("\\{code: '([\\w-]+)'")
                 .matcher(source)
                 .results()
                 .map(match -> match.group(1))
@@ -31,6 +31,11 @@ class AnalysisLanguageTest {
     void shouldResolveLanguageTags() {
         assertThat(AnalysisLanguage.fromTag("de-AT").orElseThrow()).isEqualTo(AnalysisLanguage.DE);
         assertThat(AnalysisLanguage.fromTag("PL").orElseThrow()).isEqualTo(AnalysisLanguage.PL);
+        assertThat(AnalysisLanguage.fromTag("pt-BR").orElseThrow()).isEqualTo(AnalysisLanguage.PT_BR);
+        assertThat(AnalysisLanguage.fromTag("pt_br").orElseThrow()).isEqualTo(AnalysisLanguage.PT_BR);
+        assertThat(AnalysisLanguage.fromTag("pt").orElseThrow()).isEqualTo(AnalysisLanguage.PT);
+        assertThat(AnalysisLanguage.fromTag("pt-PT").orElseThrow()).isEqualTo(AnalysisLanguage.PT);
+        assertThat(AnalysisLanguage.fromTag("-").isPresent()).isFalse();
         assertThat(AnalysisLanguage.fromTag("ja").isPresent()).isFalse();
         assertThat(AnalysisLanguage.fromTag("").isPresent()).isFalse();
         assertThat(AnalysisLanguage.fromTag(null).isPresent()).isFalse();

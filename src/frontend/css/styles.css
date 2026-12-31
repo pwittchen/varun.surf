@@ -1470,6 +1470,7 @@ body.sidebar-collapsed .sidebar-collapse .icon {
 
 .settings-menu .language-name {
     display: block;
+    white-space: nowrap;
 }
 
 .settings-menu .language-code {
@@ -7843,7 +7844,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     left: calc(var(--sidebar-width) + 8px);
     bottom: 12px;
     z-index: 10000;
-    width: 220px;
+    width: 240px;
     padding: 4px;
     background: var(--bg-secondary);
     border: 1px solid var(--border-secondary);

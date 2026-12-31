@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_spot_name">Vento no spot</string>
+    <string name="widget_spot_description">Vento ao vivo em um spot, com a previsão das próximas horas se houver espaço</string>
+    <string name="widget_favourites_name">Favoritos</string>
+    <string name="widget_favourites_description">Seus spots favoritos, primeiro os de vento mais forte</string>
+    <string name="widget_favourites_title">Favoritos</string>
+    <string name="widget_config_title">Escolha um spot para o widget</string>
+    <string name="widget_config_search">Buscar spots</string>
+    <string name="widget_refresh">Atualizar</string>
+    <string name="widget_no_spot">Marque um spot com a estrela no app ou escolha um para este widget</string>
+    <string name="widget_no_favourites">Toque em ☆ em qualquer spot no app para vê-lo aqui</string>
+    <string name="widget_no_data">Ainda sem dados</string>
+    <string name="widget_live">ao vivo</string>
+    <string name="widget_forecast">previsão</string>
+    <string name="widget_just_now">agora mesmo</string>
+    <plurals name="widget_minutes_ago">
+        <item quantity="one">há %d min</item>
+        <item quantity="many">há %d min</item>
+        <item quantity="other">há %d min</item>
+    </plurals>
+    <plurals name="widget_hours_ago">
+        <item quantity="one">há %d h</item>
+        <item quantity="many">há %d h</item>
+        <item quantity="other">há %d h</item>
+    </plurals>
+</resources>

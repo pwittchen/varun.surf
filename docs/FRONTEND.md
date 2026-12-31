@@ -432,7 +432,7 @@ Exports functions for all localStorage/sessionStorage operations.
 const translations = {
     en: { /* English translations */ },
     pl: { /* Polish translations */ }
-    // de, es, pt, it, fr, da, sv, nl, cs, no, el, hr, et, lt, lv: added by loadLanguage(lang)
+    // de, es, pt, pt-BR, it, fr, da, sv, nl, cs, no, el, hr, et, lt, lv: added by loadLanguage(lang)
 };
 
 function t(key) {
@@ -442,7 +442,7 @@ function t(key) {
 ```
 
 **Features**:
-- ~500 translation keys in 17 languages, listed in `common/languages.js`
+- ~500 translation keys in 18 languages, listed in `common/languages.js`
 - English and Polish are bundled with every page; the others are one file each in
   `common/translations/`, which `build.ts` splits into chunks of their own. Pages
   `await loadLanguage(state.getLanguage())` before writing their copy

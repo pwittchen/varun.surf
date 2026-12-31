@@ -13,7 +13,7 @@ class LanguagesTest {
     @Test
     fun coversEveryLanguageOfTheWebsite() {
         val source = File(android, "../src/frontend/js/common/languages.js").readText()
-        val website = Regex("\\{code: '(\\w+)', name: '([^']+)', flag: '([^']+)'").findAll(source).map { it.destructured.toList() }.toList()
+        val website = Regex("\\{code: '([\\w-]+)', name: '([^']+)', flag: '([^']+)'").findAll(source).map { it.destructured.toList() }.toList()
         assertThat(AppLanguage.entries.map { listOf(it.code, it.nativeName, it.flag) }).containsExactlyElementsIn(website)
     }
 
@@ -25,7 +25,7 @@ class LanguagesTest {
             .map { it.parentFile.parentFile }
             .toList()
         assertThat(translated).isNotEmpty()
-        val qualifiers = AppLanguage.entries.minus(AppLanguage.ENGLISH).map { it.tag } + "nn"
+        val qualifiers = AppLanguage.entries.minus(AppLanguage.ENGLISH).map { it.tag.replace("-", "-r") } + "nn"
         translated.forEach { res ->
             val missing = qualifiers.filterNot { File(res, "values-$it/strings.xml").exists() }
             assertWithMessage(res.path).that(missing).isEmpty()
@@ -35,7 +35,7 @@ class LanguagesTest {
     @Test
     fun systemLanguagePickerOffersEveryLanguage() {
         val config = File(android, "app/src/main/res/xml/locales_config.xml").readText()
-        val tags = Regex("<locale android:name=\"(\\w+)\"").findAll(config).map { it.groupValues[1] }.toList()
+        val tags = Regex("<locale android:name=\"([\\w-]+)\"").findAll(config).map { it.groupValues[1] }.toList()
         assertThat(tags).containsExactlyElementsIn(AppLanguage.entries.map { it.tag })
     }
 
@@ -50,7 +50,10 @@ class LanguagesTest {
     @Test
     fun tagsResolveWhateverTheRegion() {
         assertThat(AppLanguage.fromTag("de-AT")).isEqualTo(AppLanguage.GERMAN)
-        assertThat(AppLanguage.fromTag("pt-BR")).isEqualTo(AppLanguage.PORTUGUESE)
+        listOf("pt", "pt-PT", "pt-AO").forEach { assertThat(AppLanguage.fromTag(it)).isEqualTo(AppLanguage.PORTUGUESE) }
+        listOf("pt-BR", "pt_BR", "pt-BR-u-mu-celsius").forEach {
+            assertThat(AppLanguage.fromTag(it)).isEqualTo(AppLanguage.BRAZILIAN_PORTUGUESE)
+        }
         listOf("no", "nb-NO", "nn-NO").forEach { assertThat(AppLanguage.fromTag(it)).isEqualTo(AppLanguage.NORWEGIAN) }
         listOf("fi", "", null).forEach { assertThat(AppLanguage.fromTag(it)).isNull() }
     }

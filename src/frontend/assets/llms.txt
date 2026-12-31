@@ -10,7 +10,7 @@ VARUN.SURF is an open-source kitesurfing weather dashboard that aggregates real-
 - 74+ curated kite spots across Europe, South America, and Asia
 - Kite & board size calculator based on wind conditions and rider weight
 - Country filtering, spot search, and favorites system
-- Dark/light theme with multi-language support (EN, PL, DE, ES, PT, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV)
+- Dark/light theme with multi-language support (EN, PL, DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV)
 - Direct links to Windguru, Windfinder, ICM forecasts, webcams, and maps
 - Completely free, no ads, no registration required
 
