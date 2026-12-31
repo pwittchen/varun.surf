@@ -8,10 +8,21 @@ built the tag (`.github/workflows/android.yml`). Dates are when the release was 
 
 Maintained by the `release-notes-android` skill.
 
+## 1.2.0
+
+- Version name: `1.2.0`
+- Version code: `pending`
+- Date: 2026-12-31 19:24 +01:00
+- Tag: `android-v1.2.0`
+
+**EN:** Spot descriptions now come in all 18 languages of the app: the type of spot, best wind, launch, hazards, season and the full description follow the language you use, not just English and Polish. Once you've opened a spot, its description stays on your phone, so you can read it offline too. A few wrong descriptions have also been corrected.
+
+**PL:** Opisy spotów są teraz dostępne we wszystkich 18 językach aplikacji, a nie tylko po polsku i angielsku. Typ spotu, najlepszy wiatr, miejsce startu, zagrożenia, sezon i pełny opis zobaczysz w języku, którego używasz. Opis otwartego spotu zostaje w telefonie, więc przeczytasz go też bez internetu. Poprawiliśmy również kilka błędnych opisów.
+
 ## 1.1.5
 
 - Version name: `1.1.5`
-- Version code: `pending`
+- Version code: `47`
 - Date: 2026-12-31 17:58 +01:00
 - Tag: `android-v1.1.5`
 
