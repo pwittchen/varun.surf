@@ -51,7 +51,8 @@
 ### Request/Update Flow
 ```
 [Application Startup]
-  -> JsonSpotsDataProvider loads spots.json (~940 spots)
+  -> SpotInfoTranslations loads spot-info/<code>.json (descriptions, one file per language)
+  -> JsonSpotsDataProvider loads spots.json (~940 spots) and adds the EN and PL descriptions
   -> JsonSponsorsDataProvider loads sponsors.json
   -> AggregatorService.init() subscribes to spots
 
@@ -422,7 +423,7 @@ In-Memory Caches (ConcurrentHashMap):
      - TTL: 3 hours
 
   8. spots: ConcurrentMap<Integer, Spot>
-     - Loaded once at startup from spots.json
+     - Loaded once at startup from spots.json and spot-info/{en,pl}.json
      - Immutable data (name, country, URLs, spotInfo)
      - Enriched on-demand with cached data
 

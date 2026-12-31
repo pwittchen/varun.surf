@@ -96,7 +96,7 @@ public abstract class AiService {
 
     /**
      * The spot's optional per-spot prompt fragment ({@code llmComment} in
-     * spots.json), taken from the {@link SpotInfo} written in this service's own
+     * spot-info/en.json and pl.json), taken from the {@link SpotInfo} written in this service's own
      * language so the analysis is not steered by a comment in another one.
      */
     protected String buildCustomContext(Spot spot) {

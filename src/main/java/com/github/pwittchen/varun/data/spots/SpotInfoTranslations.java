@@ -16,10 +16,10 @@ import java.util.EnumMap;
 import java.util.Map;
 
 /**
- * Spot descriptions in the languages of the website. English and Polish are part of
- * spots.json; every other language is a file of its own, {@code spot-info/<code>.json},
- * holding a {@link SpotInfo} per spot id. They are kept out of {@link Spot} because the
- * spots list would carry all of them for every spot, while a reader needs one.
+ * Spot descriptions in the languages of the website. Every language is a file of its own,
+ * {@code spot-info/<code>.json}, holding a {@link SpotInfo} per spot id. {@link Spot} carries
+ * only the English and Polish ones, put there by {@link JsonSpotsDataProvider}: the spots list
+ * would otherwise carry all of them for every spot, while a reader needs one.
  */
 @Component
 public class SpotInfoTranslations {
@@ -29,9 +29,6 @@ public class SpotInfoTranslations {
 
     public SpotInfoTranslations(Gson gson) throws IOException {
         for (AnalysisLanguage language : AnalysisLanguage.values()) {
-            if (language == AnalysisLanguage.EN || language == AnalysisLanguage.PL) {
-                continue;
-            }
             ClassPathResource resource = new ClassPathResource(RESOURCE_DIRECTORY + language.code() + ".json");
             try (Reader reader = new InputStreamReader(resource.getInputStream(), StandardCharsets.UTF_8)) {
                 translations.put(language, gson.fromJson(reader, new TypeToken<Map<Integer, SpotInfo>>() {
@@ -44,14 +41,12 @@ public class SpotInfoTranslations {
      * The spot's description in the given language, the English one when it has not been translated.
      */
     public SpotInfo get(Spot spot, AnalysisLanguage language) {
-        SpotInfo info = language == AnalysisLanguage.PL
-                ? spot.spotInfoPL()
-                : translations.getOrDefault(language, Map.of()).get(spot.wgId());
-        return info != null ? info : spot.spotInfo();
+        SpotInfo info = all(language).get(spot.wgId());
+        return info != null ? info : all(AnalysisLanguage.EN).get(spot.wgId());
     }
 
-    /** Every translated description of a language by spot id, empty for the languages of spots.json. */
+    /** Every description of a language by spot id. */
     public Map<Integer, SpotInfo> all(AnalysisLanguage language) {
-        return translations.getOrDefault(language, Map.of());
+        return translations.get(language);
     }
 }

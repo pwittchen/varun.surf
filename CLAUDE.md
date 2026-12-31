@@ -154,7 +154,7 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
      - 28+ kts: very small kite (5-7 m²)
    - Streams responses with 15s timeout and 3 retries
    - Supports an optional spot-specific prompt fragment via `SpotInfo.llmComment`
-     in `spots.json`, injected into the prompt as ADDITIONAL SPOT-SPECIFIC CONTEXT.
+     in `spot-info/en.json` and `pl.json`, injected into the prompt as ADDITIONAL SPOT-SPECIFIC CONTEXT.
      Each service reads the comment from the `SpotInfo` in its own language
      (`spotInfo` for EN, `spotInfoPL` for PL) and falls back to the English one
      when the translation carries none. Use it for local effects the gridded
@@ -358,14 +358,16 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 ### spots.json
 - Location: `src/main/resources/spots.json`
 - Contains ~940 kite spots across 59 countries (Poland, Germany, Denmark, Netherlands, France, Spain, Portugal, Italy, Greece, Turkey, the Balkans, the Baltics, Scandinavia, the UK, Brazil, Egypt, South Africa, the USA, Australia and a selection of the best-known spots in Asia and the Americas)
-- Each spot includes: location, URLs (Windguru, Windfinder, ICM, webcam), spot info (water type, best wind, hazards, season)
+- Each spot includes: location, URLs (Windguru, Windfinder, ICM, webcam); the descriptions are in `spot-info/<code>.json`
 - Loaded on startup by `JsonSpotsDataProvider`
 
 ### spot-info/<code>.json
-- Location: `src/main/resources/spot-info/`, one file per website language other than English and Polish
-- The spots' `spotInfo` fields translated, keyed by `wgId` (for a spot with no `windguruUrl` that is the
+- Location: `src/main/resources/spot-info/`, one file per website language
+- The spots' descriptions (`SpotInfo`), keyed by `wgId` (for a spot with no `windguruUrl` that is the
   id `Spot.wgId()` derives from its name and country, so renaming such a spot moves its key)
-- Loaded on startup by `SpotInfoTranslations`. A changed English text needs all of them changed too
+- `en.json` and `pl.json` also hold the optional `llmComment`
+- Loaded on startup by `SpotInfoTranslations`; `JsonSpotsDataProvider` puts the English and Polish ones
+  into each `Spot` as `spotInfo` / `spotInfoPL`, so the API carries them. A changed English text needs all of them changed too
 
 ### External APIs
 - **micro.windguru.cz**: Text-based forecast exports (parsed with regex)
@@ -517,7 +519,7 @@ src/main/java/com/github/pwittchen/varun/
 │   └── SeoController.java     # /spot/{id}, /country/{name}, /sitemap.xml
 ├── data/                      # Data providers
 │   ├── spots/JsonSpotsDataProvider.java
-│   ├── spots/SpotInfoTranslations.java # spot descriptions in the other languages
+│   ├── spots/SpotInfoTranslations.java # spot descriptions in every language
 │   └── sponsors/JsonSponsorsDataProvider.java
 ├── exception/                 # Custom exceptions
 ├── mapper/                    # Data transformation
@@ -626,7 +628,7 @@ src/main/java/com/github/pwittchen/varun/
       language is not supported
 - [x] Translations in 18 languages (EN, PL, DE, ES, PT, PT-BR, IT, FR, DA, SV, NL, CS, NO, EL, HR, ET, LT, LV; the list is
       `common/languages.js`, dictionaries other than EN/PL are lazy-loaded files in
-      `common/translations/`; spot descriptions other than EN/PL are in
+      `common/translations/`; spot descriptions are in
       `src/main/resources/spot-info/<code>.json`) across every page, the status, sources, MCP, CLI and
       metrics pages included (markup copy via `data-i18n`, rendered copy via
       the `toolsPage.setup({onLanguageChange})` callback)
@@ -879,7 +881,7 @@ When adding a new kite spot manually, follow this process:
 1. Research the spot (Windguru URL, coordinates, conditions)
 2. Generate valid JSON following the schema from existing spots in `src/main/resources/spots.json`
 3. Validate all URLs are real and accessible
-4. Include both English (`spotInfo`) and Polish (`spotInfoPL`) translations, and the other languages in `src/main/resources/spot-info/<code>.json`
+4. Write the description in every language in `src/main/resources/spot-info/<code>.json`, English (`en.json`) and Polish (`pl.json`) included
 5. Add the new spot to `src/main/resources/spots.json`
 6. Test the application to ensure it loads correctly
 
@@ -888,7 +890,7 @@ When adding a new kite spot manually, follow this process:
 - Windguru URLs must be real (search windguru.cz for actual station IDs)
 - Location URLs should point to the exact launch area
 - Water temperature and best wind directions must be accurate
-- Always provide Polish translations in `spotInfoPL`, and the other 16 languages in
+- Always provide the description in all 18 languages in
   `src/main/resources/spot-info/<code>.json` under the spot's `wgId` (`SpotInfoTranslationsTest`
   fails when a spot or a field is missing, or when a removed spot is still there)
 

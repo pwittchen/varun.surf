@@ -1,6 +1,7 @@
 package com.github.pwittchen.varun.data.spots;
 
 import com.github.pwittchen.varun.model.spot.Spot;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,21 +15,31 @@ import java.lang.reflect.Type;
 import java.util.LinkedList;
 import java.util.List;
 
+/**
+ * The spots of spots.json, each with its English and Polish description from
+ * {@link SpotInfoTranslations}.
+ */
 @Component
 public class JsonSpotsDataProvider implements SpotsDataProvider {
     public static final String RESOURCE_FILE = "spots.json";
     private final List<Spot> spots = new LinkedList<>();
 
     @Autowired
-    public JsonSpotsDataProvider(Gson gson) throws Exception {
-        this(gson, RESOURCE_FILE);
+    public JsonSpotsDataProvider(Gson gson, SpotInfoTranslations translations) throws Exception {
+        this(gson, translations, RESOURCE_FILE);
     }
 
-    public JsonSpotsDataProvider(Gson gson, String resourceFile) throws Exception {
+    public JsonSpotsDataProvider(Gson gson, SpotInfoTranslations translations, String resourceFile) throws Exception {
         try (Reader reader = new InputStreamReader(new ClassPathResource(resourceFile).getInputStream())) {
             Type listType = new TypeToken<List<Spot>>() {
             }.getType();
-            this.spots.addAll(gson.fromJson(reader, listType));
+            List<Spot> loaded = gson.fromJson(reader, listType);
+            for (Spot spot : loaded) {
+                this.spots.add(spot.withSpotInfo(
+                        translations.get(spot, AnalysisLanguage.EN),
+                        translations.get(spot, AnalysisLanguage.PL)
+                ));
+            }
         }
     }
 

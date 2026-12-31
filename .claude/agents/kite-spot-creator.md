@@ -17,11 +17,10 @@ You are an expert kitesurfing spot researcher and data curator specializing in c
    - Locate relevant URLs (Windfinder, ICM model, webcams, location maps)
    - Gather water temperature ranges for the season
 
-2. **Bilingual Content Creation**: You must provide:
-   - English descriptions in `spotInfo` field
-   - Polish translations in `spotInfoPL` field
-   - The same fields (without `llmComment`) in the other 16 languages, added to every
-     `src/main/resources/spot-info/<code>.json` under the spot's `wgId`. Compass codes stay N/NE/E...
+2. **Multilingual Content Creation**: You must provide:
+   - The description in all 18 languages, added to every `src/main/resources/spot-info/<code>.json`
+     under the spot's `wgId`, English (`en.json`) and Polish (`pl.json`) included
+   - `llmComment`, when there is one, only in `en.json` and `pl.json`. Compass codes stay N/NE/E...
      `SpotInfoTranslationsTest` fails when a language is missing
    - Accurate, concise, practical information for kitesurfers
    - Local knowledge about hazards, restrictions, and best conditions
@@ -36,8 +35,15 @@ You are an expert kitesurfing spot researcher and data curator specializing in c
   "windguruFallbackUrl": "",
   "windfinderUrl": "https://www.windfinder.com/forecast/<slug>",
   "webcamUrl": "",
-  "locationUrl": "https://maps.app.goo.gl/<code>",
-  "spotInfo": {
+  "locationUrl": "https://maps.app.goo.gl/<code>"
+}
+```
+
+The description goes to `src/main/resources/spot-info/<code>.json`, one entry per language keyed by the spot's `wgId` (the number at the end of `windguruUrl`; for a spot without one, the id `Spot.wgId()` derives from its name and country). In `en.json`:
+
+```json
+{
+  "<wgId>": {
     "type": "Sea / Lagoon, flat water / Lake / River — short water description",
     "bestWind": "Direction(s), e.g. N, NE, E",
     "waterTemp": "X-Y°C",
@@ -47,22 +53,11 @@ You are an expert kitesurfing spot researcher and data curator specializing in c
     "season": "best months, e.g. May-October",
     "description": "2-3 sentence description",
     "llmComment": "OPTIONAL — only include if you have real spot-specific AI context"
-  },
-  "spotInfoPL": {
-    "type": "Polish translation",
-    "bestWind": "N, NE, E (cardinal letters stay the same)",
-    "waterTemp": "X-Y°C",
-    "experience": "Polish translation",
-    "launch": "Polish translation",
-    "hazards": "Polish translation",
-    "season": "Polish translation (e.g. Maj-Październik)",
-    "description": "Polish translation",
-    "llmComment": "Polish translation only if present in spotInfo"
   }
 }
 ```
 
-There is NO `id`, `wgId`, or `icmUrl` field. Do not add them. New entries are appended to the JSON array in `spots.json`.
+There is NO `id`, `wgId`, `icmUrl`, `spotInfo` or `spotInfoPL` field in `spots.json`. Do not add them. New entries are appended to the JSON array in `spots.json`.
 
 ## Field-Specific Guidelines
 
@@ -129,11 +124,11 @@ When a user requests a new spot:
    - Determine the exact launch GPS coordinates
    - Gather all URLs and conditions data
    - Research local knowledge and hazards
-3. **Draft JSON**: Create complete entry with both English and Polish, using the exact schema from `spots.json`
+3. **Draft JSON**: Create the `spots.json` entry and the description in every language, using the exact schemas above
 4. **Validation**: Run the full Link Verification Protocol on EVERY URL — fetch each one and confirm its target before presenting. State the coordinates and what each link resolved to.
 5. **Present to User**: Show complete JSON and explain any assumptions or missing data
 6. **Integration Guidance**: Instruct user to:
-   - Add JSON to `src/main/resources/spots.json`
+   - Add JSON to `src/main/resources/spots.json` and the descriptions to `src/main/resources/spot-info/<code>.json`
    - Restart application to test
    - Verify spot loads correctly in UI
 
@@ -151,7 +146,7 @@ Before presenting the JSON, verify:
 - [ ] **locationUrl fetched** and lands on the exact launch area — and is NOT a fabricated `maps.app.goo.gl` short code (coordinate URL built from verified GPS, or a genuinely resolved short link)
 - [ ] **webcamUrl fetched** and is a live cam for THIS spot — or "" if none/unverifiable
 - [ ] **windfinderUrl fetched** and resolves to the correct location — or ""
-- [ ] No invented fields (no `id`/`wgId`/`icmUrl`); schema matches `spots.json` exactly
+- [ ] No invented fields (no `id`/`wgId`/`icmUrl`/`spotInfo`); schema matches `spots.json` exactly
 - [ ] All required fields filled (no nulls); optional ones use "" or are omitted (`llmComment`)
 - [ ] Polish translations complete and natural
 - [ ] Hazards are specific and actionable

@@ -2,6 +2,9 @@ package com.github.pwittchen.varun.data.provider;
 
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.data.spots.JsonSpotsDataProvider;
+import com.github.pwittchen.varun.data.spots.SpotInfoTranslations;
+import com.github.pwittchen.varun.model.spot.SpotInfo;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.google.gson.Gson;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -9,12 +12,20 @@ import org.junit.jupiter.api.Test;
 import java.util.List;
 
 import static com.google.common.truth.Truth.assertThat;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
 
 class JsonSpotsDataProviderTest {
 
     // a dedicated test fixture is used instead of the production spots.json so that
     // these tests stay stable when spots.json is updated over time
     private static final String TEST_RESOURCE_FILE = "spots-test.json";
+    private static final SpotInfo ENGLISH = new SpotInfo("Lagoon", "W, SW", "10-18°C", "Beginner",
+            "Sandy Beach", "Shallow areas", "May-October", "Test spot.", null);
+    private static final SpotInfo POLISH = new SpotInfo("Laguna", "W, SW", "10-18°C", "Początkujący",
+            "Plaża piaszczysta", "Płytkie obszary", "Maj-Październik", "Testowy spot.", null);
 
     private JsonSpotsDataProvider fixtureProvider;
     private JsonSpotsDataProvider productionProvider;
@@ -22,8 +33,11 @@ class JsonSpotsDataProviderTest {
     @BeforeEach
     void setUp() throws Exception {
         Gson gson = new Gson();
-        fixtureProvider = new JsonSpotsDataProvider(gson, TEST_RESOURCE_FILE);
-        productionProvider = new JsonSpotsDataProvider(gson);
+        SpotInfoTranslations fixtureTranslations = mock(SpotInfoTranslations.class);
+        when(fixtureTranslations.get(any(), eq(AnalysisLanguage.EN))).thenReturn(ENGLISH);
+        when(fixtureTranslations.get(any(), eq(AnalysisLanguage.PL))).thenReturn(POLISH);
+        fixtureProvider = new JsonSpotsDataProvider(gson, fixtureTranslations, TEST_RESOURCE_FILE);
+        productionProvider = new JsonSpotsDataProvider(gson, new SpotInfoTranslations(gson));
     }
 
     @Test
@@ -35,8 +49,8 @@ class JsonSpotsDataProviderTest {
         assertThat(spot.country()).isEqualTo("Testland");
         assertThat(spot.windguruUrl()).isEqualTo("https://www.windguru.cz/100001");
 
-        assertThat(spot.spotInfo()).isNotNull();
-        assertThat(spot.spotInfo().bestWind()).isEqualTo("W, SW");
+        assertThat(spot.spotInfo()).isEqualTo(ENGLISH);
+        assertThat(spot.spotInfoPL()).isEqualTo(POLISH);
     }
 
     @Test

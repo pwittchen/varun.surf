@@ -438,6 +438,35 @@ public record Spot(
         );
     }
 
+    public Spot withSpotInfo(SpotInfo spotInfo, SpotInfo spotInfoPL) {
+        return new Spot(
+                this.name,
+                this.country,
+                this.windguruUrl,
+                this.windguruFallbackUrl,
+                this.windfinderUrl,
+                this.icmUrl,
+                this.webcamUrl,
+                this.locationUrl,
+                this.currentConditions,
+                this.currentConditionsHistory,
+                this.forecast,
+                this.forecastHourly,
+                this.aiAnalysisEn,
+                this.aiAnalysisPl,
+                this.aiAnalysisEnCreatedAt,
+                this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
+                this.spotPhotoUrl,
+                this.coordinates,
+                spotInfo,
+                spotInfoPL,
+                this.sponsors,
+                this.availableModels,
+                this.lastUpdated
+        );
+    }
+
     public Spot withSpotPhoto(String spotPhotoUrl) {
         return new Spot(
                 this.name,

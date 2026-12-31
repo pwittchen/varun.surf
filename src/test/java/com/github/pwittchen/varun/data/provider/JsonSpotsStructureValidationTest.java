@@ -1,7 +1,6 @@
 package com.github.pwittchen.varun.data.provider;
 
 import com.github.pwittchen.varun.model.spot.Spot;
-import com.github.pwittchen.varun.model.spot.SpotInfo;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 import org.junit.jupiter.api.BeforeEach;
@@ -54,7 +53,6 @@ class JsonSpotsStructureValidationTest {
                 assertThat(spot.windfinderUrl()).isNotNull();
                 assertThat(spot.webcamUrl()).isNotNull();
                 assertThat(spot.locationUrl()).isNotNull();
-                assertThat(spot.spotInfo()).isNotNull();
             }
         }
     }
@@ -73,51 +71,6 @@ class JsonSpotsStructureValidationTest {
                 if (spot.windguruUrl() == null || spot.windguruUrl().isEmpty()) {
                     assertThat(spot.windguruFallbackUrl()).isNotEmpty();
                 }
-            }
-        }
-    }
-
-    @Test
-    void shouldValidateAllSpotInfoHaveRequiredFields() throws Exception {
-        try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
-            Type listType = new TypeToken<List<Spot>>() {}.getType();
-            List<Spot> spots = gson.fromJson(reader, listType);
-
-            for (Spot spot : spots) {
-                SpotInfo spotInfo = spot.spotInfo();
-
-                assertThat(spotInfo).isNotNull();
-
-                // Validate all SpotInfo fields are not null
-                assertThat(spotInfo.type()).isNotNull();
-                assertThat(spotInfo.bestWind()).isNotNull();
-                assertThat(spotInfo.waterTemp()).isNotNull();
-                assertThat(spotInfo.experience()).isNotNull();
-                assertThat(spotInfo.launch()).isNotNull();
-                assertThat(spotInfo.hazards()).isNotNull();
-                assertThat(spotInfo.season()).isNotNull();
-                assertThat(spotInfo.description()).isNotNull();
-            }
-        }
-    }
-
-    @Test
-    void shouldValidateAllSpotInfoHaveNonEmptyRequiredFields() throws Exception {
-        try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
-            Type listType = new TypeToken<List<Spot>>() {}.getType();
-            List<Spot> spots = gson.fromJson(reader, listType);
-
-            for (Spot spot : spots) {
-                SpotInfo spotInfo = spot.spotInfo();
-
-                // Validate critical SpotInfo fields are not empty (allow empty for hazards)
-                assertThat(spotInfo.type()).isNotEmpty();
-                assertThat(spotInfo.bestWind()).isNotEmpty();
-                assertThat(spotInfo.waterTemp()).isNotEmpty();
-                assertThat(spotInfo.experience()).isNotEmpty();
-                assertThat(spotInfo.launch()).isNotEmpty();
-                assertThat(spotInfo.season()).isNotEmpty();
-                assertThat(spotInfo.description()).isNotEmpty();
             }
         }
     }
@@ -225,97 +178,15 @@ class JsonSpotsStructureValidationTest {
     }
 
     @Test
-    void shouldValidateAllSpotsHaveSpotInfoPL() throws Exception {
+    void shouldValidateDescriptionsAreKeptOutOfSpotsJson() throws Exception {
         try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
             Type listType = new TypeToken<List<Spot>>() {}.getType();
             List<Spot> spots = gson.fromJson(reader, listType);
 
+            // they live in spot-info/<code>.json and would be silently ignored here
             for (Spot spot : spots) {
-                // Validate spotInfoPL exists
-                assertThat(spot.spotInfoPL()).isNotNull();
-            }
-        }
-    }
-
-    @Test
-    void shouldValidateAllSpotInfoPLHaveRequiredFields() throws Exception {
-        try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
-            Type listType = new TypeToken<List<Spot>>() {}.getType();
-            List<Spot> spots = gson.fromJson(reader, listType);
-
-            for (Spot spot : spots) {
-                SpotInfo spotInfoPL = spot.spotInfoPL();
-
-                assertThat(spotInfoPL).isNotNull();
-
-                // Validate all SpotInfoPL fields are not null
-                assertThat(spotInfoPL.type()).isNotNull();
-                assertThat(spotInfoPL.bestWind()).isNotNull();
-                assertThat(spotInfoPL.waterTemp()).isNotNull();
-                assertThat(spotInfoPL.experience()).isNotNull();
-                assertThat(spotInfoPL.launch()).isNotNull();
-                assertThat(spotInfoPL.hazards()).isNotNull();
-                assertThat(spotInfoPL.season()).isNotNull();
-                assertThat(spotInfoPL.description()).isNotNull();
-            }
-        }
-    }
-
-    @Test
-    void shouldValidateAllSpotInfoPLHaveNonEmptyRequiredFields() throws Exception {
-        try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
-            Type listType = new TypeToken<List<Spot>>() {}.getType();
-            List<Spot> spots = gson.fromJson(reader, listType);
-
-            for (Spot spot : spots) {
-                SpotInfo spotInfoPL = spot.spotInfoPL();
-
-                // Validate critical SpotInfoPL fields are not empty (allow empty for hazards)
-                assertThat(spotInfoPL.type()).isNotEmpty();
-                assertThat(spotInfoPL.bestWind()).isNotEmpty();
-                assertThat(spotInfoPL.waterTemp()).isNotEmpty();
-                assertThat(spotInfoPL.experience()).isNotEmpty();
-                assertThat(spotInfoPL.launch()).isNotEmpty();
-                assertThat(spotInfoPL.season()).isNotEmpty();
-                assertThat(spotInfoPL.description()).isNotEmpty();
-            }
-        }
-    }
-
-    @Test
-    void shouldValidateSpotInfoAndSpotInfoPLHaveSameStructure() throws Exception {
-        try (Reader reader = new InputStreamReader(new ClassPathResource("spots.json").getInputStream())) {
-            Type listType = new TypeToken<List<Spot>>() {}.getType();
-            List<Spot> spots = gson.fromJson(reader, listType);
-
-            for (Spot spot : spots) {
-                SpotInfo spotInfo = spot.spotInfo();
-                SpotInfo spotInfoPL = spot.spotInfoPL();
-
-                // Verify both have the same fields populated (not comparing content, just structure)
-                assertThat(spotInfo.type()).isNotNull();
-                assertThat(spotInfoPL.type()).isNotNull();
-
-                assertThat(spotInfo.bestWind()).isNotNull();
-                assertThat(spotInfoPL.bestWind()).isNotNull();
-
-                assertThat(spotInfo.waterTemp()).isNotNull();
-                assertThat(spotInfoPL.waterTemp()).isNotNull();
-
-                assertThat(spotInfo.experience()).isNotNull();
-                assertThat(spotInfoPL.experience()).isNotNull();
-
-                assertThat(spotInfo.launch()).isNotNull();
-                assertThat(spotInfoPL.launch()).isNotNull();
-
-                assertThat(spotInfo.hazards()).isNotNull();
-                assertThat(spotInfoPL.hazards()).isNotNull();
-
-                assertThat(spotInfo.season()).isNotNull();
-                assertThat(spotInfoPL.season()).isNotNull();
-
-                assertThat(spotInfo.description()).isNotNull();
-                assertThat(spotInfoPL.description()).isNotNull();
+                assertThat(spot.spotInfo()).isNull();
+                assertThat(spot.spotInfoPL()).isNull();
             }
         }
     }

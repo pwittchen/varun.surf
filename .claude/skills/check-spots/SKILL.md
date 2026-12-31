@@ -5,7 +5,7 @@ description: Validate spots.json for common issues including missing fields, inv
 
 # Check Spots Validation Skill
 
-Validate the `src/main/resources/spots.json` file for common issues.
+Validate the `src/main/resources/spots.json` file and the descriptions in `src/main/resources/spot-info/` for common issues.
 
 ## Instructions
 
@@ -35,7 +35,7 @@ These fields must be either empty strings or valid URLs:
 - `locationUrl` - should be a Google Maps URL (goo.gl, maps.app.goo.gl, or google.com/maps)
 
 ### 5. SpotInfo Validation (English)
-Each spot must have `spotInfo` object with:
+Each spot must have an entry under its `wgId` in `src/main/resources/spot-info/en.json` with:
 - `type` (non-empty string)
 - `bestWind` (string with valid cardinal directions: N, NE, E, SE, S, SW, W, NW)
 - `waterTemp` (format: `X-Y°C` or `X°C`)
@@ -46,9 +46,9 @@ Each spot must have `spotInfo` object with:
 - `description` (non-empty string)
 - `llmComment` (optional)
 
-### 6. SpotInfoPL Validation (Polish)
-Each spot must have `spotInfoPL` object with same fields as spotInfo (translations), and an entry under
-its `wgId` in every `src/main/resources/spot-info/<code>.json` (checked by `SpotInfoTranslationsTest`).
+### 6. SpotInfo Validation (Polish and the other languages)
+Each spot must have an entry with the same fields (`llmComment` only in `pl.json`), translated, under
+its `wgId` in every other `src/main/resources/spot-info/<code>.json` (checked by `SpotInfoTranslationsTest`).
 
 ### 7. Duplicate Detection
 Check for:
@@ -96,7 +96,7 @@ Report findings in this format:
 
 ## Running the Validation
 
-1. Read `src/main/resources/spots.json`
+1. Read `src/main/resources/spots.json` and `src/main/resources/spot-info/*.json`
 2. Parse and validate each spot
 3. Collect all issues
 4. Generate the report

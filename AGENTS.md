@@ -204,7 +204,7 @@ is generated only when a visitor presses a button - see On-Demand Generation bel
   - 19-25 kts: small kite (9-10 m²)
   - 28+ kts: very small kite (5-7 m²)
 - Custom context: `SpotInfo.llmComment` - an optional per-spot prompt fragment in
-  `spots.json`, read from the `SpotInfo` matching the analysis language
+  `spot-info/en.json` and `pl.json`, read from the `SpotInfo` matching the analysis language
   (`spotInfo` for EN, `spotInfoPL` for PL, falling back to EN)
 - Forecast data: the spot's `HourlyForecast` - the same data
   `/api/v1/forecast/{wgId}` serves (TOON:
@@ -465,8 +465,10 @@ public record SpotInfo(
 - **Content**: Each spot contains:
   - Basic info (id, name, country, coordinates)
   - URLs (Windguru, Windfinder, ICM, webcam)
-  - Spot info (water type, best wind directions, hazards, best season)
-- **Loading**: Parsed on startup by `JsonSpotsDataProvider`
+- **Descriptions**: `src/main/resources/spot-info/<code>.json`, one file per language, keyed by `wgId`
+  (water type, best wind directions, hazards, best season)
+- **Loading**: Parsed on startup by `JsonSpotsDataProvider`, which adds the English and Polish
+  descriptions from `SpotInfoTranslations` to each spot (`spotInfo` / `spotInfoPL`)
 
 ### External APIs
 - **micro.windguru.cz**: Text-based weather forecast exports (parsed via regex)
@@ -948,7 +950,7 @@ public Spot getSpot(int id) {
 - Application state is lost on restart (this is acceptable)
 - Caches are rebuilt on first request after startup
 - No persistence layer for forecast or condition data
-- `spots.json` is the only persistent data source
+- `spots.json` and `spot-info/*.json` are the only persistent data source
 
 **Cache Strategy**:
 - Forecasts: Refreshed every 3 hours (via `@Scheduled`)
@@ -1203,7 +1205,7 @@ When adding a new kite spot manually, follow this workflow:
 2. **Generate JSON**:
    - Follow the exact schema structure from existing spots in `src/main/resources/spots.json`
    - Fill all required fields (no empty strings except for optional URLs)
-   - Include accurate `spotInfo` (English) and `spotInfoPL` (Polish translation)
+   - Write the description in every language in `src/main/resources/spot-info/<code>.json`
 3. **Validate**:
    - Ensure all URLs are real and accessible
    - Verify Windguru URL points to a real station
@@ -1221,8 +1223,7 @@ When adding a new kite spot manually, follow this workflow:
 **Critical Requirements**:
 - **Real Windguru URLs**: Don't invent IDs - search windguru.cz to find actual stations
 - **Accurate coordinates**: locationUrl must point to the launch area (not city center)
-- **Complete translations**: Always include Polish translations in `spotInfoPL`, and the other
-  16 languages in `src/main/resources/spot-info/<code>.json` under the spot's `wgId`
+- **Complete translations**: Always include the description in all 18 languages in `src/main/resources/spot-info/<code>.json` under the spot's `wgId`
   (`SpotInfoTranslationsTest` fails when one is missing)
 - **Valid JSON**: Test with `cat spots.json | jq .` before running
 - **Realistic data**: Water temp, best wind directions, and hazards must be accurate
@@ -1236,8 +1237,15 @@ When adding a new kite spot manually, follow this workflow:
   "windfinderUrl": "https://www.windfinder.com/forecast/[spot-name]",
   "icmUrl": "",
   "webcamUrl": "",
-  "locationUrl": "https://maps.app.goo.gl/[shortcode]",
-  "spotInfo": {
+  "locationUrl": "https://maps.app.goo.gl/[shortcode]"
+}
+```
+
+The description goes to `src/main/resources/spot-info/<code>.json`, here `en.json`; the other
+languages have the same fields translated (`bestWind` and `waterTemp` stay the same):
+```json
+{
+  "[wgId]": {
     "type": "Lagoon/Beach/Bay/etc.",
     "bestWind": "N, NE, E, SE, S, SW, W, NW",
     "waterTemp": "XX-XX°C",
@@ -1246,16 +1254,6 @@ When adding a new kite spot manually, follow this workflow:
     "hazards": "Rocks/Currents/etc.",
     "season": "Month-Month",
     "description": "2-3 sentence description."
-  },
-  "spotInfoPL": {
-    "type": "[Polish translation]",
-    "bestWind": "[same directions]",
-    "waterTemp": "[same range]",
-    "experience": "[Polish translation]",
-    "launch": "[Polish translation]",
-    "hazards": "[Polish translation]",
-    "season": "[Polish months]",
-    "description": "[Polish translation]"
   }
 }
 ```
@@ -1354,7 +1352,7 @@ For comprehensive project documentation, refer to these additional files:
 **Add a new kite spot**:
 1. Follow the schema from existing spots in `src/main/resources/spots.json`
 2. Research the spot details (see "Adding New Kite Spots" section)
-3. Add generated JSON to `src/main/resources/spots.json`
+3. Add generated JSON to `src/main/resources/spots.json` and the descriptions to `spot-info/<code>.json`
 4. Restart application and test
 
 **Enable AI analysis**:

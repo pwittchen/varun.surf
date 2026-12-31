@@ -25,19 +25,19 @@ class SpotInfoTranslationsTest {
     @BeforeAll
     static void setUp() throws Exception {
         Gson gson = new Gson();
-        spots = new JsonSpotsDataProvider(gson).getSpots().collectList().block();
         translations = new SpotInfoTranslations(gson);
+        spots = new JsonSpotsDataProvider(gson, translations).getSpots().collectList().block();
     }
 
     @ParameterizedTest
-    @EnumSource(value = AnalysisLanguage.class, mode = EnumSource.Mode.EXCLUDE, names = {"EN", "PL"})
+    @EnumSource(AnalysisLanguage.class)
     void shouldDescribeEverySpotAndNoOther(AnalysisLanguage language) {
         assertThat(translations.all(language).keySet())
                 .isEqualTo(spots.stream().map(Spot::wgId).collect(Collectors.toSet()));
     }
 
     @ParameterizedTest
-    @EnumSource(value = AnalysisLanguage.class, mode = EnumSource.Mode.EXCLUDE, names = {"EN", "PL"})
+    @EnumSource(value = AnalysisLanguage.class, mode = EnumSource.Mode.EXCLUDE, names = "EN")
     void shouldFillEveryFieldTheEnglishDescriptionHas(AnalysisLanguage language) {
         for (Spot spot : spots) {
             String name = language.code() + ": " + spot.name();
@@ -56,10 +56,26 @@ class SpotInfoTranslationsTest {
     }
 
     @Test
-    void shouldTakeEnglishAndPolishFromTheSpot() {
-        Spot spot = spots.getFirst();
-        assertThat(translations.get(spot, AnalysisLanguage.EN)).isEqualTo(spot.spotInfo());
-        assertThat(translations.get(spot, AnalysisLanguage.PL)).isEqualTo(spot.spotInfoPL());
+    void shouldFillEveryRequiredFieldInEnglish() {
+        // hazards may be empty, but not missing
+        for (SpotInfo info : translations.all(AnalysisLanguage.EN).values()) {
+            assertThat(info.type()).isNotEmpty();
+            assertThat(info.bestWind()).isNotEmpty();
+            assertThat(info.waterTemp()).isNotEmpty();
+            assertThat(info.experience()).isNotEmpty();
+            assertThat(info.launch()).isNotEmpty();
+            assertThat(info.hazards()).isNotNull();
+            assertThat(info.season()).isNotEmpty();
+            assertThat(info.description()).isNotEmpty();
+        }
+    }
+
+    @Test
+    void shouldPutEnglishAndPolishIntoTheSpot() {
+        for (Spot spot : spots) {
+            assertThat(spot.spotInfo()).isEqualTo(translations.all(AnalysisLanguage.EN).get(spot.wgId()));
+            assertThat(spot.spotInfoPL()).isEqualTo(translations.all(AnalysisLanguage.PL).get(spot.wgId()));
+        }
     }
 
     private static void assertField(String name, String english, String translated) {
