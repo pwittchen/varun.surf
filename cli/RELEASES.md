@@ -3,6 +3,13 @@
 The `publish` job of `.github/workflows/cli.yml` takes a release's notes from its
 `## X.Y.Z` section below, so add one before tagging `cli-vX.Y.Z`.
 
+## 0.2.0
+
+- Readable spot links: `varun.surf/spot/jastarnia` works wherever a spot is expected, and
+  `spot` and `open` use the readable address too. Links with an id still work
+- Security: updated dependencies with published advisories (`serde_json`, `url`) and
+  replaced the unmaintained `chrono` with `jiff`
+
 ## 0.1.0
 
 First release of `varun`, the varun.surf command-line client.
