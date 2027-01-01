@@ -53,6 +53,10 @@ public class ArticleRenderer {
             .collect(Collectors.toMap(
                     code -> Locale.of("", code).getDisplayCountry(Locale.ENGLISH), code -> code, (first, _) -> first));
 
+    // Spelled in spots.json otherwise than in Java
+    private static final Map<String, String> OTHER_COUNTRY_CODES = Map.of(
+            "Turkey", "TR", "USA", "US", "Czech Republic", "CZ", "Macedonia", "MK");
+
     private final ArticlesDataProvider articles;
     private final SpotInfoTranslations spotInfo;
     private final AggregatorService aggregatorService;
@@ -560,7 +564,7 @@ public class ArticleRenderer {
 
     /** The country in the language of the article, in English when Java knows it by another name. */
     private String country(Spot spot, AnalysisLanguage language) {
-        String code = COUNTRY_CODES.get(spot.country());
+        String code = COUNTRY_CODES.getOrDefault(spot.country(), OTHER_COUNTRY_CODES.get(spot.country()));
         return code == null
                 ? spot.country()
                 : Locale.of("", code).getDisplayCountry(Locale.forLanguageTag(language.code()));
