@@ -17,7 +17,7 @@ import java.util.List;
 
 /**
  * The spots of spots.json, each with its English and Polish description from
- * {@link SpotInfoTranslations}.
+ * {@link SpotInfoTranslations} and its address from {@link SpotSlugs}.
  */
 @Component
 public class JsonSpotsDataProvider implements SpotsDataProvider {
@@ -34,7 +34,7 @@ public class JsonSpotsDataProvider implements SpotsDataProvider {
             Type listType = new TypeToken<List<Spot>>() {
             }.getType();
             List<Spot> loaded = gson.fromJson(reader, listType);
-            for (Spot spot : loaded) {
+            for (Spot spot : SpotSlugs.assign(loaded)) {
                 this.spots.add(spot.withSpotInfo(
                         translations.get(spot, AnalysisLanguage.EN),
                         translations.get(spot, AnalysisLanguage.PL)

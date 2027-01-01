@@ -10,7 +10,7 @@
 - [ ] Correct canonical URLs for country pages
 - [ ] Server-side rendering of essential content
 - [ ] Internal linking optimization
-- [ ] SEO-friendly URLs
+- [x] SEO-friendly URLs (`/spot/jastarnia`; id URLs redirect with a 301)
 - [ ] Multilingual SEO
 - [ ] Google Search Console indexing audit
 
@@ -102,6 +102,9 @@ Requirements:
 ## P1 — High-value improvements
 
 ### 5. SEO-friendly URLs
+
+Done as `/spot/{slug}`, without the country in the path: the names are unique
+across the spots, and a future namesake gets its country added to the slug.
 
 Replace numeric-only spot URLs with descriptive URLs.
 

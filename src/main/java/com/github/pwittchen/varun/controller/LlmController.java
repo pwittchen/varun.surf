@@ -571,7 +571,7 @@ public class LlmController {
             return;
         }
         sb.append("\n## Links\n\n");
-        sb.append(String.format("- Spot page: https://varun.surf/spot/%d%n", spot.wgId()));
+        sb.append(String.format("- Spot page: https://varun.surf/spot/%s%n", spot.urlKey()));
         appendLinkLine(sb, "Windguru", spot.windguruUrl());
         appendLinkLine(sb, "Windfinder", spot.windfinderUrl());
         appendLinkLine(sb, "ICM forecast", spot.icmUrl());

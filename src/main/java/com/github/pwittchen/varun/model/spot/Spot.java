@@ -18,6 +18,10 @@ import java.util.Map;
 public record Spot(
         String name,
         String country,
+        // The spot's name in its address: varun.surf/spot/{slug}. Unique across the
+        // spots, given out by SpotSlugs when they are loaded.
+        @JsonInclude(JsonInclude.Include.NON_EMPTY)
+        String slug,
         String windguruUrl,
         @JsonInclude(JsonInclude.Include.NON_EMPTY)
         String windguruFallbackUrl,
@@ -94,6 +98,14 @@ public record Spot(
     }
 
     /**
+     * What stands for the spot in the address of its page: the slug, or the id for a
+     * spot that was given none.
+     */
+    public String urlKey() {
+        return slug == null || slug.isEmpty() ? String.valueOf(wgId()) : slug;
+    }
+
+    /**
      * Returns the Windguru spot ID to use for fetching forecasts.
      * If windguruUrl is empty and a fallbackUrl is available, extracts ID from fallback.
      */
@@ -118,6 +130,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -147,6 +160,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -183,6 +197,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -218,6 +233,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -249,6 +265,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -278,6 +295,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -330,6 +348,7 @@ public record Spot(
         this(
                 name,
                 country,
+                null,
                 windguruUrl,
                 windguruFallbackUrl,
                 windfinderUrl,
@@ -384,6 +403,7 @@ public record Spot(
         this(
                 name,
                 country,
+                null,
                 windguruUrl,
                 windguruFallbackUrl,
                 windfinderUrl,
@@ -413,6 +433,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -442,6 +463,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -467,10 +489,41 @@ public record Spot(
         );
     }
 
+    public Spot withSlug(String slug) {
+        return new Spot(
+                this.name,
+                this.country,
+                slug,
+                this.windguruUrl,
+                this.windguruFallbackUrl,
+                this.windfinderUrl,
+                this.icmUrl,
+                this.webcamUrl,
+                this.locationUrl,
+                this.currentConditions,
+                this.currentConditionsHistory,
+                this.forecast,
+                this.forecastHourly,
+                this.aiAnalysisEn,
+                this.aiAnalysisPl,
+                this.aiAnalysisEnCreatedAt,
+                this.aiAnalysisPlCreatedAt,
+                this.aiAnalyses,
+                this.spotPhotoUrl,
+                this.coordinates,
+                this.spotInfo,
+                this.spotInfoPL,
+                this.sponsors,
+                this.availableModels,
+                this.lastUpdated
+        );
+    }
+
     public Spot withSpotPhoto(String spotPhotoUrl) {
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -500,6 +553,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -529,6 +583,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -558,6 +613,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -587,6 +643,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -616,6 +673,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,
@@ -645,6 +703,7 @@ public record Spot(
         return new Spot(
                 this.name,
                 this.country,
+                this.slug,
                 this.windguruUrl,
                 this.windguruFallbackUrl,
                 this.windfinderUrl,

@@ -143,7 +143,7 @@ export function setupRandomSpotToggle(getCurrentSpotId = () => null) {
                 return;
             }
 
-            routing.navigateToSpot(pool[Math.floor(Math.random() * pool.length)].wgId);
+            routing.navigateToSpot(pool[Math.floor(Math.random() * pool.length)]);
         } catch (error) {
             console.error('Error fetching spots for random pick:', error);
         } finally {

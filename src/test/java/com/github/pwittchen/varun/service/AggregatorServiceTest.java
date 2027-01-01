@@ -1590,4 +1590,21 @@ class AggregatorServiceTest {
                 null
         );
     }
+
+    @Test
+    void shouldFindSpotByIdAndByName() {
+        Spot spot = new com.google.gson.Gson().fromJson("""
+                {"name": "Kuźnica", "country": "Poland", "slug": "kuznica", "windguruUrl": "https://www.windguru.cz/123"}
+                """, Spot.class);
+        var spotsMap = new java.util.concurrent.ConcurrentHashMap<Integer, Spot>();
+        spotsMap.put(spot.wgId(), spot);
+        ReflectionTestUtils.setField(aggregatorService, "spots", spotsMap);
+
+        for (String key : List.of("123", "kuznica", "Kuźnica", "KUZNICA")) {
+            assertThat(aggregatorService.getSpotByUrlKey(key).map(Spot::wgId)).isEqualTo(Optional.of(123));
+        }
+        for (String key : List.of("124", "99999999999999", "puck", "")) {
+            assertThat(aggregatorService.getSpotByUrlKey(key)).isEqualTo(Optional.empty());
+        }
+    }
 }

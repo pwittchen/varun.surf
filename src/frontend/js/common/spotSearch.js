@@ -287,7 +287,7 @@ export function setup() {
         input,
         menu,
         getSpots: () => allSpots || loadSpots(),
-        onPick: spot => routing.navigateToSpot(spot.wgId)
+        onPick: spot => routing.navigateToSpot(spot)
     });
 
     updateTranslations();

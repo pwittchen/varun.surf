@@ -2205,7 +2205,7 @@ function buildWindMapPopupDetails(conditions) {
 function buildWindMapPopup(spot) {
     return `
         <div class="map-popup">
-            <a href="${routing.buildSpotUrl(spot.wgId)}" style="color: var(--accent-primary); text-decoration: none; font-weight: 600;">${spot.name}</a>
+            <a href="${routing.buildSpotUrl(spot)}" style="color: var(--accent-primary); text-decoration: none; font-weight: 600;">${spot.name}</a>
             ${buildWindMapPopupDetails(getWindMapConditions(spot))}
         </div>
     `;
@@ -3008,7 +3008,7 @@ function createSpotCard(spot) {
                     ${spot.webcamUrl ? `<a href="${spot.webcamUrl}" target="_blank" class="external-link webcam-link">${translations.t('camLinkLabel')}</a>` : ''}
                     ${spot.locationUrl ? `<a href="${spot.locationUrl}" target="_blank" class="external-link location-link">${translations.t('mapLinkLabel')}</a>` : ''}
                     <span class="external-link embed-link" onclick="openEmbedModal()">${translations.t('embedLinkLabel')}</span>
-                    <a href="${routing.buildSpotTvUrl(spot.wgId)}" target="_blank" class="external-link tv-link">${translations.t('tvLinkLabel')}</a>
+                    <a href="${routing.buildSpotTvUrl(spot)}" target="_blank" class="external-link tv-link">${translations.t('tvLinkLabel')}</a>
                     ${aiAnalysisText ? `<span class="external-link ai-link" onclick="openAIModal('${spot.name}')">AI</span>` : ''}
                 </div>
 

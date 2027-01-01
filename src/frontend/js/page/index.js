@@ -1288,7 +1288,7 @@ function createSpotCard(spot) {
                 <div class="spot-header">
                     <div class="spot-title">
                         <div class="spot-title-row">
-                            <a class="spot-name" href="${routing.buildSpotUrl(spot.wgId)}" draggable="false">${spot.name || 'Unknown Spot'}</a>
+                            <a class="spot-name" href="${routing.buildSpotUrl(spot)}" draggable="false">${spot.name || 'Unknown Spot'}</a>
                             <button type="button" class="favorite-icon ${isFavorited ? 'favorited' : ''}" title="${favoriteTitle}" aria-label="${favoriteTitle}">
                                 <svg class="favorite-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                     <path d="M12 3.6l2.6 5.27 5.81.84-4.2 4.1.99 5.79L12 16.87 6.8 19.6l.99-5.79-4.2-4.1 5.81-.84z"/>
@@ -1479,7 +1479,7 @@ function createListRow(spot) {
     const nameCell = document.createElement('div');
     nameCell.className = 'list-spot-name';
     nameCell.textContent = spot.name || 'Unknown Spot';
-    nameCell.onclick = () => routing.navigateToSpot(spot.wgId);
+    nameCell.onclick = () => routing.navigateToSpot(spot);
     row.appendChild(nameCell);
 
     if (spotConditions) {
@@ -1860,7 +1860,7 @@ function setupSearch() {
             : globalWeatherData,
         onPick: (spot) => {
             if (!isMapSearchActive()) {
-                routing.navigateToSpot(spot.wgId);
+                routing.navigateToSpot(spot);
                 return;
             }
             searchInput.value = '';
@@ -3197,7 +3197,7 @@ function buildSpotMarkerPopup(spot) {
 
     return `
         <div class="map-popup">
-            <a href="${routing.buildSpotUrl(spot.wgId)}" style="color: var(--accent-primary); text-decoration: none; font-weight: 600;">${spot.name}</a>
+            <a href="${routing.buildSpotUrl(spot)}" style="color: var(--accent-primary); text-decoration: none; font-weight: 600;">${spot.name}</a>
             ${popupWindDetails}
             ${peekButton}
         </div>
@@ -3260,7 +3260,7 @@ function buildMapSidePeekInfo(spot) {
 // being read stays in the header and the way onto its page in the footer, both
 // out of the scroll.
 function buildMapSidePeekContent(spot) {
-    const spotUrl = routing.buildSpotUrl(spot.wgId);
+    const spotUrl = routing.buildSpotUrl(spot);
     const country = translations.t(spot.country.replace(/\s+/g, '')) || spot.country;
     const { html: nowReadout } = buildNowReadout(spot);
 
@@ -3687,7 +3687,7 @@ function getGlobeSpotConditions(spot) {
 function buildGlobeSpotPopup(spot) {
     return `
         <div class="map-popup">
-            <a href="${routing.buildSpotUrl(spot.wgId)}" class="globe-popup-name">${spot.name}</a>
+            <a href="${routing.buildSpotUrl(spot)}" class="globe-popup-name">${spot.name}</a>
             ${buildMapPopupWindDetails(getGlobeSpotConditions(spot))}
             <button type="button" class="map-popup-peek" onclick="openMapSidePeek(${spot.wgId})">${translations.t('mapSidePeekOpen')}${SIDE_PEEK_BUTTON_ICON}</button>
         </div>
@@ -3968,7 +3968,7 @@ function setupRandomSpotToggle() {
         }
 
         const randomSpot = candidates[Math.floor(Math.random() * candidates.length)];
-        routing.navigateToSpot(randomSpot.wgId);
+        routing.navigateToSpot(randomSpot);
     });
 }
 

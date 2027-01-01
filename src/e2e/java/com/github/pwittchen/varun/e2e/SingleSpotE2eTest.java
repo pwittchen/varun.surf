@@ -279,6 +279,24 @@ class SingleSpotE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should open a spot by its id under its readable address")
+    void shouldOpenSpotByIdUnderItsReadableAddress() {
+        navigateToSpotPage();
+        waitForSpotToLoad();
+        String readableUrl = page.url();
+        String spotName = page.locator("#spotContainer .spot-name").first().textContent().trim();
+        assertThat(readableUrl).matches(".*/spot/[a-z0-9-]*[a-z][a-z0-9-]*");
+
+        String wgId = page.locator("meta[name='spot-id']").getAttribute("content");
+        page.navigate(BASE_URL + "/spot/" + wgId);
+        waitForPageLoad();
+        waitForSpotToLoad();
+
+        assertThat(page.url()).isEqualTo(readableUrl);
+        assertThat(page.locator("#spotContainer .spot-name").first().textContent().trim()).isEqualTo(spotName);
+    }
+
+    @Test
     @DisplayName("Should jump to another spot from the header search")
     void shouldJumpToAnotherSpotFromTheHeaderSearch() {
         // two names off the spots list: the first one is where the test starts,

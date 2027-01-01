@@ -34,13 +34,14 @@ public class SeoService {
     public String injectSpotSeo(String template, Spot spot) {
         String name = nullSafe(spot.name());
         String country = nullSafe(spot.country());
-        String url = BASE_URL + "/spot/" + spot.wgId();
+        String url = spotUrl(spot);
         String title = name + ", " + country
                 + " – Kitesurfing Wind Forecast & Live Conditions | VARUN.SURF";
         String description = buildSpotDescription(spot, name, country);
         String image = spotImage(spot);
 
         StringBuilder head = new StringBuilder();
+        head.append(spotId(spot));
         head.append(metaName("description", description));
         head.append(metaName("keywords", buildSpotKeywords(name, country)));
         head.append(link("canonical", url));
@@ -57,6 +58,25 @@ public class SeoService {
         head.append(spotJsonLd(spot, name, country, description, url, image));
 
         return transform(template, title, head.toString());
+    }
+
+    /**
+     * The TV view shows the same spot as its page, which is the one to be indexed.
+     */
+    public String injectSpotTvSeo(String template, Spot spot) {
+        return injectHead(template, spotId(spot) + link("canonical", spotUrl(spot)));
+    }
+
+    private String spotUrl(Spot spot) {
+        return BASE_URL + "/spot/" + spot.urlKey();
+    }
+
+    /**
+     * The address carries the spot's name while the API is asked by id, so the page
+     * tells its script which spot it is (getSpotIdFromUrl in routing.js).
+     */
+    private String spotId(Spot spot) {
+        return metaName("spot-id", String.valueOf(spot.wgId()));
     }
 
     /**
@@ -111,7 +131,7 @@ public class SeoService {
         spots.stream()
                 .sorted(Comparator.comparingInt(Spot::wgId))
                 .forEach(spot -> appendUrl(sb,
-                        BASE_URL + "/spot/" + spot.wgId(), today, "hourly", "0.8"));
+                        spotUrl(spot), today, "hourly", "0.8"));
 
         sb.append("</urlset>\n");
         return sb.toString();
@@ -130,7 +150,11 @@ public class SeoService {
         String result = TITLE_PATTERN.matcher(template)
                 .replaceFirst("<title>" + java.util.regex.Matcher.quoteReplacement(html(title)) + "</title>");
         result = DESCRIPTION_PATTERN.matcher(result).replaceFirst("");
-        return result.replaceFirst("(?i)</head>",
+        return injectHead(result, headFragment);
+    }
+
+    private String injectHead(String template, String headFragment) {
+        return template.replaceFirst("(?i)</head>",
                 java.util.regex.Matcher.quoteReplacement(headFragment) + "</head>");
     }
 

@@ -622,8 +622,16 @@ Health & Status:
                  "elapsedMs": 8123}
 
 SEO (server-rendered, no SESSION cookie required):
-  GET /spot/{id}
-    - Spot page with meta tags for crawlers and link previews
+  GET /spot/{slug}
+    - Spot page with meta tags for crawlers and link previews, e.g. /spot/jastarnia
+    - The slugs are unique and come from SpotSlugs when the spots are loaded
+    - 404 with the same page when there is no such spot
+
+  GET /spot/{slug}/tv
+    - TV view of the spot
+
+  GET /spot/{id}, GET /spot/{id}/tv
+    - The addresses from before the slugs: 301 to the slug, query kept
 
   GET /country/{countryName}
     - Country page with meta tags
@@ -714,7 +722,7 @@ src/main/java/com/github/pwittchen/varun/
 ├── controller/                           # REST controllers
 │   ├── LlmController.java                # /llms/*.md (public Markdown for LLMs)
 │   ├── MetricsController.java            # /api/v1/metrics/*
-│   ├── SeoController.java                # /spot/{id}, /country/{name}, /sitemap.xml
+│   ├── SeoController.java                # /spot/{slug}, /country/{name}, /sitemap.xml
 │   ├── SessionController.java            # /api/v1/session (hands out the SESSION cookie)
 │   ├── SponsorsController.java           # /api/v1/sponsors/*
 │   ├── SpotsController.java              # /api/v1/spots/*, /api/v1/wind, /api/v1/forecast/*
@@ -855,7 +863,7 @@ Test Classes:
     - Country dropdown filter (#dropdownButton, #dropdownMenu)
 
   SingleSpotE2eTest (8 tests)
-    - Spot page loading (/spot/{wgId})
+    - Spot page loading (/spot/{slug})
     - Spot container content display
     - Forecast tabs switching
     - Chart view toggle

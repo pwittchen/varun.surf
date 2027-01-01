@@ -362,12 +362,14 @@ and `/api/v1/wind` serve. `LlmController.renderWindForecast` and
 **Purpose**: Server-rendered entry points for crawlers and link previews.
 
 **Endpoints**:
-- `GET /spot/{id}` - Spot page with meta tags
+- `GET /spot/{slug}` - Spot page with meta tags, e.g. `/spot/jastarnia`; `/spot/{slug}/tv` is its TV view
+- `GET /spot/{id}[/tv]` - The address from before the slugs, 301 to the slug (404 for an unknown spot)
 - `GET /country/{countryName}` - Country page with meta tags
 - `GET /sitemap.xml` - Sitemap covering all spots and countries
 
 **Data Source**:
 - `SeoService` (`service/seo/SeoService.java`) builds the markup from cached spots
+- `SpotSlugs` (`data/spots/SpotSlugs.java`) gives every spot a unique slug when the list is loaded
 
 #### 12. McpToolService (`service/mcp/McpToolService.java`)
 **Purpose**: Exposes the spot data as MCP tools over the Spring AI MCP server.
@@ -396,6 +398,7 @@ public record Spot(
     int wgId,                       // Windguru spot ID
     String name,
     String country,
+    String slug,                    // unique, the spot's address: /spot/{slug}
     String windguruUrl,
     String windguruFallbackUrl,     // optional fallback for forecasts
     List<Forecast> forecast,
@@ -676,7 +679,7 @@ src/main/java/com/github/pwittchen/varun/
 │   ├── StatusController.java       # /api/v1/status, /api/v1/health
 │   ├── MetricsController.java      # /api/v1/metrics endpoints
 │   ├── LlmController.java          # /llms/*.md (Markdown for LLMs)
-│   └── SeoController.java          # /spot/{id}, /country/{name}, /sitemap.xml
+│   └── SeoController.java          # /spot/{slug}, /country/{name}, /sitemap.xml
 ├── data/                            # Data providers
 │   ├── spots/
 │   │   ├── JsonSpotsDataProvider.java
@@ -824,7 +827,7 @@ Implemented features (complete):
   language in a settings menu at the bottom of the sidebar
 - Embeddable spot widget (/embed) with conditions, forecast or map view (satellite/light, wind field, 5-day forecast slider) and language selection
 - TV view (/tv) for a full-screen spot display
-- SEO pages rendered server-side (/spot/{id}, /country/{name}) and /sitemap.xml
+- SEO pages rendered server-side (/spot/{slug}, /country/{name}) and /sitemap.xml
 - MCP server exposing the spot data as tools (/mcp/sse)
 
 ## On-Demand Generation (AI Analysis)

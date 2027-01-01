@@ -44,10 +44,16 @@ export function getCountryFromUrl() {
 }
 
 /**
- * Extract spot ID from the URL pattern: /spot/{spotId} or /spot/{spotId}/tv
- * @returns {string|null} Spot ID from URL or null if not present
+ * Get the ID of the spot the current page shows: /spot/{slug} or /spot/{slug}/tv.
+ * The URL names the spot by its slug, so the ID comes from the meta tag the server
+ * puts on the page (SeoService); the URL is what is left for a page without one.
+ * @returns {string|null} Spot ID or null if not present
  */
 export function getSpotIdFromUrl() {
+    const spotIdMeta = document.querySelector('meta[name="spot-id"]');
+    if (spotIdMeta && spotIdMeta.content) {
+        return spotIdMeta.content;
+    }
     const pathParts = window.location.pathname.split('/');
     const spotIndex = pathParts.indexOf('spot');
     if (spotIndex !== -1 && pathParts.length > spotIndex + 1) {
@@ -106,10 +112,10 @@ export function navigateToCountry(country) {
 
 /**
  * Navigate to spot page
- * @param {string|number} spotId - Spot ID
+ * @param {{slug?: string, wgId: number}} spot - Spot
  */
-export function navigateToSpot(spotId) {
-    window.location.href = `/spot/${spotId}`;
+export function navigateToSpot(spot) {
+    window.location.href = buildSpotUrl(spot);
 }
 
 // ============================================================================
@@ -176,21 +182,21 @@ export function buildCountryUrl(country) {
 }
 
 /**
- * Build spot URL path
- * @param {string|number} spotId - Spot ID
+ * Build spot URL path, readable when the spot has a slug
+ * @param {{slug?: string, wgId: number}} spot - Spot
  * @returns {string} URL path
  */
-export function buildSpotUrl(spotId) {
-    return `/spot/${spotId}`;
+export function buildSpotUrl(spot) {
+    return `/spot/${spot.slug || spot.wgId}`;
 }
 
 /**
  * Build spot TV URL path
- * @param {string|number} spotId - Spot ID
+ * @param {{slug?: string, wgId: number}} spot - Spot
  * @returns {string} URL path
  */
-export function buildSpotTvUrl(spotId) {
-    return `/spot/${spotId}/tv`;
+export function buildSpotTvUrl(spot) {
+    return `${buildSpotUrl(spot)}/tv`;
 }
 
 /**

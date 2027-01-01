@@ -1,6 +1,7 @@
 package com.github.pwittchen.varun.service;
 
 import com.github.pwittchen.varun.config.CacheControlFilter;
+import com.github.pwittchen.varun.data.spots.SpotSlugs;
 import com.github.pwittchen.varun.data.spots.SpotsDataProvider;
 import com.github.pwittchen.varun.exception.FetchingCurrentConditionsException;
 import com.github.pwittchen.varun.exception.FetchingForecastException;
@@ -371,6 +372,23 @@ public class AggregatorService {
 
     public Optional<Spot> getSpotById(int id) {
         return getSpotById(id, ForecastModel.GFS);
+    }
+
+    /**
+     * The spot an address of its page names: {@code jastarnia}, {@code 500760}, or the name as
+     * somebody may have typed it ({@code Jastarnia}, {@code kuźnica}).
+     */
+    public Optional<Spot> getSpotByUrlKey(String key) {
+        if (key.matches("\\d{1,9}")) {
+            return getSpotById(Integer.parseInt(key));
+        }
+        String slug = SpotSlugs.slugify(key);
+        return spots
+                .values()
+                .stream()
+                .filter(spot -> slug.equals(spot.slug()))
+                .findFirst()
+                .flatMap(spot -> getSpotById(spot.wgId()));
     }
 
     public Optional<Spot> getSpotById(int id, ForecastModel forecastModel) {

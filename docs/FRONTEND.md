@@ -194,7 +194,8 @@ DOM Manipulation (vanilla JS)
 
 #### 2. Single Spot Page (`spot.html`)
 **URL Pattern**:
-- `/spot/{spotId}` - Individual spot detail view
+- `/spot/{slug}` - Individual spot detail view (`/spot/{wgId}` redirects to it); the page reads the spot's id
+  from `<meta name="spot-id">`, put there by `SeoController`
 
 **Features**:
 - Two-column layout (desktop): left sidebar (map, current conditions, spot info, AI analysis), right main content (forecast table)
@@ -375,7 +376,7 @@ DOM Manipulation (vanilla JS)
 
 #### 8. TV View (`tv.html`)
 **URL Pattern**:
-- `/spot/{id}/tv` - Full-screen display of one spot (served by `WebConfig.tvRouter`)
+- `/spot/{slug}/tv` - Full-screen display of one spot (served by `SeoController`)
 
 **Features**:
 - Large-type live conditions and forecast, own stylesheet (`css/tv.css`)
@@ -527,7 +528,7 @@ generated, and fails, on its own.
     <div class="spot-header">
         <div class="spot-title">
             <div class="spot-title-row">
-                <a class="spot-name" href="/spot/500760">Władysławowo</a>
+                <a class="spot-name" href="/spot/wladyslawowo">Władysławowo</a>
                 <button class="favorite-icon"></button>
                 <div class="drag-handle" draggable="true"></div>
             </div>
@@ -552,7 +553,7 @@ generated, and fails, on its own.
 - The drag handle, star and links show on hover or focus, and always on touch screens
 
 **Interactions**:
-- Click spot name → Navigate to `/spot/{id}`
+- Click spot name → Navigate to `/spot/{slug}`
 - Click favorite star → Toggle favorite status
 - Drag card → Reorder spots (persisted)
 - Click external link → Open in new tab
@@ -762,7 +763,7 @@ function updateUrlForStarred() {
 - `/` → All spots
 - `/country/poland` → Poland spots only
 - `/starred` → Favorites view
-- `/spot/123` → Single spot detail (spot ID 123)
+- `/spot/jastarnia` → Single spot detail (`/spot/500760` redirects here)
 - `/status` → System status page
 - `/sources` → Data sources page
 - `/mcp` → MCP server page (`/tools` redirects here)

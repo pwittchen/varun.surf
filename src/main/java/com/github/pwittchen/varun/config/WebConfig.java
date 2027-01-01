@@ -23,22 +23,8 @@ public class WebConfig implements WebFluxConfigurer {
             URI.create("https://play.google.com/store/apps/details?id=surf.varun.app");
     static final URI MCP_PAGE_URL = URI.create("/mcp");
 
-    // NOTE: GET /spot/{id} is handled by SeoController, which injects per-spot
-    // SEO metadata into the spot.html template before serving it.
-
-    @Bean
-    public RouterFunction<ServerResponse> tvRouter() {
-        return RouterFunctions.route(
-                GET("/spot/{id}/tv"),
-                _ -> {
-                    Resource tvHtml = new ClassPathResource("static/tv.html");
-                    return ServerResponse
-                            .ok()
-                            .contentType(MediaType.TEXT_HTML)
-                            .bodyValue(tvHtml);
-                }
-        );
-    }
+    // NOTE: GET /spot/{slug or id} and its /tv view are handled by SeoController, which
+    // redirects ids to slugs and injects per-spot SEO metadata into the template.
 
     // NOTE: GET /country/{countryName} is handled by SeoController, which injects
     // per-country SEO metadata into the index.html template before serving it.

@@ -283,9 +283,17 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 
 13. **SeoController** (`controller/SeoController.java`)
    - Server-rendered entry points for crawlers and link previews:
-     - `GET /spot/{id}` - single spot page with meta tags
+     - `GET /spot/{slug}` - single spot page with meta tags, e.g. `/spot/jastarnia`
+     - `GET /spot/{slug}/tv` - its TV view, with the spot page as the canonical address
+     - `GET /spot/{id}[/tv]` - the address from before the slugs, 301 to the slug with the
+       query kept; so is a slug typed with capitals or diacritics. An unknown spot is a 404
      - `GET /country/{countryName}` - country page with meta tags
      - `GET /sitemap.xml` - sitemap covering all spots and countries
+   - `SpotSlugs` gives every spot its slug when the list is loaded: the name in lowercase
+     ASCII, the country added when another spot already has it (then the id too). Renaming a
+     spot changes its address, and only the id keeps redirecting to the new one
+   - The page is told its spot's id in `<meta name="spot-id">`, which `getSpotIdFromUrl`
+     (`routing.js`) reads, since the API is asked by id
 
 14. **McpToolService** (`service/mcp/McpToolService.java`, `config/McpConfig.java`)
    - Exposes the spot data as MCP tools: `list_spots`, `get_spot`, `get_wind_forecast`,
@@ -307,6 +315,7 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
   wgId: int,                    // Windguru ID
   name: String,
   country: String,
+  slug: String,                 // unique, the spot's address: /spot/{slug}
   windguruUrl: String,
   windguruFallbackUrl: String,  // optional fallback for forecasts
   forecast: List<Forecast>,
@@ -516,9 +525,10 @@ src/main/java/com/github/pwittchen/varun/
 │   ├── StatusController.java
 │   ├── MetricsController.java
 │   ├── LlmController.java     # /llms/*.md Markdown for LLMs
-│   └── SeoController.java     # /spot/{id}, /country/{name}, /sitemap.xml
+│   └── SeoController.java     # /spot/{slug}, /country/{name}, /sitemap.xml
 ├── data/                      # Data providers
 │   ├── spots/JsonSpotsDataProvider.java
+│   ├── spots/SpotSlugs.java   # readable, unique spot addresses
 │   ├── spots/SpotInfoTranslations.java # spot descriptions in every language
 │   └── sponsors/JsonSponsorsDataProvider.java
 ├── exception/                 # Custom exceptions
@@ -672,7 +682,8 @@ src/main/java/com/github/pwittchen/varun/
       language in a settings menu at the bottom of the sidebar
 - [x] Embeddable spot widget (/embed) with conditions, forecast or map view (satellite/light, wind field, 5-day forecast slider) and language selection
 - [x] TV view (/tv) for a full-screen spot display
-- [x] SEO pages rendered server-side (/spot/{id}, /country/{name}) and /sitemap.xml
+- [x] SEO pages rendered server-side (/spot/{slug}, /country/{name}) and /sitemap.xml
+- [x] Readable spot addresses (/spot/jastarnia), with the id ones (/spot/500760) redirecting to them
 - [x] MCP server exposing the spot data as tools (/mcp/sse)
 - [x] Command-line client `varun` (Rust, `cli/`) with the MCP tools' answers in a terminal,
       installed with `curl -fsSL https://varun.surf/cli/install.sh | sh`

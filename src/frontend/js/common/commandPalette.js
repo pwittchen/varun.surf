@@ -93,7 +93,7 @@ function spotItem(spot) {
         icon: flags.getCountryFlag(spot.country),
         label: spot.name,
         detail: countryName(spot.country),
-        run: () => routing.navigateToSpot(spot.wgId)
+        run: () => routing.navigateToSpot(spot)
     };
 }
 

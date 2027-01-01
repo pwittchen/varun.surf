@@ -366,8 +366,9 @@ class MainPageE2eTest extends BaseE2eTest {
         assertThat(page.locator(".map-side-peek .weather-table tbody tr").count()).isGreaterThan(0);
 
         // Both ways from the peek to the spot page point at the same one
-        assertThat(page.locator(".map-side-peek-cta").getAttribute("href")).isEqualTo("/spot/" + wgId);
-        assertThat(page.locator(".map-side-peek-name").getAttribute("href")).isEqualTo("/spot/" + wgId);
+        String spotHref = page.locator(".map-side-peek-cta").getAttribute("href");
+        assertThat(spotHref).matches("/spot/[a-z0-9-]*[a-z][a-z0-9-]*");
+        assertThat(page.locator(".map-side-peek-name").getAttribute("href")).isEqualTo(spotHref);
 
         // The map keeps its own attribution out from under the panel
         assertThat(page.locator(".leaflet-container").getAttribute("class")).contains("map-with-side-peek");

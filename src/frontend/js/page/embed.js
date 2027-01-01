@@ -146,7 +146,7 @@ function displaySpot(spot) {
 
     if (spotName) {
         const spotLink = document.createElement('a');
-        spotLink.href = `${apiBase}/spot/${encodeURIComponent(spotId)}`;
+        spotLink.href = `${apiBase}/spot/${encodeURIComponent(spot.slug || spotId)}`;
         spotLink.target = '_blank';
         spotLink.rel = 'noopener noreferrer';
         spotLink.textContent = spot.name;
