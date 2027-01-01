@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfen op Alpenmeren: een roadtrip vanuit Polen",
+  "description": "Een kitetrip vanuit Polen langs de meren van de Alpen: Traunsee, Achensee, Reschensee, Silvaplana, Comomeer, Gardameer en Santa Croce. Met route, thermiek en regels.",
+  "imageAlt": "Kites boven het meer van Silvaplana in het Engadin, met de Alpen op de achtergrond",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De beste Alpenmeren om te kitesurfen zijn **Silvaplana** in Zwitserland en de **Reschensee**, het **Comomeer**, het **Gardameer** en **Santa Croce** in Italië. Op zonnige zomerdagen staat er thermische wind, die elke dag rond hetzelfde uur begint. Vanuit Polen maak je er één rondrit van: zo'n 2.700 km vanaf Katowice en terug, het liefst in twee weken tussen half juni en begin september."
+    },
+    {
+      "type": "text",
+      "text": "De route hieronder begint bij de Neusiedler See. Die ligt niet in de Alpen, maar breekt de rit mooi in tweeën. Dit zijn meren voor zelfstandige kiters: het water is koud en diep, er is weinig ruimte om op te laten en op meerdere meren heb je een licentie nodig. Ben je nog aan het leren, blijf dan in Podersdorf of neem onderweg les."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Weermodellen zien thermische wind in smalle dalen vaak niet. Op een zonnige dag kan er in Silvaplana 20 knopen staan terwijl de verwachting 6 aangeeft. In onze gids lees je [hoe je een windverwachting leest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "De route in het kort" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, ongeveer 5 uur. Vanaf Wrocław is het 580 km, vanaf Warschau 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, ongeveer 3,5 uur.",
+        "**Traunsee – Achensee:** 230 km, ongeveer 3 uur.",
+        "**Achensee – Reschensee:** 160 km, ongeveer 2 uur.",
+        "**Reschensee – Silvaplana:** 100 km, ongeveer 1,5 uur door het Engadin.",
+        "**Silvaplana – Colico aan het Comomeer:** 70 km, ongeveer 1,5 uur over de Malojapas.",
+        "**Colico – Campione aan het Gardameer:** 190 km, ongeveer 3 uur.",
+        "**Campione – Santa Croce:** 190 km, iets meer dan 3 uur.",
+        "**Santa Croce – Katowice:** 970 km, ongeveer 11 uur. Splits de rit in tweeën en stop weer in Podersdorf, 620 km verderop."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De tijden zijn zonder stops en verkeer, en op zaterdagen in de zomer staan de Alpenwegen vast. Rijd het liefst 's ochtends: op de meeste van deze meren begint de thermiek rond het middaguur, dus je kunt van meer wisselen en dezelfde dag nog varen."
+    },
+    { "type": "heading", "text": "Onderweg: Oostenrijk" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "De eerste stop en een prima warming-up. De Neusiedler See is ondiep en werkt met noorden- en noordwestenwind die met fronten meekomt, niet met thermiek. In het seizoen betaal je entree voor het strand. Wil je de rit nog eerder onderbreken, dan is er [Nové Mlýny](/spot/nove-mlyny) in het zuiden van Tsjechië."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Een prachtig meer met een launchweide in Rindbach, bij Ebensee. De thermiek is licht, meestal 10 tot 15 knopen, en valt in de middag weg. Het is dus een stop voor foilers en grote kites. De bodem loopt meteen steil af: je moet vanaf de eerste meters hoogte kunnen lopen."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Het grootste meer van Tirol, ingeklemd tussen twee bergketens. Koop een licentie bij het plaatselijke toeristenbureau voordat je het water op gaat en laat alleen op in de gemarkeerde zones. Waait de zuidelijke föhn, blijf dan aan de kant: die kan in een paar seconden van 10 naar 50 knopen schieten."
+    },
+    { "type": "heading", "text": "De hoge meren: Reschensee en Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Een meer op 1.500 m, beroemd om de kerktoren die boven het water uitsteekt. De zuidelijke thermiek is hard en constant. Je mag alleen oplaten vanaf de weide van de club, met een dagkaart en een bewijs van je niveau, bijvoorbeeld een IKO- of VDWS-kaart. Zonder kaart kun je bij de school tegen betaling een test doen."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Een kitesurfer springt bij het kitestrand aan het meer van Silvaplana",
+      "text": "Het hoogtepunt van de trip. Op een zonnige dag begint de Malojawind rond het middaguur en waait het 's middags 20 tot 25 knopen. Het meer ligt op 1.800 m, waar de lucht ijler is, dus neem een kite die een maat groter is dan aan zee. Je hebt een licentie nodig, een aansprakelijkheidsverzekering die kitesurfen dekt en een betaalde pas voor het kitestrand."
+    },
+    { "type": "heading", "text": "De warme meren: Italië" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Na het Engadin voelt het ineens als een echte zomervakantie: warmer water, palmbomen en lekker eten. De zuidelijke Breva begint rond het middaguur en houdt vaak aan tot de avond. Laat alleen op waar het voor kites bedoeld is. Komt er na onweer een harde noordenwind, neem dan pauze. Aan de overkant heeft [Domaso](/spot/domaso-lago-di-como) meer scholen en slaapplekken."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "De winderigste plek van het Gardameer, met twee winden per dag: de harde noordelijke Peler vanaf zonsopkomst en de zachtere zuidelijke Ora in de middag. Het is ook de stop met het meeste papierwerk: clublidmaatschap, licentie, verzekering en een medische verklaring. Mail de club voordat je vertrekt. Is dat te veel gedoe voor een dag of twee, sla het Gardameer dan over en rijd meteen door naar Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Een mooie afsluiter, dicht bij de weg naar huis. De zuidelijke thermiek waait van ongeveer het middaguur tot de avond, en met de scholen, de camping en het strand in Farra d'Alpago heb je het hier makkelijk. Dit is het vriendelijkste meer van het Alpendeel van de trip. Blijf uit de buurt van zwemmers en let op onweer in de middag."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Hoeveel dagen heb je nodig" },
+    {
+      "type": "list",
+      "items": [
+        "**Twee weken:** het hele rondje. Drie nachten in Silvaplana, drie aan het Comomeer, twee in Santa Croce en de rest als stops van een of twee nachten.",
+        "**Tien dagen:** sla de Traunsee en het Gardameer over.",
+        "**Een week:** Podersdorf, Reschensee en Silvaplana, en dan dezelfde weg terug.",
+        "**Een lang weekend:** alleen Podersdorf. Voor drie dagen liggen de Alpen te ver weg."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Boek niet alles van tevoren. Thermiek heeft zon nodig, dus als er regen naar het Engadin komt, rijd dan een dag eerder door naar Italië."
+    },
+    { "type": "heading", "text": "Wat je moet regelen" },
+    {
+      "type": "list",
+      "items": [
+        "**Licentie:** een IKO- of VDWS-kaart. Zonder kaart mag je in Silvaplana, op de Reschensee of in Campione misschien het water niet op.",
+        "**Verzekering:** een aansprakelijkheidsverzekering die kitesurfen met naam noemt en geldt in Zwitserland en Italië, met een bevestiging in het Engels of Duits.",
+        "**Wetsuit:** 5/4 mm voor Silvaplana en de Reschensee, waar het water ook in de zomer koud blijft, en 3/2 of 4/3 mm voor de Italiaanse meren in juli en augustus.",
+        "**Kites:** met 9 en 12 m² kom je de meeste dagen door als je rond de 75 kg weegt. Een foil of een 15 m² redt de dagen met minder wind.",
+        "**Wegen:** koop het Tsjechische en het Oostenrijkse vignet online. Het Oostenrijkse is er alleen nog digitaal. In Italië betaal je tol op de snelweg. Deze route gaat niet over Zwitserse snelwegen, dus een Zwitsers vignet heb je niet nodig.",
+        "**Slapen:** wildkamperen met een busje is op veel plekken bij de meren verboten. Reserveer in juli en augustus een paar dagen vooraf een camping."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regels en prijzen veranderen per seizoen. Kijk voor vertrek bij elk meer op de website van de plaatselijke club of school."
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welk Alpenmeer is het beste om te kitesurfen?",
+          "answer": "Silvaplana in Zwitserland. Op zonnige dagen van juni tot en met september staat er bijna elke middag een harde, constante thermiek, en het kitestrand is goed geregeld. Het water is wel koud en je hebt een licentie nodig."
+        },
+        {
+          "question": "Wat is de beste tijd voor een kitetrip naar de Alpen?",
+          "answer": "Van half juni tot begin september, dan werkt de thermiek het best. In juni en begin september is het rustiger dan in juli en augustus."
+        },
+        {
+          "question": "Zijn Alpenmeren geschikt voor beginners?",
+          "answer": "Meestal niet. Het water is diep en koud, en de launchplekken zijn klein. Wil je het leren, kies dan Podersdorf aan de Neusiedler See, waar het water ondiep is, of een school in Santa Croce of aan het Comomeer."
+        },
+        {
+          "question": "Heb je een licentie nodig om op meren in de Alpen te kitesurfen?",
+          "answer": "Op veel meren wel. In Silvaplana, op de Reschensee en in Campione aan het Gardameer moet je je niveau aantonen, meestal met een IKO- of VDWS-kaart, en op de Achensee moet je een lokale vergunning kopen. Neem ook een bewijs van je verzekering mee."
+        },
+        {
+          "question": "Hoe ver is het van Polen naar Silvaplana?",
+          "answer": "Vanaf Katowice is het ongeveer 1.250 km via onze route door Oostenrijk en langs de Reschensee, dus reken op minstens één overnachting onderweg."
+        },
+        {
+          "question": "Waarom geeft de verwachting geen wind aan terwijl het op het meer waait?",
+          "answer": "De wind op deze meren is thermisch: de zon warmt het dal op en de lucht komt in beweging. Wereldwijde modellen zien het terrein te grof om dat te laten zien. Kijk naar de zon en de wolken en naar het livestation, en vraag het de locals."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Foto's van Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), en [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), formaat aangepast.*"
+    }
+  ]
+}

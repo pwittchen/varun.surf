@@ -1,0 +1,119 @@
+{
+  "title": "Geriausios kaitavimo vietos nuotoliniam darbui",
+  "description": "Kur dirbti nuotoliu ir po darbo kaituoti: Tarifa, El Médano, Keiptaunas, El Gouna, Brazilija ir kitos vietos. Laiko skirtumas, vėjo valandos, sezonas ir vėjas gyvai.",
+  "imageAlt": "Sotavento lagūna Fuerteventūroje, aitvarai virš seklaus turkio spalvos vandens",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Geriausi kaitavimo spotai nuotoliniam darbui yra **Tarifa** ir **El Médano** Ispanijoje, **El Gouna** Egipte, **Keiptaunas** Pietų Afrikoje ir **Cumbuco** Brazilijoje. Visur ten gali gyventi prie vandens, rasti padorų internetą ir kaituoti po darbo. Trumpai kelionei iš Vidurio Europos pakanka **Jastarnios** Lenkijoje."
+    },
+    {
+      "type": "text",
+      "text": "Geras atostogų spotas ne visada tinka darbui. Per atostogas visą dieną laukti vėjo nieko tokio, bet ne tada, kai antrą valandą turi skambutį. Todėl čia žiūrėjome į kitus dalykus: laiko juostą, valandas, kada pučia, ir ką veikti, kai nepučia. Visus laikus žemiau lyginame su Vidurio Europos laiku, kuris galioja Berlyne, Paryžiuje ir Varšuvoje."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Kas svarbu, kai dirbi" },
+    {
+      "type": "list",
+      "items": [
+        "**Laiko juosta:** į vakarus nuo savo biuro darbą baigi ankstyvą popietę, o geriausias vėjas dar prieš akis. Į rytus darbo diena baigiasi vėliau, žiemą dažnai jau po saulėlydžio.",
+        "**Vėjo valandos:** terminis vėjas ateina po pietų, o tai patogu dirbantiems ryte.",
+        "**Atstumas iki paplūdimio:** jei spotas už dešimties minučių, gali išlėkti valandai. Jei už valandos, važiuosi savaitgaliais.",
+        "**Internetas:** šeimininko prašyk greičio testo rezultato, o ne pažado. Atsargai turėk vietinę SIM kortelę arba eSIM.",
+        "**Kelionės trukmė:** dvi savaitės yra minimumas. Jei trumpiau, laisvą laiką praleisi laukdamas vėjo."
+      ]
+    },
+    { "type": "heading", "text": "Europa: be vizos ir su mažu laiko skirtumu" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Tikras miestas, gyvas ištisus metus, su bendradarbystės erdvėmis, kavinėmis ir daugybe žmonių, kurie dirba taip pat kaip tu. Į šį paplūdimį iš senamiesčio nueisi pėsčiomis. **Laikas:** toks pat kaip Vidurio Europoje. **Geriausia dirbti:** pavasarį ir rudenį, nes vasarą pilna žmonių ir brangu. Minusas yra Levante, kuris gali kelias dienas pūsti per stipriai."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Nedidelis miestas su paplūdimiu centre ir oro uostu maždaug už dešimties minučių. Šilta ištisus metus, tad tai vienas paprasčiausių būdų pabėgti nuo žiemos. **Laikas:** viena valanda anksčiau, tad diena, kuri Berlyne baigiasi 17.00, čia baigiasi 16.00. **Geriausia dirbti:** ištisus metus, o patikimiausias vėjas vasarą. Turi plaukti savarankiškai, nes čia bangos ir akmenys."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Tiems, kas vietoj miesto šurmulio nori ramybės ir vandens. Apsistojama Costa Calma kurorte, kur yra parduotuvių ir apartamentų, bet naktinio gyvenimo mažai. **Laikas:** viena valanda anksčiau. **Geriausia dirbti:** nuo pavasario iki rudens. Lagūna priklauso nuo potvynių, tad iš anksto pasižiūrėk, kada tinkamas vanduo būna ne darbo metu. Jei labiau patinka didelis miestas, gyvenk Las Palmas mieste Gran Kanarijoje ir važinėk į [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barselona su aitvaru: vienoje pusėje bendradarbystės erdvės, oro uostas ir miestas, kitoje 8 km paplūdimio. Terminis vėjas ateina apie vidurdienį. **Laikas:** toks pat kaip Vidurio Europoje. **Geriausia dirbti:** nuo kovo iki gegužės. Nuo birželio iki rugsėjo aitvarai leidžiami tik mažoje zonoje darbo dienų popietėmis ir su licencija."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Paprasčiausias pasirinkimas, jei gyveni Lenkijoje: atvažiuoji traukiniu ir gali likti vos savaitei. Vasarą šviesu iki vėlumos, tad po darbo spėji į pilną sesiją. **Laikas:** toks pat kaip Vidurio Europoje. **Geriausia dirbti:** birželį ir rugsėjį. Liepą ir rugpjūtį triukšminga ir pilna, o mobilusis ryšys nuo minios sulėtėja, todėl rezervuok būstą su laidiniu internetu."
+    },
+    { "type": "heading", "text": "Žiema saulėje" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Gerai sutvarkytas kurortas prie Raudonosios jūros su lygiu šiltu vandeniu, restoranais ir vietomis darbui. Viskas šalia. **Laikas:** viena valanda vėliau. **Geriausia dirbti:** pavasarį ir rudenį. Žiemą dienos trumpos ir saulė leidžiasi apie 17.00, tad kaituok prieš darbą arba per pietus."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Keiptaunas turi viską, ką turi didelis miestas, o sezono metu po pietų ir vakare pučia stipriai. Gruodį saulė leidžiasi apie 20.00, tad kaituoji po visos darbo dienos. **Laikas:** Europos žiemą viena valanda vėliau, vasarą toks pat. **Geriausia dirbti:** nuo lapkričio iki kovo. Vanduo šaltas, vėjas dažnai viršija 25 mazgus, o automobilyje geriau nieko nepalikti. Ieškok būsto su atsarginiu elektros maitinimu."
+    },
+    { "type": "heading", "text": "Toliau į vakarus: darbas baigtas iki pietų" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Kaimelis prie Fortalezos su šiltu vandeniu ir vėju, kuris sezono metu pučia beveik kasdien. **Laikas:** žiemą keturiomis valandomis anksčiau, vasarą penkiomis. Jei dirbi europietišku laiku, pradedi 4.00 arba 5.00, o ankstyvą popietę jau esi laisvas. **Geriausia dirbti:** nuo rugpjūčio iki gruodžio. Vakarai ramūs, tad anksti eiti miegoti nesunku. Saulė ištisus metus leidžiasi prieš 18.00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibai su gerai išvystyta kaitavimo scena. Rytai paprastai ramūs, o vėjas ateina apie vidurdienį, tad diena pati pasidalija į darbą ir vandenį. **Laikas:** žiemą penkiomis, vasarą šešiomis valandomis atsilieka nuo Vidurio Europos ir artimas Niujorko laikui. **Geriausia dirbti:** nuo gruodžio iki kovo ir nuo birželio iki rugpjūčio. Elektra kartais dingsta, tad paklausk apie generatorių arba baterijas."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kaip susiplanuoti darbo dieną" },
+    {
+      "type": "list",
+      "items": [
+        "**Vakare pasižiūrėk valandinę prognozę** ir perkelk susitikimus iš vėjuočiausių valandų.",
+        "**Su komanda susitark dėl pastovių valandų,** pavyzdžiui, nuo 8.00 iki 14.00, ir antro trumpo bloko vakare.",
+        "**Įrangą laikyk paruoštą arba po ranka.** Pripūsti aitvarą ir persirengti užtrunka pusvalandį prieš ir pusvalandį po.",
+        "**Neik į vandenį prieš pat svarbų skambutį.** Vėjas gali nurimti, o pareiti paplūdimiu užtrunka ilgiau, nei atrodo.",
+        "**Niekada nekaituok vienas** vien todėl, kad visi kiti dar dirba."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Darbas iš užsienio turi ir teisinę pusę. Pasitikslink su darbdaviu, ar gali dirbti iš tos šalies, o prieš ilgesnę viešnagę pasidomėk vizomis, mokesčiais ir draudimu. Turistinė viza ne visada leidžia dirbti nuotoliu."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koks kaitavimo spotas geriausias skaitmeniniams klajokliams?",
+          "answer": "Europoje tai Tarifa: vėjas ištisus metus, bendradarbystės erdvės ir miestas, pilnas kaiterių. Už Europos ribų nuo lapkričio iki kovo geriausias pasirinkimas yra Keiptaunas."
+        },
+        {
+          "question": "Kur žiemą galima dirbti nuotoliu ir kaituoti?",
+          "answer": "El Médano Tenerifėje, Keiptaune ir Cabarete. Daugiau idėjų rasi mūsų gide, [kur kaituoti žiemą](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Ar galima kaituoti po visos darbo dienos?",
+          "answer": "Taip, jei saulė leidžiasi vėlai arba esi į vakarus nuo savo biuro. Tai puikiai pavyksta vasarą Tarifoje ir Jastarnioje, nuo lapkričio iki vasario Keiptaune, taip pat Brazilijoje ir Dominikos Respublikoje, jei dirbi europietišku laiku."
+        },
+        {
+          "question": "Ar kaitavimo vietose internetas tinka vaizdo skambučiams?",
+          "answer": "Tokiuose miestuose kaip Tarifa, El Médano, El Gouna ar Keiptaunas dažniausiai taip, bet viskas priklauso nuo konkretaus buto. Prieš rezervuodamas paprašyk greičio testo ir atsargai turėk mobiliojo interneto."
+        },
+        {
+          "question": "Kuriam laikui verta važiuoti?",
+          "answer": "Bent dviem savaitėms, o geriau mėnesiui. Tada kelios dienos be vėjo kelionės nesugadina, o mėnesio nuoma per dieną dažnai kainuoja daug pigiau."
+        }
+      ]
+    }
+  ]
+}

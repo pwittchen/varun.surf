@@ -1,0 +1,113 @@
+{
+  "title": "De beste kitesurfspots van Denemarken",
+  "description": "Kitesurfen in Denemarken: vlak water op het Ringkøbing Fjord, de enorme stranden van Rømø en Fanø, golven in Cold Hawaii en spots bij Kopenhagen, met livewind.",
+  "imageAlt": "Kites boven de Noordzee bij Hvide Sande aan de Deense westkust",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De beste plek om te kitesurfen in Denemarken is de westkust van Jutland. Het **Ringkøbing Fjord**, met **Bork Havn** en **Hvide Sande**, heeft ondiep, vlak water, **Rømø** en **Fanø** hebben stranden die zo breed zijn dat je er met de auto op rijdt, en **Klitmøller** is het hart van Cold Hawaii, voor wie golven wil. Bij Kopenhagen kite je bij **Amager Strandpark** en **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Hieronder vind je tien spots voor verschillende niveaus en windrichtingen. Denemarken is klein en heeft kusten naar alle kanten, dus als de ene spot niet werkt, werkt een andere op een paar uur rijden vaak wel. Begin met de ranglijst."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: vlak water" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "De beste plek van Denemarken voor je eerste les. Het water is honderden meters lang knie- tot heupdiep, en bij het strand vind je een school, verhuur, douches en een café. In de nazomer blijft zeegras aan vinnen en lijnen hangen, en hartje zomer kan de wind een paar dagen wegblijven."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Een smalle strook land met aan de ene kant het fjord en aan de andere de Noordzee. Je kiest tussen vlak water en hoge golven zonder te verkassen, ideaal voor groepen met verschillende niveaus. Niet elk deel van het fjord is open voor kites, dus vraag bij een school ter plekke waar je mag oplaten."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "De rustigere kant van hetzelfde fjord: oplaten op gras, vlak water en minder mensen dan in Hvide Sande. Goed voor freestyle en springen, zolang je de diepte in de gaten houdt, want op sommige plekken is het te ondiep om veilig te vallen."
+    },
+    { "type": "heading", "text": "Rømø en Fanø: stranden waar je op kunt rijden" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Een gigantisch getijdenstrand net ten noorden van de Duitse grens. Je parkeert op het zand en tuigt op naast de auto. Dicht bij de kant is het water vlak en ondiep, verder naar buiten staan kleine en middelhoge golven. Er is zo veel ruimte dat het nooit druk aanvoelt."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Een eiland op 12 minuten varen van Esbjerg. Hier bepaalt het tij alles: bij laagwater heb je ondiepe lagunes tussen de zandbanken, bij hoogwater een golfstrand. Kijk in de getijdentabel en zet de auto niet dicht bij zee, want het opkomende water komt tot daar."
+    },
+    { "type": "heading", "text": "Cold Hawaii: golven" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "De bekendste golfspot van Noord-Europa. Met westenwind zijn de golven uitstekend, maar het water is koud en de zee veeleisend, dus kom hier pas als je met gemak hoogte loopt. [Vorupør](/spot/vorupor), iets zuidelijker, is een goed alternatief, en [Hanstholm](/spot/hanstholm) is voor de hardste noordwestenwind en voor experts."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Het plan B voor de hele regio. Is de Noordzee te heftig, dan rijd je naar deze ondiepe lagune en vaar je op vlak water met bijna elke windrichting. Een deel van de baai is vogelreservaat en gesloten voor kites, dus bekijk de kaart bij de spot."
+    },
+    { "type": "heading", "text": "Kopenhagen en het oosten" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Een stadsstrand waar je met de metro komt. Het werkt alleen met oostelijke wind. Waait het uit het westen, ga dan naar [Sydvestpynten](/spot/amager-sydvestpynten) aan de andere kant van het eiland. In de zomer ligt de lagune vol zwemmers, dus de lente en de herfst zijn beter."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Een uur van Kopenhagen, aan de noordkust van Seeland. Met harde noordwestenwind krijg je hier echte golven, zonder de rit naar Jutland. Parkeren is het zwakke punt: veel wegen bij het strand zijn privé."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "De zuidpunt van Bornholm, met fijn wit zand en open Oostzee. De spot werkt met wind van zuidoost tot noordwest, maar noordwest is vlagerig omdat die over het dennenbos komt. Vanaf de parkeerplaats loop je een paar minuten, dus neem niet te veel mee."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wanneer ga je en wat neem je mee" },
+    {
+      "type": "list",
+      "items": [
+        "**April en mei:** goede wind en lege stranden, maar heel koud water. Neem een 5/4 mm wetsuit, schoentjes en een cap mee.",
+        "**Juni tot en met augustus:** het warmste water en lange avonden. De wind is minder betrouwbaar, dus neem je grootste kite mee. Een 4/3 mm wetsuit is voor de meesten genoeg.",
+        "**September en oktober:** harde wind, en in september is het water nog vrij warm. De beste tijd voor golven.",
+        "**Kites:** op de Noordzee heb je vaak een 7 of 9 m² nodig, op het fjord in de zomer een 12 m². Onze [gids voor kitematen](/article/what-size-kite-do-i-need) helpt je kiezen."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Denemarken heeft veel vogelreservaten en sommige zijn gesloten voor kites, het hele jaar of in het broedseizoen. Let op de borden bij het strand en blijf uit de buurt van rustende vogels en zeehonden."
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wat is de beste plek in Denemarken om te leren kitesurfen?",
+          "answer": "Bork Havn aan het Ringkøbing Fjord. Het water is honderden meters lang ondiep en er zit een school op het strand. Met oostenwind is [Øster Hurup](/spot/oster-hurup) aan de kust van het Kattegat ook goed."
+        },
+        {
+          "question": "Wat is Cold Hawaii?",
+          "answer": "Een stuk Noordzeekust in het noordwesten van Jutland met een paar van de beste golven van Noord-Europa. Het middelpunt is Klitmøller. Het is een plek voor ervaren kitesurfers, niet voor beginners."
+        },
+        {
+          "question": "Wanneer is het kiteseizoen in Denemarken?",
+          "answer": "Van april tot en met oktober. De lente en de herfst brengen de hardste wind, juli en augustus het warmste water."
+        },
+        {
+          "question": "Welke windrichting is het beste voor de Deense westkust?",
+          "answer": "West, zuidwest en noordwest. Met oostenwind waait het op de Noordzeestranden aflandig en dat is gevaarlijk, dus ga dan naar de oostkust."
+        },
+        {
+          "question": "Kun je kitesurfen bij Kopenhagen?",
+          "answer": "Ja. Amager Strandpark werkt met oostenwind, Sydvestpynten met westenwind en Hornbæk, een uur verderop, met noordwestenwind."
+        }
+      ]
+    }
+  ]
+}

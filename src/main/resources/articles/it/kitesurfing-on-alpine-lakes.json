@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurf sui laghi alpini: un road trip dalla Polonia",
+  "description": "Un road trip kite dalla Polonia attraverso i laghi delle Alpi: Traunsee, Achensee, Resia, Silvaplana, Como, Garda e Santa Croce. Percorso, termici e regole.",
+  "imageAlt": "Kite sul lago di Silvaplana, in Engadina, con le Alpi sullo sfondo",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "I migliori laghi alpini per il kitesurf sono **Silvaplana** in Svizzera e **Resia**, il **lago di Como**, il **lago di Garda** e **Santa Croce** in Italia. Nelle giornate di sole estive hanno un vento termico che entra ogni giorno più o meno alla stessa ora. Puoi unirli in un unico giro dalla Polonia: circa 2.700 km da Katowice, andata e ritorno, meglio se in due settimane tra metà giugno e inizio settembre."
+    },
+    {
+      "type": "text",
+      "text": "Il percorso parte dal lago di Neusiedl, che non è nelle Alpi ma spezza bene il viaggio. Sono laghi per kiter autonomi: l'acqua è fredda e profonda, lo spazio per decollare è poco e in diversi casi serve un brevetto. Se stai ancora imparando, fermati a Podersdorf o prendi lezioni lungo la strada."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Spesso i modelli di previsione non vedono il vento termico nelle valli strette. In una giornata di sole a Silvaplana possono esserci 20 nodi mentre la previsione ne dà 6. La nostra guida spiega [come leggere una previsione del vento](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Il percorso in breve" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, circa 5 ore. Da Breslavia sono 580 km, da Varsavia 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, circa 3,5 ore.",
+        "**Traunsee – Achensee:** 230 km, circa 3 ore.",
+        "**Achensee – Resia:** 160 km, circa 2 ore.",
+        "**Resia – Silvaplana:** 100 km, circa 1,5 ore attraverso l'Engadina.",
+        "**Silvaplana – Colico, sul lago di Como:** 70 km, circa 1,5 ore dal passo del Maloja.",
+        "**Colico – Campione, sul lago di Garda:** 190 km, circa 3 ore.",
+        "**Campione – Santa Croce:** 190 km, poco più di 3 ore.",
+        "**Santa Croce – Katowice:** 970 km, circa 11 ore. Dividili in due e fermati di nuovo a Podersdorf, che è a 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I tempi sono senza soste né traffico, e nei sabati d'estate le strade alpine sono intasate. Cerca di guidare al mattino: su quasi tutti questi laghi il termico entra intorno a mezzogiorno, quindi puoi cambiare lago e uscire in acqua lo stesso giorno."
+    },
+    { "type": "heading", "text": "Lungo la strada: Austria" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "La prima tappa e un buon riscaldamento. Il lago di Neusiedl è poco profondo e funziona con i venti da nord e nord-ovest che arrivano con le perturbazioni, non con i termici. In stagione l'ingresso alla spiaggia è a pagamento. Se vuoi spezzare il viaggio ancora prima, c'è [Nové Mlýny](/spot/nove-mlyny), nel sud della Repubblica Ceca."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Un lago bellissimo, con un prato per decollare a Rindbach, vicino a Ebensee. Il termico è leggero, di solito da 10 a 15 nodi, e finisce nel pomeriggio, quindi è una tappa per chi ha il foil o un kite grande. Il fondale scende subito: devi bolinare fin dai primi metri."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Il lago più grande del Tirolo, stretto tra due catene montuose. Compra la licenza all'ufficio turistico locale prima di uscire e decolla solo nelle zone segnalate. Quando soffia il föhn da sud, resta a riva: può passare da 10 a 50 nodi in pochi secondi."
+    },
+    { "type": "heading", "text": "I laghi in quota: Resia e Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Un lago a 1.500 m, famoso per il campanile che spunta dall'acqua. Il termico da sud è forte e costante. Puoi decollare solo dal prato del club, con un biglietto giornaliero e una prova del tuo livello, per esempio una card IKO o VDWS. Se non ce l'hai, puoi fare una verifica a pagamento presso la scuola."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Un kiter in salto alla spiaggia kite del lago di Silvaplana",
+      "text": "Il momento clou del viaggio. In una giornata di sole il vento del Maloja entra intorno a mezzogiorno e nel pomeriggio soffia a 20-25 nodi. Il lago è a 1.800 m, dove l'aria è più rarefatta, quindi usa un kite di una misura più grande rispetto al mare. Servono un brevetto, un'assicurazione di responsabilità civile che copra il kitesurf e un pass a pagamento per la spiaggia kite."
+    },
+    { "type": "heading", "text": "I laghi caldi: Italia" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Dopo l'Engadina sembra all'improvviso una vera vacanza estiva: acqua più calda, palme e buon cibo. La Breva, da sud, entra verso mezzogiorno e spesso dura fino a sera. Decolla solo nei punti destinati al kite. Quando dopo un temporale arriva un forte vento da nord, prenditi una pausa. Sull'altra sponda, [Domaso](/spot/domaso-lago-di-como) ha più scuole e alloggi."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Il posto più ventoso del lago di Garda, con due venti al giorno: il Peler, forte da nord, fin dall'alba, e l'Ora, più dolce e da sud, nel pomeriggio. È anche la tappa con più burocrazia: tessera del club, brevetto, assicurazione e certificato medico. Scrivi al club prima di partire. Se è troppo per un giorno o due, salta il Garda e vai direttamente a Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Un bel finale, vicino alla strada di casa. Il termico da sud soffia più o meno da mezzogiorno a sera, e le scuole, il campeggio e la spiaggia di Farra d'Alpago semplificano la vita. È il lago più accogliente della parte alpina del viaggio. Tieniti lontano dai bagnanti e occhio ai temporali pomeridiani."
+    },
+    { "type": "heading", "text": "Confronto" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quanti giorni servono" },
+    {
+      "type": "list",
+      "items": [
+        "**Due settimane:** il giro completo. Tre notti a Silvaplana, tre sul lago di Como, due a Santa Croce e il resto in tappe da una o due notti.",
+        "**Dieci giorni:** salta il Traunsee e il lago di Garda.",
+        "**Una settimana:** Podersdorf, Resia e Silvaplana, poi ritorno per la stessa strada.",
+        "**Un weekend lungo:** solo Podersdorf. Le Alpi sono troppo lontane per tre giorni."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Non prenotare tutto in anticipo. I termici hanno bisogno di sole: se in Engadina è in arrivo la pioggia, spostati in Italia un giorno prima."
+    },
+    { "type": "heading", "text": "Cosa preparare" },
+    {
+      "type": "list",
+      "items": [
+        "**Brevetto:** una card IKO o VDWS. Senza, potresti non poter entrare in acqua a Silvaplana, Resia o Campione.",
+        "**Assicurazione:** responsabilità civile verso terzi che citi il kitesurf e copra Svizzera e Italia, con una conferma in inglese o tedesco.",
+        "**Muta:** 5/4 mm per Silvaplana e Resia, dove l'acqua resta fredda anche d'estate, e 3/2 o 4/3 mm per i laghi italiani a luglio e agosto.",
+        "**Kite:** 9 e 12 m² bastano quasi sempre per un kiter di circa 75 kg. Un foil o un 15 m² salva le giornate più leggere.",
+        "**Strade:** compra online le vignette ceca e austriaca. Quella austriaca ormai è solo digitale. In Italia si paga il pedaggio in autostrada. Questo percorso non usa autostrade svizzere, quindi la vignetta svizzera non serve.",
+        "**Dormire:** in molti posti vicino ai laghi è vietato passare la notte in van fuori dai campeggi. A luglio e agosto prenota il campeggio con qualche giorno di anticipo."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regole e prezzi cambiano da una stagione all'altra. Prima di partire, controlla il sito del club o della scuola locale di ogni lago."
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual è il miglior lago alpino per il kitesurf?",
+          "answer": "Silvaplana, in Svizzera. Nelle giornate di sole da giugno a settembre ha un termico forte e costante quasi ogni pomeriggio, e la spiaggia kite è ben organizzata. L'acqua però è fredda e serve un brevetto."
+        },
+        {
+          "question": "Qual è il periodo migliore per un viaggio kite sulle Alpi?",
+          "answer": "Da metà giugno a inizio settembre, quando i termici funzionano meglio. A giugno e a inizio settembre c'è meno gente che a luglio e agosto."
+        },
+        {
+          "question": "I laghi alpini vanno bene per i principianti?",
+          "answer": "Per lo più no. L'acqua è profonda e fredda e gli spazi per decollare sono piccoli. Per imparare scegli Podersdorf, sul lago di Neusiedl, dove il fondale è basso, oppure una scuola a Santa Croce o sul lago di Como."
+        },
+        {
+          "question": "Serve un brevetto per fare kitesurf sui laghi delle Alpi?",
+          "answer": "Su molti sì. Silvaplana, Resia e Campione sul lago di Garda chiedono una prova del tuo livello, di solito una card IKO o VDWS, e sull'Achensee devi comprare un permesso locale. Porta con te anche la prova dell'assicurazione."
+        },
+        {
+          "question": "Quanto dista Silvaplana dalla Polonia?",
+          "answer": "Da Katowice sono circa 1.250 km con il nostro percorso, attraverso l'Austria e Resia, quindi metti in conto almeno una notte per strada."
+        },
+        {
+          "question": "Perché la previsione non dà vento quando sul lago soffia?",
+          "answer": "Il vento su questi laghi è termico: il sole scalda la valle e l'aria comincia a muoversi. I modelli globali vedono il terreno in modo troppo grossolano per mostrarlo. Guarda il sole e le nuvole, la stazione live e chiedi a chi conosce il posto."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Foto di Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), e [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), ridimensionate.*"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Najbolji kitesurfing spotovi u Danskoj",
+  "description": "Gdje kitati u Danskoj: ravna voda na Ringkøbing Fjordu, goleme plaže otoka Rømø i Fanø, valovi Cold Hawaiija i spotovi blizu Kopenhagena, uz vjetar uživo.",
+  "imageAlt": "Kiteovi iznad Sjevernog mora kod mjesta Hvide Sande na zapadnoj obali Danske",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbolje mjesto za kitesurfing u Danskoj je zapadna obala Jutlanda. **Ringkøbing Fjord**, s mjestima **Bork Havn** i **Hvide Sande**, ima plitku i ravnu vodu, **Rømø** i **Fanø** imaju plaže toliko široke da se na njih ulazi autom, a **Klitmøller** je srce Cold Hawaiija, za ridere koji žele valove. Blizu Kopenhagena vozi se na spotovima **Amager Strandpark** i **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "U nastavku je deset spotova za različite razine i smjerove vjetra. Danska je mala, a obale su joj okrenute na sve strane, pa kad jedan spot ne radi, često radi neki drugi na nekoliko sati vožnje. Počni od ljestvice."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: ravna voda" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Najbolje mjesto u Danskoj za prvi sat kitesurfinga. Voda je stotinama metara do koljena ili struka, a uz plažu su škola, najam opreme, tuševi i kafić. Krajem ljeta morska trava hvata se za peraje i linije, a usred ljeta vjetar zna nestati na nekoliko dana."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Uzak pojas kopna s fjordom na jednoj strani i Sjevernim morem na drugoj. Između ravne vode i velikih valova biraš bez selidbe, što odgovara grupama različitih razina. Nije svaki dio fjorda otvoren za kite, pa u lokalnoj školi pitaj gdje startati."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Mirnija strana istog fjorda: travnati start, ravna voda i manje ljudi nego u mjestu Hvide Sande. Dobar je za freestyle i skokove, ako paziš na dubinu, jer je na nekim mjestima preplitko za siguran pad."
+    },
+    { "type": "heading", "text": "Rømø i Fanø: plaže na koje ulaziš autom" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Golema plaža s plimom i osekom, odmah sjeverno od njemačke granice. Parkiraš na pijesku i opremu slažeš pokraj auta. Uz obalu je voda ravna i plitka, a dalje su mali i srednji valovi. Mjesta ima toliko da nikad nemaš osjećaj gužve."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Otok udaljen 12 minuta trajektom od Esbjerga. Ovdje odlučuju plima i oseka: za oseke imaš plitke lagune među pješčanim sprudovima, a za plime plažu s valovima. Provjeri tablicu plime i ne ostavljaj auto blizu mora, jer će voda koja raste doći do njega."
+    },
+    { "type": "heading", "text": "Cold Hawaii: valovi" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Najpoznatiji spot s valovima u sjevernoj Europi. Na zapadni vjetar valovi su izvrsni, ali voda je hladna, a more zahtjevno, pa dođi kad već sigurno voziš uz vjetar. [Vorupør](/spot/vorupor), malo južnije, dobra je alternativa, a [Hanstholm](/spot/hanstholm) je za najjače sjeverozapadnjake i vrhunske ridere."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Plan B za cijelu regiju. Kad je Sjeverno more preveliko, odvezeš se do ove plitke lagune i voziš po ravnoj vodi na gotovo svaki smjer vjetra. Dio zaljeva je rezervat za ptice zatvoren za kite, pa na spotu pogledaj kartu."
+    },
+    { "type": "heading", "text": "Kopenhagen i istok" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Gradska plaža do koje dolaziš metroom. Radi samo na istočni vjetar. Kad puše sa zapada, idi na [Sydvestpynten](/spot/amager-sydvestpynten) na drugoj strani otoka. Ljeti je laguna puna kupača, pa su proljeće i jesen bolji."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Sat vremena od Kopenhagena, na sjevernoj obali Zelanda. Na jak sjeverozapadnjak imaš prave valove bez vožnje do Jutlanda. Slaba točka je parkiranje: mnoge su ceste uz plažu privatne."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Južni vrh Bornholma, s finim bijelim pijeskom i otvorenim Baltikom. Radi na vjetar od jugoistoka do sjeverozapada, ali sjeverozapadnjak je na udare jer dolazi preko borove šume. Od parkirališta se hoda nekoliko minuta, pa ponesi što manje."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada ići i što ponijeti" },
+    {
+      "type": "list",
+      "items": [
+        "**Travanj i svibanj:** dobar vjetar i prazne plaže, ali vrlo hladna voda. Ponesi neoprensko odijelo 5/4 mm, čizmice i kapuljaču.",
+        "**Od lipnja do kolovoza:** najtoplija voda i duge večeri. Vjetar je manje pouzdan, pa ponesi svoj najveći kite. Većini je dovoljno neoprensko odijelo 4/3 mm.",
+        "**Rujan i listopad:** jak vjetar, a u rujnu je voda još prilično topla. Najbolje vrijeme za valove.",
+        "**Kiteovi:** na Sjevernom moru često treba 7 ili 9 m², a na fjordu ljeti 12 m². Pri izboru će ti pomoći naš [vodič za veličinu kitea](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Danska ima mnogo rezervata za ptice, a neki su zatvoreni za kite, cijele godine ili u sezoni gniježđenja. Potraži znakove na plaži i ne vozi blizu ptica i tuljana koji se odmaraju."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje je u Danskoj najbolje učiti kitesurfing?",
+          "answer": "U mjestu Bork Havn na Ringkøbing Fjordu. Voda je plitka stotinama metara, a škola je na plaži. Na istočni vjetar dobar je i [Øster Hurup](/spot/oster-hurup) na obali Kattegata."
+        },
+        {
+          "question": "Što je Cold Hawaii?",
+          "answer": "Dio obale Sjevernog mora na sjeverozapadu Jutlanda s nekima od najboljih valova u sjevernoj Europi. Središte mu je Klitmøller. To je mjesto za iskusne kitesurfere, a ne za početnike."
+        },
+        {
+          "question": "Kada je sezona kitesurfinga u Danskoj?",
+          "answer": "Od travnja do listopada. Proljeće i jesen donose najjači vjetar, a srpanj i kolovoz najtopliju vodu."
+        },
+        {
+          "question": "Koji je smjer vjetra najbolji za zapadnu obalu Danske?",
+          "answer": "Zapadni, jugozapadni i sjeverozapadni. Istočni vjetar na plažama Sjevernog mora puše s kopna, što je opasno, pa radije idi na istočnu obalu."
+        },
+        {
+          "question": "Može li se kitati blizu Kopenhagena?",
+          "answer": "Da. Amager Strandpark radi na istočni vjetar, Sydvestpynten na zapadni, a Hornbæk, sat vremena dalje, na sjeverozapadni."
+        }
+      ]
+    }
+  ]
+}

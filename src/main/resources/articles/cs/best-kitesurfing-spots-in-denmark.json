@@ -1,0 +1,113 @@
+{
+  "title": "Nejlepší kitespoty v Dánsku",
+  "description": "Kde v Dánsku na kitesurfing: hladká voda na Ringkøbing Fjordu, obrovské pláže Rømø a Fanø, vlny Cold Hawaii a spoty u Kodaně, vše se srovnáním a větrem živě.",
+  "imageAlt": "Kity nad Severním mořem u Hvide Sande na západním pobřeží Dánska",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejlepší místo na kitesurfing v Dánsku je západní pobřeží Jutska. **Ringkøbing Fjord** s **Bork Havn** a **Hvide Sande** nabízí mělkou a hladkou vodu, **Rømø** a **Fanø** mají pláže tak široké, že na ně vjedeš autem, a **Klitmøller** je srdce Cold Hawaii pro ty, kdo chtějí vlny. U Kodaně se jezdí na **Amager Strandpark** a **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Níže najdeš deset spotů pro různé úrovně a směry větru. Dánsko je malé a jeho pobřeží míří na všechny strany, takže když jeden spot nefunguje, často funguje jiný pár hodin jízdy odtud. Začni žebříčkem."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: hladká voda" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Nejlepší místo v Dánsku na první lekci. Voda je stovky metrů daleko po kolena až po pas a u pláže je škola, půjčovna, sprchy a kavárna. Koncem léta se na ploutvičky a šňůry chytá mořská tráva a uprostřed léta umí vítr na pár dní zmizet."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Úzký pruh země s fjordem na jedné straně a Severním mořem na druhé. Mezi hladkou vodou a velkými vlnami si vybíráš bez stěhování, což sedne skupinám s různou úrovní. S kitem se nesmí všude na fjordu, takže se v místní škole zeptej, kde startovat."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Klidnější strana stejného fjordu: travnatý start, hladká voda a méně lidí než v Hvide Sande. Dobré na freestyle a skoky, pokud si hlídáš hloubku, protože někde je na bezpečný pád moc mělko."
+    },
+    { "type": "heading", "text": "Rømø a Fanø: pláže, na které vjedeš autem" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Obrovská přílivová pláž kousek na sever od německých hranic. Zaparkuješ na písku a kite chystáš hned vedle auta. U břehu je voda hladká a mělká, dál jsou malé a střední vlny. Místa je tolik, že tu nikdy není pocit tlačenice."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Ostrov 12 minut trajektem z Esbjergu. Tady rozhoduje příliv a odliv: při nízké vodě máš mezi písčinami mělké laguny, při vysoké vlnovou pláž. Zkontroluj si tabulku přílivů a nenechávej auto blízko moře, stoupající voda se k němu dostane."
+    },
+    { "type": "heading", "text": "Cold Hawaii: vlny" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Nejslavnější vlnový spot severní Evropy. Na západní vítr jsou vlny výborné, ale voda je studená a moře náročné, takže sem jeď, až budeš s jistotou stoupat proti větru. [Vorupør](/spot/vorupor) kousek na jih je dobrá alternativa a [Hanstholm](/spot/hanstholm) je na nejsilnější severozápadní vítr a pro experty."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Plán B pro celou oblast. Když je Severní moře moc velké, přejedeš k této mělké laguně a jezdíš na hladké vodě skoro při každém směru větru. Část zátoky je ptačí rezervace, kam kity nesmějí, takže se na spotu podívej na mapu."
+    },
+    { "type": "heading", "text": "Kodaň a východ" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Městská pláž, na kterou dojedeš metrem. Funguje jen na východní vítr. Když fouká od západu, jeď na [Sydvestpynten](/spot/amager-sydvestpynten) na druhé straně ostrova. V létě je laguna plná koupajících se lidí, takže jaro a podzim jsou lepší."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Hodinu od Kodaně, na severním pobřeží Sjællandu. Při silném severozápadním větru tu máš opravdové vlny a nemusíš jet až do Jutska. Slabinou je parkování: hodně cest u pláže je soukromých."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Jižní cíp Bornholmu s jemným bílým pískem a otevřeným Baltem. Funguje na vítr od jihovýchodu po severozápad, ale severozápadní je nárazový, protože jde přes borový les. Od parkoviště se jde pár minut, takže si sbal nalehko."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kdy vyrazit a co s sebou" },
+    {
+      "type": "list",
+      "items": [
+        "**Duben a květen:** dobrý vítr a prázdné pláže, ale hodně studená voda. Vezmi si neopren 5/4 mm, boty a kuklu.",
+        "**Červen až srpen:** nejteplejší voda a dlouhé večery. Vítr je méně spolehlivý, takže si vezmi svůj největší kite. Většině lidí stačí neopren 4/3 mm.",
+        "**Září a říjen:** silný vítr a v září je voda ještě docela teplá. Nejlepší doba na vlny.",
+        "**Kity:** na Severním moři je často potřeba 7 nebo 9 m², na fjordu v létě 12 m². S výběrem ti pomůže náš [průvodce velikostí kitu](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dánsko má hodně ptačích rezervací a do některých kity nesmějí, buď celý rok, nebo v době hnízdění. Na pláži hledej cedule a nejezdi blízko odpočívajících ptáků a tuleňů."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se v Dánsku nejlépe naučíš kitesurfing?",
+          "answer": "V Bork Havn na Ringkøbing Fjordu. Voda je mělká stovky metrů daleko a škola je přímo na pláži. Na východní vítr je dobrý i [Øster Hurup](/spot/oster-hurup) na pobřeží Kattegatu."
+        },
+        {
+          "question": "Co je Cold Hawaii?",
+          "answer": "Úsek pobřeží Severního moře na severozápadě Jutska s jedněmi z nejlepších vln v severní Evropě. Jeho centrem je Klitmøller. Je to místo pro zkušené kitesurfery, ne pro začátečníky."
+        },
+        {
+          "question": "Kdy je v Dánsku sezóna na kitesurfing?",
+          "answer": "Od dubna do října. Jaro a podzim přinášejí nejsilnější vítr, červenec a srpen nejteplejší vodu."
+        },
+        {
+          "question": "Jaký směr větru je nejlepší pro západní pobřeží Dánska?",
+          "answer": "Západní, jihozápadní a severozápadní. Východní vítr fouká na plážích Severního moře od břehu, což je nebezpečné, takže jeď radši na východní pobřeží."
+        },
+        {
+          "question": "Dá se jezdit na kitu u Kodaně?",
+          "answer": "Ano. Amager Strandpark funguje na východní vítr, Sydvestpynten na západní a hodinu vzdálený Hornbæk na severozápadní."
+        }
+      ]
+    }
+  ]
+}

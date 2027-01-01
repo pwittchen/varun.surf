@@ -1,0 +1,119 @@
+{
+  "title": "The best kitesurfing spots for remote work",
+  "description": "Where to work remotely and kitesurf after hours: Tarifa, El Médano, Cape Town, El Gouna, Brazil and more, with time zones, wind hours, seasons and live wind.",
+  "imageAlt": "The Sotavento lagoon on Fuerteventura with kites over shallow turquoise water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best kitesurfing spots for remote work are **Tarifa** and **El Médano** in Spain, **El Gouna** in Egypt, **Cape Town** in South Africa and **Cumbuco** in Brazil. In each of them you can live close to the water, find a decent internet connection and ride after work. For a short trip from Central Europe, **Jastarnia** in Poland is enough."
+    },
+    {
+      "type": "text",
+      "text": "A good spot for a holiday is not always a good spot for work. Waiting all day for wind is fine on holiday, but not when you have a call at two. That is why we looked at other things here: the time zone, the hours when it blows, and what there is to do when it does not. All times below are compared with Central European Time, the one in Berlin, Paris and Warsaw."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "What matters when you work" },
+    {
+      "type": "list",
+      "items": [
+        "**Time zone:** to the west of your office you finish work early in the afternoon and have the best wind ahead of you. To the east the working day ends later, often after sunset in winter.",
+        "**Wind hours:** thermal wind comes in the afternoon, which suits people who work in the morning.",
+        "**Distance to the beach:** if the spot is ten minutes away, you can ride for an hour. If it is an hour away, you will go at weekends.",
+        "**Internet:** ask the host for a speed test result, not for a promise. Have a local SIM card or an eSIM as a backup.",
+        "**Length of stay:** two weeks is the minimum. With less, you will spend your free time waiting for the wind."
+      ]
+    },
+    { "type": "heading", "text": "Europe: no visa and little time difference" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "A real town that lives all year, with coworking spaces, cafés and a large group of people who work the way you do. This beach is within walking distance of the old town. **Time:** the same as in Central Europe. **Best for work:** spring and autumn, because summer is crowded and expensive. The downside is the Levante, which can blow too hard for days."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "A small town with the beach in the centre and an airport about ten minutes away. It is warm all year, so it is one of the easiest ways to escape the winter. **Time:** one hour earlier, so a day that ends at 17:00 in Berlin ends here at 16:00. **Best for work:** all year, with the most reliable wind in summer. You need to be an independent rider, as there are waves and rocks."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "For those who want quiet and water instead of town life. People stay in Costa Calma, a resort with shops and apartments but little nightlife. **Time:** one hour earlier. **Best for work:** spring to autumn. The lagoon depends on the tide, so check in advance when it falls outside your working hours. If you prefer a big city, live in Las Palmas on Gran Canaria and drive to [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona with a kite: coworking spaces, an airport and a city on one side, 8 km of beach on the other. The thermal wind arrives around midday. **Time:** the same as in Central Europe. **Best for work:** from March to May. From June to September kites are allowed only in a small zone on weekday afternoons, with a licence."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "The easiest option if you live in Poland: you arrive by train and can stay for just a week. In summer it is light until late, so a full session after work is possible. **Time:** the same as in Central Europe. **Best for work:** June and September. In July and August it is loud and full, and the mobile network slows down under the crowds, so book a place with a cable connection."
+    },
+    { "type": "heading", "text": "Winter in the sun" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A well-organised resort town on the Red Sea with flat, warm water, restaurants and places to work. Everything is close together. **Time:** one hour later. **Best for work:** spring and autumn. In winter the days are short and the sun sets around 17:00, so ride before work or at lunchtime."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Cape Town has everything a big city has, and in the season strong wind in the afternoon and evening. In December the sun sets around 20:00, so you ride after a full day of work. **Time:** one hour later in the European winter, the same in summer. **Best for work:** November to March. The water is cold, the wind is often over 25 knots, and you should not leave anything in the car. Ask for accommodation with backup power."
+    },
+    { "type": "heading", "text": "Further west: finish work at lunchtime" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "A village near Fortaleza with warm water and wind that blows nearly every day in season. **Time:** four hours earlier in winter, five in summer. If you keep European hours, you start at 4:00 or 5:00 and are free by early afternoon. **Best for work:** August to December. Nights are quiet, so going to bed early is not a problem. The sun sets before 18:00 all year."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "The Caribbean with a well-developed kite scene. Mornings are usually calm and the wind comes around noon, so the day splits itself into work and water. **Time:** five hours earlier than Central Europe in winter, six in summer, and close to New York time. **Best for work:** December to March and June to August. Power cuts happen, so ask about a generator or batteries."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "How to plan a working day" },
+    {
+      "type": "list",
+      "items": [
+        "**Check the hourly forecast in the evening** and move meetings out of the windiest hours.",
+        "**Agree fixed hours with your team,** for example 8:00 to 14:00, and a second short block in the evening.",
+        "**Keep your gear rigged or close at hand.** Pumping up a kite and changing takes half an hour each way.",
+        "**Do not ride just before an important call.** The wind may drop, and walking back along the beach takes longer than you think.",
+        "**Never ride alone** just because everyone else is still at work."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Working from abroad has legal sides. Check with your employer whether you may work from that country, and find out about visas, tax and insurance before a longer stay. A tourist visa does not always allow remote work."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "What is the best kitesurfing spot for digital nomads?",
+          "answer": "In Europe it is Tarifa: wind all year, coworking spaces and a town full of kitesurfers. Outside Europe, Cape Town is the best choice from November to March."
+        },
+        {
+          "question": "Where can you work remotely and kitesurf in winter?",
+          "answer": "In El Médano on Tenerife, in Cape Town and in Cabarete. More ideas are in our guide on [where to kitesurf in winter](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Can you kitesurf after a full day of work?",
+          "answer": "Yes, if the sun sets late or you are west of your office. It works well in Tarifa and Jastarnia in summer, in Cape Town from November to February, and in Brazil and the Dominican Republic if you keep European hours."
+        },
+        {
+          "question": "Is the internet at kite spots good enough for video calls?",
+          "answer": "In towns such as Tarifa, El Médano, El Gouna or Cape Town usually yes, but it depends on the particular flat. Ask for a speed test before you book and have mobile data as a backup."
+        },
+        {
+          "question": "How long should you go for?",
+          "answer": "At least two weeks, and preferably a month. Then a few days without wind do not spoil the trip, and monthly rent is often much cheaper per day."
+        }
+      ]
+    }
+  ]
+}

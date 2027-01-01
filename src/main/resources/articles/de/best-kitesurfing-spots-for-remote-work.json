@@ -1,0 +1,119 @@
+{
+  "title": "Die besten Kitespots für Remote-Arbeit",
+  "description": "Remote arbeiten und nach Feierabend kiten: Tarifa, El Médano, Kapstadt, El Gouna, Brasilien und mehr, mit Zeitzonen, Windstunden, Saison und Live-Wind.",
+  "imageAlt": "Die Lagune von Sotavento auf Fuerteventura mit Kites über flachem, türkisem Wasser",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Die besten Kitespots für Remote-Arbeit sind **Tarifa** und **El Médano** in Spanien, **El Gouna** in Ägypten, **Kapstadt** in Südafrika und **Cumbuco** in Brasilien. Überall dort kannst du nah am Wasser wohnen, findest ordentliches Internet und kannst nach der Arbeit kiten. Für einen kurzen Trip aus Mitteleuropa reicht auch **Jastarnia** in Polen."
+    },
+    {
+      "type": "text",
+      "text": "Ein guter Spot für den Urlaub ist nicht immer ein guter Spot zum Arbeiten. Den ganzen Tag auf Wind zu warten ist im Urlaub in Ordnung, aber nicht, wenn du um zwei einen Call hast. Deshalb haben wir hier auf andere Dinge geachtet: die Zeitzone, die Stunden, in denen es bläst, und was man machen kann, wenn es nicht bläst. Alle Zeiten unten beziehen sich auf die mitteleuropäische Zeit, also die von Berlin, Paris und Warschau."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Worauf es beim Arbeiten ankommt" },
+    {
+      "type": "list",
+      "items": [
+        "**Zeitzone:** Westlich von deinem Büro bist du am frühen Nachmittag fertig und hast den besten Wind noch vor dir. Östlich davon endet der Arbeitstag später, im Winter oft erst nach Sonnenuntergang.",
+        "**Windstunden:** Thermischer Wind kommt am Nachmittag, und das passt zu allen, die vormittags arbeiten.",
+        "**Weg zum Strand:** Wenn der Spot zehn Minuten entfernt ist, lohnt sich auch eine Stunde auf dem Wasser. Ist er eine Stunde entfernt, fährst du nur am Wochenende hin.",
+        "**Internet:** Frag den Vermieter nach dem Ergebnis eines Speedtests, nicht nach einem Versprechen. Hab als Reserve eine lokale SIM-Karte oder eine eSIM dabei.",
+        "**Aufenthaltsdauer:** Zwei Wochen sind das Minimum. Bei weniger verbringst du deine Freizeit mit Warten auf Wind."
+      ]
+    },
+    { "type": "heading", "text": "Europa: kein Visum und kaum Zeitunterschied" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Eine richtige Stadt, die das ganze Jahr lebt, mit Coworking-Spaces, Cafés und vielen Leuten, die so arbeiten wie du. Dieser Strand ist von der Altstadt aus zu Fuß erreichbar. **Zeit:** wie in Mitteleuropa. **Am besten zum Arbeiten:** Frühling und Herbst, denn der Sommer ist voll und teuer. Der Nachteil ist der Levante, der tagelang zu stark blasen kann."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Eine kleine Stadt mit dem Strand mittendrin und einem Flughafen etwa zehn Minuten entfernt. Es ist das ganze Jahr warm, deshalb kannst du hier besonders einfach dem Winter entkommen. **Zeit:** eine Stunde früher. Ein Tag, der in Berlin um 17:00 endet, endet hier also um 16:00. **Am besten zum Arbeiten:** das ganze Jahr, mit dem zuverlässigsten Wind im Sommer. Du solltest selbstständig kiten können, denn es gibt Wellen und Felsen."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Für alle, die Ruhe und Wasser statt Stadtleben wollen. Man wohnt in Costa Calma, einem Ferienort mit Läden und Apartments, aber wenig Nachtleben. **Zeit:** eine Stunde früher. **Am besten zum Arbeiten:** Frühling bis Herbst. Die Lagune hängt von den Gezeiten ab, schau also vorher, wann der passende Wasserstand außerhalb deiner Arbeitszeit liegt. Wenn dir eine Großstadt lieber ist, wohn in Las Palmas auf Gran Canaria und fahr nach [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona mit Kite: Coworking-Spaces, Flughafen und Großstadt auf der einen Seite, 8 km Strand auf der anderen. Die Thermik setzt gegen Mittag ein. **Zeit:** wie in Mitteleuropa. **Am besten zum Arbeiten:** von März bis Mai. Von Juni bis September sind Kites nur in einer kleinen Zone an Werktagen am Nachmittag erlaubt, und nur mit Lizenz."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Die einfachste Lösung, wenn du in Polen wohnst: Du kommst mit dem Zug und kannst auch nur eine Woche bleiben. Im Sommer ist es bis spät hell, eine volle Session nach der Arbeit ist also drin. **Zeit:** wie in Mitteleuropa. **Am besten zum Arbeiten:** Juni und September. Im Juli und August ist es laut und voll, und das Mobilfunknetz wird bei den vielen Leuten langsam. Buch also eine Unterkunft mit Kabelanschluss."
+    },
+    { "type": "heading", "text": "Winter in der Sonne" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Eine gut organisierte Ferienstadt am Roten Meer mit glattem, warmem Wasser, Restaurants und Plätzen zum Arbeiten. Alles liegt nah beieinander. **Zeit:** eine Stunde später. **Am besten zum Arbeiten:** Frühling und Herbst. Im Winter sind die Tage kurz und die Sonne geht gegen 17:00 unter, kite also vor der Arbeit oder in der Mittagspause."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Kapstadt hat alles, was eine Großstadt hat, und in der Saison starken Wind am Nachmittag und Abend. Im Dezember geht die Sonne gegen 20:00 unter, du kitest also nach einem vollen Arbeitstag. **Zeit:** im europäischen Winter eine Stunde später, im Sommer gleich. **Am besten zum Arbeiten:** November bis März. Das Wasser ist kalt, der Wind hat oft über 25 Knoten, und im Auto solltest du nichts liegen lassen. Frag nach einer Unterkunft mit Notstromversorgung."
+    },
+    { "type": "heading", "text": "Weiter westlich: mittags Feierabend" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Ein Dorf bei Fortaleza mit warmem Wasser und Wind, der in der Saison fast jeden Tag bläst. **Zeit:** im Winter vier Stunden früher, im Sommer fünf. Wenn du nach europäischen Zeiten arbeitest, fängst du um 4:00 oder 5:00 an und hast am frühen Nachmittag frei. **Am besten zum Arbeiten:** August bis Dezember. Nachts ist es ruhig, früh schlafen zu gehen ist also kein Problem. Die Sonne geht das ganze Jahr vor 18:00 unter."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Die Karibik mit einer gut entwickelten Kiteszene. Morgens ist es meist ruhig und der Wind kommt gegen Mittag, der Tag teilt sich also von selbst in Arbeit und Wasser. **Zeit:** im Winter fünf Stunden früher als in Mitteleuropa, im Sommer sechs, und nah an der New Yorker Zeit. **Am besten zum Arbeiten:** Dezember bis März und Juni bis August. Stromausfälle kommen vor, frag also nach einem Generator oder Batterien."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "So planst du einen Arbeitstag" },
+    {
+      "type": "list",
+      "items": [
+        "**Schau abends in die stündliche Vorhersage** und leg Meetings aus den windigsten Stunden heraus.",
+        "**Vereinbare feste Zeiten mit deinem Team,** zum Beispiel 8:00 bis 14:00, und einen zweiten, kurzen Block am Abend.",
+        "**Lass dein Material aufgebaut oder griffbereit.** Kite aufpumpen und umziehen kostet davor und danach jeweils eine halbe Stunde.",
+        "**Geh nicht direkt vor einem wichtigen Call aufs Wasser.** Der Wind kann einschlafen, und der Rückweg am Strand dauert länger, als du denkst.",
+        "**Kite nie allein,** nur weil alle anderen noch arbeiten."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Arbeiten aus dem Ausland hat auch eine rechtliche Seite. Klär mit deinem Arbeitgeber, ob du aus diesem Land arbeiten darfst, und informier dich vor einem längeren Aufenthalt über Visum, Steuern und Versicherung. Ein Touristenvisum erlaubt Remote-Arbeit nicht immer."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welcher Kitespot ist der beste für digitale Nomaden?",
+          "answer": "In Europa ist es Tarifa: Wind das ganze Jahr, Coworking-Spaces und eine Stadt voller Kitesurfer. Außerhalb Europas ist Kapstadt von November bis März die beste Wahl."
+        },
+        {
+          "question": "Wo kann man im Winter remote arbeiten und kitesurfen?",
+          "answer": "In El Médano auf Teneriffa, in Kapstadt und in Cabarete. Mehr Ideen findest du in unserem Guide dazu, [wo man im Winter kitesurfen kann](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Kann man nach einem vollen Arbeitstag noch kitesurfen?",
+          "answer": "Ja, wenn die Sonne spät untergeht oder du westlich von deinem Büro bist. Gut klappt es im Sommer in Tarifa und Jastarnia, von November bis Februar in Kapstadt sowie in Brasilien und der Dominikanischen Republik, wenn du nach europäischen Zeiten arbeitest."
+        },
+        {
+          "question": "Ist das Internet an Kitespots gut genug für Videocalls?",
+          "answer": "In Orten wie Tarifa, El Médano, El Gouna oder Kapstadt meistens ja, aber es hängt von der jeweiligen Wohnung ab. Lass dir vor der Buchung einen Speedtest schicken und hab mobile Daten als Reserve."
+        },
+        {
+          "question": "Wie lange sollte man bleiben?",
+          "answer": "Mindestens zwei Wochen, besser einen Monat. Dann verderben dir ein paar Tage ohne Wind nicht die Reise, und bei Monatsmiete ist der Preis pro Tag oft deutlich niedriger."
+        }
+      ]
+    }
+  ]
+}

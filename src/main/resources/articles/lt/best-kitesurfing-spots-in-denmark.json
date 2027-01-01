@@ -1,0 +1,113 @@
+{
+  "title": "Geriausios kaitavimo vietos Danijoje",
+  "description": "Kur kaituoti Danijoje: lygus Ringkøbing fjordo vanduo, didžiuliai Rømø ir Fanø paplūdimiai, Cold Hawaii bangos ir spotai netoli Kopenhagos. Patarimai ir vėjas gyvai.",
+  "imageAlt": "Aitvarai virš Šiaurės jūros prie Hvide Sande, vakarinėje Danijos pakrantėje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Geriausia vieta kaituoti Danijoje yra vakarinė Jutlandijos pakrantė. **Ringkøbing fjorde**, kur yra **Bork Havn** ir **Hvide Sande**, vanduo seklus ir lygus, **Rømø** ir **Fanø** paplūdimiai tokie platūs, kad į juos įvažiuoji automobiliu, o **Klitmøller** yra Cold Hawaii širdis tiems, kas nori bangų. Netoli Kopenhagos kaituojama **Amager Strandpark** ir **Hornbæk** spotuose."
+    },
+    {
+      "type": "text",
+      "text": "Žemiau rasi dešimt spotų skirtingiems lygiams ir vėjo kryptims. Danija maža, o jos krantai atsukti į visas puses, tad kai vienas spotas neveikia, dažnai veikia kitas už kelių valandų kelio. Pradėk nuo reitingo."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing fjordas: lygus vanduo" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Geriausia vieta Danijoje pirmai pamokai. Šimtus metrų vanduo siekia nuo kelių iki juosmens, o paplūdimyje yra mokykla, nuoma, dušai ir kavinė. Vasaros pabaigoje jūržolės kabinasi už pelekų ir stropų, o pačiame vasaros viduryje vėjas gali dingti kelioms dienoms."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Siaura žemės juosta: vienoje pusėje fjordas, kitoje Šiaurės jūra. Lygų vandenį ar dideles bangas renkiesi nekeisdamas nakvynės, todėl patogu skirtingo lygio kompanijoms. Ne visas fjordas atviras aitvarams, tad vietos mokykloje paklausk, kur startuoti."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Ramesnė to paties fjordo pusė: startas nuo žolės, lygus vanduo ir mažiau žmonių nei Hvide Sande. Tinka freestyle ir šuoliams, tik stebėk gylį, nes kai kur per seklu saugiai nukristi."
+    },
+    { "type": "heading", "text": "Rømø ir Fanø: paplūdimiai, į kuriuos įvažiuoji" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Milžiniškas potvynių paplūdimys iškart į šiaurę nuo Vokietijos sienos. Automobilį statai ant smėlio ir įrangą ruošiesi šalia jo. Prie kranto vanduo lygus ir seklus, toliau mažos ir vidutinės bangos. Vietos tiek, kad niekada nebūna ankšta."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Sala už 12 minučių keltu iš Esbjergo. Čia viską lemia potvyniai: per atoslūgį tarp smėlio seklumų lieka seklios lagūnos, per potvynį tai bangų paplūdimys. Pasižiūrėk potvynių lentelę ir nepalik automobilio arti jūros, nes kylantis vanduo jį pasieks."
+    },
+    { "type": "heading", "text": "Cold Hawaii: bangos" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Garsiausias bangų spotas Šiaurės Europoje. Pučiant vakarų vėjui bangos puikios, bet vanduo šaltas, o jūra reikli, tad atvažiuok tada, kai jau užtikrintai plauksi prieš vėją. Kiek piečiau esantis [Vorupør](/spot/vorupor) yra gera alternatyva, o [Hanstholm](/spot/hanstholm) skirtas stipriausiems šiaurės vakarų vėjams ir labai patyrusiems."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Viso regiono planas B. Kai Šiaurės jūra per didelė, važiuoji į šią seklią lagūną ir kaituoji lygiame vandenyje pučiant beveik bet kurios krypties vėjui. Dalis įlankos yra paukščių draustinis, kuriame aitvarai draudžiami, tad vietoje pasižiūrėk žemėlapį."
+    },
+    { "type": "heading", "text": "Kopenhaga ir rytai" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Miesto paplūdimys, į kurį atvažiuoji metro. Veikia tik pučiant rytų krypčių vėjams. Kai pučia iš vakarų, važiuok į [Sydvestpynten](/spot/amager-sydvestpynten) kitoje salos pusėje. Vasarą lagūnoje pilna besimaudančiųjų, tad geriau pavasaris ir ruduo."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Už valandos nuo Kopenhagos, šiaurinėje Zelandijos pakrantėje. Pučiant stipriam šiaurės vakarų vėjui čia kyla tikros bangos, ir nereikia važiuoti iki Jutlandijos. Silpnoji vieta yra parkavimas: daug kelių prie paplūdimio privatūs."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Pietinis Bornholmo galas su smulkiu baltu smėliu ir atvira Baltija. Tinka vėjai nuo pietryčių iki šiaurės vakarų, bet šiaurės vakarų vėjas gūsingas, nes ateina per pušyną. Nuo automobilių aikštelės eiti kelias minutes, tad daug daiktų nesiimk."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada važiuoti ir ką pasiimti" },
+    {
+      "type": "list",
+      "items": [
+        "**Balandis ir gegužė:** geras vėjas ir tušti paplūdimiai, bet labai šaltas vanduo. Imk 5/4 mm hidrokostiumą, batus ir gobtuvą.",
+        "**Birželis–rugpjūtis:** šilčiausias vanduo ir ilgi vakarai. Vėjas ne toks patikimas, tad pasiimk didžiausią savo aitvarą. Daugumai pakanka 4/3 mm hidrokostiumo.",
+        "**Rugsėjis ir spalis:** stiprus vėjas, o rugsėjį vanduo dar gana šiltas. Geriausias laikas bangoms.",
+        "**Aitvarai:** Šiaurės jūroje dažnai reikia 7 arba 9 m², o vasarą fjorde 12 m². Išsirinkti padės mūsų [aitvaro dydžio gidas](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Danijoje daug paukščių draustinių, ir kai kurie aitvarams uždaryti ištisus metus arba perėjimo metu. Paplūdimyje ieškok ženklų ir neplauk arti besiilsinčių paukščių ir ruonių."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Danijoje geriausia mokytis kaituoti?",
+          "answer": "Bork Havn spote prie Ringkøbing fjordo. Šimtus metrų seklu, o paplūdimyje yra mokykla. Pučiant rytų vėjams tinka ir [Øster Hurup](/spot/oster-hurup) Kategato pakrantėje."
+        },
+        {
+          "question": "Kas yra Cold Hawaii?",
+          "answer": "Šiaurės jūros pakrantės ruožas Jutlandijos šiaurės vakaruose, kur vienos geriausių bangų Šiaurės Europoje. Jo centras yra Klitmøller. Tai vieta patyrusiems kaiteriams, o ne pradedantiesiems."
+        },
+        {
+          "question": "Kada Danijoje kaitavimo sezonas?",
+          "answer": "Nuo balandžio iki spalio. Pavasarį ir rudenį vėjas stipriausias, o liepą ir rugpjūtį vanduo šilčiausias."
+        },
+        {
+          "question": "Kokios krypties vėjas geriausias vakarinėje Danijos pakrantėje?",
+          "answer": "Vakarų, pietvakarių ir šiaurės vakarų. Rytų vėjas Šiaurės jūros paplūdimiuose pučia nuo kranto, o tai pavojinga, tad tada važiuok į rytinę pakrantę."
+        },
+        {
+          "question": "Ar galima kaituoti netoli Kopenhagos?",
+          "answer": "Taip. Amager Strandpark veikia pučiant rytų vėjui, Sydvestpynten vakarų, o Hornbæk, esantis už valandos kelio, šiaurės vakarų."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Labākās kaitborda vietas attālinātam darbam",
+  "description": "Kur strādāt attālināti un pēc darba kaitot: Tarifa, El Médano, Keiptauna, El Gouna, Brazīlija un citas vietas. Laika starpība, vēja stundas, sezona un vējš reāllaikā.",
+  "imageAlt": "Sotavento lagūna Fuerteventurā, kaiti virs sekla tirkīzzila ūdens",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Labākie kaitborda spoti attālinātam darbam ir **Tarifa** un **El Médano** Spānijā, **El Gouna** Ēģiptē, **Keiptauna** Dienvidāfrikā un **Cumbuco** Brazīlijā. Visur tur var dzīvot tuvu ūdenim, atrast pieklājīgu internetu un kaitot pēc darba. Īsam ceļojumam no Centrāleiropas pietiek ar **Jastarnia** Polijā."
+    },
+    {
+      "type": "text",
+      "text": "Labs atvaļinājuma spots ne vienmēr ir labs spots darbam. Atvaļinājumā visu dienu gaidīt vēju ir normāli, bet ne tad, ja divos ir zvans. Tāpēc šeit skatījāmies uz citām lietām: laika joslu, stundām, kad pūš, un to, ko darīt, kad nepūš. Visus laikus zemāk salīdzinām ar Centrāleiropas laiku, kas ir Berlīnē, Parīzē un Varšavā."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Kas ir svarīgi, kad strādā" },
+    {
+      "type": "list",
+      "items": [
+        "**Laika josla:** uz rietumiem no sava biroja darbu beidz agrā pēcpusdienā, un labākais vējš vēl ir priekšā. Uz austrumiem darba diena beidzas vēlāk, ziemā bieži jau pēc saulrieta.",
+        "**Vēja stundas:** termiskais vējš nāk pēcpusdienā, un tas der tiem, kas strādā no rīta.",
+        "**Attālums līdz pludmalei:** ja spots ir desmit minūšu attālumā, vari izbraukt uz stundu. Ja tas ir stundas attālumā, brauksi nedēļas nogalēs.",
+        "**Internets:** prasi saimniekam ātruma testa rezultātu, nevis solījumu. Rezervei turi vietējo SIM karti vai eSIM.",
+        "**Uzturēšanās ilgums:** divas nedēļas ir minimums. Ja būs mazāk, brīvo laiku pavadīsi, gaidot vēju."
+      ]
+    },
+    { "type": "heading", "text": "Eiropa: bez vīzas un ar nelielu laika starpību" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Īsta pilsēta, kas dzīvo visu gadu, ar kopstrādes telpām, kafejnīcām un daudziem cilvēkiem, kuri strādā tāpat kā tu. Uz šo pludmali no vecpilsētas var aiziet kājām. **Laiks:** tāds pats kā Centrāleiropā. **Darbam vislabāk:** pavasarī un rudenī, jo vasarā ir pārpildīts un dārgi. Mīnuss ir Levante, kas var dienām pūst par stipru."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Neliela pilsēta ar pludmali centrā un lidostu apmēram desmit minūšu attālumā. Silts ir visu gadu, tāpēc tas ir viens no vienkāršākajiem veidiem, kā aizbēgt no ziemas. **Laiks:** stundu agrāk, tātad diena, kas Berlīnē beidzas 17.00, šeit beidzas 16.00. **Darbam vislabāk:** visu gadu, uzticamākais vējš ir vasarā. Jābūt patstāvīgam braucējam, jo te ir viļņi un akmeņi."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Tiem, kas pilsētas dzīves vietā grib mieru un ūdeni. Parasti dzīvo Costa Calma, kūrortā ar veikaliem un dzīvokļiem, bet nelielu naktsdzīvi. **Laiks:** stundu agrāk. **Darbam vislabāk:** no pavasara līdz rudenim. Lagūna ir atkarīga no paisuma, tāpēc iepriekš pārbaudi, kad tas iekrīt ārpus darba laika. Ja labāk patīk lielpilsēta, dzīvo Laspalmasā Grankanārijā un brauc uz [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barselona ar kaitu: vienā pusē kopstrādes telpas, lidosta un pilsēta, otrā 8 km pludmales. Termiskais vējš atnāk ap dienas vidu. **Laiks:** tāds pats kā Centrāleiropā. **Darbam vislabāk:** no marta līdz maijam. No jūnija līdz septembrim kaiti ir atļauti tikai nelielā zonā darbdienu pēcpusdienās un ar licenci."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Vienkāršākā izvēle, ja dzīvo Polijā: atbrauc ar vilcienu un vari palikt kaut vai tikai nedēļu. Vasarā ir gaišs līdz vēlam vakaram, tāpēc pēc darba pietiek laika pilnai sesijai. **Laiks:** tāds pats kā Centrāleiropā. **Darbam vislabāk:** jūnijā un septembrī. Jūlijā un augustā ir skaļi un pilns, un mobilais tīkls no pūļa kļūst lēns, tāpēc rezervē vietu ar kabeļa internetu."
+    },
+    { "type": "heading", "text": "Ziema saulē" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Labi organizēta kūrortpilsēta pie Sarkanās jūras ar gludu, siltu ūdeni, restorāniem un vietām, kur strādāt. Viss ir tuvu. **Laiks:** stundu vēlāk. **Darbam vislabāk:** pavasarī un rudenī. Ziemā dienas ir īsas un saule riet ap 17.00, tāpēc kaito pirms darba vai pusdienlaikā."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Keiptaunā ir viss, kas ir lielpilsētā, un sezonā pēcpusdienā un vakarā pūš stipri. Decembrī saule riet ap 20.00, tāpēc uz ūdens tiec pēc pilnas darba dienas. **Laiks:** Eiropas ziemā stundu vēlāk, vasarā tāds pats. **Darbam vislabāk:** no novembra līdz martam. Ūdens ir auksts, vējš bieži pārsniedz 25 mezglus, un mašīnā neko nevajag atstāt. Meklē naktsmītni ar rezerves elektroapgādi."
+    },
+    { "type": "heading", "text": "Tālāk uz rietumiem: darbs beidzas ap pusdienlaiku" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Ciems pie Fortalezas ar siltu ūdeni un vēju, kas sezonā pūš gandrīz katru dienu. **Laiks:** ziemā četras stundas agrāk, vasarā piecas. Ja strādā pēc Eiropas laika, sāc 4.00 vai 5.00 un agrā pēcpusdienā jau esi brīvs. **Darbam vislabāk:** no augusta līdz decembrim. Vakari ir klusi, tāpēc agri iet gulēt nav problēma. Saule visu gadu riet pirms 18.00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karību jūra ar labi attīstītu kaitborda vidi. Rīti parasti ir mierīgi, un vējš atnāk ap pusdienlaiku, tāpēc diena pati sadalās darbā un ūdenī. **Laiks:** ziemā piecas, vasarā sešas stundas agrāk nekā Centrāleiropā un tuvu Ņujorkas laikam. **Darbam vislabāk:** no decembra līdz martam un no jūnija līdz augustam. Elektrība mēdz pazust, tāpēc pajautā par ģeneratoru vai baterijām."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kā saplānot darba dienu" },
+    {
+      "type": "list",
+      "items": [
+        "**Vakarā apskaties stundu prognozi** un pārcel sapulces no vējainākajām stundām.",
+        "**Vienojies ar komandu par noteiktām stundām,** piemēram, no 8.00 līdz 14.00, un otru īsu bloku vakarā.",
+        "**Turi ekipējumu saliktu vai pa rokai.** Kaita piepumpēšana un pārģērbšanās aizņem pusstundu pirms un pusstundu pēc.",
+        "**Nekaito tieši pirms svarīga zvana.** Vējš var norimt, un atpakaļceļš pa pludmali kājām ir ilgāks, nekā šķiet.",
+        "**Nekad nekaito viens** tikai tāpēc, ka visi pārējie vēl strādā."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Darbam no ārzemēm ir arī juridiskā puse. Noskaidro pie darba devēja, vai drīksti strādāt no šīs valsts, un pirms ilgākas uzturēšanās uzzini par vīzām, nodokļiem un apdrošināšanu. Tūrista vīza ne vienmēr atļauj strādāt attālināti."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kurš kaitborda spots ir vislabākais digitālajiem nomadiem?",
+          "answer": "Eiropā tā ir Tarifa: vējš visu gadu, kopstrādes telpas un kaitotāju pilna pilsēta. Ārpus Eiropas no novembra līdz martam labākā izvēle ir Keiptauna."
+        },
+        {
+          "question": "Kur ziemā var strādāt attālināti un kaitot?",
+          "answer": "El Médano Tenerifē, Keiptaunā un Cabarete. Vairāk ideju ir mūsu ceļvedī par to, [kur kaitot ziemā](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Vai var kaitot pēc pilnas darba dienas?",
+          "answer": "Jā, ja saule riet vēlu vai esi uz rietumiem no sava biroja. Tas labi izdodas vasarā Tarifā un Jastarnia, no novembra līdz februārim Keiptaunā, kā arī Brazīlijā un Dominikānas Republikā, ja strādā pēc Eiropas laika."
+        },
+        {
+          "question": "Vai internets kaitborda vietās ir pietiekami labs videozvaniem?",
+          "answer": "Tādās pilsētās kā Tarifa, El Médano, El Gouna vai Keiptauna parasti jā, bet tas ir atkarīgs no konkrētā dzīvokļa. Pirms rezervēšanas palūdz ātruma testu un rezervei turi mobilos datus."
+        },
+        {
+          "question": "Uz cik ilgu laiku braukt?",
+          "answer": "Vismaz uz divām nedēļām, bet labāk uz mēnesi. Tad dažas dienas bez vēja ceļojumu nesabojā, un mēneša īre, rēķinot uz dienu, bieži ir daudz lētāka."
+        }
+      ]
+    }
+  ]
+}

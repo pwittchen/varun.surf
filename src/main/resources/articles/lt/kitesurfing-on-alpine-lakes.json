@@ -1,0 +1,152 @@
+{
+  "title": "Kaitavimas Alpių ežeruose: kelionė automobiliu iš Lenkijos",
+  "description": "Kaitavimo kelionė iš Lenkijos per Alpių ežerus: Traunsee, Achensee, Reschensee, Silvaplana, Komo, Gardos ir Santa Croce. Maršrutas, terminiai vėjai ir taisyklės.",
+  "imageAlt": "Aitvarai virš Silvaplanos ežero Engadino slėnyje, fone Alpės",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Geriausi Alpių ežerai kaitavimui yra **Silvaplana** Šveicarijoje ir **Reschensee**, **Komo ežeras**, **Gardos ežeras** bei **Santa Croce** Italijoje. Saulėtomis vasaros dienomis juose pučia terminis vėjas, kuris kasdien prasideda panašią valandą. Visus juos galima sujungti į vieną ratą iš Lenkijos: apie 2 700 km iš Katovicų ir atgal, geriausia per dvi savaites nuo birželio vidurio iki rugsėjo pradžios."
+    },
+    {
+      "type": "text",
+      "text": "Maršrutas prasideda nuo Nezyderio ežero, kuris yra ne Alpėse, bet puikiai padalija kelią. Šie ežerai skirti savarankiškiems kaiteriams: vanduo šaltas ir gilus, vietos startui mažai, o kai kur prašoma licencijos. Jei dar mokaisi, lik Podersdorfe arba pakeliui pasiimk pamokų."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Prognozių modeliai siauruose slėniuose terminio vėjo dažnai nemato. Saulėtą dieną Silvaplanoje gali būti 20 mazgų, nors prognozė rodo 6. Mūsų gide paaiškinta, [kaip skaityti vėjo prognozę](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Maršrutas trumpai" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katovicai – Podersdorf:** 440 km, apie 5 valandas. Iš Vroclavo 580 km, iš Varšuvos 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, apie 3,5 valandos.",
+        "**Traunsee – Achensee:** 230 km, apie 3 valandas.",
+        "**Achensee – Reschensee:** 160 km, apie 2 valandas.",
+        "**Reschensee – Silvaplana:** 100 km, apie 1,5 valandos per Engadiną.",
+        "**Silvaplana – Colico prie Komo ežero:** 70 km, apie 1,5 valandos per Malojos perėją.",
+        "**Colico – Campione prie Gardos ežero:** 190 km, apie 3 valandas.",
+        "**Campione – Santa Croce:** 190 km, kiek daugiau nei 3 valandos.",
+        "**Santa Croce – Katovicai:** 970 km, apie 11 valandų. Padalyk kelią į dvi dalis ir vėl sustok Podersdorfe, iki kurio 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Laikas nurodytas be sustojimų ir spūsčių, o vasaros šeštadieniais Alpių keliai užsikimšę. Stenkis važiuoti ryte: daugumoje šių ežerų terminis vėjas prasideda apie vidurdienį, tad gali persikelti prie kito ežero ir dar tą pačią dieną paplaukioti."
+    },
+    { "type": "heading", "text": "Pakeliui: Austrija" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Pirmas sustojimas ir geras apšilimas. Nezyderio ežeras seklus ir veikia pučiant šiaurės bei šiaurės vakarų vėjams, kuriuos atneša orų frontai, o ne termika. Sezono metu už įėjimą į paplūdimį reikia mokėti. Jei kelią nori pertraukti dar anksčiau, Čekijos pietuose yra [Nové Mlýny](/spot/nove-mlyny)."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Gražus ežeras su starto pieva Rindbache, netoli Ebensee. Terminis vėjas silpnas, dažniausiai 10–15 mazgų, ir po pietų nurimsta, tad tai sustojimas foilininkams ir dideliems aitvarams. Gilu iškart prie kranto: prieš vėją reikia plaukti nuo pat pirmų metrų."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Didžiausias Tirolio ežeras, įspraustas tarp dviejų kalnų virtinių. Prieš lipdamas į vandenį nusipirk leidimą vietos turizmo biure ir startuok tik pažymėtose zonose. Kai pučia pietinis fenas, lik krante: per kelias sekundes vėjas gali šoktelėti nuo 10 iki 50 mazgų."
+    },
+    { "type": "heading", "text": "Aukštikalnių ežerai: Reschensee ir Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Ežeras 1 500 m aukštyje, garsus iš vandens kyšančiu bažnyčios bokštu. Pietų terminis vėjas stiprus ir pastovus. Startuoti galima tik iš klubo pievos, turint dienos bilietą ir lygio įrodymą, pavyzdžiui, IKO arba VDWS kortelę. Jei kortelės neturi, mokykloje gali atlikti mokamą patikrinimą."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Kaiteris šoka Silvaplanos ežero kaitavimo paplūdimyje",
+      "text": "Kelionės vinis. Saulėtą dieną Malojos vėjas prasideda apie vidurdienį, o po pietų pučia 20–25 mazgų stiprumu. Ežeras yra 1 800 m aukštyje, kur oras retesnis, todėl imk vienu dydžiu didesnį aitvarą nei prie jūros. Reikia licencijos, kaitavimą apimančio civilinės atsakomybės draudimo ir mokamo kaitavimo paplūdimio leidimo."
+    },
+    { "type": "heading", "text": "Šiltieji ežerai: Italija" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Po Engadino staiga pasijunti lyg tikrose vasaros atostogose: šiltesnis vanduo, palmės ir geras maistas. Pietų vėjas Breva prasideda apie vidurdienį ir dažnai trunka iki vakaro. Startuok tik aitvarams skirtose vietose. Kai po audros ateina stiprus šiaurys, padaryk pertrauką. Kitame krante esančiame [Domaso](/spot/domaso-lago-di-como) daugiau mokyklų ir nakvynės vietų."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Vėjuočiausia Gardos ežero vieta, kur per dieną pučia du vėjai: nuo aušros stiprus šiaurinis Peler, o po pietų švelnesnė pietinė Ora. Čia ir daugiausia popierių: klubo narystė, licencija, draudimas ir medicininė pažyma. Parašyk klubui dar prieš išvykdamas. Jei dienai ar dviem to per daug, praleisk Gardą ir važiuok tiesiai į Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Gera pabaiga, netoli kelio namo. Pietų terminis vėjas pučia maždaug nuo vidurdienio iki vakaro, o mokyklos, kempingas ir paplūdimys Farra d'Alpago miestelyje palengvina gyvenimą. Tai draugiškiausias ežeras alpinėje kelionės dalyje. Laikykis atokiau nuo besimaudančiųjų ir saugokis popietinių audrų."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiek dienų reikia" },
+    {
+      "type": "list",
+      "items": [
+        "**Dvi savaitės:** visas ratas. Trys naktys Silvaplanoje, trys prie Komo ežero, dvi Santa Croce, o kitur po vieną ar dvi naktis.",
+        "**Dešimt dienų:** praleisk Traunsee ir Gardos ežerą.",
+        "**Savaitė:** Podersdorf, Reschensee ir Silvaplana, tada atgal tuo pačiu keliu.",
+        "**Ilgasis savaitgalis:** tik Podersdorf. Trims dienoms Alpės per toli."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nerezervuok visko iš anksto. Terminiam vėjui reikia saulės, tad jei Engadine žada lietų, į Italiją išvažiuok diena anksčiau."
+    },
+    { "type": "heading", "text": "Ką pasiruošti" },
+    {
+      "type": "list",
+      "items": [
+        "**Licencija:** IKO arba VDWS kortelė. Be jos Silvaplanoje, Reschensee ar Campione tavęs gali neįleisti į vandenį.",
+        "**Draudimas:** civilinės atsakomybės, kuriame įrašytas kaitavimas ir kuris galioja Šveicarijoje bei Italijoje, su patvirtinimu anglų arba vokiečių kalba.",
+        "**Hidrokostiumas:** 5/4 mm Silvaplanai ir Reschensee, kur vanduo šaltas ir vasarą, o Italijos ežerams liepą ir rugpjūtį 3/2 arba 4/3 mm.",
+        "**Aitvarai:** maždaug 75 kg sveriančiam kaiteriui daugumai dienų pakaks 9 ir 12 m². Silpnesnio vėjo dienas išgelbės foilas arba 15 m².",
+        "**Keliai:** Čekijos ir Austrijos vinjetes pirk internetu. Austrijos vinjetė dabar tik skaitmeninė. Italijoje už greitkelius mokama pagal atstumą. Šis maršrutas neina Šveicarijos greitkeliais, tad šveicariškos vinjetės nereikia.",
+        "**Nakvynė:** nakvoti autobusiuke ne kempinge prie ežerų daug kur draudžiama. Liepą ir rugpjūtį kempingus rezervuok kelias dienas iš anksto."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Taisyklės ir kainos keičiasi kas sezoną. Prieš išvykdamas pasitikrink kiekvieno ežero vietos klubo arba mokyklos svetainę."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kuris Alpių ežeras geriausias kaitavimui?",
+          "answer": "Silvaplana Šveicarijoje. Saulėtomis dienomis nuo birželio iki rugsėjo beveik kiekvieną popietę čia pučia stiprus ir pastovus terminis vėjas, o kaitavimo paplūdimys gerai sutvarkytas. Tik vanduo šaltas ir reikia licencijos."
+        },
+        {
+          "question": "Kada geriausia važiuoti kaituoti į Alpes?",
+          "answer": "Nuo birželio vidurio iki rugsėjo pradžios, kai terminiai vėjai veikia geriausiai. Birželį ir rugsėjo pradžioje žmonių mažiau nei liepą ir rugpjūtį."
+        },
+        {
+          "question": "Ar Alpių ežerai tinka pradedantiesiems?",
+          "answer": "Dažniausiai ne. Vanduo gilus ir šaltas, o starto vietos mažos. Mokytis rinkis Podersdorfą prie Nezyderio ežero, kur seklu, arba mokyklą Santa Croce ar prie Komo ežero."
+        },
+        {
+          "question": "Ar Alpių ežeruose kaitavimui reikia licencijos?",
+          "answer": "Daug kur taip. Silvaplanoje, Reschensee ir Campione prie Gardos ežero prašoma lygio įrodymo, paprastai IKO arba VDWS kortelės, o Achensee ežere reikia nusipirkti vietinį leidimą. Pasiimk ir draudimo patvirtinimą."
+        },
+        {
+          "question": "Kaip toli nuo Lenkijos iki Silvaplanos?",
+          "answer": "Nuo Katovicų mūsų maršrutu per Austriją ir Reschensee yra apie 1 250 km, tad planuok bent vieną nakvynę pakeliui."
+        },
+        {
+          "question": "Kodėl prognozė nerodo vėjo, nors ežere pučia?",
+          "answer": "Šių ežerų vėjas terminis: saulė įšildo slėnį ir oras pradeda judėti. Globalūs modeliai reljefą mato per grubiai, kad tai parodytų. Žiūrėk į saulę ir debesis, gyvą stotelę ir klausk vietinių."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Silvaplanos nuotraukos: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), ir [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), pakeistas dydis.*"
+    }
+  ]
+}

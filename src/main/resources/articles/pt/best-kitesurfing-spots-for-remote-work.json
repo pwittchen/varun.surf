@@ -1,0 +1,119 @@
+{
+  "title": "Os melhores spots de kitesurf para trabalho remoto",
+  "description": "Onde trabalhar à distância e fazer kitesurf depois: Tarifa, El Médano, Cidade do Cabo, El Gouna, Brasil e mais, com fusos horários, horas de vento e épocas.",
+  "imageAlt": "A lagoa de Sotavento, em Fuerteventura, com kites sobre água turquesa pouco profunda",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Os melhores spots de kitesurf para trabalho remoto são **Tarifa** e **El Médano**, em Espanha, **El Gouna**, no Egito, **Cidade do Cabo**, na África do Sul, e **Cumbuco**, no Brasil. Em todos podes viver perto da água, encontrar uma ligação à internet decente e velejar depois do trabalho. Para uma viagem curta a partir da Europa Central, **Jastarnia**, na Polónia, chega bem."
+    },
+    {
+      "type": "text",
+      "text": "Um bom spot para férias nem sempre é um bom spot para trabalhar. Nas férias não faz mal esperar o dia todo pelo vento, mas a coisa muda quando tens uma chamada às duas. Por isso, aqui olhámos para outras coisas: o fuso horário, as horas a que sopra e o que há para fazer quando não sopra. Todas as horas em baixo são comparadas com a hora da Europa Central, a de Berlim, Paris e Varsóvia."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "O que importa quando trabalhas" },
+    {
+      "type": "list",
+      "items": [
+        "**Fuso horário:** a oeste do teu escritório acabas o trabalho ao início da tarde e tens o melhor vento pela frente. A leste, o dia de trabalho acaba mais tarde, no inverno muitas vezes depois do pôr do sol.",
+        "**Horas de vento:** o vento térmico entra à tarde, o que é bom para quem trabalha de manhã.",
+        "**Distância à praia:** se o spot fica a dez minutos, podes velejar uma hora. Se fica a uma hora, só lá vais ao fim de semana.",
+        "**Internet:** pede ao anfitrião o resultado de um teste de velocidade, não uma promessa. Tem um cartão SIM local ou um eSIM de reserva.",
+        "**Duração da estadia:** duas semanas são o mínimo. Com menos, passas o tempo livre à espera do vento."
+      ]
+    },
+    { "type": "heading", "text": "Europa: sem visto e com pouca diferença horária" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Uma cidade a sério, com vida todo o ano, espaços de coworking, cafés e muita gente que trabalha como tu. Esta praia fica a uma distância a pé do centro histórico. **Hora:** a mesma da Europa Central. **Melhor para trabalhar:** primavera e outono, porque o verão é caro e cheio de gente. O lado mau é o Levante, que pode soprar forte demais durante dias."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Uma terra pequena com a praia no centro e um aeroporto a cerca de dez minutos. Está calor todo o ano, por isso é uma das formas mais fáceis de fugir ao inverno. **Hora:** menos uma hora, ou seja, um dia que acaba às 17:00 em Berlim acaba aqui às 16:00. **Melhor para trabalhar:** todo o ano, com o vento mais fiável no verão. Tens de ser um rider autónomo, porque há ondas e rochas."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Para quem prefere sossego e água à vida de cidade. As pessoas ficam em Costa Calma, uma zona turística com lojas e apartamentos mas pouca vida noturna. **Hora:** menos uma hora. **Melhor para trabalhar:** da primavera ao outono. A lagoa depende da maré, por isso vê com antecedência quando é que ela calha fora do teu horário de trabalho. Se preferes uma cidade grande, vive em Las Palmas, na Gran Canaria, e vai de carro até [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona com um kite: coworkings, aeroporto e cidade de um lado, 8 km de praia do outro. O vento térmico chega por volta do meio-dia. **Hora:** a mesma da Europa Central. **Melhor para trabalhar:** de março a maio. De junho a setembro o kite só é permitido numa zona pequena, nas tardes dos dias úteis e com licença."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "A opção mais fácil se vives na Polónia: chegas de comboio e podes ficar só uma semana. No verão há luz até tarde, por isso dá para uma sessão completa depois do trabalho. **Hora:** a mesma da Europa Central. **Melhor para trabalhar:** junho e setembro. Em julho e agosto há barulho, está tudo cheio e a rede móvel fica lenta com tanta gente, por isso reserva um alojamento com ligação por cabo."
+    },
+    { "type": "heading", "text": "Inverno ao sol" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Uma estância bem organizada no mar Vermelho, com água lisa e quente, restaurantes e sítios para trabalhar. Fica tudo perto. **Hora:** mais uma hora. **Melhor para trabalhar:** primavera e outono. No inverno os dias são curtos e o sol põe-se por volta das 17:00, por isso veleja antes do trabalho ou à hora de almoço."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "A Cidade do Cabo tem tudo o que uma grande cidade tem e, na época, vento forte à tarde e ao fim do dia. Em dezembro o sol põe-se por volta das 20:00, por isso velejas depois de um dia inteiro de trabalho. **Hora:** mais uma hora no inverno europeu, a mesma no verão. **Melhor para trabalhar:** de novembro a março. A água é fria, o vento passa muitas vezes dos 25 nós e não deves deixar nada no carro. Pergunta por alojamento com energia de reserva."
+    },
+    { "type": "heading", "text": "Mais a oeste: acabar o trabalho à hora de almoço" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Uma aldeia perto de Fortaleza, com água quente e vento quase todos os dias na época. **Hora:** menos quatro horas no inverno, menos cinco no verão. Se mantiveres o horário europeu, começas às 4:00 ou 5:00 e estás livre ao início da tarde. **Melhor para trabalhar:** de agosto a dezembro. As noites são calmas, por isso deitares-te cedo não é problema. O sol põe-se antes das 18:00 todo o ano."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "As Caraíbas com uma cena de kite bem desenvolvida. As manhãs costumam ser calmas e o vento chega por volta do meio-dia, por isso o dia divide-se sozinho entre trabalho e água. **Hora:** menos cinco horas do que na Europa Central no inverno, menos seis no verão, e perto da hora de Nova Iorque. **Melhor para trabalhar:** de dezembro a março e de junho a agosto. Há cortes de luz, por isso pergunta se têm gerador ou baterias."
+    },
+    { "type": "heading", "text": "Comparação" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Como planear um dia de trabalho" },
+    {
+      "type": "list",
+      "items": [
+        "**Vê a previsão hora a hora na noite anterior** e tira as reuniões das horas de mais vento.",
+        "**Combina horas fixas com a tua equipa,** por exemplo das 8:00 às 14:00, e um segundo bloco curto à noite.",
+        "**Deixa o material montado ou à mão.** Encher o kite e mudar de roupa leva meia hora para cada lado.",
+        "**Não velejes mesmo antes de uma chamada importante.** O vento pode cair, e voltar a pé pela praia demora mais do que pensas.",
+        "**Nunca velejes sozinho** só porque os outros ainda estão a trabalhar."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Trabalhar a partir do estrangeiro tem um lado legal. Confirma com a tua empresa se podes trabalhar a partir desse país e informa-te sobre vistos, impostos e seguro antes de uma estadia mais longa. Um visto de turista nem sempre permite trabalho remoto."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual é o melhor spot de kitesurf para nómadas digitais?",
+          "answer": "Na Europa é Tarifa: vento todo o ano, coworkings e uma cidade cheia de kitesurfistas. Fora da Europa, a Cidade do Cabo é a melhor escolha de novembro a março."
+        },
+        {
+          "question": "Onde se pode trabalhar à distância e fazer kitesurf no inverno?",
+          "answer": "Em El Médano, em Tenerife, na Cidade do Cabo e em Cabarete. Há mais ideias no nosso guia sobre [onde fazer kitesurf no inverno](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Dá para fazer kitesurf depois de um dia inteiro de trabalho?",
+          "answer": "Sim, se o sol se puser tarde ou se estiveres a oeste do teu escritório. Funciona bem em Tarifa e Jastarnia no verão, na Cidade do Cabo de novembro a fevereiro, e no Brasil e na República Dominicana se mantiveres o horário europeu."
+        },
+        {
+          "question": "A internet nos spots de kite é boa o suficiente para videochamadas?",
+          "answer": "Em sítios como Tarifa, El Médano, El Gouna ou Cidade do Cabo, normalmente sim, mas depende do apartamento. Pede um teste de velocidade antes de reservares e tem dados móveis de reserva."
+        },
+        {
+          "question": "Quanto tempo se deve ficar?",
+          "answer": "Pelo menos duas semanas e, de preferência, um mês. Assim, alguns dias sem vento não estragam a viagem, e a renda mensal sai muitas vezes bem mais barata por dia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfing na jeziorach alpejskich: roadtrip z Polski",
+  "description": "Roadtrip z kajtem z Polski przez alpejskie jeziora: Traunsee, Achensee, Reschensee, Silvaplana, Como, Garda i Santa Croce. Trasa, dystanse, termika i zasady na spotach.",
+  "imageAlt": "Latawce nad jeziorem Silvaplana w dolinie Engadyny, w tle Alpy",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najlepsze alpejskie jeziora na kitesurfing to **Silvaplana** w Szwajcarii oraz **Reschensee**, **Como**, **Garda** i **Santa Croce** we Włoszech. W słoneczne letnie dni działa na nich termika, która zaczyna wiać codziennie o podobnej porze. Da się je połączyć w jedną pętlę z Polski: z Katowic i z powrotem to około 2700 km, najlepiej w dwa tygodnie, między połową czerwca a początkiem września."
+    },
+    {
+      "type": "text",
+      "text": "Trasa zaczyna się nad Jeziorem Nezyderskim, które nie leży w Alpach, ale dobrze dzieli drogę. To jeziora dla osób pływających samodzielnie: woda jest zimna i głęboka, miejsca do startu jest mało, a na kilku z nich trzeba mieć licencję. Jeśli dopiero się uczysz, zostań w Podersdorfie albo weź lekcje po drodze."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Modele pogodowe często nie widzą termiki w wąskich dolinach. W słoneczny dzień na Silvaplanie może wiać 20 węzłów, gdy prognoza pokazuje 6. W poradniku wyjaśniamy, [jak czytać prognozę wiatru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Trasa w skrócie" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, około 5 godzin. Z Wrocławia 580 km, z Warszawy 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, około 3,5 godziny.",
+        "**Traunsee – Achensee:** 230 km, około 3 godzin.",
+        "**Achensee – Reschensee:** 160 km, około 2 godzin.",
+        "**Reschensee – Silvaplana:** 100 km, około 1,5 godziny przez Engadynę.",
+        "**Silvaplana – Colico nad Como:** 70 km, około 1,5 godziny przez przełęcz Maloja.",
+        "**Colico – Campione nad Gardą:** 190 km, około 3 godzin.",
+        "**Campione – Santa Croce:** 190 km, trochę ponad 3 godziny.",
+        "**Santa Croce – Katowice:** 970 km, około 11 godzin. Podziel to na dwa dni i zatrzymaj się znowu w Podersdorfie, do którego jest 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Czasy nie obejmują postojów i korków, a w letnie soboty alpejskie drogi stoją. Jedź rano: na większości tych jezior termika rusza koło południa, więc możesz zmienić jezioro i jeszcze tego samego dnia popływać."
+    },
+    { "type": "heading", "text": "Po drodze: Austria" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Pierwszy przystanek i dobra rozgrzewka. Jezioro Nezyderskie jest płytkie i działa przy wietrze z północy i północnego zachodu, który przynoszą fronty, a nie termika. W sezonie za wejście na plażę się płaci. Jeśli chcesz zrobić przerwę jeszcze wcześniej, na południu Czech są [Nové Mlýny](/spot/nove-mlyny)."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Piękne jezioro z łąką do startu w Rindbach koło Ebensee. Termika jest słaba, zwykle 10–15 węzłów, i kończy się po południu, więc to przystanek na foila i duże latawce. Dno opada od razu, dlatego od pierwszych metrów trzeba płynąć pod wiatr."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Największe jezioro Tyrolu, wciśnięte między dwa pasma gór. Zanim wejdziesz na wodę, kup licencję w miejscowym biurze turystycznym. Startuj tylko w wyznaczonych strefach. Gdy z południa wieje fen, zostań na brzegu: w kilka sekund potrafi skoczyć z 10 do 50 węzłów."
+    },
+    { "type": "heading", "text": "Wysokie jeziora: Reschensee i Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Jezioro na wysokości 1500 m, znane z kościelnej wieży wystającej z wody. Południowa termika jest tu mocna i równa. Startować wolno tylko z klubowej łąki, z biletem dziennym i potwierdzeniem umiejętności, na przykład kartą IKO lub VDWS. Jeśli nie masz karty, możesz zdać płatny sprawdzian w szkole."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Kitesurfer w skoku przy plaży dla kajtów nad jeziorem Silvaplana",
+      "text": "Najlepszy punkt wyjazdu. W słoneczny dzień wiatr Maloja rusza koło południa, a po południu wieje 20–25 węzłów. Jezioro leży na wysokości 1800 m, gdzie powietrze jest rzadsze, więc weź latawiec o rozmiar większy niż nad morzem. Potrzebujesz licencji, ubezpieczenia OC obejmującego kitesurfing i płatnego wstępu na plażę dla kajtów."
+    },
+    { "type": "heading", "text": "Ciepłe jeziora: Włochy" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Po Engadynie nagle robią się prawdziwe wakacje: cieplejsza woda, palmy i dobre jedzenie. Południowa Breva rusza koło południa i często wieje do wieczora. Startuj tylko w miejscach przeznaczonych dla kajtów. Gdy po burzy przychodzi mocny wiatr z północy, zrób sobie przerwę. Na drugim brzegu leży [Domaso](/spot/domaso-lago-di-como), gdzie jest więcej szkół i noclegów."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Najbardziej wietrzne miejsce nad Gardą, z dwoma wiatrami dziennie: od świtu mocny, północny Peler, a po południu łagodniejsza, południowa Ora. Formalności też jest tu najwięcej: członkostwo w klubie, licencja, ubezpieczenie i zaświadczenie lekarskie. Napisz do klubu przed wyjazdem. Jeśli na dzień lub dwa to za dużo zachodu, odpuść Gardę i jedź prosto nad Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Dobre zakończenie, blisko drogi do domu. Południowa termika wieje mniej więcej od południa do wieczora, a szkoły, kemping i plaża w Farra d'Alpago ułatwiają życie. To najbardziej przyjazne jezioro w alpejskiej części trasy. Trzymaj się z dala od kąpiących się i uważaj na popołudniowe burze."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Ile dni potrzebujesz" },
+    {
+      "type": "list",
+      "items": [
+        "**Dwa tygodnie:** cała pętla. Trzy noce nad Silvaplaną, trzy nad Como, dwie nad Santa Croce, a reszta to przystanki na jedną lub dwie noce.",
+        "**Dziesięć dni:** pomiń Traunsee i Gardę.",
+        "**Tydzień:** Podersdorf, Reschensee i Silvaplana, a potem powrót tą samą drogą.",
+        "**Długi weekend:** tylko Podersdorf. Na trzy dni w Alpy jest za daleko."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nie rezerwuj wszystkiego z góry. Termika potrzebuje słońca, więc gdy do Engadyny idzie deszcz, przenieś się do Włoch dzień wcześniej."
+    },
+    { "type": "heading", "text": "Co przygotować" },
+    {
+      "type": "list",
+      "items": [
+        "**Licencja:** karta IKO lub VDWS. Bez niej na Silvaplanie, Reschensee i w Campione możesz nie wejść na wodę.",
+        "**Ubezpieczenie:** OC, w którym wprost wymieniono kitesurfing, ważne w Szwajcarii i we Włoszech, z potwierdzeniem po angielsku lub niemiecku.",
+        "**Pianka:** 5/4 mm na Silvaplanę i Reschensee, gdzie woda jest zimna nawet latem, a na włoskie jeziora w lipcu i sierpniu 3/2 albo 4/3 mm.",
+        "**Latawce:** przy wadze około 75 kg na większość dni wystarczą 9 i 12 m². Słabsze dni uratuje foil albo 15 m².",
+        "**Drogi:** winiety czeską i austriacką kup przez internet. Austriacka jest już tylko cyfrowa. We Włoszech płaci się na bramkach. Ta trasa nie prowadzi szwajcarskimi autostradami, więc szwajcarskiej winiety nie potrzebujesz.",
+        "**Noclegi:** spanie w vanie na dziko jest w wielu miejscach nad jeziorami zabronione. W lipcu i sierpniu rezerwuj kempingi kilka dni wcześniej."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Zasady i ceny zmieniają się co sezon. Przed wyjazdem sprawdź dla każdego jeziora stronę lokalnego klubu albo szkoły."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Które alpejskie jezioro jest najlepsze na kitesurfing?",
+          "answer": "Silvaplana w Szwajcarii. W słoneczne dni od czerwca do września prawie każdego popołudnia działa tam mocna i równa termika, a plaża dla kajtów jest dobrze zorganizowana. Woda jest jednak zimna i trzeba mieć licencję."
+        },
+        {
+          "question": "Kiedy najlepiej jechać z kajtem w Alpy?",
+          "answer": "Od połowy czerwca do początku września, bo wtedy termika działa najlepiej. W czerwcu i na początku września jest luźniej niż w lipcu i sierpniu."
+        },
+        {
+          "question": "Czy alpejskie jeziora nadają się dla początkujących?",
+          "answer": "Przeważnie nie. Woda jest głęboka i zimna, a miejsca do startu małe. Do nauki wybierz Podersdorf nad Jeziorem Nezyderskim, gdzie jest płytko, albo szkołę nad Santa Croce lub Como."
+        },
+        {
+          "question": "Czy na alpejskich jeziorach trzeba mieć licencję kitesurfingową?",
+          "answer": "Na wielu tak. Na Silvaplanie, Reschensee i w Campione nad Gardą trzeba potwierdzić umiejętności, zwykle kartą IKO lub VDWS, a na Achensee kupić lokalne pozwolenie. Weź też potwierdzenie ubezpieczenia."
+        },
+        {
+          "question": "Jak daleko jest z Polski nad Silvaplanę?",
+          "answer": "Z Katowic około 1250 km naszą trasą przez Austrię i Reschensee, więc zaplanuj po drodze co najmniej jeden nocleg."
+        },
+        {
+          "question": "Dlaczego prognoza nie pokazuje wiatru, a na jeziorze wieje?",
+          "answer": "Bo na tych jeziorach wieje termika: słońce nagrzewa dolinę i powietrze zaczyna się ruszać. Modele globalne widzą teren zbyt ogólnie, żeby to pokazać. Patrz na słońce i chmury, na stację na żywo i pytaj miejscowych."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Zdjęcia Silvaplany: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), i [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), zmniejszone.*"
+    }
+  ]
+}

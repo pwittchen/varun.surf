@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfing på alpesøer: en roadtrip fra Polen",
+  "description": "En roadtrip med kiten fra Polen til Alpernes søer: Traunsee, Achensee, Reschensee, Silvaplana, Comosøen, Gardasøen og Santa Croce. Med rute, termik og regler.",
+  "imageAlt": "Kites over Silvaplanasøen i Engadin med Alperne i baggrunden",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De bedste alpesøer til kitesurfing er **Silvaplana** i Schweiz og **Reschensee**, **Comosøen**, **Gardasøen** og **Santa Croce** i Italien. På solrige sommerdage har de termisk vind, der starter omtrent på samme tid hver dag. Fra Polen kan du samle dem i én rundtur: omkring 2.700 km fra Katowice og tilbage, og den tager du bedst på to uger mellem midten af juni og starten af september."
+    },
+    {
+      "type": "text",
+      "text": "Ruten herunder begynder ved Neusiedler See, som ikke ligger i Alperne, men deler køreturen godt op. Det er søer for selvstændige kitere: vandet er koldt og dybt, der er lidt plads til at starte, og flere af dem kræver licens. Er du stadig ved at lære det, så bliv i Podersdorf, eller tag undervisning undervejs."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Vejrmodellerne ser ofte ikke termisk vind i smalle dale. På en solrig dag kan der være 20 knob ved Silvaplana, mens udsigten viser 6. Vores guide forklarer, [hvordan du læser en vindudsigt](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Ruten kort fortalt" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, omkring 5 timer. Fra Wrocław er der 580 km, fra Warszawa 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, omkring 3,5 timer.",
+        "**Traunsee – Achensee:** 230 km, omkring 3 timer.",
+        "**Achensee – Reschensee:** 160 km, omkring 2 timer.",
+        "**Reschensee – Silvaplana:** 100 km, omkring 1,5 time gennem Engadin.",
+        "**Silvaplana – Colico ved Comosøen:** 70 km, omkring 1,5 time over Malojapasset.",
+        "**Colico – Campione ved Gardasøen:** 190 km, omkring 3 timer.",
+        "**Campione – Santa Croce:** 190 km, lidt over 3 timer.",
+        "**Santa Croce – Katowice:** 970 km, omkring 11 timer. Del turen i to, og gør holdt i Podersdorf igen. Dertil er der 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tiderne er uden pauser og trafik, og på sommerlørdage er der kø på alpevejene. Kør helst om formiddagen: termikken starter ved middagstid på de fleste af søerne, så du kan skifte sø og stadig nå på vandet samme dag."
+    },
+    { "type": "heading", "text": "På vejen: Østrig" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Det første stop og en god opvarmning. Neusiedler See er lavvandet og fungerer i nordlig og nordvestlig vind, der kommer med fronter og ikke med termik. I sæsonen betaler du entré til stranden. Vil du holde pause endnu tidligere, er der [Nové Mlýny](/spot/nove-mlyny) i det sydlige Tjekkiet."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "En smuk sø med en starteng i Rindbach tæt på Ebensee. Termikken er let, som regel 10 til 15 knob, og slutter om eftermiddagen, så det er et stop for foilere og store kites. Bunden forsvinder med det samme: du skal kunne holde højde fra de første meter."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Tyrols største sø, klemt inde mellem to bjergkæder. Køb en licens på det lokale turistkontor, før du går på vandet, og start kun i de markerede zoner. Når den sydlige føhn blæser, skal du blive på land: den kan springe fra 10 til 50 knob på få sekunder."
+    },
+    { "type": "heading", "text": "De høje søer: Reschensee og Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "En sø i 1.500 meters højde, kendt for kirketårnet, der stikker op af vandet. Den sydlige termik er kraftig og stabil. Du må kun starte fra klubbens eng, med dagskort og bevis for dit niveau, for eksempel et IKO- eller VDWS-kort. Har du ikke et kort, kan du mod betaling tage en prøve hos skolen."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "En kitesurfer hopper ved kitestranden på Silvaplanasøen",
+      "text": "Turens højdepunkt. På en solrig dag starter Malojavinden ved middagstid og blæser med 20 til 25 knob om eftermiddagen. Søen ligger i 1.800 meters højde, hvor luften er tyndere, så tag en kite, der er en størrelse større end ved havet. Du skal have licens, en ansvarsforsikring, der dækker kitesurfing, og et betalt kort til kitestranden."
+    },
+    { "type": "heading", "text": "De varme søer: Italien" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Efter Engadin føles det pludselig som en rigtig sommerferie: varmere vand, palmer og god mad. Den sydlige Breva starter omkring middag og holder ofte til om aftenen. Start kun de steder, der er beregnet til kites. Kommer der kraftig nordenvind efter et tordenvejr, så hold en pause. På den anden bred har [Domaso](/spot/domaso-lago-di-como) flere skoler og steder at bo."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Det mest blæsende sted ved Gardasøen, med to vinde om dagen: den kraftige nordlige Peler fra daggry og den blidere sydlige Ora om eftermiddagen. Det er også det stop, der kræver mest papirarbejde: medlemskab af klubben, licens, forsikring og lægeattest. Skriv til klubben, før du tager afsted. Er det for meget for en dag eller to, så spring Gardasøen over, og kør direkte til Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "En god afslutning, tæt på vejen hjem. Den sydlige termik blæser fra omkring middag til aften, og skolerne, campingpladsen og stranden i Farra d'Alpago gør det hele nemt. Det er den venligste sø på alpedelen af turen. Hold afstand til badende, og hold øje med tordenvejr om eftermiddagen."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Hvor mange dage skal du bruge?" },
+    {
+      "type": "list",
+      "items": [
+        "**To uger:** hele rundturen. Tre nætter i Silvaplana, tre ved Comosøen, to i Santa Croce og resten som stop på en eller to nætter.",
+        "**Ti dage:** spring Traunsee og Gardasøen over.",
+        "**En uge:** Podersdorf, Reschensee og Silvaplana, og så samme vej tilbage.",
+        "**En forlænget weekend:** kun Podersdorf. Alperne ligger for langt væk til tre dage."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Lad være med at booke alt på forhånd. Termikken kræver sol, så hvis der er regn på vej til Engadin, kører du bare videre til Italien en dag før."
+    },
+    { "type": "heading", "text": "Hvad du skal have klar" },
+    {
+      "type": "list",
+      "items": [
+        "**Licens:** et IKO- eller VDWS-kort. Uden det kan du blive afvist ved Silvaplana, Reschensee eller Campione.",
+        "**Forsikring:** en ansvarsforsikring, der nævner kitesurfing og dækker i Schweiz og Italien, med en bekræftelse på engelsk eller tysk.",
+        "**Våddragt:** 5/4 mm til Silvaplana og Reschensee, hvor vandet er koldt også om sommeren, og 3/2 eller 4/3 mm til de italienske søer i juli og august.",
+        "**Kites:** 9 og 12 m² rækker de fleste dage for en kiter på omkring 75 kg. En foil eller en 15 m² redder dagene med mindre vind.",
+        "**Veje:** køb den tjekkiske og den østrigske vignet online. Den østrigske fås nu kun digitalt. I Italien betaler du vejafgift på motorvejen. Ruten går ikke ad schweiziske motorveje, så du behøver ikke den schweiziske vignet.",
+        "**Overnatning:** det er mange steder ved søerne forbudt at fricampere i bil. I juli og august bør du booke campingplads et par dage i forvejen."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regler og priser ændrer sig fra sæson til sæson. Tjek hjemmesiden for den lokale klub eller skole ved hver sø, før du tager afsted."
+    },
+    { "type": "heading", "text": "Ofte stillede spørgsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvilken alpesø er bedst til kitesurfing?",
+          "answer": "Silvaplana i Schweiz. På solrige dage fra juni til september er der kraftig og stabil termik næsten hver eftermiddag, og kitestranden er godt organiseret. Vandet er dog koldt, og du skal have licens."
+        },
+        {
+          "question": "Hvornår er det bedst at tage på kitetur til Alperne?",
+          "answer": "Fra midten af juni til starten af september, hvor termikken fungerer bedst. I juni og starten af september er der færre mennesker end i juli og august."
+        },
+        {
+          "question": "Er alpesøerne gode for begyndere?",
+          "answer": "For det meste ikke. Vandet er dybt og koldt, og startstederne er små. Skal du lære det, så vælg Podersdorf ved Neusiedler See, hvor vandet er lavt, eller en skole i Santa Croce eller ved Comosøen."
+        },
+        {
+          "question": "Skal man have licens for at kitesurfe på søer i Alperne?",
+          "answer": "På mange af dem, ja. Silvaplana, Reschensee og Campione ved Gardasøen kræver bevis for dit niveau, som regel et IKO- eller VDWS-kort, og på Achensee skal du købe en lokal tilladelse. Tag også bevis for din forsikring med."
+        },
+        {
+          "question": "Hvor langt er der fra Polen til Silvaplana?",
+          "answer": "Fra Katowice er der omkring 1.250 km ad vores rute gennem Østrig og forbi Reschensee, så regn med mindst én overnatning undervejs."
+        },
+        {
+          "question": "Hvorfor viser udsigten ingen vind, når det blæser på søen?",
+          "answer": "Vinden på søerne er termisk: solen varmer dalen op, og luften sætter sig i bevægelse. De globale modeller ser terrænet for groft til at vise det. Kig på solen og skyerne og på livestationen, og lyt til de lokale."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotos af Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), og [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), størrelsen er ændret.*"
+    }
+  ]
+}

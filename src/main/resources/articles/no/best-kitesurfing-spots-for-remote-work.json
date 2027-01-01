@@ -1,0 +1,119 @@
+{
+  "title": "De beste kitespottene for fjernarbeid",
+  "description": "Her kan du jobbe remote og kite etter jobb: Tarifa, El Médano, Cape Town, El Gouna, Brasil og flere, med tidssoner, vindtimer, sesonger og vind live.",
+  "imageAlt": "Sotavento-lagunen på Fuerteventura med kiter over grunt, turkis vann",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De beste kitespottene for fjernarbeid er **Tarifa** og **El Médano** i Spania, **El Gouna** i Egypt, **Cape Town** i Sør-Afrika og **Cumbuco** i Brasil. Alle stedene kan du bo nær vannet, finne en grei internettforbindelse og kite etter jobb. For en kort tur fra Sentral-Europa holder det med **Jastarnia** i Polen."
+    },
+    {
+      "type": "text",
+      "text": "En god feriespot er ikke alltid en god spot å jobbe fra. Å vente på vind hele dagen er greit på ferie, men ikke når du har et møte klokken to. Derfor har vi sett på andre ting her: tidssonen, når på dagen det blåser, og hva du kan gjøre når det ikke blåser. Alle tider nedenfor er sammenlignet med sentraleuropeisk tid, den de har i Berlin, Paris og Warszawa."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Dette betyr noe når du jobber" },
+    {
+      "type": "list",
+      "items": [
+        "**Tidssone:** vest for kontoret ditt er du ferdig tidlig på ettermiddagen og har den beste vinden foran deg. Mot øst slutter arbeidsdagen senere, om vinteren ofte etter solnedgang.",
+        "**Vindtimer:** termisk vind kommer om ettermiddagen, og det passer for dem som jobber om formiddagen.",
+        "**Avstand til stranden:** er spotten ti minutter unna, kan du ta en time på vannet. Er den en time unna, kommer du deg bare ut i helgene.",
+        "**Internett:** be verten om resultatet av en hastighetstest, ikke om et løfte. Ha et lokalt SIM-kort eller et eSIM i reserve.",
+        "**Lengden på oppholdet:** to uker er minimum. Er du der kortere, går fritiden med til å vente på vind."
+      ]
+    },
+    { "type": "heading", "text": "Europa: ikke visum og liten tidsforskjell" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "En ordentlig by som lever hele året, med coworkingsteder, kafeer og mange folk som jobber på samme måte som deg. Stranden ligger i gangavstand fra gamlebyen. **Tid:** den samme som i Sentral-Europa. **Best for jobb:** vår og høst, for om sommeren er det fullt og dyrt. Ulempen er Levante, som kan blåse for hardt i dagevis."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "En liten by med stranden i sentrum og en flyplass rundt ti minutter unna. Det er varmt hele året, så dette er en av de enkleste måtene å slippe unna vinteren på. **Tid:** en time tidligere, så en dag som slutter kl. 17.00 i Berlin, slutter her kl. 16.00. **Best for jobb:** hele året, med den mest pålitelige vinden om sommeren. Du må være selvstendig kiter, for det er bølger og steiner."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "For dem som vil ha ro og vann i stedet for byliv. Folk bor i Costa Calma, et feriested med butikker og leiligheter, men lite uteliv. **Tid:** en time tidligere. **Best for jobb:** vår til høst. Lagunen avhenger av tidevannet, så sjekk på forhånd når det passer utenom arbeidstiden din. Vil du heller ha en storby, kan du bo i Las Palmas på Gran Canaria og kjøre til [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona med kite: coworkingsteder, flyplass og storby på den ene siden, 8 km strand på den andre. Den termiske vinden kommer midt på dagen. **Tid:** den samme som i Sentral-Europa. **Best for jobb:** fra mars til mai. Fra juni til september er kiter bare tillatt i en liten sone på ettermiddagen på hverdager, og du må ha lisens."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Det enkleste valget hvis du bor i Polen: du kommer med tog og kan være der i bare en uke. Om sommeren er det lyst til sent, så du rekker en full økt etter jobb. **Tid:** den samme som i Sentral-Europa. **Best for jobb:** juni og september. I juli og august er det bråkete og fullt, og mobilnettet blir tregt med så mye folk, så finn et sted med kablet internett."
+    },
+    { "type": "heading", "text": "Vinter i sola" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "En velorganisert ferieby ved Rødehavet med flatt, varmt vann, restauranter og steder å jobbe. Alt ligger tett på hverandre. **Tid:** en time senere. **Best for jobb:** vår og høst. Om vinteren er dagene korte, og solen går ned rundt kl. 17.00, så kit før jobb eller i lunsjen."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Cape Town har alt en storby har, og i sesongen sterk vind om ettermiddagen og kvelden. I desember går solen ned rundt kl. 20.00, så du kiter etter en full arbeidsdag. **Tid:** en time senere når det er vinter i Europa, den samme om sommeren. **Best for jobb:** november til mars. Vannet er kaldt, vinden er ofte over 25 knop, og du bør ikke la noe ligge i bilen. Spør etter et sted å bo med reservestrøm."
+    },
+    { "type": "heading", "text": "Lenger vest: ferdig på jobb til lunsj" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "En landsby nær Fortaleza med varmt vann og vind nesten hver dag i sesongen. **Tid:** fire timer tidligere om vinteren, fem om sommeren. Holder du europeisk arbeidstid, starter du kl. 4.00 eller 5.00 og har fri tidlig på ettermiddagen. **Best for jobb:** august til desember. Nettene er stille, så det er ikke noe problem å legge seg tidlig. Solen går ned før kl. 18.00 hele året."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibia med et godt utviklet kitemiljø. Morgenene er som regel rolige, og vinden kommer rundt klokken tolv, så dagen deler seg selv i jobb og vann. **Tid:** fem timer tidligere enn i Sentral-Europa om vinteren, seks om sommeren, og nær New York-tid. **Best for jobb:** desember til mars og juni til august. Strømbrudd forekommer, så spør om det finnes aggregat eller batterier."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Slik planlegger du en arbeidsdag" },
+    {
+      "type": "list",
+      "items": [
+        "**Sjekk timesvarselet om kvelden** og flytt møter bort fra timene med mest vind.",
+        "**Avtal faste tider med teamet ditt,** for eksempel kl. 8.00 til 14.00, og en kort økt til om kvelden.",
+        "**Ha utstyret ferdig rigget eller lett tilgjengelig.** Å pumpe opp kiten og skifte tar en halvtime hver vei.",
+        "**Ikke gå ut rett før et viktig møte.** Vinden kan dø, og det tar lengre tid å gå tilbake langs stranden enn du tror.",
+        "**Kit aldri alene** bare fordi alle andre fortsatt er på jobb."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Å jobbe fra utlandet har også en juridisk side. Spør arbeidsgiveren din om du kan jobbe fra landet, og sett deg inn i visum, skatt og forsikring før et lengre opphold. Et turistvisum gir ikke alltid lov til fjernarbeid."
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hva er den beste kitespotten for digitale nomader?",
+          "answer": "I Europa er det Tarifa: vind hele året, coworkingsteder og en by full av kitere. Utenfor Europa er Cape Town det beste valget fra november til mars."
+        },
+        {
+          "question": "Hvor kan man jobbe remote og kite om vinteren?",
+          "answer": "I El Médano på Tenerife, i Cape Town og i Cabarete. Flere ideer finner du i guiden vår om [hvor du kan kite om vinteren](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Kan man kite etter en full arbeidsdag?",
+          "answer": "Ja, hvis solen går ned sent eller du er vest for kontoret ditt. Det fungerer godt i Tarifa og Jastarnia om sommeren, i Cape Town fra november til februar, og i Brasil og Den dominikanske republikk hvis du holder europeisk arbeidstid."
+        },
+        {
+          "question": "Er internettet på kitespotter godt nok til videomøter?",
+          "answer": "I byer som Tarifa, El Médano, El Gouna og Cape Town som regel ja, men det kommer an på leiligheten. Be om en hastighetstest før du bestiller, og ha mobildata i reserve."
+        },
+        {
+          "question": "Hvor lenge bør man være borte?",
+          "answer": "Minst to uker, og helst en måned. Da ødelegger ikke noen dager uten vind turen, og med månedsleie blir det ofte mye billigere per dag."
+        }
+      ]
+    }
+  ]
+}

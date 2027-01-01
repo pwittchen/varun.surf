@@ -1,0 +1,119 @@
+{
+  "title": "Parimad lohesurfi kohad kaugtööks",
+  "description": "Kus teha kaugtööd ja pärast lohesurfata: Tarifa, El Médano, Kaplinn, El Gouna, Brasiilia ja teised kohad. Ajavahe, tuuletunnid, hooaeg ja tuul reaalajas ühes juhendis.",
+  "imageAlt": "Sotavento laguun Fuerteventural, lohed madala türkiissinise vee kohal",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Parimad lohesurfi kohad kaugtööks on **Tarifa** ja **El Médano** Hispaanias, **El Gouna** Egiptuses, **Kaplinn** Lõuna-Aafrikas ja **Cumbuco** Brasiilias. Kõigis neis saad elada vee lähedal, leida korraliku internetiühenduse ja minna pärast tööd sõitma. Lühikeseks reisiks Kesk-Euroopast piisab **Jastarniast** Poolas."
+    },
+    {
+      "type": "text",
+      "text": "Hea puhkusespott ei ole alati hea koht töötamiseks. Puhkusel võid terve päeva tuult oodata, aga mitte siis, kui kell kaks on kõne. Seepärast vaatasime siin teisi asju: ajavahet, kellaaegu, millal puhub, ja seda, mida teha, kui ei puhu. Kõiki allpool toodud aegu võrdleme Kesk-Euroopa ajaga, mis kehtib Berliinis, Pariisis ja Varssavis."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Mis on töötades oluline" },
+    {
+      "type": "list",
+      "items": [
+        "**Ajavahe:** oma kontorist lääne pool lõpetad töö varasel pärastlõunal ja parim tuul on alles ees. Ida pool lõpeb tööpäev hiljem, talvel sageli pärast päikeseloojangut.",
+        "**Tuuletunnid:** termiline tuul tuleb pärastlõunal, mis sobib neile, kes töötavad hommikul.",
+        "**Kaugus rannast:** kui spott on kümne minuti kaugusel, jõuad tunniks vee peale. Kui see on tunni kaugusel, hakkad käima nädalavahetustel.",
+        "**Internet:** küsi majutajalt kiirustesti tulemust, mitte lubadust. Varuks võta kohalik SIM-kaart või eSIM.",
+        "**Reisi pikkus:** kaks nädalat on miinimum. Lühema reisi puhul kulub vaba aeg tuule ootamisele."
+      ]
+    },
+    { "type": "heading", "text": "Euroopa: viisata ja väikese ajavahega" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Päris linn, mis elab aasta ringi, koos koostöötamiskohtade, kohvikute ja suure hulga inimestega, kes töötavad samamoodi nagu sina. Sellesse randa saab vanalinnast jalgsi. **Kellaaeg:** sama mis Kesk-Euroopas. **Tööks parim aeg:** kevad ja sügis, sest suvel on palju rahvast ja kallis. Miinus on Levante, mis võib päevade kaupa liiga kõvasti puhuda."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Väike linn, mille keskel on rand ja umbes kümne minuti kaugusel lennujaam. Soe on aasta ringi, nii et see on üks lihtsamaid viise talve eest põgeneda. **Kellaaeg:** tund aega varem, nii et tööpäev, mis lõpeb Berliinis kell 17.00, lõpeb siin kell 16.00. **Tööks parim aeg:** aasta ringi, kõige kindlam tuul on suvel. Pead olema iseseisev sõitja, sest siin on lained ja kivid."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Neile, kes tahavad linnaelu asemel vaikust ja vett. Peatutakse Costa Calmas, kuurordis, kus on poed ja korterid, aga vähe ööelu. **Kellaaeg:** tund aega varem. **Tööks parim aeg:** kevadest sügiseni. Laguun sõltub tõusust ja mõõnast, seega vaata ette, millal sobiv veeseis jääb tööajast välja. Kui eelistad suurlinna, ela Gran Canarial Las Palmases ja sõida autoga [Vargasesse](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona koos lohega: ühel pool koostöötamiskohad, lennujaam ja linn, teisel pool 8 km randa. Termiline tuul jõuab kohale keskpäeva paiku. **Kellaaeg:** sama mis Kesk-Euroopas. **Tööks parim aeg:** märtsist maini. Juunist septembrini on lohed lubatud ainult väikeses tsoonis tööpäevade pärastlõunatel ja litsentsiga."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Kõige lihtsam valik, kui elad Poolas: kohale saab rongiga ja võid jääda ka ainult nädalaks. Suvel on kaua valge, nii et pärast tööd jõuab teha täispika sessiooni. **Kellaaeg:** sama mis Kesk-Euroopas. **Tööks parim aeg:** juuni ja september. Juulis ja augustis on lärmakas ja rahvast täis ning mobiilivõrk jääb rahvahulga all aeglaseks, seega broneeri kaabelinternetiga koht."
+    },
+    { "type": "heading", "text": "Talvel päikese kätte" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Hästi korraldatud kuurortlinn Punase mere ääres, kus on sile soe vesi, restoranid ja kohad töötamiseks. Kõik on lähestikku. **Kellaaeg:** tund aega hiljem. **Tööks parim aeg:** kevad ja sügis. Talvel on päevad lühikesed ja päike loojub umbes kell 17.00, nii et sõida enne tööd või lõunapausi ajal."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Kaplinnas on kõik, mis suurlinnas olema peab, ning hooajal tugev tuul pärastlõunal ja õhtul. Detsembris loojub päike umbes kell 20.00, nii et lähed vee peale pärast täispikka tööpäeva. **Kellaaeg:** Euroopa talvel tund aega hiljem, suvel sama. **Tööks parim aeg:** novembrist märtsini. Vesi on külm, tuult on sageli üle 25 sõlme ja autosse ei tasu midagi jätta. Küsi majutust, kus on varutoide."
+    },
+    { "type": "heading", "text": "Kaugemale läände: töö lõpeb lõunaks" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Küla Fortaleza lähedal, soe vesi ja tuul, mis hooajal puhub peaaegu iga päev. **Kellaaeg:** talvel neli tundi varem, suvel viis. Kui töötad Euroopa aja järgi, alustad kell 4.00 või 5.00 ja oled varasel pärastlõunal vaba. **Tööks parim aeg:** augustist detsembrini. Õhtud on vaiksed, nii et vara magamaminek pole probleem. Päike loojub aasta ringi enne kella 18.00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Kariibi meri ja hästi arenenud lohesurfikogukond. Hommikud on tavaliselt vaiksed ja tuul tuleb keskpäeva paiku, nii et päev jaguneb ise tööks ja veeks. **Kellaaeg:** talvel viis, suvel kuus tundi Kesk-Euroopast varem ning lähedal New Yorgi ajale. **Tööks parim aeg:** detsembrist märtsini ja juunist augustini. Elektrikatkestusi tuleb ette, seega küsi generaatori või akude kohta."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kuidas tööpäeva planeerida" },
+    {
+      "type": "list",
+      "items": [
+        "**Vaata õhtul tunniprognoosi** ja tõsta koosolekud kõige tuulisematest tundidest eemale.",
+        "**Lepi meeskonnaga kokku kindlad kellaajad,** näiteks 8.00 kuni 14.00 ja õhtul teine lühike plokk.",
+        "**Hoia varustus kokkupanduna või käepärast.** Lohe pumpamine ja riietumine võtab kummalgi korral pool tundi.",
+        "**Ära mine vee peale vahetult enne tähtsat kõnet.** Tuul võib vaibuda ja mööda randa tagasi kõndimine võtab kauem, kui arvad.",
+        "**Ära sõida kunagi üksi** ainult sellepärast, et kõik teised on veel tööl."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Välismaalt töötamisel on ka juriidiline pool. Küsi tööandjalt, kas sellest riigist tohib töötada, ning uuri enne pikemat peatumist viisade, maksude ja kindlustuse kohta. Turistiviisa ei luba alati kaugtööd teha."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Milline on parim lohesurfi koht diginomaadile?",
+          "answer": "Euroopas Tarifa: tuul aasta ringi, koostöötamiskohad ja linn täis lohesurfareid. Väljaspool Euroopat on novembrist märtsini parim valik Kaplinn."
+        },
+        {
+          "question": "Kus saab talvel kaugtööd teha ja lohesurfata?",
+          "answer": "El Médanos Tenerifel, Kaplinnas ja Cabaretes. Rohkem mõtteid leiad meie juhendist, [kus talvel lohesurfata](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Kas pärast täispikka tööpäeva jõuab lohesurfata?",
+          "answer": "Jah, kui päike loojub hilja või oled oma kontorist lääne pool. Hästi toimib see suvel Tarifas ja Jastarnias, novembrist veebruarini Kaplinnas ning Brasiilias ja Dominikaani Vabariigis, kui töötad Euroopa aja järgi."
+        },
+        {
+          "question": "Kas lohesurfi kohtades on internet videokõnedeks piisavalt hea?",
+          "answer": "Sellistes linnades nagu Tarifa, El Médano, El Gouna või Kaplinn tavaliselt küll, aga see sõltub konkreetsest korterist. Küsi enne broneerimist kiirustesti ja hoia varuks mobiilne internet."
+        },
+        {
+          "question": "Kui kauaks tasub minna?",
+          "answer": "Vähemalt kaheks nädalaks, veel parem kuuks. Siis ei riku mõni tuuleta päev reisi ära ja kuuüür tuleb päeva kohta sageli palju odavam."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "title": "De beste kitespottene i Danmark",
+  "description": "Her kan du kite i Danmark: flatt vann på Ringkøbing Fjord, de enorme strendene på Rømø og Fanø, bølger i Cold Hawaii og spotter nær København, med vind live.",
+  "imageAlt": "Kiter over Nordsjøen ved Hvide Sande på vestkysten av Danmark",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det beste stedet å kite i Danmark er vestkysten av Jylland. **Ringkøbing Fjord**, med **Bork Havn** og **Hvide Sande**, gir deg grunt og flatt vann, **Rømø** og **Fanø** har strender som er så brede at du kjører ut på dem, og **Klitmøller** er hjertet av Cold Hawaii, for dem som vil ha bølger. Nær København kiter folk ved **Amager Strandpark** og **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Nedenfor finner du ti spotter for ulike nivåer og vindretninger. Danmark er lite og har kyst i alle retninger, så når én spot ikke fungerer, gjør ofte en annen det innen noen timers kjøring. Begynn med rangeringen."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: flatt vann" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Det beste stedet i Danmark for den første kitetimen. Vannet går deg til knærne eller livet flere hundre meter utover, og ved stranden er det skole, utleie, dusjer og kafé. Sent på sommeren setter ålegress seg fast i finner og liner, og midt på sommeren kan vinden bli borte i noen dager."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "En smal stripe land med fjorden på den ene siden og Nordsjøen på den andre. Du velger mellom flatt vann og store bølger uten å bytte bosted, og det passer godt for grupper med ulikt nivå. Ikke hele fjorden er åpen for kiter, så spør en lokal skole hvor du kan starte."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Den roligere siden av samme fjord: start fra gress, flatt vann og færre folk enn i Hvide Sande. Bra for freestyle og hopp, så lenge du følger med på dybden, for noen steder er det for grunt til å falle trygt."
+    },
+    { "type": "heading", "text": "Rømø og Fanø: strender du kan kjøre på" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "En enorm tidevannsstrand like nord for den tyske grensen. Du parkerer på sanden og rigger ved siden av bilen. Nær land er vannet flatt og grunt, lenger ute er det små og middels store bølger. Det er så god plass at det aldri føles fullt."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "En øy 12 minutter med ferge fra Esbjerg. Her er det tidevannet som bestemmer: på lavvann får du grunne laguner mellom sandbankene, på høyvann en bølgestrand. Sjekk tidevannstabellen, og ikke la bilen stå nær sjøen, for det stigende vannet når opp dit."
+    },
+    { "type": "heading", "text": "Cold Hawaii: bølger" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Den mest kjente bølgespotten i Nord-Europa. I vestavind er bølgene glimrende, men vannet er kaldt og havet krevende, så kom hit når du er trygg på å ta høyde. [Vorupør](/spot/vorupor), litt lenger sør, er et godt alternativ, og [Hanstholm](/spot/hanstholm) er for den sterkeste nordvestavinden og for eksperter."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Plan B for hele området. Når Nordsjøen er for stor, kjører du til denne grunne lagunen og kiter på flatt vann i nesten alle vindretninger. En del av bukta er fuglereservat og stengt for kiter, så sjekk kartet ved spotten."
+    },
+    { "type": "heading", "text": "København og østover" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "En strand i byen som du kan nå med metro. Den fungerer bare i østlig vind. Når det blåser fra vest, drar du til [Sydvestpynten](/spot/amager-sydvestpynten) på den andre siden av øya. Om sommeren er lagunen full av badende, så vår og høst er bedre."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "En time fra København, på nordkysten av Sjælland. I sterk nordvestavind får du ordentlige bølger uten å måtte kjøre til Jylland. Parkeringen er det svake punktet: mange av veiene ved stranden er private."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Sørspissen av Bornholm, med fin hvit sand og åpen Østersjø. Spotten tar vind fra sørøst til nordvest, men nordvesten er kastete fordi den kommer inn over furuskogen. Det er noen minutters gange fra parkeringsplassen, så pakk lett."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Når bør du dra, og hva bør du ta med?" },
+    {
+      "type": "list",
+      "items": [
+        "**April og mai:** god vind og tomme strender, men veldig kaldt vann. Ta med 5/4 mm våtdrakt, sko og hette.",
+        "**Juni til august:** det varmeste vannet og lange kvelder. Vinden er mindre pålitelig, så ta med den største kiten din. En 4/3 mm våtdrakt holder for de fleste.",
+        "**September og oktober:** sterk vind, og i september er vannet fortsatt ganske varmt. Den beste tiden for bølger.",
+        "**Kiter:** på Nordsjøen trenger du ofte 7 eller 9 m², på fjorden om sommeren 12 m². [Guiden vår til kitestørrelser](/article/what-size-kite-do-i-need) hjelper deg å velge."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Danmark har mange fuglereservater, og noen av dem er stengt for kiter, enten hele året eller i hekketiden. Se etter skilt ved stranden, og ikke kjør nær hvilende fugler og seler."
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor i Danmark er det best å lære å kite?",
+          "answer": "Bork Havn ved Ringkøbing Fjord. Vannet er grunt flere hundre meter utover, og det er en skole på stranden. I østavind er også [Øster Hurup](/spot/oster-hurup) på Kattegatkysten bra."
+        },
+        {
+          "question": "Hva er Cold Hawaii?",
+          "answer": "En strekning av nordsjøkysten nordvest på Jylland med noen av de beste bølgene i Nord-Europa. Sentrum er Klitmøller. Det er et sted for erfarne kitere, ikke for nybegynnere."
+        },
+        {
+          "question": "Når er det kitesesong i Danmark?",
+          "answer": "Fra april til oktober. Vår og høst gir den sterkeste vinden, juli og august det varmeste vannet."
+        },
+        {
+          "question": "Hvilken vindretning er best på vestkysten av Danmark?",
+          "answer": "Vest, sørvest og nordvest. I østavind blåser det fralands på nordsjøstrendene, og det er farlig, så dra heller til østkysten."
+        },
+        {
+          "question": "Kan man kite nær København?",
+          "answer": "Ja. Amager Strandpark fungerer i østavind, Sydvestpynten i vestavind og Hornbæk, en time unna, i nordvestavind."
+        }
+      ]
+    }
+  ]
+}

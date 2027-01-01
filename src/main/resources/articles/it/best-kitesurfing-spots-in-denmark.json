@@ -1,0 +1,113 @@
+{
+  "title": "I migliori spot di kitesurf in Danimarca",
+  "description": "Dove fare kitesurf in Danimarca: acqua piatta nel Ringkøbing Fjord, le spiagge enormi di Rømø e Fanø, le onde di Cold Hawaii e gli spot vicino a Copenaghen.",
+  "imageAlt": "Kite sul Mare del Nord a Hvide Sande, sulla costa ovest della Danimarca",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Il posto migliore per fare kitesurf in Danimarca è la costa ovest dello Jutland. Il **Ringkøbing Fjord**, con **Bork Havn** e **Hvide Sande**, ti dà acqua bassa e piatta, **Rømø** e **Fanø** hanno spiagge così larghe che ci si entra in auto, e **Klitmøller** è il cuore di Cold Hawaii, per chi cerca le onde. Vicino a Copenaghen si esce ad **Amager Strandpark** e **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Qui sotto trovi dieci spot per livelli e direzioni del vento diversi. La Danimarca è piccola e ha coste rivolte in ogni direzione, quindi quando uno spot non funziona, spesso ne funziona un altro a poche ore di auto. Comincia dalla classifica."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: acqua piatta" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Il posto migliore in Danimarca per la prima lezione. L'acqua arriva tra il ginocchio e la vita per centinaia di metri, e in spiaggia ci sono scuola, noleggio, docce e un bar. A fine estate le alghe si impigliano nelle pinne e nei cavi, e in piena estate il vento può sparire per qualche giorno."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Una sottile striscia di terra con il fiordo da un lato e il Mare del Nord dall'altro. Scegli tra acqua piatta e onde grosse senza cambiare casa, l'ideale per gruppi di livello misto. Non tutto il fiordo è aperto ai kite, quindi chiedi a una scuola locale da dove decollare."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Il lato più tranquillo dello stesso fiordo: decollo sull'erba, acqua piatta e meno gente che a Hvide Sande. Va bene per il freestyle e i salti, purché tieni d'occhio la profondità, perché in alcuni punti l'acqua è troppo bassa per cadere in sicurezza."
+    },
+    { "type": "heading", "text": "Rømø e Fanø: spiagge dove si entra in auto" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Un'enorme spiaggia di marea appena a nord del confine tedesco. Parcheggi sulla sabbia e armi accanto all'auto. Vicino a riva l'acqua è piatta e bassa, più al largo ci sono onde piccole e medie. C'è così tanto spazio che non sembra mai affollata."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Un'isola a 12 minuti di traghetto da Esbjerg. Qui decide la marea: con la bassa hai lagune poco profonde tra i banchi di sabbia, con l'alta una spiaggia da onde. Controlla la tabella delle maree e non lasciare l'auto vicino al mare, perché l'acqua che sale la raggiungerà."
+    },
+    { "type": "heading", "text": "Cold Hawaii: onde" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Lo spot da onde più famoso del nord Europa. Con il vento da ovest le onde sono eccellenti, ma l'acqua è fredda e il mare impegnativo, quindi vieni quando sai bolinare con sicurezza. [Vorupør](/spot/vorupor), un po' più a sud, è una buona alternativa, e [Hanstholm](/spot/hanstholm) è per i venti da nord-ovest più forti e per i kiter esperti."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Il piano B di tutta la zona. Quando il Mare del Nord è troppo grosso, prendi l'auto, arrivi a questa laguna poco profonda ed esci in acqua piatta con quasi ogni direzione del vento. Parte della baia è una riserva di uccelli chiusa ai kite, quindi guarda la mappa sullo spot."
+    },
+    { "type": "heading", "text": "Copenaghen e l'est" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Una spiaggia in città che raggiungi in metropolitana. Funziona solo con i venti da est. Quando soffia da ovest, vai a [Sydvestpynten](/spot/amager-sydvestpynten), dall'altra parte dell'isola. D'estate la laguna è piena di bagnanti, quindi sono meglio la primavera e l'autunno."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "A un'ora da Copenaghen, sulla costa nord della Selandia. Con un forte vento da nord-ovest trovi onde vere senza guidare fino allo Jutland. Il punto debole è il parcheggio: molte strade vicino alla spiaggia sono private."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "La punta sud di Bornholm, con sabbia bianca e fine e il Baltico aperto. Accetta venti da sud-est a nord-ovest, ma quello da nord-ovest è rafficato perché passa sopra la pineta. Dal parcheggio ci sono alcuni minuti a piedi, quindi viaggia leggero."
+    },
+    { "type": "heading", "text": "Confronto" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quando andare e cosa portare" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprile e maggio:** buon vento e spiagge vuote, ma acqua molto fredda. Porta una muta 5/4 mm, calzari e cappuccio.",
+        "**Da giugno ad agosto:** l'acqua più calda e serate lunghe. Il vento è meno affidabile, quindi porta il tuo kite più grande. A quasi tutti basta una muta 4/3 mm.",
+        "**Settembre e ottobre:** vento forte, e a settembre l'acqua è ancora abbastanza calda. Il periodo migliore per le onde.",
+        "**Kite:** sul Mare del Nord serve spesso un 7 o un 9 m², nel fiordo d'estate un 12 m². La nostra [guida alle misure del kite](/article/what-size-kite-do-i-need) ti aiuta a scegliere."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "La Danimarca ha molte riserve di uccelli e alcune sono chiuse ai kite, tutto l'anno o nel periodo della nidificazione. Cerca i cartelli in spiaggia e non passare vicino a uccelli e foche a riposo."
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual è il posto migliore per imparare il kitesurf in Danimarca?",
+          "answer": "Bork Havn, nel Ringkøbing Fjord. L'acqua è bassa per centinaia di metri e c'è una scuola in spiaggia. Con i venti da est va bene anche [Øster Hurup](/spot/oster-hurup), sulla costa del Kattegat."
+        },
+        {
+          "question": "Che cos'è Cold Hawaii?",
+          "answer": "Un tratto della costa del Mare del Nord, nel nord-ovest dello Jutland, con alcune delle onde migliori del nord Europa. Il suo centro è Klitmøller. È un posto per kiter esperti, non per principianti."
+        },
+        {
+          "question": "Quando è la stagione del kitesurf in Danimarca?",
+          "answer": "Da aprile a ottobre. Primavera e autunno portano il vento più forte, luglio e agosto l'acqua più calda."
+        },
+        {
+          "question": "Qual è la direzione del vento migliore per la costa ovest della Danimarca?",
+          "answer": "Ovest, sud-ovest e nord-ovest. Con il vento da est, sulle spiagge del Mare del Nord soffia da terra, ed è pericoloso: vai piuttosto sulla costa est."
+        },
+        {
+          "question": "Si può fare kitesurf vicino a Copenaghen?",
+          "answer": "Sì. Amager Strandpark funziona con il vento da est, Sydvestpynten con quello da ovest e Hornbæk, a un'ora di distanza, con quello da nord-ovest."
+        }
+      ]
+    }
+  ]
+}

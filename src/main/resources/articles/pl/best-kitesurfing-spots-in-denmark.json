@@ -1,0 +1,113 @@
+{
+  "title": "Najlepsze spoty kitesurfingowe w Danii",
+  "description": "Gdzie pływać na kajcie w Danii: płaska woda na Ringkøbing Fjord, ogromne plaże Rømø i Fanø, fale Cold Hawaii i spoty koło Kopenhagi. Kierunki, sezon i wiatr na żywo.",
+  "imageAlt": "Latawce nad Morzem Północnym w Hvide Sande na zachodnim wybrzeżu Danii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najlepszym miejscem na kitesurfing w Danii jest zachodnie wybrzeże Jutlandii. Na **Ringkøbing Fjord**, w **Bork Havn** i **Hvide Sande**, masz płytką i płaską wodę, na **Rømø** i **Fanø** plaże są tak szerokie, że wjeżdża się na nie autem, a **Klitmøller** to serce Cold Hawaii, czyli miejsce dla tych, którzy szukają fal. W okolicy Kopenhagi pływa się na **Amager Strandpark** i w **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Poniżej znajdziesz dziesięć spotów na różny poziom i różne kierunki wiatru. Dania jest mała i ma wybrzeża zwrócone w każdą stronę, więc gdy jeden spot nie działa, często działa inny, oddalony o kilka godzin jazdy. Zacznij od rankingu."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: płaska woda" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Najlepsze miejsce w Danii na pierwszą lekcję. Przez kilkaset metrów woda sięga do kolan albo do pasa, a przy plaży jest szkoła, wypożyczalnia, prysznice i kawiarnia. Pod koniec lata trawa morska zaczepia się o finy i linki, a w środku lata wiatr potrafi zniknąć na kilka dni."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Wąski pas lądu: z jednej strony fiord, z drugiej Morze Północne. Wybierasz między płaską wodą a dużymi falami i nie zmieniasz noclegu, co docenią ekipy o różnym poziomie. Nie cały fiord jest otwarty dla latawców, więc zapytaj w lokalnej szkole, gdzie można startować."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Spokojniejsza strona tego samego fiordu: trawiaste miejsce do startu, płaska woda i mniej ludzi niż w Hvide Sande. Dobre na freestyle i skoki, tylko pilnuj głębokości, bo miejscami jest za płytko na bezpieczny upadek."
+    },
+    { "type": "heading", "text": "Rømø i Fanø: plaże, na które wjedziesz autem" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Ogromna plaża pływowa tuż za niemiecką granicą. Parkujesz na piasku i rozkładasz sprzęt obok auta. Przy brzegu woda jest płaska i płytka, dalej pojawiają się małe i średnie fale. Miejsca jest tyle, że nigdy nie robi się ciasno."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Wyspa 12 minut promem od Esbjergu. Tu rządzą pływy: przy niskiej wodzie między łachami piasku tworzą się płytkie laguny, a przy wysokiej masz plażę z falami. Sprawdź tabelę pływów i nie zostawiaj auta blisko morza, bo przypływ do niego dojdzie."
+    },
+    { "type": "heading", "text": "Cold Hawaii: fale" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Najbardziej znany spot falowy w północnej Europie. Przy zachodnim wietrze fale są świetne, ale woda jest zimna, a morze wymagające, więc przyjedź tu, gdy pewnie pływasz pod wiatr. Dobrą alternatywą jest [Vorupør](/spot/vorupor), trochę dalej na południe, a [Hanstholm](/spot/hanstholm) działa przy najmocniejszym wietrze z północnego zachodu i jest dla ekspertów."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Plan B dla całej okolicy. Gdy Morze Północne jest za duże, jedziesz na tę płytką lagunę i pływasz po płaskiej wodzie przy prawie każdym kierunku wiatru. Część zatoki to rezerwat ptaków zamknięty dla latawców, więc sprawdź mapę na miejscu."
+    },
+    { "type": "heading", "text": "Kopenhaga i wschód" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Miejska plaża, na którą dojedziesz metrem. Działa tylko przy wietrze ze wschodu. Gdy wieje z zachodu, jedź na [Sydvestpynten](/spot/amager-sydvestpynten) po drugiej stronie wyspy. Latem w lagunie jest pełno kąpiących się, więc lepsze są wiosna i jesień."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Godzina od Kopenhagi, na północnym wybrzeżu Zelandii. Przy mocnym wietrze z północnego zachodu masz tu prawdziwe fale bez jazdy na Jutlandię. Słaby punkt to parkowanie, bo wiele dróg przy plaży jest prywatnych."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Południowy kraniec Bornholmu: drobny, biały piasek i otwarty Bałtyk. Działa przy wietrze od południowego wschodu po północny zachód, ale ten ostatni szarpie, bo wieje znad sosnowego lasu. Z parkingu idzie się kilka minut, więc nie bierz za dużo sprzętu."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiedy jechać i co zabrać" },
+    {
+      "type": "list",
+      "items": [
+        "**Kwiecień i maj:** dobry wiatr i puste plaże, ale bardzo zimna woda. Weź piankę 5/4 mm, buty i kaptur.",
+        "**Od czerwca do sierpnia:** najcieplejsza woda i długie wieczory. Wiatr jest mniej pewny, więc weź swój największy latawiec. Większości osób wystarczy pianka 4/3 mm.",
+        "**Wrzesień i październik:** mocny wiatr, a we wrześniu woda jest jeszcze dość ciepła. Najlepszy czas na fale.",
+        "**Latawce:** na Morzu Północnym często przydaje się 7 albo 9 m², a latem na fiordzie 12 m². W wyborze pomoże nasz [poradnik o rozmiarach latawca](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "W Danii jest wiele rezerwatów ptaków. Część z nich jest zamknięta dla latawców przez cały rok albo w okresie lęgowym. Szukaj tablic przy plaży i nie pływaj blisko odpoczywających ptaków i fok."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie w Danii najlepiej uczyć się kitesurfingu?",
+          "answer": "W Bork Havn na Ringkøbing Fjord. Woda jest płytka przez kilkaset metrów, a szkoła działa przy samej plaży. Przy wschodnim wietrze dobry jest też [Øster Hurup](/spot/oster-hurup) nad Kattegatem."
+        },
+        {
+          "question": "Co to jest Cold Hawaii?",
+          "answer": "Odcinek wybrzeża Morza Północnego w północno-zachodniej Jutlandii, na którym są jedne z najlepszych fal w północnej Europie. Jego centrum to Klitmøller. To miejsce dla doświadczonych kitesurferów, a nie dla początkujących."
+        },
+        {
+          "question": "Kiedy jest sezon na kitesurfing w Danii?",
+          "answer": "Od kwietnia do października. Najmocniej wieje wiosną i jesienią, a najcieplejsza woda jest w lipcu i sierpniu."
+        },
+        {
+          "question": "Jaki kierunek wiatru jest najlepszy na zachodnie wybrzeże Danii?",
+          "answer": "Zachodni, południowo-zachodni i północno-zachodni. Wschodni wiatr wieje na plażach Morza Północnego od brzegu, co jest niebezpieczne, więc wtedy jedź na wschodnie wybrzeże."
+        },
+        {
+          "question": "Czy można pływać na kajcie koło Kopenhagi?",
+          "answer": "Tak. Amager Strandpark działa przy wschodnim wietrze, Sydvestpynten przy zachodnim, a oddalone o godzinę Hornbæk przy północno-zachodnim."
+        }
+      ]
+    }
+  ]
+}

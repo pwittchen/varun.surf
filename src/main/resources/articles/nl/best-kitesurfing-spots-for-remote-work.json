@@ -1,0 +1,119 @@
+{
+  "title": "De beste kitesurfspots om op afstand te werken",
+  "description": "Op afstand werken en na werktijd kitesurfen: Tarifa, El Médano, Kaapstad, El Gouna, Brazilië en meer, met tijdzones, winduren, seizoenen en livewind per spot.",
+  "imageAlt": "De lagune van Sotavento op Fuerteventura met kites boven ondiep turquoise water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De beste kitesurfspots om op afstand te werken zijn **Tarifa** en **El Médano** in Spanje, **El Gouna** in Egypte, **Kaapstad** in Zuid-Afrika en **Cumbuco** in Brazilië. Op al die plekken woon je dicht bij het water, vind je behoorlijk internet en kun je na het werk kiten. Voor een korte trip vanuit Midden-Europa is **Jastarnia** in Polen genoeg."
+    },
+    {
+      "type": "text",
+      "text": "Een goede vakantiespot is niet altijd een goede werkspot. De hele dag op wind wachten is prima op vakantie, maar niet als je om twee uur een call hebt. Daarom letten we hier op andere dingen: de tijdzone, de uren waarop het waait en wat er te doen is als het niet waait. Alle tijden hieronder zijn vergeleken met de Midden-Europese tijd, die van Berlijn, Parijs en Warschau."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Wat telt als je werkt" },
+    {
+      "type": "list",
+      "items": [
+        "**Tijdzone:** ten westen van je kantoor ben je vroeg in de middag klaar en heb je de beste wind nog voor je. Ten oosten ervan eindigt de werkdag later, in de winter vaak pas na zonsondergang.",
+        "**Winduren:** thermische wind komt in de middag, en dat is ideaal als je 's ochtends werkt.",
+        "**Afstand tot het strand:** is de spot tien minuten verderop, dan kun je een uurtje varen. Is het een uur rijden, dan ga je alleen in het weekend.",
+        "**Internet:** vraag de verhuurder om de uitslag van een snelheidstest, niet om een belofte. Houd een lokale simkaart of een eSIM achter de hand.",
+        "**Verblijfsduur:** twee weken is het minimum. Ga je korter, dan zit je in je vrije tijd op wind te wachten."
+      ]
+    },
+    { "type": "heading", "text": "Europa: geen visum en weinig tijdsverschil" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Een echte stad die het hele jaar leeft, met coworkingplekken, cafés en een grote groep mensen die net zo werken als jij. Dit strand ligt op loopafstand van de oude stad. **Tijd:** dezelfde als in Midden-Europa. **Het best om te werken:** lente en herfst, want de zomer is druk en duur. Het nadeel is de Levante, die dagenlang te hard kan waaien."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Een klein stadje met het strand in het centrum en een vliegveld op zo'n tien minuten. Het is er het hele jaar warm, dus het is een van de makkelijkste manieren om de winter te ontvluchten. **Tijd:** een uur vroeger, dus een dag die in Berlijn om 17.00 uur eindigt, eindigt hier om 16.00 uur. **Het best om te werken:** het hele jaar, met de betrouwbaarste wind in de zomer. Je moet wel zelfstandig kunnen kiten, want er zijn golven en rotsen."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Voor wie rust en water wil in plaats van stadsleven. De meeste mensen verblijven in Costa Calma, een badplaats met winkels en appartementen maar weinig nachtleven. **Tijd:** een uur vroeger. **Het best om te werken:** lente tot en met herfst. De lagune hangt af van het tij, dus kijk van tevoren wanneer het buiten je werktijd valt. Heb je liever een grote stad, woon dan in Las Palmas op Gran Canaria en rijd naar [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona met een kite: coworkingplekken, een vliegveld en een stad aan de ene kant, 8 km strand aan de andere. De thermische wind komt rond het middaguur. **Tijd:** dezelfde als in Midden-Europa. **Het best om te werken:** van maart tot en met mei. Van juni tot en met september zijn kites alleen toegestaan in een kleine zone op doordeweekse middagen, met een licentie."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "De makkelijkste optie als je in Polen woont: je komt met de trein en kunt ook maar een week blijven. In de zomer is het tot laat licht, dus een volle sessie na het werk zit erin. **Tijd:** dezelfde als in Midden-Europa. **Het best om te werken:** juni en september. In juli en augustus is het er luidruchtig en vol en wordt het mobiele netwerk traag door de drukte, dus boek een plek met een vaste aansluiting."
+    },
+    { "type": "heading", "text": "Winter in de zon" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Een goed georganiseerde badplaats aan de Rode Zee met vlak, warm water, restaurants en plekken om te werken. Alles ligt dicht bij elkaar. **Tijd:** een uur later. **Het best om te werken:** lente en herfst. In de winter zijn de dagen kort en gaat de zon rond 17.00 uur onder, dus kite voor het werk of in de lunchpauze."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Kaapstad heeft alles wat een grote stad heeft, en in het seizoen harde wind in de middag en de avond. In december gaat de zon rond 20.00 uur onder, dus je kitet na een volle werkdag. **Tijd:** een uur later in de Europese winter, gelijk in de zomer. **Het best om te werken:** november tot en met maart. Het water is koud, het waait vaak meer dan 25 knopen en je kunt beter niets in de auto laten liggen. Vraag naar een verblijf met noodstroom."
+    },
+    { "type": "heading", "text": "Verder naar het westen: rond de lunch klaar" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Een dorp bij Fortaleza met warm water en wind die in het seizoen bijna elke dag waait. **Tijd:** vier uur vroeger in de winter, vijf in de zomer. Houd je Europese werktijden aan, dan begin je om 4.00 of 5.00 uur en ben je vroeg in de middag vrij. **Het best om te werken:** augustus tot en met december. De nachten zijn rustig, dus vroeg naar bed gaan is geen probleem. De zon gaat het hele jaar voor 18.00 uur onder."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Het Caribisch gebied met een goed ontwikkelde kitescene. De ochtenden zijn meestal rustig en de wind komt rond het middaguur, dus de dag verdeelt zichzelf in werk en water. **Tijd:** vijf uur vroeger dan in Midden-Europa in de winter, zes in de zomer, en dicht bij de tijd van New York. **Het best om te werken:** december tot en met maart en juni tot en met augustus. De stroom valt weleens uit, dus vraag naar een generator of accu's."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Zo plan je een werkdag" },
+    {
+      "type": "list",
+      "items": [
+        "**Bekijk 's avonds de verwachting per uur** en verzet vergaderingen die in de winderigste uren vallen.",
+        "**Spreek vaste uren af met je team,** bijvoorbeeld 8.00 tot 14.00 uur, en een tweede kort blok in de avond.",
+        "**Laat je spullen opgetuigd of binnen handbereik liggen.** Een kite oppompen en omkleden kost vooraf en achteraf telkens een halfuur.",
+        "**Ga niet vlak voor een belangrijke call het water op.** De wind kan wegvallen, en teruglopen over het strand duurt langer dan je denkt.",
+        "**Kite nooit alleen,** ook niet als alle anderen nog aan het werk zijn."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Werken vanuit het buitenland heeft ook een juridische kant. Vraag je werkgever of je vanuit dat land mag werken, en zoek voor een langer verblijf uit hoe het zit met visum, belasting en verzekering. Met een toeristenvisum mag je niet altijd op afstand werken."
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wat is de beste kitesurfspot voor digital nomads?",
+          "answer": "In Europa is dat Tarifa: het hele jaar wind, coworkingplekken en een stad vol kitesurfers. Buiten Europa is Kaapstad van november tot en met maart de beste keuze."
+        },
+        {
+          "question": "Waar kun je in de winter op afstand werken en kitesurfen?",
+          "answer": "In El Médano op Tenerife, in Kaapstad en in Cabarete. Meer ideeën vind je in onze gids over [waar je in de winter kunt kitesurfen](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Kun je na een volle werkdag nog kitesurfen?",
+          "answer": "Ja, als de zon laat ondergaat of als je ten westen van je kantoor zit. Het lukt goed in Tarifa en Jastarnia in de zomer, in Kaapstad van november tot en met februari, en in Brazilië en de Dominicaanse Republiek als je Europese werktijden aanhoudt."
+        },
+        {
+          "question": "Is het internet bij kitespots goed genoeg voor videogesprekken?",
+          "answer": "In plaatsen als Tarifa, El Médano, El Gouna of Kaapstad meestal wel, maar het hangt af van het appartement. Vraag om een snelheidstest voordat je boekt en houd mobiele data achter de hand."
+        },
+        {
+          "question": "Hoelang moet je gaan?",
+          "answer": "Minstens twee weken, en liever een maand. Dan verpesten een paar dagen zonder wind je trip niet, en met maandhuur ben je per dag vaak veel goedkoper uit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfen auf Alpenseen: ein Roadtrip ab Polen",
+  "description": "Ein Kite-Roadtrip ab Polen zu den Alpenseen: Traunsee, Achensee, Reschensee, Silvaplana, Comer See, Gardasee und Santa Croce. Mit Route, Thermik und Regeln.",
+  "imageAlt": "Kites über dem Silvaplanersee im Engadin, im Hintergrund die Alpen",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Die besten Alpenseen zum Kitesurfen sind **Silvaplana** in der Schweiz sowie **Reschensee**, **Comer See**, **Gardasee** und **Santa Croce** in Italien. An sonnigen Sommertagen weht dort ein thermischer Wind, der jeden Tag etwa zur gleichen Zeit einsetzt. Ab Polen lassen sich alle zu einer Rundreise verbinden: rund 2.700 km ab Kattowitz und zurück, am besten in zwei Wochen zwischen Mitte Juni und Anfang September."
+    },
+    {
+      "type": "text",
+      "text": "Die Route beginnt am Neusiedler See. Der liegt zwar nicht in den Alpen, teilt die Anfahrt aber schön auf. Alpenseen sind etwas für selbstständige Kiter: Das Wasser ist kalt und tief, zum Starten ist wenig Platz, und an mehreren Seen brauchst du eine Lizenz. Wenn du noch lernst, bleib in Podersdorf oder nimm unterwegs Unterricht."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Thermik in engen Tälern sehen die Vorhersagemodelle oft nicht. An einem sonnigen Tag kann es in Silvaplana 20 Knoten haben, während die Vorhersage 6 zeigt. In unserem Guide erklären wir, [wie du eine Windvorhersage liest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Die Route in Kürze" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Kattowitz – Podersdorf:** 440 km, etwa 5 Stunden. Ab Breslau sind es 580 km, ab Warschau 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, etwa 3,5 Stunden.",
+        "**Traunsee – Achensee:** 230 km, etwa 3 Stunden.",
+        "**Achensee – Reschensee:** 160 km, etwa 2 Stunden.",
+        "**Reschensee – Silvaplana:** 100 km, etwa 1,5 Stunden durchs Engadin.",
+        "**Silvaplana – Colico am Comer See:** 70 km, etwa 1,5 Stunden über den Malojapass.",
+        "**Colico – Campione am Gardasee:** 190 km, etwa 3 Stunden.",
+        "**Campione – Santa Croce:** 190 km, gut 3 Stunden.",
+        "**Santa Croce – Kattowitz:** 970 km, etwa 11 Stunden. Teil die Strecke auf und mach noch einmal in Podersdorf Halt, das sind 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Die Zeiten gelten ohne Pausen und Verkehr, und an Sommersamstagen stehen die Alpenstraßen voll. Fahr am besten vormittags: An den meisten dieser Seen setzt die Thermik gegen Mittag ein, du kannst also den See wechseln und trotzdem am selben Tag kiten."
+    },
+    { "type": "heading", "text": "Unterwegs: Österreich" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Der erste Stopp und gut zum Einfahren. Der Neusiedler See ist flach und funktioniert bei Nord- und Nordwestwind, der mit Wetterfronten kommt, nicht mit der Thermik. In der Saison zahlst du Eintritt für den Strand. Wenn du die Fahrt noch früher unterbrechen willst, gibt es [Nové Mlýny](/spot/nove-mlyny) im Süden Tschechiens."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Ein wunderschöner See mit einer Startwiese in Rindbach bei Ebensee. Die Thermik ist schwach, meist 10 bis 15 Knoten, und endet am Nachmittag. Das ist also ein Stopp für Foiler und große Kites. Der Grund fällt sofort steil ab: Du musst vom ersten Meter an Höhe laufen können."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Der größte See Tirols, eingezwängt zwischen zwei Bergketten. Kauf dir vorher beim örtlichen Tourismusbüro eine Lizenz und starte nur in den markierten Zonen. Wenn der Südföhn bläst, bleib an Land: Er kann in Sekunden von 10 auf 50 Knoten hochgehen."
+    },
+    { "type": "heading", "text": "Die hohen Seen: Reschensee und Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Ein See auf 1.500 m, berühmt für den Kirchturm, der aus dem Wasser ragt. Die Südthermik ist stark und gleichmäßig. Starten darfst du nur von der Wiese des Clubs, mit Tageskarte und einem Nachweis deines Könnens, zum Beispiel einer IKO- oder VDWS-Karte. Ohne Karte kannst du bei der Schule eine kostenpflichtige Prüfung machen."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Ein Kitesurfer springt am Kitestrand des Silvaplanersees",
+      "text": "Das Highlight der Reise. An sonnigen Tagen setzt der Malojawind gegen Mittag ein und bläst nachmittags mit 20 bis 25 Knoten. Der See liegt auf 1.800 m, die Luft ist dort dünner, also nimm den Kite eine Nummer größer als am Meer. Du brauchst eine Lizenz, eine Haftpflichtversicherung, die Kitesurfen abdeckt, und eine kostenpflichtige Karte für den Kitestrand."
+    },
+    { "type": "heading", "text": "Die warmen Seen: Italien" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Nach dem Engadin fühlt es sich plötzlich nach richtigem Sommerurlaub an: wärmeres Wasser, Palmen und gutes Essen. Die Breva aus Süden setzt gegen Mittag ein und hält oft bis zum Abend. Starte nur an den Stellen, die für Kites vorgesehen sind. Wenn nach einem Gewitter starker Nordwind kommt, mach Pause. Am anderen Ufer hat [Domaso](/spot/domaso-lago-di-como) mehr Schulen und Unterkünfte."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Der windigste Ort am Gardasee, mit zwei Winden am Tag: dem starken Peler aus Norden ab dem Morgengrauen und der sanfteren Ora aus Süden am Nachmittag. Es ist auch der Stopp mit dem meisten Papierkram: Clubmitgliedschaft, Lizenz, Versicherung und ärztliches Attest. Schreib dem Club, bevor du losfährst. Wenn dir das für ein oder zwei Tage zu viel ist, lass den Gardasee aus und fahr direkt nach Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Ein guter Abschluss, nah am Heimweg. Die Südthermik weht etwa von Mittag bis zum Abend, und Schulen, Campingplatz und Strand in Farra d'Alpago machen es dir leicht. Im Alpenteil der Reise ist das der freundlichste See. Halte Abstand zu Badenden und achte auf Nachmittagsgewitter."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wie viele Tage du brauchst" },
+    {
+      "type": "list",
+      "items": [
+        "**Zwei Wochen:** die ganze Runde. Drei Nächte in Silvaplana, drei am Comer See, zwei in Santa Croce und der Rest als Stopps von ein oder zwei Nächten.",
+        "**Zehn Tage:** lass Traunsee und Gardasee aus.",
+        "**Eine Woche:** Podersdorf, Reschensee und Silvaplana, dann auf demselben Weg zurück.",
+        "**Ein langes Wochenende:** nur Podersdorf. Für drei Tage sind die Alpen zu weit weg."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Buch nicht alles im Voraus. Die Thermik braucht Sonne. Wenn also Regen ins Engadin zieht, fahr einen Tag früher nach Italien weiter."
+    },
+    { "type": "heading", "text": "Was du vorbereiten solltest" },
+    {
+      "type": "list",
+      "items": [
+        "**Lizenz:** eine IKO- oder VDWS-Karte. Ohne sie kommst du in Silvaplana, am Reschensee oder in Campione womöglich nicht aufs Wasser.",
+        "**Versicherung:** eine Haftpflicht, die Kitesurfen ausdrücklich nennt und in der Schweiz und Italien gilt, mit einer Bestätigung auf Englisch oder Deutsch.",
+        "**Neo:** 5/4 mm für Silvaplana und den Reschensee, wo das Wasser auch im Sommer kalt bleibt, und 3/2 oder 4/3 mm für die italienischen Seen im Juli und August.",
+        "**Kites:** 9 und 12 m² reichen einem Kiter mit etwa 75 kg an den meisten Tagen. Ein Foil oder ein 15er rettet die schwächeren.",
+        "**Straßen:** Kauf die tschechische und die österreichische Vignette online. Die österreichische gibt es nur noch digital. In Italien zahlst du Autobahnmaut. Die Route führt nicht über Schweizer Autobahnen, du brauchst also keine Schweizer Vignette.",
+        "**Übernachten:** Wildcampen im Van ist an den Seen vielerorts verboten. Im Juli und August solltest du Campingplätze ein paar Tage vorher buchen."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regeln und Preise ändern sich von Saison zu Saison. Schau vor der Abfahrt für jeden See auf die Website des örtlichen Clubs oder der Schule."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welcher Alpensee ist der beste zum Kitesurfen?",
+          "answer": "Silvaplana in der Schweiz. An sonnigen Tagen von Juni bis September gibt es dort fast jeden Nachmittag eine starke, gleichmäßige Thermik, und der Kitestrand ist gut organisiert. Das Wasser ist allerdings kalt und du brauchst eine Lizenz."
+        },
+        {
+          "question": "Wann ist die beste Zeit für einen Kitetrip in die Alpen?",
+          "answer": "Von Mitte Juni bis Anfang September, dann funktioniert die Thermik am besten. Im Juni und Anfang September ist weniger los als im Juli und August."
+        },
+        {
+          "question": "Sind Alpenseen für Anfänger geeignet?",
+          "answer": "Meistens nicht. Das Wasser ist tief und kalt, und die Startplätze sind klein. Zum Lernen nimm lieber Podersdorf am Neusiedler See, wo das Wasser flach ist, oder eine Schule in Santa Croce oder am Comer See."
+        },
+        {
+          "question": "Braucht man zum Kitesurfen auf Alpenseen eine Lizenz?",
+          "answer": "Auf vielen ja. In Silvaplana, am Reschensee und in Campione am Gardasee musst du dein Können nachweisen, meist mit einer IKO- oder VDWS-Karte, und am Achensee musst du eine örtliche Genehmigung kaufen. Nimm auch einen Versicherungsnachweis mit."
+        },
+        {
+          "question": "Wie weit ist es von Polen nach Silvaplana?",
+          "answer": "Ab Kattowitz sind es auf unserer Route über Österreich und den Reschensee etwa 1.250 km. Plan also mindestens eine Übernachtung unterwegs ein."
+        },
+        {
+          "question": "Warum zeigt die Vorhersage keinen Wind, obwohl es auf dem See bläst?",
+          "answer": "Der Wind auf diesen Seen ist thermisch: Die Sonne heizt das Tal auf und die Luft gerät in Bewegung. Globale Modelle bilden das Gelände zu grob ab, um das zu zeigen. Achte auf Sonne und Wolken, die Live-Station und das, was die Locals sagen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotos von Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), und [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), Größe geändert.*"
+    }
+  ]
+}

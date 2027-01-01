@@ -1,0 +1,113 @@
+{
+  "title": "Labākās kaitborda vietas Dānijā",
+  "description": "Kur kaitot Dānijā: gluds ūdens Ringkøbing fjordā, milzīgās Rømø un Fanø pludmales, Cold Hawaii viļņi un spoti pie Kopenhāgenas. Sezona, padomi un vējš reāllaikā.",
+  "imageAlt": "Kaiti virs Ziemeļjūras pie Hvide Sande, Dānijas rietumu krastā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Labākā vieta kaitbordam Dānijā ir Jitlandes rietumu krasts. **Ringkøbing fjordā**, kur atrodas **Bork Havn** un **Hvide Sande**, ir sekls un gluds ūdens, **Rømø** un **Fanø** pludmales ir tik platas, ka tajās iebrauc ar auto, un **Klitmøller** ir Cold Hawaii sirds tiem, kas grib viļņus. Pie Kopenhāgenas kaito **Amager Strandpark** un **Hornbæk** spotos."
+    },
+    {
+      "type": "text",
+      "text": "Zemāk ir desmit spoti dažādiem līmeņiem un vēja virzieniem. Dānija ir maza, un tās krasti vērsti uz visām pusēm, tāpēc, ja viens spots nestrādā, bieži strādā cits dažu stundu brauciena attālumā. Sāc ar topu."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing fjords: gluds ūdens" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Labākā vieta Dānijā pirmajai nodarbībai. Simtiem metru ūdens ir no ceļiem līdz viduklim, un pludmalē ir skola, noma, dušas un kafejnīca. Vasaras beigās jūraszāles ķeras aiz spurām un stropēm, bet vasaras vidū vējš var pazust uz dažām dienām."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Šaura zemes strēle: vienā pusē fjords, otrā Ziemeļjūra. Starp gludu ūdeni un lieliem viļņiem izvēlies, nemainot naktsmītni, un tas ir ērti kompānijām ar dažādu līmeni. Ne viss fjords ir atvērts kaitiem, tāpēc vietējā skolā pajautā, kur startēt."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Tā paša fjorda klusākā puse: starts no zāles, gluds ūdens un mazāk cilvēku nekā Hvide Sande. Labi der frīstailam un lēcieniem, ja vien seko dziļumam, jo vietām ir par seklu, lai droši kristu."
+    },
+    { "type": "heading", "text": "Rømø un Fanø: pludmales, kurās iebrauc ar auto" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Milzīga paisuma un bēguma pludmale tūlīt uz ziemeļiem no Vācijas robežas. Noparkojies smiltīs un saliec ekipējumu blakus mašīnai. Pie krasta ūdens ir gluds un sekls, tālāk ir nelieli un vidēji viļņi. Vietas ir tik daudz, ka nekad nav šauri."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Sala 12 minūšu attālumā ar prāmi no Esbjergas. Te visu izšķir paisums un bēgums: zemā ūdenī starp smilšu sēkļiem paliek seklas lagūnas, augstā ūdenī tā ir viļņu pludmale. Apskaties paisumu tabulu un neatstāj auto tuvu jūrai, jo ūdens kāps un to sasniegs."
+    },
+    { "type": "heading", "text": "Cold Hawaii: viļņi" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Slavenākais viļņu spots Ziemeļeiropā. Rietumu vējā viļņi ir lieliski, bet ūdens ir auksts un jūra prasīga, tāpēc brauc šurp tad, kad jau droši brauc pret vēju. Mazliet uz dienvidiem esošais [Vorupør](/spot/vorupor) ir laba alternatīva, bet [Hanstholm](/spot/hanstholm) ir stiprākajiem ziemeļrietumu vējiem un ļoti pieredzējušiem braucējiem."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Visa reģiona plāns B. Kad Ziemeļjūra ir par lielu, brauc uz šo seklo lagūnu un kaito gludā ūdenī gandrīz jebkurā vēja virzienā. Daļa līča ir putnu liegums, kur kaiti ir aizliegti, tāpēc uz vietas apskaties karti."
+    },
+    { "type": "heading", "text": "Kopenhāgena un austrumi" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Pludmale pilsētā, uz kuru var aizbraukt ar metro. Strādā tikai austrumu vējos. Kad pūš no rietumiem, dodies uz [Sydvestpynten](/spot/amager-sydvestpynten) salas otrā pusē. Vasarā lagūna ir pilna ar peldētājiem, tāpēc labāks ir pavasaris un rudens."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Stundas attālumā no Kopenhāgenas, Zēlandes ziemeļu krastā. Stiprā ziemeļrietumu vējā te ir īsti viļņi, un nav jābrauc līdz Jitlandei. Vājā vieta ir stāvvietas: daudzi ceļi pie pludmales ir privāti."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Bornholmas dienvidu gals ar smalkām, baltām smiltīm un atklātu Baltijas jūru. Der vēji no dienvidaustrumiem līdz ziemeļrietumiem, taču ziemeļrietumu vējš ir brāzmains, jo nāk pāri priežu mežam. No stāvvietas jāiet dažas minūtes, tāpēc neņem neko lieku."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kad braukt un ko ņemt līdzi" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprīlis un maijs:** labs vējš un tukšas pludmales, bet ļoti auksts ūdens. Ņem 5/4 mm hidrotērpu, zābakus un kapuci.",
+        "**No jūnija līdz augustam:** siltākais ūdens un gari vakari. Vējš nav tik uzticams, tāpēc ņem līdzi savu lielāko kaitu. Lielākajai daļai pietiek ar 4/3 mm hidrotērpu.",
+        "**Septembris un oktobris:** stiprs vējš, un septembrī ūdens vēl ir diezgan silts. Labākais laiks viļņiem.",
+        "**Kaiti:** Ziemeļjūrā bieži vajag 7 vai 9 m², vasarā fjordā 12 m². Izvēlēties palīdzēs mūsu [kaita izmēra ceļvedis](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dānijā ir daudz putnu liegumu, un daži no tiem kaitiem ir slēgti visu gadu vai ligzdošanas laikā. Pludmalē meklē zīmes un nebrauc tuvu putniem un roņiem, kas atpūšas."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Dānijā vislabāk mācīties kaitbordu?",
+          "answer": "Bork Havn spotā Ringkøbing fjordā. Ūdens ir sekls simtiem metru, un pludmalē ir skola. Austrumu vējos labs ir arī [Øster Hurup](/spot/oster-hurup) Kategata krastā."
+        },
+        {
+          "question": "Kas ir Cold Hawaii?",
+          "answer": "Ziemeļjūras krasta posms Jitlandes ziemeļrietumos ar vieniem no labākajiem viļņiem Ziemeļeiropā. Tā centrs ir Klitmøller. Šī ir vieta pieredzējušiem kaitotājiem, nevis iesācējiem."
+        },
+        {
+          "question": "Kad Dānijā ir kaitborda sezona?",
+          "answer": "No aprīļa līdz oktobrim. Pavasarī un rudenī ir stiprākais vējš, bet jūlijā un augustā siltākais ūdens."
+        },
+        {
+          "question": "Kāds vēja virziens ir vislabākais Dānijas rietumu krastā?",
+          "answer": "Rietumu, dienvidrietumu un ziemeļrietumu. Austrumu vējš Ziemeļjūras pludmalēs pūš no krasta, un tas ir bīstami, tāpēc tad brauc uz austrumu krastu."
+        },
+        {
+          "question": "Vai var kaitot pie Kopenhāgenas?",
+          "answer": "Jā. Amager Strandpark strādā austrumu vējā, Sydvestpynten rietumu vējā, bet stundas attālumā esošais Hornbæk ziemeļrietumu vējā."
+        }
+      ]
+    }
+  ]
+}

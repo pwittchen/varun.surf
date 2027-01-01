@@ -1,0 +1,119 @@
+{
+  "title": "Nejlepší kitespoty pro práci na dálku",
+  "description": "Kde pracovat na dálku a po práci jezdit na kitu: Tarifa, El Médano, Kapské Město, El Gouna, Brazílie a další. Časová pásma, hodiny větru, sezóny a vítr živě.",
+  "imageAlt": "Laguna Sotavento na Fuerteventuře s kity nad mělkou tyrkysovou vodou",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejlepší kitespoty pro práci na dálku jsou **Tarifa** a **El Médano** ve Španělsku, **El Gouna** v Egyptě, **Kapské Město** v Jihoafrické republice a **Cumbuco** v Brazílii. Na každém z nich můžeš bydlet blízko vody, najít slušný internet a jezdit po práci. Na krátký výlet ze střední Evropy stačí **Jastarnia** v Polsku."
+    },
+    {
+      "type": "text",
+      "text": "Dobrý spot na dovolenou není vždycky dobrý spot na práci. Čekat celý den na vítr je na dovolené v pohodě, ale ne když máš ve dvě hovor. Proto jsme se tady dívali na jiné věci: na časové pásmo, na hodiny, kdy fouká, a na to, co se dá dělat, když nefouká. Všechny časy níže porovnáváme se středoevropským časem, který platí v Berlíně, Paříži a Varšavě."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Na čem záleží, když pracuješ" },
+    {
+      "type": "list",
+      "items": [
+        "**Časové pásmo:** na západ od své kanceláře skončíš brzy odpoledne a nejlepší vítr máš ještě před sebou. Na východě končí pracovní den později, v zimě často až po západu slunce.",
+        "**Hodiny větru:** termika přichází odpoledne, což sedí lidem, kteří pracují dopoledne.",
+        "**Vzdálenost na pláž:** když je spot deset minut daleko, můžeš si zajezdit hodinu. Když je hodinu daleko, budeš jezdit o víkendech.",
+        "**Internet:** chtěj od hostitele výsledek testu rychlosti, ne slib. Jako zálohu měj místní SIM kartu nebo eSIM.",
+        "**Délka pobytu:** dva týdny jsou minimum. Při kratším pobytu strávíš volný čas čekáním na vítr."
+      ]
+    },
+    { "type": "heading", "text": "Evropa: bez víza a s malým časovým posunem" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Skutečné město, které žije celý rok, s coworkingy, kavárnami a spoustou lidí, kteří pracují stejně jako ty. Na tuhle pláž se ze starého města dá dojít pěšky. **Čas:** stejný jako ve střední Evropě. **Nejlepší na práci:** jaro a podzim, protože v létě je plno a draho. Nevýhodou je Levante, které umí celé dny foukat až moc silně."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Městečko s pláží přímo v centru a letištěm asi deset minut odtud. Je tu teplo celý rok, takže je to jeden z nejsnadnějších způsobů, jak utéct zimě. **Čas:** o hodinu méně, takže den, který v Berlíně končí v 17:00, tady končí v 16:00. **Nejlepší na práci:** celý rok, nejspolehlivější vítr je v létě. Musíš jezdit samostatně, jsou tu vlny a kameny."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pro ty, kdo chtějí místo městského života klid a vodu. Bydlí se v Costa Calma, letovisku s obchody a apartmány, ale skoro bez nočního života. **Čas:** o hodinu méně. **Nejlepší na práci:** jaro až podzim. Laguna závisí na přílivu, takže si předem zjisti, kdy vychází mimo tvou pracovní dobu. Jestli máš radši velké město, bydli v Las Palmas na Gran Canarii a dojížděj na [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona s kitem: na jedné straně coworkingy, letiště a velkoměsto, na druhé 8 km pláže. Termika přichází kolem poledne. **Čas:** stejný jako ve střední Evropě. **Nejlepší na práci:** od března do května. Od června do září jsou kity povolené jen v malé zóně ve všední dny odpoledne, a to s licencí."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Nejjednodušší možnost, pokud žiješ v Polsku: přijedeš vlakem a můžeš zůstat třeba jen týden. V létě je světlo dlouho, takže po práci stihneš pořádnou session. **Čas:** stejný jako ve střední Evropě. **Nejlepší na práci:** červen a září. V červenci a srpnu je tu hluk a plno a mobilní síť se pod náporem lidí zpomaluje, takže si rezervuj ubytování s pevným připojením."
+    },
+    { "type": "heading", "text": "Zima na slunci" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Dobře organizované letovisko u Rudého moře s hladkou teplou vodou, restauracemi a místy na práci. Všechno je blízko. **Čas:** o hodinu více. **Nejlepší na práci:** jaro a podzim. V zimě jsou dny krátké a slunce zapadá kolem 17:00, takže jezdi před prací nebo v polední pauze."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Kapské Město má všechno, co má mít velkoměsto, a v sezóně silný vítr odpoledne a večer. V prosinci slunce zapadá kolem 20:00, takže jezdíš po celém pracovním dni. **Čas:** během evropské zimy o hodinu více, v létě stejný. **Nejlepší na práci:** listopad až březen. Voda je studená, vítr má často přes 25 uzlů a v autě radši nic nenechávej. Ptej se na ubytování se záložním napájením."
+    },
+    { "type": "heading", "text": "Dál na západ: konec práce v poledne" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Vesnice u Fortalezy s teplou vodou a větrem, který v sezóně fouká skoro každý den. **Čas:** v zimě o čtyři hodiny méně, v létě o pět. Pokud držíš evropskou pracovní dobu, začínáš ve 4:00 nebo 5:00 a brzy odpoledne máš volno. **Nejlepší na práci:** srpen až prosinec. Večery jsou tu klidné, takže chodit brzy spát není problém. Slunce zapadá celý rok před 18:00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibik s rozvinutou kitovou scénou. Dopoledne bývá klid a vítr přichází kolem poledne, takže se den sám rozdělí na práci a vodu. **Čas:** v zimě o pět hodin méně než ve střední Evropě, v létě o šest, a blízko newyorskému času. **Nejlepší na práci:** prosinec až březen a červen až srpen. Občas vypadne proud, takže se zeptej na generátor nebo baterie."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Jak si naplánovat pracovní den" },
+    {
+      "type": "list",
+      "items": [
+        "**Večer zkontroluj hodinovou předpověď** a přesuň schůzky mimo největrnější hodiny.",
+        "**Domluv si s týmem pevnou pracovní dobu,** například 8:00 až 14:00, a druhý krátký blok večer.",
+        "**Měj vybavení připravené nebo po ruce.** Nafouknout kite a převléct se zabere půl hodiny tam i zpátky.",
+        "**Nechoď na vodu těsně před důležitým hovorem.** Vítr může spadnout a cesta zpátky po pláži trvá déle, než si myslíš.",
+        "**Nikdy nejezdi sám** jen proto, že ostatní jsou ještě v práci."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Práce ze zahraničí má i právní stránku. Ověř si u zaměstnavatele, jestli z dané země smíš pracovat, a před delším pobytem si zjisti, jak je to s vízy, daněmi a pojištěním. Turistické vízum práci na dálku ne vždy dovoluje."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaký je nejlepší kitespot pro digitální nomády?",
+          "answer": "V Evropě Tarifa: vítr po celý rok, coworkingy a město plné kitesurferů. Mimo Evropu je od listopadu do března nejlepší volbou Kapské Město."
+        },
+        {
+          "question": "Kde se dá v zimě pracovat na dálku a jezdit na kitu?",
+          "answer": "V El Médano na Tenerife, v Kapském Městě a v Cabarete. Další nápady najdeš v našem průvodci, [kam na kitesurfing v zimě](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Dá se jezdit na kitu po celém pracovním dni?",
+          "answer": "Ano, pokud slunce zapadá pozdě nebo jsi na západ od své kanceláře. Dobře to jde v Tarifě a Jastarnii v létě, v Kapském Městě od listopadu do února a v Brazílii a Dominikánské republice, pokud držíš evropskou pracovní dobu."
+        },
+        {
+          "question": "Je internet na kitespotech dost dobrý na videohovory?",
+          "answer": "Ve městech jako Tarifa, El Médano, El Gouna nebo Kapské Město většinou ano, ale záleží na konkrétním bytě. Před rezervací si vyžádej test rychlosti a jako zálohu měj mobilní data."
+        },
+        {
+          "question": "Na jak dlouho jet?",
+          "answer": "Aspoň na dva týdny, a radši na měsíc. Pár dní bez větru ti pak pobyt nezkazí a měsíční nájem často vyjde na den mnohem levněji."
+        }
+      ]
+    }
+  ]
+}

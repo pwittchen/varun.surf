@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfing na alpských jezerech: roadtrip z Polska",
+  "description": "Kitový roadtrip z Polska přes alpská jezera: Traunsee, Achensee, Reschensee, Silvaplana, Lago di Como, Gardské jezero a Santa Croce. Trasa, termika a pravidla.",
+  "imageAlt": "Kity nad jezerem Silvaplana v údolí Engadin, v pozadí Alpy",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejlepší alpská jezera na kitesurfing jsou **Silvaplana** ve Švýcarsku a **Reschensee**, **Lago di Como**, **Gardské jezero** a **Santa Croce** v Itálii. Za slunečných letních dnů tu fouká termika, která začíná každý den v podobnou hodinu. Z Polska je můžeš spojit do jednoho okruhu: z Katovic a zpátky asi 2 700 km, nejlépe za dva týdny mezi polovinou června a začátkem září."
+    },
+    {
+      "type": "text",
+      "text": "Trasa níže začíná u Neziderského jezera, které sice v Alpách neleží, ale cestu příjemně rozdělí. Jsou to jezera pro samostatné jezdce: voda je studená a hluboká, místa na start je málo a na několika z nich po tobě budou chtít licenci. Jestli se ještě učíš, zůstaň v Podersdorfu nebo si cestou vezmi lekce."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Předpovědní modely termiku v úzkých údolích často nevidí. Za slunečného dne může na Silvaplaně foukat 20 uzlů, zatímco předpověď ukazuje 6. V našem průvodci vysvětlujeme, [jak číst předpověď větru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Trasa ve zkratce" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katovice – Podersdorf:** 440 km, asi 5 hodin. Z Vratislavi je to 580 km, z Varšavy 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, asi 3,5 hodiny.",
+        "**Traunsee – Achensee:** 230 km, asi 3 hodiny.",
+        "**Achensee – Reschensee:** 160 km, asi 2 hodiny.",
+        "**Reschensee – Silvaplana:** 100 km, asi 1,5 hodiny přes Engadin.",
+        "**Silvaplana – Colico na Lago di Como:** 70 km, asi 1,5 hodiny přes průsmyk Maloja.",
+        "**Colico – Campione na Gardském jezeře:** 190 km, asi 3 hodiny.",
+        "**Campione – Santa Croce:** 190 km, něco přes 3 hodiny.",
+        "**Santa Croce – Katovice:** 970 km, asi 11 hodin. Rozděl si to na dvě části a zastav se znovu v Podersdorfu, který je odsud 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Časy jsou bez zastávek a kolon a o letních sobotách jsou alpské silnice ucpané. Snaž se jezdit dopoledne: na většině těchto jezer začíná termika kolem poledne, takže se můžeš přesunout k dalšímu jezeru a ještě ten den si zajezdit."
+    },
+    { "type": "heading", "text": "Cestou: Rakousko" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "První zastávka a dobré rozježdění. Neziderské jezero je mělké a funguje na severní a severozápadní vítr, který přichází s frontami, ne s termikou. V sezóně se za vstup na pláž platí. Jestli chceš cestu přerušit ještě dřív, na jihu Česka jsou [Nové Mlýny](/spot/nove-mlyny)."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Krásné jezero s loukou na start v Rindbachu u Ebensee. Termika je slabší, obvykle 10 až 15 uzlů, a odpoledne končí, takže je to zastávka na foil a velké kity. Dno hned prudce klesá: musíš umět stoupat proti větru od prvních metrů."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Největší jezero Tyrolska, sevřené mezi dvěma pohořími. Než půjdeš na vodu, kup si licenci v místním infocentru a startuj jen ve vyznačených zónách. Když fouká jižní fén, zůstaň na břehu: během pár vteřin umí vyskočit z 10 na 50 uzlů."
+    },
+    { "type": "heading", "text": "Vysoko položená jezera: Reschensee a Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Jezero ve výšce 1 500 m, známé kostelní věží, která ční z vody. Jižní termika je silná a stálá. Startovat smíš jen z klubové louky, s denní permanentkou a dokladem o své úrovni, třeba kartou IKO nebo VDWS. Bez karty můžeš ve škole absolvovat placené přezkoušení."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Kitesurfer ve skoku u kitové pláže na jezeře Silvaplana",
+      "text": "Vrchol celé cesty. Za slunečného dne se vítr Maloja zvedne kolem poledne a odpoledne fouká 20 až 25 uzlů. Jezero leží ve výšce 1 800 m, kde je řidší vzduch, takže si vezmi kite o jednu velikost větší než u moře. Potřebuješ licenci, pojištění odpovědnosti, které kryje kitesurfing, a placenou permanentku na kitovou pláž."
+    },
+    { "type": "heading", "text": "Teplá jezera: Itálie" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Po Engadinu si najednou připadáš jako na opravdové letní dovolené: teplejší voda, palmy a dobré jídlo. Jižní Breva začíná kolem poledne a často vydrží až do večera. Startuj jen na místech určených pro kity. Když po bouřce přijde silný severní vítr, dej si pauzu. Na druhém břehu má [Domaso](/spot/domaso-lago-di-como) víc škol i ubytování."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Největrnější místo na Gardském jezeře, a to se dvěma větry denně: od svítání silný severní Peler a odpoledne mírnější jižní Ora. Je to také zastávka s největším papírováním: členství v klubu, licence, pojištění a lékařské potvrzení. Napiš klubu ještě před odjezdem. Jestli je to na den nebo dva moc starostí, Gardské jezero vynech a jeď rovnou na Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Dobré zakončení kousek od cesty domů. Jižní termika fouká zhruba od poledne do večera a díky školám, kempu a pláži ve Farra d'Alpago je tu všechno jednoduché. Je to nejpřívětivější jezero alpské části cesty. Drž se dál od koupajících se lidí a dávej pozor na odpolední bouřky."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kolik dní potřebuješ" },
+    {
+      "type": "list",
+      "items": [
+        "**Dva týdny:** celý okruh. Tři noci na Silvaplaně, tři na Lago di Como, dvě na Santa Croce a zbytek jako zastávky na jednu nebo dvě noci.",
+        "**Deset dní:** vynech Traunsee a Gardské jezero.",
+        "**Týden:** Podersdorf, Reschensee a Silvaplana a pak stejnou cestou zpátky.",
+        "**Prodloužený víkend:** jen Podersdorf. Na tři dny jsou Alpy moc daleko."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nerezervuj si všechno předem. Termika potřebuje slunce, takže když se na Engadin žene déšť, přesuň se do Itálie o den dřív."
+    },
+    { "type": "heading", "text": "Co si připravit" },
+    {
+      "type": "list",
+      "items": [
+        "**Licence:** karta IKO nebo VDWS. Bez ní tě na Silvaplaně, Reschensee nebo v Campione nemusí pustit na vodu.",
+        "**Pojištění:** pojištění odpovědnosti, které výslovně uvádí kitesurfing a platí ve Švýcarsku i v Itálii, s potvrzením v angličtině nebo němčině.",
+        "**Neopren:** 5/4 mm na Silvaplanu a Reschensee, kde je voda studená i v létě, a 3/2 nebo 4/3 mm na italská jezera v červenci a srpnu.",
+        "**Kity:** jezdci kolem 75 kg stačí na většinu dní 9 a 12 m². Slabší dny zachrání foil nebo 15 m².",
+        "**Silnice:** českou a rakouskou dálniční známku kup online. Rakouská už je jen digitální. V Itálii se na dálnicích platí mýto. Po švýcarských dálnicích tahle trasa nevede, takže švýcarskou známku nepotřebuješ.",
+        "**Spaní:** kempovat v dodávce nadivoko je na mnoha místech u jezer zakázané. V červenci a srpnu si rezervuj kempy pár dní předem."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pravidla a ceny se mění sezónu od sezóny. Než vyrazíš, podívej se u každého jezera na web místního klubu nebo školy."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Které alpské jezero je na kitesurfing nejlepší?",
+          "answer": "Silvaplana ve Švýcarsku. Za slunečných dnů od června do září tu skoro každé odpoledne fouká silná a stálá termika a kitová pláž je dobře zorganizovaná. Voda je ale studená a potřebuješ licenci."
+        },
+        {
+          "question": "Kdy je nejlepší vyrazit s kitem do Alp?",
+          "answer": "Od poloviny června do začátku září, kdy termika funguje nejlíp. V červnu a na začátku září je tu méně lidí než v červenci a srpnu."
+        },
+        {
+          "question": "Hodí se alpská jezera pro začátečníky?",
+          "answer": "Většinou ne. Voda je hluboká a studená a místa na start jsou malá. Na učení si vyber Podersdorf na Neziderském jezeře, kde je mělko, nebo školu na Santa Croce či Lago di Como."
+        },
+        {
+          "question": "Je na jezerech v Alpách potřeba licence na kitesurfing?",
+          "answer": "Na mnoha z nich ano. Silvaplana, Reschensee a Campione na Gardském jezeře chtějí doklad o tvé úrovni, obvykle kartu IKO nebo VDWS, a na Achensee si musíš koupit místní povolení. Vezmi si s sebou i potvrzení o pojištění."
+        },
+        {
+          "question": "Jak daleko je to z Polska na Silvaplanu?",
+          "answer": "Z Katovic je to naší trasou přes Rakousko a Reschensee asi 1 250 km, takže počítej aspoň s jednou nocí po cestě."
+        },
+        {
+          "question": "Proč předpověď neukazuje vítr, když na jezeře fouká?",
+          "answer": "Vítr na těchto jezerech je termický: slunce ohřeje údolí a vzduch se dá do pohybu. Globální modely vidí terén příliš hrubě na to, aby ho ukázaly. Sleduj slunce a mraky, živou stanici a dej na místní."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotky Silvaplany: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), a [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), velikost upravena.*"
+    }
+  ]
+}

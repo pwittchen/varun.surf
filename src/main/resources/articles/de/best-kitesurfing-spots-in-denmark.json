@@ -1,0 +1,113 @@
+{
+  "title": "Die besten Kitespots in Dänemark",
+  "description": "Kitesurfen in Dänemark: Flachwasser am Ringkøbing Fjord, die riesigen Strände von Rømø und Fanø, Wellen in Cold Hawaii und Spots bei Kopenhagen, mit Live-Wind.",
+  "imageAlt": "Kites über der Nordsee bei Hvide Sande an der dänischen Westküste",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Am besten kitest du in Dänemark an der Westküste Jütlands. Der **Ringkøbing Fjord** mit **Bork Havn** und **Hvide Sande** bietet flaches, glattes Wasser, **Rømø** und **Fanø** haben so breite Strände, dass du mit dem Auto darauf fährst, und **Klitmøller** ist das Herz von Cold Hawaii, für alle, die Wellen wollen. Bei Kopenhagen kitet man am **Amager Strandpark** und in **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Hier sind zehn Spots für unterschiedliche Könnerstufen und Windrichtungen. Dänemark ist klein und hat Küsten in alle Richtungen. Wenn ein Spot nicht funktioniert, geht oft ein anderer, der nur ein paar Autostunden entfernt ist. Fang mit der Rangliste an."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: Flachwasser" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Der beste Ort in Dänemark für die erste Kitestunde. Das Wasser ist über Hunderte Meter knie- bis hüfttief, und am Strand gibt es Schule, Verleih, Duschen und ein Café. Im Spätsommer verfängt sich Seegras in Finnen und Leinen, und im Hochsommer kann der Wind für ein paar Tage ausbleiben."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Ein schmaler Landstreifen mit dem Fjord auf der einen und der Nordsee auf der anderen Seite. Du hast die Wahl zwischen Flachwasser und großen Wellen, ohne die Unterkunft zu wechseln. Das passt für Gruppen mit gemischtem Niveau. Nicht überall auf dem Fjord ist Kiten erlaubt, frag also bei einer Schule vor Ort, wo du starten darfst."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Die ruhigere Seite desselben Fjords: Startplatz auf Gras, glattes Wasser und weniger Leute als in Hvide Sande. Gut für Freestyle und Sprünge, solange du die Wassertiefe im Auge behältst, denn an manchen Stellen ist es für einen sicheren Sturz zu flach."
+    },
+    { "type": "heading", "text": "Rømø und Fanø: Strände, auf die du mit dem Auto fährst" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Ein riesiger Gezeitenstrand direkt nördlich der deutschen Grenze. Du parkst auf dem Sand und baust neben dem Auto auf. Nah am Ufer ist das Wasser glatt und flach, weiter draußen gibt es kleine und mittlere Wellen. Platz ist so viel, dass es sich nie voll anfühlt."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Eine Insel, 12 Minuten mit der Fähre von Esbjerg. Hier entscheiden die Gezeiten: Bei Niedrigwasser hast du flache Lagunen zwischen den Sandbänken, bei Hochwasser einen Wellenstrand. Schau in den Tidenkalender und lass das Auto nicht nah am Meer stehen, denn das steigende Wasser kommt bis dorthin."
+    },
+    { "type": "heading", "text": "Cold Hawaii: Wellen" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Der berühmteste Wellenspot Nordeuropas. Bei Westwind sind die Wellen hervorragend, aber das Wasser ist kalt und das Meer anspruchsvoll. Komm also erst her, wenn du sicher Höhe läufst. [Vorupør](/spot/vorupor), ein Stück weiter südlich, ist eine gute Alternative, und [Hanstholm](/spot/hanstholm) ist etwas für den stärksten Nordwest und für Experten."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Der Plan B für die ganze Region. Wenn die Nordsee zu groß ist, fährst du zu dieser flachen Lagune und kitest bei fast jeder Windrichtung auf Flachwasser. Ein Teil der Bucht ist Vogelschutzgebiet und für Kites gesperrt, schau dir also die Karte am Spot an."
+    },
+    { "type": "heading", "text": "Kopenhagen und der Osten" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Ein Strand mitten in der Stadt, den du mit der Metro erreichst. Er funktioniert nur bei östlichem Wind. Wenn es aus Westen bläst, fahr nach [Sydvestpynten](/spot/amager-sydvestpynten) auf der anderen Seite der Insel. Im Sommer ist die Lagune voller Badender, Frühling und Herbst sind also besser."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Eine Stunde von Kopenhagen, an der Nordküste Seelands. Bei starkem Nordwest bekommst du hier richtige Wellen, ohne bis nach Jütland zu fahren. Der Schwachpunkt ist das Parken: Viele Straßen am Strand sind privat."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Die Südspitze von Bornholm, mit feinem weißem Sand und offener Ostsee. Der Spot funktioniert bei Wind von Südost bis Nordwest, aber Nordwest ist böig, weil er über den Kiefernwald kommt. Vom Parkplatz läufst du ein paar Minuten, nimm also nicht zu viel mit."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wann du fahren und was du mitnehmen solltest" },
+    {
+      "type": "list",
+      "items": [
+        "**April und Mai:** guter Wind und leere Strände, aber sehr kaltes Wasser. Nimm einen 5/4-mm-Neo, Schuhe und eine Haube mit.",
+        "**Juni bis August:** das wärmste Wasser und lange Abende. Der Wind ist weniger zuverlässig, also pack deinen größten Kite ein. Ein 4/3-mm-Neo reicht den meisten.",
+        "**September und Oktober:** starker Wind, und im September ist das Wasser noch recht warm. Die beste Zeit für Wellen.",
+        "**Kites:** Auf der Nordsee brauchst du oft 7 oder 9 m², im Sommer auf dem Fjord 12 m². Unser [Guide zur Kitegröße](/article/what-size-kite-do-i-need) hilft dir bei der Auswahl."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "In Dänemark gibt es viele Vogelschutzgebiete, und einige sind für Kites gesperrt, ganzjährig oder in der Brutzeit. Achte auf die Schilder am Strand und halte dich von rastenden Vögeln und Robben fern."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo lernt man in Dänemark am besten Kitesurfen?",
+          "answer": "In Bork Havn am Ringkøbing Fjord. Das Wasser ist über Hunderte Meter flach und am Strand gibt es eine Schule. Bei Ostwind ist auch [Øster Hurup](/spot/oster-hurup) an der Kattegatküste gut."
+        },
+        {
+          "question": "Was ist Cold Hawaii?",
+          "answer": "Ein Abschnitt der Nordseeküste im Nordwesten Jütlands mit einigen der besten Wellen Nordeuropas. Das Zentrum ist Klitmøller. Das ist ein Revier für erfahrene Kitesurfer, nicht für Anfänger."
+        },
+        {
+          "question": "Wann ist in Dänemark Kitesaison?",
+          "answer": "Von April bis Oktober. Frühling und Herbst bringen den stärksten Wind, Juli und August das wärmste Wasser."
+        },
+        {
+          "question": "Welche Windrichtung ist für die dänische Westküste am besten?",
+          "answer": "West, Südwest und Nordwest. Bei Ostwind bläst es an den Nordseestränden ablandig, und das ist gefährlich. Fahr dann lieber an die Ostküste."
+        },
+        {
+          "question": "Kann man bei Kopenhagen kitesurfen?",
+          "answer": "Ja. Amager Strandpark funktioniert bei Ostwind, Sydvestpynten bei Westwind und Hornbæk, eine Stunde entfernt, bei Nordwest."
+        }
+      ]
+    }
+  ]
+}

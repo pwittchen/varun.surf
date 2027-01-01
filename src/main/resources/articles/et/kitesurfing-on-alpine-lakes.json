@@ -1,0 +1,152 @@
+{
+  "title": "Lohesurf Alpide järvedel: autoreis Poolast",
+  "description": "Lohesurfi autoreis Poolast läbi Alpide järvede: Traunsee, Achensee, Reschensee, Silvaplana, Como, Garda ja Santa Croce. Marsruut, termilised tuuled ja kohalikud reeglid.",
+  "imageAlt": "Lohed Silvaplana järve kohal Engadini orus, taustal Alpid",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Alpide parimad järved lohesurfiks on **Silvaplana** Šveitsis ning **Reschensee**, **Como järv**, **Garda järv** ja **Santa Croce** Itaalias. Päikesepaistelistel suvepäevadel puhub seal termiline tuul, mis algab iga päev umbes samal kellaajal. Poolast saab need ühendada üheks ringiks: Katowicest ja tagasi umbes 2700 km, kõige parem kahe nädalaga juuni keskpaigast septembri alguseni."
+    },
+    {
+      "type": "text",
+      "text": "Allolev marsruut algab Neusiedli järvest, mis ei asu küll Alpides, aga jagab pika sõidu mõnusalt pooleks. Need järved on iseseisvatele sõitjatele: vesi on külm ja sügav, stardiruumi on vähe ja mitmel pool küsitakse litsentsi. Kui alles õpid, jää Podersdorfi või võta tee peal tunde."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Prognoosimudelid ei näe kitsaste orgude termilist tuult sageli üldse. Päikesepaistelisel päeval võib Silvaplanas olla 20 sõlme, kuigi prognoos näitab 6. Meie juhend selgitab, [kuidas tuuleprognoosi lugeda](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Marsruut lühidalt" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, umbes 5 tundi. Wrocławist on 580 km, Varssavist 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, umbes 3,5 tundi.",
+        "**Traunsee – Achensee:** 230 km, umbes 3 tundi.",
+        "**Achensee – Reschensee:** 160 km, umbes 2 tundi.",
+        "**Reschensee – Silvaplana:** 100 km, umbes 1,5 tundi läbi Engadini.",
+        "**Silvaplana – Colico Como järve ääres:** 70 km, umbes 1,5 tundi üle Maloja kuru.",
+        "**Colico – Campione Garda järve ääres:** 190 km, umbes 3 tundi.",
+        "**Campione – Santa Croce:** 190 km, veidi üle 3 tunni.",
+        "**Santa Croce – Katowice:** 970 km, umbes 11 tundi. Jaga see kaheks ja peatu uuesti Podersdorfis, kuhu on 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ajad on ilma peatuste ja ummikuteta ning suvistel laupäevadel on Alpide teed umbes. Püüa sõita hommikul: enamikul neist järvedest algab termika keskpäeva paiku, nii et jõuad järve vahetada ja samal päeval veel vee peale."
+    },
+    { "type": "heading", "text": "Tee peal: Austria" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Esimene peatus ja hea soojendus. Neusiedli järv on madal ja töötab põhja- ja loodetuulega, mille toovad frondid, mitte termika. Hooajal on rannas sissepääs tasuline. Kui tahad sõidu veel varem katkestada, on Lõuna-Tšehhis [Nové Mlýny](/spot/nove-mlyny)."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Ilus järv, mille stardiplats on heinamaal Rindbachis Ebensee lähedal. Termika on nõrk, tavaliselt 10 kuni 15 sõlme, ja vaibub pärastlõunal, nii et see on peatus foilijatele ja suurtele lohedele. Põhi kaob jalge alt kohe: vastutuult tuleb sõita juba esimestest meetritest."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Tirooli suurim järv kahe mäeaheliku vahel. Enne vee peale minekut osta kohalikust turismiinfost luba ja stardi ainult märgitud aladelt. Kui puhub lõunakaarest föön, jää kaldale: tuul võib mõne sekundiga tõusta 10 sõlmelt 50-le."
+    },
+    { "type": "heading", "text": "Kõrgmäestiku järved: Reschensee ja Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Järv 1500 m kõrgusel, kuulus veest välja ulatuva kirikutorni poolest. Lõunakaare termika on tugev ja ühtlane. Startida tohib ainult klubi heinamaalt, päevapileti ja oskuste tõendiga, näiteks IKO või VDWS kaardiga. Kui kaarti pole, saab koolis teha tasulise kontrollsõidu."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Lohesurfar hüppab Silvaplana järve lohesurfirannas",
+      "text": "Reisi tipphetk. Päikesepaistelisel päeval tõuseb Maloja tuul keskpäeva paiku ja puhub pärastlõunal 20 kuni 25 sõlme. Järv asub 1800 m kõrgusel, kus õhk on hõredam, seega võta number suurem lohe kui mere ääres. Vaja on litsentsi, lohesurfi katvat vastutuskindlustust ja tasulist lohesurfiranna piletit."
+    },
+    { "type": "heading", "text": "Soojad järved: Itaalia" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Pärast Engadini on korraga päris suvepuhkuse tunne: soojem vesi, palmid ja hea toit. Lõunakaare tuul Breva algab keskpäeva paiku ja kestab sageli õhtuni. Stardi ainult lohedele mõeldud kohtadest. Kui pärast äikest tuleb tugev põhjatuul, tee paus. Vastaskaldal asuvas [Domasos](/spot/domaso-lago-di-como) on rohkem koole ja ööbimiskohti."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Garda järve kõige tuulisem koht, kus päevas puhub kaks tuult: koidikust alates tugev põhjakaare Peler ja pärastlõunal leebem lõunakaare Ora. Siin on ka kõige rohkem paberimajandust: klubi liikmesus, litsents, kindlustus ja arstitõend. Kirjuta klubile enne teele asumist. Kui seda on päeva või kahe jaoks liiga palju, jäta Garda vahele ja sõida otse Santa Crocesse."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Hea lõpp-punkt, koduteele lähedal. Lõunakaare termika puhub umbes keskpäevast õhtuni ning koolid, kämping ja rand Farra d'Alpagos teevad elu lihtsaks. See on reisi Alpide osa kõige sõbralikum järv. Hoia suplejatest eemale ja pea silmas pärastlõunaseid äikeseid."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Mitu päeva on vaja" },
+    {
+      "type": "list",
+      "items": [
+        "**Kaks nädalat:** terve ring. Kolm ööd Silvaplanas, kolm Como järve ääres, kaks Santa Croces ja ülejäänud peatused ühe või kahe ööga.",
+        "**Kümme päeva:** jäta vahele Traunsee ja Garda järv.",
+        "**Nädal:** Podersdorf, Reschensee ja Silvaplana ning sama teed tagasi.",
+        "**Pikk nädalavahetus:** ainult Podersdorf. Kolme päeva jaoks on Alpid liiga kaugel."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ära broneeri kõike ette. Termika vajab päikest, nii et kui Engadini on vihma tulemas, sõida päev varem Itaaliasse."
+    },
+    { "type": "heading", "text": "Mida ette valmistada" },
+    {
+      "type": "list",
+      "items": [
+        "**Litsents:** IKO või VDWS kaart. Ilma selleta ei pruugita sind Silvaplanas, Reschenseel ega Campiones vee peale lasta.",
+        "**Kindlustus:** vastutuskindlustus, kus lohesurf on eraldi nimetatud ja mis kehtib Šveitsis ja Itaalias, koos inglis- või saksakeelse tõendiga.",
+        "**Kalipso:** 5/4 mm Silvaplana ja Reschensee jaoks, kus vesi on ka suvel külm, ning 3/2 või 4/3 mm Itaalia järvedele juulis ja augustis.",
+        "**Lohed:** umbes 75 kg kaaluvale sõitjale piisab enamikul päevadest 9 ja 12 m² lohest. Nõrgema tuulega päevad päästab foil või 15 m².",
+        "**Teed:** osta Tšehhi ja Austria vinjetid internetist. Austria vinjett on nüüd ainult digitaalne. Itaalias maksad kiirteede eest teemaksu. See marsruut Šveitsi kiirteid ei kasuta, nii et Šveitsi vinjetti pole vaja.",
+        "**Ööbimine:** kaubikus väljaspool kämpinguid ööbida on järvede ääres paljudes kohtades keelatud. Juulis ja augustis broneeri kämping mõni päev ette."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Reeglid ja hinnad muutuvad hooajast hooaega. Vaata enne teele asumist iga järve kohaliku klubi või kooli kodulehte."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Milline Alpide järv on lohesurfiks parim?",
+          "answer": "Silvaplana Šveitsis. Päikesepaistelistel päevadel juunist septembrini on seal peaaegu igal pärastlõunal tugev ja ühtlane termika ning lohesurfirand on hästi korraldatud. Vesi on aga külm ja vaja on litsentsi."
+        },
+        {
+          "question": "Millal on parim aeg lohesurfireisiks Alpidesse?",
+          "answer": "Juuni keskpaigast septembri alguseni, kui termika töötab kõige paremini. Juunis ja septembri alguses on vähem rahvast kui juulis ja augustis."
+        },
+        {
+          "question": "Kas Alpide järved sobivad algajatele?",
+          "answer": "Enamasti mitte. Vesi on sügav ja külm ning stardikohad väikesed. Õppimiseks vali Podersdorf Neusiedli järve ääres, kus vesi on madal, või kool Santa Croces või Como järve ääres."
+        },
+        {
+          "question": "Kas Alpide järvedel on lohesurfiks vaja litsentsi?",
+          "answer": "Paljudel küll. Silvaplanas, Reschenseel ja Garda järve ääres Campiones küsitakse oskuste tõendit, tavaliselt IKO või VDWS kaarti, ning Achenseel tuleb osta kohalik luba. Võta kaasa ka kindlustustõend."
+        },
+        {
+          "question": "Kui kaugel on Silvaplana Poolast?",
+          "answer": "Katowicest on meie marsruuti mööda läbi Austria ja Reschensee umbes 1250 km, nii et arvesta tee peal vähemalt ühe ööga."
+        },
+        {
+          "question": "Miks prognoos tuult ei näita, kui järvel puhub?",
+          "answer": "Nende järvede tuul on termiline: päike soojendab orgu ja õhk hakkab liikuma. Globaalsed mudelid näevad maastikku liiga jämedalt, et seda näidata. Vaata päikest ja pilvi, reaalajas mõõtejaama ning küsi kohalikelt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Silvaplana fotod: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), ja [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), suurust muudetud.*"
+    }
+  ]
+}

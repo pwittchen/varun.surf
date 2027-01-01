@@ -1,0 +1,119 @@
+{
+  "title": "Najbolji kitesurfing spotovi za rad na daljinu",
+  "description": "Gdje raditi na daljinu i kitati poslije posla: Tarifa, El Médano, Cape Town, El Gouna, Brazil i drugi, s vremenskim zonama, satima vjetra i sezonama.",
+  "imageAlt": "Laguna Sotavento na Fuerteventuri s kiteovima iznad plitke tirkizne vode",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbolji kitesurfing spotovi za rad na daljinu su **Tarifa** i **El Médano** u Španjolskoj, **El Gouna** u Egiptu, **Cape Town** u Južnoafričkoj Republici i **Cumbuco** u Brazilu. Na svakom od njih možeš živjeti blizu vode, naći pristojan internet i voziti poslije posla. Za kratak put iz srednje Europe dovoljna je **Jastarnia** u Poljskoj."
+    },
+    {
+      "type": "text",
+      "text": "Dobar spot za odmor nije uvijek dobar spot za posao. Cijeli dan čekati vjetar na odmoru je u redu, ali ne i kad u dva imaš poziv. Zato smo ovdje gledali druge stvari: vremensku zonu, sate kad puše i što se može raditi kad ne puše. Sva vremena u nastavku uspoređena su sa srednjoeuropskim vremenom, onim u Berlinu, Parizu i Varšavi."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Što je važno kad radiš" },
+    {
+      "type": "list",
+      "items": [
+        "**Vremenska zona:** zapadno od svog ureda s poslom si gotov rano poslijepodne, a najbolji vjetar tek dolazi. Istočno radni dan završava kasnije, zimi često nakon zalaska sunca.",
+        "**Sati vjetra:** termika dolazi poslijepodne, što odgovara onima koji rade ujutro.",
+        "**Udaljenost od plaže:** ako je spot na deset minuta, možeš voziti sat vremena. Ako je na sat vremena, ići ćeš vikendom.",
+        "**Internet:** od domaćina traži rezultat testa brzine, a ne obećanje. Kao rezervu imaj lokalnu SIM karticu ili eSIM.",
+        "**Duljina boravka:** dva tjedna su minimum. S manje ćeš slobodno vrijeme provesti čekajući vjetar."
+      ]
+    },
+    { "type": "heading", "text": "Europa: bez vize i s malom vremenskom razlikom" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Pravi grad koji živi cijele godine, s coworking prostorima, kafićima i mnogo ljudi koji rade kao i ti. Do ove se plaže iz starog grada može pješice. **Vrijeme:** isto kao u srednjoj Europi. **Najbolje za rad:** proljeće i jesen, jer je ljeti gužva i skupo. Mana je Levante, koji danima zna puhati prejako."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Gradić s plažom u samom centru i zračnom lukom na desetak minuta. Toplo je cijele godine, pa je ovo jedan od najlakših načina da pobjegneš od zime. **Vrijeme:** sat vremena ranije, pa dan koji u Berlinu završava u 17:00 ovdje završava u 16:00. **Najbolje za rad:** cijele godine, s najpouzdanijim vjetrom ljeti. Moraš voziti samostalno, jer ima valova i stijena."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Za one koji umjesto gradskog života žele mir i vodu. Odsjeda se u mjestu Costa Calma, ljetovalištu s trgovinama i apartmanima, ali s malo noćnog života. **Vrijeme:** sat vremena ranije. **Najbolje za rad:** od proljeća do jeseni. Laguna ovisi o plimi i oseci, pa unaprijed provjeri kad je dobra izvan tvog radnog vremena. Ako ti je draži veliki grad, živi u Las Palmasu na Gran Canariji i vozi se do spota [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona s kiteom: coworking prostori, zračna luka i grad na jednoj strani, 8 km plaže na drugoj. Termika stiže oko podneva. **Vrijeme:** isto kao u srednjoj Europi. **Najbolje za rad:** od ožujka do svibnja. Od lipnja do rujna kite je dopušten samo u maloj zoni radnim danom poslijepodne, uz licencu."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najlakša opcija ako živiš u Poljskoj: dolaziš vlakom i možeš ostati samo tjedan dana. Ljeti je dugo svijetlo, pa poslije posla stigneš odvoziti cijeli session. **Vrijeme:** isto kao u srednjoj Europi. **Najbolje za rad:** lipanj i rujan. U srpnju i kolovozu je bučno i puno, a mobilna mreža zbog gužve uspori, pa rezerviraj smještaj s kabelskim internetom."
+    },
+    { "type": "heading", "text": "Zima na suncu" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Dobro organizirano ljetovalište na Crvenom moru s ravnom, toplom vodom, restoranima i mjestima za rad. Sve je blizu. **Vrijeme:** sat vremena kasnije. **Najbolje za rad:** proljeće i jesen. Zimi su dani kratki i sunce zalazi oko 17:00, pa vozi prije posla ili u pauzi za ručak."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Cape Town ima sve što ima veliki grad, a u sezoni jak vjetar poslijepodne i navečer. U prosincu sunce zalazi oko 20:00, pa voziš nakon cijelog radnog dana. **Vrijeme:** sat vremena kasnije tijekom europske zime, ljeti isto. **Najbolje za rad:** od studenoga do ožujka. Voda je hladna, vjetar često prelazi 25 čvorova, a u autu ne bi trebalo ništa ostavljati. Traži smještaj s rezervnim napajanjem."
+    },
+    { "type": "heading", "text": "Dalje na zapad: kraj posla u podne" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Selo blizu Fortaleze s toplom vodom i vjetrom koji u sezoni puše gotovo svaki dan. **Vrijeme:** zimi četiri sata ranije, ljeti pet. Ako zadržiš europsko radno vrijeme, počinješ u 4:00 ili 5:00 i rano poslijepodne si slobodan. **Najbolje za rad:** od kolovoza do prosinca. Večeri su mirne, pa rani odlazak na spavanje nije problem. Sunce cijele godine zalazi prije 18:00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibi s dobro razvijenom kite scenom. Jutra su obično mirna, a vjetar dolazi oko podneva, pa se dan sam podijeli na posao i vodu. **Vrijeme:** zimi pet sati ranije nego u srednjoj Europi, ljeti šest, i blizu njujorškom vremenu. **Najbolje za rad:** od prosinca do ožujka i od lipnja do kolovoza. Struje zna nestati, pa pitaj za agregat ili baterije."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kako isplanirati radni dan" },
+    {
+      "type": "list",
+      "items": [
+        "**Navečer provjeri prognozu po satima** i premjesti sastanke izvan najvjetrovitijih sati.",
+        "**S timom dogovori fiksno radno vrijeme,** primjerice od 8:00 do 14:00, i drugi kratki blok navečer.",
+        "**Drži opremu spremnu ili pri ruci.** Napumpati kite i presvući se traje pola sata u svakom smjeru.",
+        "**Ne idi na vodu neposredno prije važnog poziva.** Vjetar može pasti, a povratak pješice po plaži traje dulje nego što misliš.",
+        "**Nikad ne vozi sam** samo zato što su svi drugi još na poslu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Rad iz inozemstva ima i pravnu stranu. Provjeri s poslodavcem smiješ li raditi iz te zemlje, a prije duljeg boravka raspitaj se o vizama, porezu i osiguranju. Turistička viza ne dopušta uvijek rad na daljinu."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koji je kitesurfing spot najbolji za digitalne nomade?",
+          "answer": "U Europi je to Tarifa: vjetar cijele godine, coworking prostori i grad pun kitesurfera. Izvan Europe je od studenoga do ožujka najbolji izbor Cape Town."
+        },
+        {
+          "question": "Gdje se zimi može raditi na daljinu i kitati?",
+          "answer": "U mjestu El Médano na Tenerifeu, u Cape Townu i u Cabareteu. Više ideja naći ćeš u našem vodiču [gdje kitati zimi](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Može li se kitati nakon cijelog radnog dana?",
+          "answer": "Da, ako sunce zalazi kasno ili si zapadno od svog ureda. Dobro funkcionira u Tarifi i Jastarniji ljeti, u Cape Townu od studenoga do veljače te u Brazilu i Dominikanskoj Republici ako zadržiš europsko radno vrijeme."
+        },
+        {
+          "question": "Je li internet na kite spotovima dovoljno dobar za videopozive?",
+          "answer": "U gradovima kao što su Tarifa, El Médano, El Gouna ili Cape Town obično jest, ali ovisi o konkretnom stanu. Prije rezervacije traži test brzine, a kao rezervu imaj mobilne podatke."
+        },
+        {
+          "question": "Na koliko dugo ići?",
+          "answer": "Barem na dva tjedna, a po mogućnosti na mjesec dana. Tada ti nekoliko dana bez vjetra ne pokvari put, a mjesečni je najam po danu često puno jeftiniji."
+        }
+      ]
+    }
+  ]
+}

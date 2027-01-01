@@ -1,5 +1,23 @@
 [
   {
+    "slug": "kitesurfing-on-alpine-lakes",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "image": "articles/silvaplana.jpg"
+  },
+  {
+    "slug": "best-kitesurfing-spots-in-denmark",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "image": "spots/48030.jpg"
+  },
+  {
+    "slug": "best-kitesurfing-spots-for-remote-work",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "image": "spots/49329.jpg"
+  },
+  {
     "slug": "where-to-kitesurf-in-winter",
     "published": "2027-01-01",
     "updated": "2027-01-01",

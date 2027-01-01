@@ -1,0 +1,113 @@
+{
+  "title": "Taani parimad lohesurfi kohad",
+  "description": "Kus Taanis lohesurfata: Ringkøbingi fjordi sile vesi, Rømø ja Fanø tohutud rannad, Cold Hawaii lained ja kohad Kopenhaageni lähedal. Spotid, hooaeg ja tuul reaalajas.",
+  "imageAlt": "Lohed Põhjamere kohal Hvide Sandes, Taani läänerannikul",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Parim koht Taanis lohesurfiks on Jüütimaa läänerannik. **Ringkøbingi fjordil**, kus asuvad **Bork Havn** ja **Hvide Sande**, on madal ja sile vesi, **Rømøl** ja **Fanøl** on rannad nii laiad, et sõidad autoga otse liivale, ning **Klitmøller** on Cold Hawaii süda neile, kes tahavad laineid. Kopenhaageni lähedal sõidetakse **Amager Strandparkis** ja **Hornbækis**."
+    },
+    {
+      "type": "text",
+      "text": "Allpool on kümme spotti eri tasemetele ja tuulesuundadele. Taani on väike ja rannikut on igas ilmakaares, nii et kui üks spott ei tööta, töötab sageli mõni teine paari tunni autosõidu kaugusel. Alusta edetabelist."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbingi fjord: sile vesi" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "Taani parim koht esimeseks tunniks. Vesi on sadu meetreid põlvest vööni ning rannas on kool, laenutus, dušid ja kohvik. Suve lõpus jääb merihein uimede ja liinide külge kinni ning südasuvel võib tuul mõneks päevaks kaduda."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "Kitsas maariba, ühel pool fjord, teisel pool Põhjameri. Saad valida sileda vee ja suurte lainete vahel ilma majutust vahetamata, mis sobib hästi eri tasemega seltskonnale. Kogu fjord pole lohedele avatud, seega küsi kohalikust koolist, kust startida."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "Sama fjordi vaiksem pool: murul stardiplats, sile vesi ja vähem rahvast kui Hvide Sandes. Hea vabastiiliks ja hüpeteks, kui hoiad sügavusel silma peal, sest mõnes kohas on ohutult kukkumiseks liiga madal."
+    },
+    { "type": "heading", "text": "Rømø ja Fanø: rannad, kuhu saab autoga" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "Tohutu tõusu-mõõnarand kohe Saksa piirist põhja pool. Pargid liivale ja paned varustuse auto kõrval kokku. Kalda lähedal on vesi sile ja madal, kaugemal on väikesed ja keskmised lained. Ruumi on nii palju, et kitsas ei tundu kunagi."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "Saar, kuhu Esbjergist sõidab praam 12 minutiga. Siin otsustavad tõus ja mõõn: madalveega tekivad liivaseljandike vahele madalad laguunid, kõrgveega on see lainerand. Vaata tõusutabelit ja ära jäta autot mere lähedale, sest tõusev vesi jõuab selleni."
+    },
+    { "type": "heading", "text": "Cold Hawaii: lained" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Põhja-Euroopa kuulsaim lainespott. Läänetuulega on lained suurepärased, kuid vesi on külm ja meri nõudlik, nii et tule siia siis, kui sõidad juba kindlalt vastutuult. Veidi lõuna pool asuv [Vorupør](/spot/vorupor) on hea alternatiiv ning [Hanstholm](/spot/hanstholm) on kõige tugevama loodetuule ja väga kogenud sõitjate jaoks."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "Kogu piirkonna plaan B. Kui Põhjameri on liiga suur, sõidad sellesse madalasse laguuni ja surfad siledal veel peaaegu iga tuulesuunaga. Osa lahest on linnukaitseala, kus lohed on keelatud, seega vaata kohapeal kaarti."
+    },
+    { "type": "heading", "text": "Kopenhaagen ja idarannik" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "Linnarand, kuhu saab metrooga. Töötab ainult idakaare tuultega. Kui puhub läänest, mine saare teisele küljele [Sydvestpyntenisse](/spot/amager-sydvestpynten). Suvel on laguun suplejaid täis, seega on kevad ja sügis paremad."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "Tunni kaugusel Kopenhaagenist, Sjællandi põhjarannikul. Tugeva loodetuulega saad siin päris laineid, ilma et peaks Jüütimaale sõitma. Nõrk koht on parkimine: paljud rannaäärsed teed on eravalduses."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "Bornholmi lõunatipp, peen valge liiv ja avatud Läänemeri. Sobivad tuuled kagust loodeni, kuid loodetuul on puhanguline, sest tuleb üle männimetsa. Parklast on mõni minut jalgsi, nii et võta kaasa ainult vajalik."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Millal minna ja mida kaasa võtta" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprill ja mai:** hea tuul ja tühjad rannad, aga väga külm vesi. Võta 5/4 mm kalipso, sussid ja kapuuts.",
+        "**Juunist augustini:** kõige soojem vesi ja pikad õhtud. Tuul on vähem kindel, seega võta kaasa oma suurim lohe. Enamikule piisab 4/3 mm kalipsost.",
+        "**September ja oktoober:** tugev tuul ning septembris on vesi veel üsna soe. Parim aeg lainete jaoks.",
+        "**Lohed:** Põhjamerel on sageli vaja 7 või 9 m², suvel fjordil 12 m². Valida aitab meie [lohe suuruse juhend](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Taanis on palju linnukaitsealasid ja osa neist on lohedele suletud, kas aasta ringi või pesitsusajal. Otsi rannas silte ja ära sõida puhkavate lindude ja hüljeste lähedal."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus on Taanis kõige parem lohesurfi õppida?",
+          "answer": "Bork Havnis Ringkøbingi fjordil. Vesi on sadade meetrite ulatuses madal ja rannas on kool. Idakaare tuultega on hea ka [Øster Hurup](/spot/oster-hurup) Kattegati rannikul."
+        },
+        {
+          "question": "Mis on Cold Hawaii?",
+          "answer": "Põhjamere rannikulõik Loode-Jüütimaal, kus on ühed Põhja-Euroopa parimad lained. Selle keskus on Klitmøller. See on koht kogenud lohesurfaritele, mitte algajatele."
+        },
+        {
+          "question": "Millal on Taanis lohesurfi hooaeg?",
+          "answer": "Aprillist oktoobrini. Kevad ja sügis toovad kõige tugevama tuule, juuli ja august kõige soojema vee."
+        },
+        {
+          "question": "Milline tuulesuund on Taani läänerannikul parim?",
+          "answer": "Lääs, edel ja loe. Idatuul puhub Põhjamere randades maalt merele, mis on ohtlik, nii et mine siis hoopis idarannikule."
+        },
+        {
+          "question": "Kas Kopenhaageni lähedal saab lohesurfata?",
+          "answer": "Jah. Amager Strandpark töötab idatuulega, Sydvestpynten läänetuulega ja tunni kaugusel asuv Hornbæk loodetuulega."
+        }
+      ]
+    }
+  ]
+}

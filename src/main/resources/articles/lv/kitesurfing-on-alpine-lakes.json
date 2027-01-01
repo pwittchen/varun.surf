@@ -1,0 +1,152 @@
+{
+  "title": "Kaitbords Alpu ezeros: ceļojums ar auto no Polijas",
+  "description": "Kaitborda ceļojums ar auto no Polijas pa Alpu ezeriem: Traunsee, Achensee, Reschensee, Silvaplana, Komo, Garda un Santa Croce. Maršruts, termiskie vēji un noteikumi.",
+  "imageAlt": "Kaiti virs Silvaplanas ezera Engadīnas ielejā, fonā Alpi",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Labākie Alpu ezeri kaitbordam ir **Silvaplana** Šveicē un **Reschensee**, **Komo ezers**, **Gardas ezers** un **Santa Croce** Itālijā. Saulainās vasaras dienās tur pūš termiskais vējš, kas katru dienu sākas aptuveni vienā laikā. Tos var savienot vienā lokā no Polijas: apmēram 2700 km no Katovicēm un atpakaļ, vislabāk divās nedēļās no jūnija vidus līdz septembra sākumam."
+    },
+    {
+      "type": "text",
+      "text": "Maršruts sākas ar Neusiedler See ezeru, kas nav Alpos, bet labi sadala garo ceļu. Šie ezeri ir patstāvīgiem braucējiem: ūdens ir auksts un dziļš, vietas startam maz, un vairākos prasa licenci. Ja vēl mācies, paliec Podersdorfā vai paņem nodarbības pa ceļam."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Prognožu modeļi šaurās ielejās termisko vēju bieži neredz. Saulainā dienā Silvaplanā var būt 20 mezgli, kamēr prognoze rāda 6. Mūsu ceļvedis izskaidro, [kā lasīt vēja prognozi](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Maršruts īsumā" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katovice – Podersdorf:** 440 km, apmēram 5 stundas. No Vroclavas ir 580 km, no Varšavas 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, apmēram 3,5 stundas.",
+        "**Traunsee – Achensee:** 230 km, apmēram 3 stundas.",
+        "**Achensee – Reschensee:** 160 km, apmēram 2 stundas.",
+        "**Reschensee – Silvaplana:** 100 km, apmēram 1,5 stundas cauri Engadīnai.",
+        "**Silvaplana – Colico pie Komo ezera:** 70 km, apmēram 1,5 stundas pāri Malojas pārejai.",
+        "**Colico – Campione pie Gardas ezera:** 190 km, apmēram 3 stundas.",
+        "**Campione – Santa Croce:** 190 km, nedaudz vairāk par 3 stundām.",
+        "**Santa Croce – Katovice:** 970 km, apmēram 11 stundas. Sadali ceļu divās daļās un vēlreiz piestāj Podersdorfā, līdz kurai ir 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Laiks norādīts bez pieturām un sastrēgumiem, un vasaras sestdienās Alpu ceļi ir pilni. Centies braukt no rīta: lielākajā daļā šo ezeru termiskais vējš sākas ap pusdienlaiku, tāpēc vari nomainīt ezeru un vēl tajā pašā dienā pabraukt."
+    },
+    { "type": "heading", "text": "Pa ceļam: Austrija" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Pirmā pietura un laba iesildīšanās. Neusiedler See ir sekls un strādā ziemeļu un ziemeļrietumu vējā, ko atnes atmosfēras frontes, nevis termika. Sezonā par ieeju pludmalē jāmaksā. Ja gribi pārtraukt ceļu vēl agrāk, Čehijas dienvidos ir [Nové Mlýny](/spot/nove-mlyny)."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Skaists ezers ar starta pļavu Rindbach, netālu no Ebensee. Termiskais vējš ir viegls, parasti 10 līdz 15 mezgli, un pēcpusdienā beidzas, tāpēc šī ir pietura foilotājiem un lieliem kaitiem. Dziļums sākas uzreiz: pret vēju jābrauc jau no pirmajiem metriem."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Lielākais Tiroles ezers, iespiests starp divām kalnu grēdām. Pirms došanās uz ūdens nopērc atļauju vietējā tūrisma birojā un startē tikai iezīmētajās zonās. Kad pūš dienvidu fēns, paliec krastā: dažās sekundēs tas var uzlēkt no 10 līdz 50 mezgliem."
+    },
+    { "type": "heading", "text": "Augstkalnu ezeri: Reschensee un Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Ezers 1500 m augstumā, slavens ar baznīcas torni, kas slejas ārā no ūdens. Dienvidu termiskais vējš ir stiprs un vienmērīgs. Startēt drīkst tikai no kluba pļavas, ar dienas biļeti un prasmju apliecinājumu, piemēram, IKO vai VDWS karti. Ja kartes nav, skolā var nokārtot maksas pārbaudi."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Kaitotājs lec Silvaplanas ezera kaitborda pludmalē",
+      "text": "Ceļojuma odziņa. Saulainā dienā Malojas vējš sākas ap pusdienlaiku un pēcpusdienā pūš ar 20 līdz 25 mezgliem. Ezers ir 1800 m augstumā, kur gaiss ir retāks, tāpēc ņem par vienu izmēru lielāku kaitu nekā pie jūras. Vajag licenci, civiltiesiskās atbildības apdrošināšanu, kas sedz kaitbordu, un maksas caurlaidi kaitborda pludmalei."
+    },
+    { "type": "heading", "text": "Siltie ezeri: Itālija" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Pēc Engadīnas pēkšņi ir īstu vasaras brīvdienu sajūta: siltāks ūdens, palmas un labs ēdiens. Dienvidu vējš Breva sākas ap dienas vidu un bieži turas līdz vakaram. Startē tikai kaitiem paredzētajās vietās. Kad pēc negaisa nāk stiprs ziemeļnieks, ietur pauzi. Pretējā krastā, [Domaso](/spot/domaso-lago-di-como), ir vairāk skolu un naktsmītņu."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "Vējainākā vieta Gardas ezerā, kur dienā pūš divi vēji: no rītausmas stiprais ziemeļu Peler un pēcpusdienā maigākā dienvidu Ora. Te ir arī visvairāk papīru: kluba biedra karte, licence, apdrošināšana un medicīniskā izziņa. Uzraksti klubam pirms izbraukšanas. Ja vienai vai divām dienām tas ir par daudz, izlaid Gardu un brauc uzreiz uz Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Labs noslēgums, tuvu mājupceļam. Dienvidu termiskais vējš pūš apmēram no pusdienlaika līdz vakaram, un skolas, kempings un pludmale Farra d'Alpago padara dzīvi vieglu. Šis ir draudzīgākais ezers ceļojuma Alpu daļā. Turies tālāk no peldētājiem un uzmanies no pēcpusdienas negaisiem."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Cik dienu vajag" },
+    {
+      "type": "list",
+      "items": [
+        "**Divas nedēļas:** viss loks. Trīs naktis Silvaplanā, trīs pie Komo ezera, divas Santa Croce un pārējās pieturās pa vienai vai divām naktīm.",
+        "**Desmit dienas:** izlaid Traunsee un Gardas ezeru.",
+        "**Nedēļa:** Podersdorf, Reschensee un Silvaplana, tad atpakaļ pa to pašu ceļu.",
+        "**Garā nedēļas nogale:** tikai Podersdorf. Trim dienām Alpi ir par tālu."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nerezervē visu iepriekš. Termiskajam vējam vajag sauli, tāpēc, ja Engadīnā gaidāms lietus, brauc uz Itāliju dienu agrāk."
+    },
+    { "type": "heading", "text": "Ko sagatavot" },
+    {
+      "type": "list",
+      "items": [
+        "**Licence:** IKO vai VDWS karte. Bez tās Silvaplanā, Reschensee vai Campione tevi var nelaist uz ūdens.",
+        "**Apdrošināšana:** civiltiesiskā atbildība, kurā minēts kaitbords un kas ir spēkā Šveicē un Itālijā, ar apliecinājumu angļu vai vācu valodā.",
+        "**Hidrotērps:** 5/4 mm Silvaplanai un Reschensee, kur ūdens ir auksts arī vasarā, un 3/2 vai 4/3 mm Itālijas ezeriem jūlijā un augustā.",
+        "**Kaiti:** apmēram 75 kg smagam braucējam lielākajai daļai dienu pietiks ar 9 un 12 m². Vieglāka vēja dienas izglābs foils vai 15 m².",
+        "**Ceļi:** Čehijas un Austrijas vinjetes pērc internetā. Austrijas vinjete tagad ir tikai digitāla. Itālijā par autostrādēm maksā ceļa nodevu. Šis maršruts neiet pa Šveices autostrādēm, tāpēc Šveices vinjeti nevajag.",
+        "**Nakšņošana:** nakšņot busiņā ārpus kempingiem pie ezeriem daudzviet ir aizliegts. Jūlijā un augustā kempingus rezervē dažas dienas iepriekš."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Noteikumi un cenas mainās katru sezonu. Pirms izbraukšanas pārbaudi katra ezera vietējā kluba vai skolas mājaslapu."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kurš Alpu ezers ir vislabākais kaitbordam?",
+          "answer": "Silvaplana Šveicē. Saulainās dienās no jūnija līdz septembrim tur gandrīz katru pēcpusdienu pūš stiprs un vienmērīgs termiskais vējš, un kaitborda pludmale ir labi organizēta. Tomēr ūdens ir auksts un vajag licenci."
+        },
+        {
+          "question": "Kad vislabāk doties kaitborda ceļojumā uz Alpiem?",
+          "answer": "No jūnija vidus līdz septembra sākumam, kad termiskie vēji strādā vislabāk. Jūnijā un septembra sākumā ir mazāk cilvēku nekā jūlijā un augustā."
+        },
+        {
+          "question": "Vai Alpu ezeri der iesācējiem?",
+          "answer": "Pārsvarā ne. Ūdens ir dziļš un auksts, un starta vietas ir mazas. Lai mācītos, izvēlies Podersdorfu pie Neusiedler See, kur ūdens ir sekls, vai skolu Santa Croce vai pie Komo ezera."
+        },
+        {
+          "question": "Vai Alpu ezeros kaitbordam vajag licenci?",
+          "answer": "Daudzos jā. Silvaplanā, Reschensee un Campione pie Gardas ezera prasa prasmju apliecinājumu, parasti IKO vai VDWS karti, bet Achensee jāpērk vietējā atļauja. Paņem līdzi arī apdrošināšanas apliecinājumu."
+        },
+        {
+          "question": "Cik tālu no Polijas ir Silvaplana?",
+          "answer": "No Katovicēm pa mūsu maršrutu caur Austriju un Reschensee ir apmēram 1250 km, tāpēc ieplāno vismaz vienu nakti pa ceļam."
+        },
+        {
+          "question": "Kāpēc prognoze nerāda vēju, ja uz ezera pūš?",
+          "answer": "Šajos ezeros vējš ir termisks: saule sasilda ieleju, un gaiss sāk kustēties. Globālie modeļi reljefu redz pārāk rupji, lai to parādītu. Skaties uz sauli un mākoņiem, reāllaika staciju un pajautā vietējiem."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Silvaplanas fotogrāfijas: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), un [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), mainīts izmērs.*"
+    }
+  ]
+}

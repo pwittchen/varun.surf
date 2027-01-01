@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurf sur les lacs alpins : un road trip depuis la Pologne",
+  "description": "Un road trip kite de la Pologne aux lacs des Alpes : Traunsee, Achensee, Reschensee, Silvaplana, Côme, Garde et Santa Croce. Itinéraire, thermiques et règles.",
+  "imageAlt": "Des ailes de kite au-dessus du lac de Silvaplana, dans la vallée de l'Engadine, avec les Alpes en arrière-plan",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Les meilleurs lacs alpins pour le kitesurf sont **Silvaplana** en Suisse, ainsi que **Reschensee**, le **lac de Côme**, le **lac de Garde** et **Santa Croce** en Italie. Les jours d'été ensoleillés, un vent thermique s'y lève chaque jour à peu près à la même heure. Tu peux les relier en une boucle depuis la Pologne : environ 2 700 km aller-retour depuis Katowice, à faire de préférence en deux semaines entre la mi-juin et le début septembre."
+    },
+    {
+      "type": "text",
+      "text": "L'itinéraire ci-dessous commence par le lac de Neusiedl, qui n'est pas dans les Alpes mais coupe bien la route. Ce sont des lacs pour riders autonomes : l'eau est froide et profonde, il y a peu de place pour décoller et plusieurs d'entre eux exigent une licence. Si tu apprends encore, reste à Podersdorf ou prends des cours en chemin."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Souvent, les modèles de prévision ne voient pas le vent thermique dans les vallées étroites. Par une journée ensoleillée, il peut y avoir 20 nœuds à Silvaplana alors que les prévisions en annoncent 6. Notre guide explique [comment lire les prévisions de vent](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "L'itinéraire en bref" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf :** 440 km, environ 5 heures. Depuis Wrocław, compte 580 km, depuis Varsovie 720 km.",
+        "**Podersdorf – Traunsee :** 330 km, environ 3,5 heures.",
+        "**Traunsee – Achensee :** 230 km, environ 3 heures.",
+        "**Achensee – Reschensee :** 160 km, environ 2 heures.",
+        "**Reschensee – Silvaplana :** 100 km, environ 1,5 heure par l'Engadine.",
+        "**Silvaplana – Colico sur le lac de Côme :** 70 km, environ 1,5 heure par le col de la Maloja.",
+        "**Colico – Campione sur le lac de Garde :** 190 km, environ 3 heures.",
+        "**Campione – Santa Croce :** 190 km, un peu plus de 3 heures.",
+        "**Santa Croce – Katowice :** 970 km, environ 11 heures. Coupe le trajet en deux et arrête-toi de nouveau à Podersdorf, à 620 km de là."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ces temps sont donnés sans pauses ni bouchons, et les samedis d'été les routes alpines sont saturées. Essaie de rouler le matin : sur la plupart de ces lacs, le thermique se lève vers midi, tu peux donc changer de lac et naviguer le jour même."
+    },
+    { "type": "heading", "text": "En chemin : l'Autriche" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Le premier arrêt, et un bon échauffement. Le lac de Neusiedl est peu profond et marche par vent de nord et de nord-ouest, apporté par les fronts et non par les thermiques. En saison, l'accès à la plage est payant. Si tu veux couper la route encore plus tôt, il y a [Nové Mlýny](/spot/nove-mlyny), dans le sud de la République tchèque."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Un lac magnifique, avec un pré pour décoller à Rindbach, près d'Ebensee. Le thermique est léger, en général 10 à 15 nœuds, et s'arrête dans l'après-midi : c'est donc une étape pour le foil et les grandes ailes. Le fond plonge tout de suite : il faut savoir remonter au vent dès les premiers mètres."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "Le plus grand lac du Tyrol, coincé entre deux massifs. Achète une licence à l'office de tourisme local avant d'aller à l'eau et décolle uniquement dans les zones balisées. Quand le foehn de sud souffle, reste à terre : il peut passer de 10 à 50 nœuds en quelques secondes."
+    },
+    { "type": "heading", "text": "Les lacs d'altitude : Reschensee et Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Un lac à 1 500 m d'altitude, célèbre pour son clocher qui sort de l'eau. Le thermique de sud y est fort et régulier. Tu ne peux décoller que depuis le pré du club, avec un forfait journée et un justificatif de niveau, par exemple une carte IKO ou VDWS. Sans carte, tu peux passer un test payant à l'école."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Un kitesurfeur en plein saut à la plage de kite du lac de Silvaplana",
+      "text": "Le clou du voyage. Par beau temps, le vent de la Maloja se lève vers midi et souffle entre 20 et 25 nœuds dans l'après-midi. Le lac est à 1 800 m, où l'air est moins dense : prends une aile une taille au-dessus de celle que tu prendrais en mer. Il te faut une licence, une assurance responsabilité civile qui couvre le kitesurf et un forfait payant pour la plage de kite."
+    },
+    { "type": "heading", "text": "Les lacs chauds : l'Italie" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Après l'Engadine, on se croirait soudain en vraies vacances d'été : une eau plus chaude, des palmiers et de la bonne cuisine. La Breva, vent de sud, se lève vers la mi-journée et tient souvent jusqu'au soir. Décolle uniquement aux endroits prévus pour le kite. Quand un fort vent de nord arrive après un orage, fais une pause. Sur l'autre rive, [Domaso](/spot/domaso-lago-di-como) a plus d'écoles et d'hébergements."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "L'endroit le plus venté du lac de Garde, avec deux vents par jour : le Peler, un vent de nord fort, dès l'aube, et l'Ora, un vent de sud plus doux, l'après-midi. C'est aussi l'étape qui demande le plus de paperasse : adhésion au club, licence, assurance et certificat médical. Écris au club avant de partir. Si c'est trop pour un jour ou deux, saute le lac de Garde et va directement à Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Une belle fin de parcours, proche de la route du retour. Le thermique de sud souffle d'environ midi jusqu'au soir, et les écoles, le camping et la plage de Farra d'Alpago simplifient la vie. C'est le lac le plus accueillant de la partie alpine du voyage. Reste à l'écart des baigneurs et méfie-toi des orages de l'après-midi."
+    },
+    { "type": "heading", "text": "Comparatif" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Combien de jours prévoir" },
+    {
+      "type": "list",
+      "items": [
+        "**Deux semaines :** la boucle entière. Trois nuits à Silvaplana, trois au lac de Côme, deux à Santa Croce et le reste en étapes d'une ou deux nuits.",
+        "**Dix jours :** saute le Traunsee et le lac de Garde.",
+        "**Une semaine :** Podersdorf, Reschensee et Silvaplana, puis retour par le même chemin.",
+        "**Un long week-end :** Podersdorf seulement. Les Alpes sont trop loin pour trois jours."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ne réserve pas tout à l'avance. Les thermiques ont besoin de soleil : si la pluie arrive sur l'Engadine, pars pour l'Italie un jour plus tôt."
+    },
+    { "type": "heading", "text": "Ce qu'il faut préparer" },
+    {
+      "type": "list",
+      "items": [
+        "**Licence :** une carte IKO ou VDWS. Sans elle, tu risques de ne pas pouvoir aller à l'eau à Silvaplana, au Reschensee ou à Campione.",
+        "**Assurance :** une responsabilité civile qui mentionne le kitesurf et couvre la Suisse et l'Italie, avec une attestation en anglais ou en allemand.",
+        "**Combinaison :** 5/4 mm pour Silvaplana et le Reschensee, où l'eau reste froide en été, et 3/2 ou 4/3 mm pour les lacs italiens en juillet et août.",
+        "**Ailes :** 9 et 12 m² suffisent la plupart des jours pour un rider d'environ 75 kg. Un foil ou une 15 m² sauvera les journées plus légères.",
+        "**Routes :** achète les vignettes tchèque et autrichienne en ligne. L'autrichienne n'existe plus qu'en version numérique. En Italie, les autoroutes sont à péage. Cet itinéraire n'emprunte pas les autoroutes suisses, tu n'as donc pas besoin de la vignette suisse.",
+        "**Dormir :** le camping sauvage en van est interdit à de nombreux endroits au bord des lacs. En juillet et août, réserve les campings quelques jours à l'avance."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les règles et les prix changent d'une saison à l'autre. Avant de partir, consulte le site du club ou de l'école de chaque lac."
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Quel est le meilleur lac alpin pour le kitesurf ?",
+          "answer": "Silvaplana, en Suisse. Les jours ensoleillés de juin à septembre, un thermique fort et régulier y souffle presque chaque après-midi, et la plage de kite est bien organisée. L'eau est froide, en revanche, et il te faut une licence."
+        },
+        {
+          "question": "Quelle est la meilleure période pour un trip kite dans les Alpes ?",
+          "answer": "De la mi-juin au début septembre, quand les thermiques marchent le mieux. En juin et début septembre, il y a moins de monde qu'en juillet et août."
+        },
+        {
+          "question": "Les lacs alpins conviennent-ils aux débutants ?",
+          "answer": "En général, non. L'eau est profonde et froide, et les zones de décollage sont petites. Pour apprendre, choisis Podersdorf sur le lac de Neusiedl, où l'eau est peu profonde, ou une école à Santa Croce ou sur le lac de Côme."
+        },
+        {
+          "question": "Faut-il une licence pour faire du kitesurf sur les lacs des Alpes ?",
+          "answer": "Sur beaucoup d'entre eux, oui. Silvaplana, le Reschensee et Campione sur le lac de Garde demandent un justificatif de niveau, en général une carte IKO ou VDWS, et sur l'Achensee il faut acheter un permis local. Emporte aussi une attestation d'assurance."
+        },
+        {
+          "question": "Quelle distance y a-t-il entre la Pologne et Silvaplana ?",
+          "answer": "Depuis Katowice, environ 1 250 km par notre itinéraire via l'Autriche et le Reschensee : prévois donc au moins une nuit en route."
+        },
+        {
+          "question": "Pourquoi les prévisions n'annoncent-elles pas de vent alors que ça souffle sur le lac ?",
+          "answer": "Sur ces lacs, le vent est thermique : le soleil chauffe la vallée et l'air se met en mouvement. Les modèles globaux voient le relief trop grossièrement pour le montrer. Regarde le soleil et les nuages, la station en direct, et écoute les locaux."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Photos de Silvaplana : [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), et [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), redimensionnées.*"
+    }
+  ]
+}

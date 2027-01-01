@@ -1,0 +1,119 @@
+{
+  "title": "Najlepsze spoty kitesurfingowe do pracy zdalnej",
+  "description": "Gdzie pracować zdalnie i pływać na kajcie po godzinach: Tarifa, El Médano, Kapsztad, El Gouna, Brazylia i inne. Strefy czasowe, godziny wiatru, sezon i wiatr na żywo.",
+  "imageAlt": "Laguna Sotavento na Fuerteventurze, latawce nad płytką, turkusową wodą",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najlepsze spoty kitesurfingowe do pracy zdalnej to **Tarifa** i **El Médano** w Hiszpanii, **El Gouna** w Egipcie, **Kapsztad** w RPA i **Cumbuco** w Brazylii. W każdym z nich zamieszkasz blisko wody, znajdziesz przyzwoity internet i popływasz po pracy. Na krótki wyjazd z Polski wystarczy **Jastarnia**."
+    },
+    {
+      "type": "text",
+      "text": "Dobry spot na urlop nie zawsze nadaje się do pracy. Na urlopie możesz cały dzień czekać na wiatr, ale nie wtedy, gdy o czternastej masz spotkanie. Dlatego patrzymy tu na inne rzeczy: strefę czasową, godziny, w których wieje, i to, co można robić, gdy nie wieje. Czas porównujemy z polskim."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Co się liczy, gdy pracujesz" },
+    {
+      "type": "list",
+      "items": [
+        "**Strefa czasowa:** na zachód od biura kończysz pracę wczesnym popołudniem i najlepszy wiatr masz jeszcze przed sobą. Na wschodzie dzień pracy kończy się później, zimą często już po zachodzie słońca.",
+        "**Godziny wiatru:** termika przychodzi po południu, co pasuje osobom pracującym rano.",
+        "**Odległość od plaży:** gdy na spot masz dziesięć minut, popływasz nawet godzinę. Gdy masz godzinę drogi, będziesz jeździć tylko w weekendy.",
+        "**Internet:** poproś gospodarza o wynik testu prędkości, a nie o obietnicę. Na zapas miej lokalną kartę SIM albo eSIM.",
+        "**Długość pobytu:** minimum to dwa tygodnie. Przy krótszym wyjeździe wolny czas zejdzie Ci na czekaniu na wiatr."
+      ]
+    },
+    { "type": "heading", "text": "Europa: bez wizy i prawie bez różnicy czasu" },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Prawdziwe miasto, które żyje cały rok, z coworkingami, kawiarniami i sporą grupą osób pracujących tak jak Ty. Na tę plażę dojdziesz ze starówki pieszo. **Czas:** taki sam jak w Polsce. **Najlepiej na pracę:** wiosną i jesienią, bo latem jest tłoczno i drogo. Minusem jest Levante, które potrafi całymi dniami wiać za mocno."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Małe miasto z plażą w centrum i lotniskiem jakieś dziesięć minut dalej. Ciepło jest tu cały rok, więc to jeden z najprostszych sposobów na ucieczkę przed zimą. **Czas:** godzina wcześniej, więc gdy w Polsce kończysz o 17:00, na miejscu jest 16:00. **Najlepiej na pracę:** cały rok, a najpewniejszy wiatr jest latem. Musisz pływać samodzielnie, bo są fale i skały."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Dla tych, którzy wolą ciszę i wodę od życia w mieście. Mieszka się w Costa Calma, kurorcie ze sklepami i apartamentami, ale bez nocnego życia. **Czas:** godzina wcześniej. **Najlepiej na pracę:** od wiosny do jesieni. Laguna zależy od pływów, więc sprawdź wcześniej, kiedy wypada poza godzinami pracy. Jeśli wolisz duże miasto, zamieszkaj w Las Palmas na Gran Canarii i jeździj do [Vargas](/spot/vargas-gran-canaria-canary-islands)."
+    },
+    {
+      "type": "spot",
+      "spot": "castelldefels",
+      "text": "Barcelona z kajtem: z jednej strony coworkingi, lotnisko i miasto, z drugiej 8 km plaży. Termika przychodzi koło południa. **Czas:** taki sam jak w Polsce. **Najlepiej na pracę:** od marca do maja. Od czerwca do września z latawcem wolno pływać tylko w małej strefie, w dni robocze po południu i z licencją."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najprostsza opcja, jeśli mieszkasz w Polsce: dojedziesz pociągiem i możesz wpaść nawet na tydzień. Latem długo jest jasno, więc po pracy zdążysz na pełną sesję. **Czas:** bez zmian. **Najlepiej na pracę:** czerwiec i wrzesień. W lipcu i sierpniu jest głośno i ciasno, a sieć komórkowa zwalnia od tłumu, więc szukaj noclegu z internetem po kablu."
+    },
+    { "type": "heading", "text": "Zima w słońcu" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Dobrze zorganizowane miasteczko nad Morzem Czerwonym z płaską, ciepłą wodą, restauracjami i miejscami do pracy. Wszędzie jest blisko. **Czas:** godzina później. **Najlepiej na pracę:** wiosną i jesienią. Zimą dni są krótkie, a słońce zachodzi koło 17:00, więc pływaj przed pracą albo w porze obiadu."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Kapsztad ma wszystko, co duże miasto, a w sezonie także mocny wiatr po południu i wieczorem. W grudniu słońce zachodzi koło 20:00, więc popływasz po całym dniu pracy. **Czas:** zimą godzina później niż w Polsce, latem tak samo. **Najlepiej na pracę:** od listopada do marca. Woda jest zimna, często wieje ponad 25 węzłów, a w aucie lepiej niczego nie zostawiać. Szukaj noclegu z zasilaniem awaryjnym."
+    },
+    { "type": "heading", "text": "Dalej na zachód: koniec pracy w porze obiadu" },
+    {
+      "type": "spot",
+      "spot": "cumbuco",
+      "text": "Wioska koło Fortalezy z ciepłą wodą i wiatrem, który w sezonie wieje prawie codziennie. **Czas:** zimą cztery godziny wcześniej niż w Polsce, latem pięć. Jeśli pracujesz w polskich godzinach, zaczynasz o 4:00 albo 5:00 i wczesnym popołudniem masz wolne. **Najlepiej na pracę:** od sierpnia do grudnia. Wieczory są spokojne, więc łatwo wcześnie pójść spać. Słońce przez cały rok zachodzi przed 18:00."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karaiby z dobrze rozwiniętą sceną kite'ową. Rano zwykle jest spokojnie, a wiatr przychodzi koło południa, więc dzień sam dzieli się na pracę i wodę. **Czas:** zimą pięć godzin wcześniej niż w Polsce, latem sześć, blisko czasu nowojorskiego. **Najlepiej na pracę:** od grudnia do marca i od czerwca do sierpnia. Zdarzają się przerwy w dostawie prądu, więc pytaj o agregat albo akumulatory."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Jak zaplanować dzień pracy" },
+    {
+      "type": "list",
+      "items": [
+        "**Wieczorem sprawdź prognozę godzinową** i przesuń spotkania poza najbardziej wietrzne godziny.",
+        "**Ustal z zespołem stałe godziny,** na przykład od 8:00 do 14:00, i drugi, krótki blok wieczorem.",
+        "**Trzymaj sprzęt gotowy i pod ręką.** Pompowanie latawca i przebieranie się zajmuje pół godziny w jedną stronę.",
+        "**Nie wychodź na wodę tuż przed ważnym spotkaniem.** Wiatr może siąść, a powrót plażą trwa dłużej, niż się wydaje.",
+        "**Nie pływaj w pojedynkę** tylko dlatego, że wszyscy inni jeszcze pracują."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Praca z zagranicy ma też stronę prawną. Zapytaj pracodawcę, czy możesz pracować z danego kraju, a przed dłuższym pobytem sprawdź wizę, podatki i ubezpieczenie. Wiza turystyczna nie zawsze pozwala na pracę zdalną."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaki spot kitesurfingowy jest najlepszy dla cyfrowych nomadów?",
+          "answer": "W Europie Tarifa: wieje tam cały rok, są coworkingi, a miasto jest pełne kitesurferów. Poza Europą od listopada do marca najlepszy jest Kapsztad."
+        },
+        {
+          "question": "Gdzie zimą pracować zdalnie i pływać na kajcie?",
+          "answer": "W El Médano na Teneryfie, w Kapsztadzie i w Cabarete. Więcej pomysłów znajdziesz w poradniku o tym, [gdzie pływać na kajcie zimą](/article/where-to-kitesurf-in-winter)."
+        },
+        {
+          "question": "Czy da się popływać na kajcie po całym dniu pracy?",
+          "answer": "Tak, jeśli słońce zachodzi późno albo jesteś na zachód od biura. Latem udaje się to w Tarifie i Jastarni, od listopada do lutego w Kapsztadzie, a w Brazylii i na Dominikanie wtedy, gdy pracujesz w polskich godzinach."
+        },
+        {
+          "question": "Czy internet na spotach wystarczy do wideorozmów?",
+          "answer": "W miastach takich jak Tarifa, El Médano, El Gouna czy Kapsztad zwykle tak, ale zależy to od konkretnego mieszkania. Przed rezerwacją poproś o test prędkości i miej w zapasie internet w telefonie."
+        },
+        {
+          "question": "Na jak długo jechać?",
+          "answer": "Co najmniej na dwa tygodnie, a najlepiej na miesiąc. Wtedy kilka dni bez wiatru nie psuje wyjazdu, a najem na miesiąc często wychodzi dużo taniej za dzień."
+        }
+      ]
+    }
+  ]
+}

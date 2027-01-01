@@ -1,0 +1,113 @@
+{
+  "title": "The best kitesurfing spots in Denmark",
+  "description": "Where to kitesurf in Denmark: flat water on Ringkøbing Fjord, the huge beaches of Rømø and Fanø, Cold Hawaii waves and spots near Copenhagen, with live wind.",
+  "imageAlt": "Kites over the North Sea at Hvide Sande on the west coast of Denmark",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best place to kitesurf in Denmark is the west coast of Jutland. **Ringkøbing Fjord**, with **Bork Havn** and **Hvide Sande**, gives you shallow, flat water, **Rømø** and **Fanø** have beaches so wide that you drive onto them, and **Klitmøller** is the heart of Cold Hawaii, for riders who want waves. Near Copenhagen people ride at **Amager Strandpark** and **Hornbæk**."
+    },
+    {
+      "type": "text",
+      "text": "Below are ten spots for different levels and wind directions. Denmark is small and has coasts facing every way, so when one spot does not work, another one within a few hours' drive often does. Start with the ranking."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ringkøbing Fjord: flat water" },
+    {
+      "type": "spot",
+      "spot": "bork-havn",
+      "text": "The best place in Denmark for a first lesson. The water is knee- to waist-deep for hundreds of metres, and there is a school, rental, showers and a café at the beach. In late summer eelgrass catches on fins and lines, and in high summer the wind can disappear for a few days."
+    },
+    {
+      "type": "spot",
+      "spot": "hvide-sande-south",
+      "text": "A narrow strip of land with the fjord on one side and the North Sea on the other. You choose between flat water and big waves without moving house, which suits groups of mixed levels. Not every part of the fjord is open to kites, so ask at a local school where to launch."
+    },
+    {
+      "type": "spot",
+      "spot": "kloster",
+      "text": "The quieter side of the same fjord: a grassy launch, flat water and fewer people than in Hvide Sande. Good for freestyle and jumping, as long as you keep an eye on the depth, because some places are too shallow to fall safely."
+    },
+    { "type": "heading", "text": "Rømø and Fanø: beaches you can drive on" },
+    {
+      "type": "spot",
+      "spot": "romo",
+      "text": "An enormous tidal beach just north of the German border. You park on the sand and rig next to the car. Close to the shore the water is flat and shallow, further out there are small and medium waves. There is so much room that it never feels crowded."
+    },
+    {
+      "type": "spot",
+      "spot": "fano",
+      "text": "An island 12 minutes by ferry from Esbjerg. Here the tide decides: at low water you get shallow lagoons between the sandbars, at high water a wave beach. Check the tide table, and do not leave the car close to the sea, because the rising water will reach it."
+    },
+    { "type": "heading", "text": "Cold Hawaii: waves" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "The most famous wave spot in northern Europe. In a westerly the waves are excellent, but the water is cold and the sea demanding, so come here once you can ride upwind with confidence. [Vorupør](/spot/vorupor), a little to the south, is a good alternative, and [Hanstholm](/spot/hanstholm) is for the strongest north-westerlies and expert riders."
+    },
+    {
+      "type": "spot",
+      "spot": "krik-vig",
+      "text": "The plan B for the whole region. When the North Sea is too big, you drive to this shallow lagoon and ride on flat water in almost any wind direction. Part of the bay is a bird reserve closed to kites, so check the map at the spot."
+    },
+    { "type": "heading", "text": "Copenhagen and the east" },
+    {
+      "type": "spot",
+      "spot": "amager-strandpark",
+      "text": "A beach in the city that you can reach by metro. It works only in easterly winds. When it blows from the west, go to [Sydvestpynten](/spot/amager-sydvestpynten) on the other side of the island. In summer the lagoon is full of swimmers, so spring and autumn are better."
+    },
+    {
+      "type": "spot",
+      "spot": "hornbaek",
+      "text": "An hour from Copenhagen, on the north coast of Zealand. In a strong north-westerly you get real waves, without the drive to Jutland. Parking is the weak point: many roads by the beach are private."
+    },
+    {
+      "type": "spot",
+      "spot": "dueodde",
+      "text": "The southern tip of Bornholm, with fine white sand and open Baltic. It accepts winds from south-east to north-west, but a north-westerly is gusty because it comes over the pine forest. The walk from the car park takes a few minutes, so pack light."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "When to go and what to bring" },
+    {
+      "type": "list",
+      "items": [
+        "**April and May:** good wind and empty beaches, but very cold water. Take a 5/4 mm wetsuit, boots and a hood.",
+        "**June to August:** the warmest water and long evenings. The wind is less reliable, so bring your biggest kite. A 4/3 mm wetsuit is enough for most people.",
+        "**September and October:** strong wind, and in September the water is still fairly warm. The best time for waves.",
+        "**Kites:** the North Sea often needs a 7 or 9 m², the fjord in summer a 12 m². Our [kite size guide](/article/what-size-kite-do-i-need) will help you choose."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Denmark has many bird reserves and some of them are closed to kites, all year or in the breeding season. Look for signs at the beach and do not ride near resting birds and seals."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where is the best place to learn kitesurfing in Denmark?",
+          "answer": "Bork Havn on Ringkøbing Fjord. The water is shallow for hundreds of metres and there is a school on the beach. In easterly winds [Øster Hurup](/spot/oster-hurup) on the Kattegat coast is also good."
+        },
+        {
+          "question": "What is Cold Hawaii?",
+          "answer": "A stretch of the North Sea coast in north-west Jutland with some of the best waves in northern Europe. Its centre is Klitmøller. It is a place for experienced kitesurfers, not for beginners."
+        },
+        {
+          "question": "When is the kitesurfing season in Denmark?",
+          "answer": "From April to October. Spring and autumn bring the strongest wind, and July and August the warmest water."
+        },
+        {
+          "question": "What wind direction is best for the west coast of Denmark?",
+          "answer": "West, south-west and north-west. In an easterly the wind on the North Sea beaches blows offshore, which is dangerous, so go to the east coast instead."
+        },
+        {
+          "question": "Can you kitesurf near Copenhagen?",
+          "answer": "Yes. Amager Strandpark works in an easterly, Sydvestpynten in a westerly, and Hornbæk, an hour away, in a north-westerly."
+        }
+      ]
+    }
+  ]
+}

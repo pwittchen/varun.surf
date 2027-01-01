@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurf nos lagos dos Alpes: uma road trip a partir da Polónia",
+  "description": "Uma road trip de kitesurf da Polónia pelos lagos dos Alpes: Traunsee, Achensee, Reschensee, Silvaplana, Como, Garda e Santa Croce. Percurso, térmicas e regras.",
+  "imageAlt": "Kites sobre o lago de Silvaplana, no vale da Engadina, com os Alpes ao fundo",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Os melhores lagos alpinos para fazer kitesurf são **Silvaplana**, na Suíça, e **Reschensee**, o **lago de Como**, o **lago de Garda** e **Santa Croce**, em Itália. Nos dias de sol do verão têm um vento térmico que entra todos os dias mais ou menos à mesma hora. Podes juntá-los num só circuito a partir da Polónia: cerca de 2700 km desde Katowice, ida e volta, de preferência em duas semanas entre meados de junho e o início de setembro."
+    },
+    {
+      "type": "text",
+      "text": "O percurso começa no lago Neusiedl, que não fica nos Alpes mas divide bem a viagem. São lagos para riders autónomos: a água é fria e funda, há pouco espaço para lançar o kite e em vários deles pedem-te uma licença. Se ainda estás a aprender, fica em Podersdorf ou tem aulas pelo caminho."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Muitas vezes, os modelos de previsão não veem o vento térmico nos vales estreitos. Num dia de sol podem estar 20 nós em Silvaplana enquanto a previsão mostra 6. O nosso guia explica [como ler uma previsão de vento](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "O percurso em resumo" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, cerca de 5 horas. De Breslávia são 580 km e de Varsóvia 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, cerca de 3,5 horas.",
+        "**Traunsee – Achensee:** 230 km, cerca de 3 horas.",
+        "**Achensee – Reschensee:** 160 km, cerca de 2 horas.",
+        "**Reschensee – Silvaplana:** 100 km, cerca de 1,5 horas pela Engadina.",
+        "**Silvaplana – Colico, no lago de Como:** 70 km, cerca de 1,5 horas pelo passo de Maloja.",
+        "**Colico – Campione, no lago de Garda:** 190 km, cerca de 3 horas.",
+        "**Campione – Santa Croce:** 190 km, pouco mais de 3 horas.",
+        "**Santa Croce – Katowice:** 970 km, cerca de 11 horas. Divide a viagem em duas e volta a parar em Podersdorf, que fica a 620 km."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Os tempos não contam com paragens nem trânsito, e aos sábados de verão as estradas dos Alpes ficam entupidas. Tenta conduzir de manhã: na maioria destes lagos a térmica entra por volta do meio-dia, por isso podes mudar de lago e ainda velejar no mesmo dia."
+    },
+    { "type": "heading", "text": "Pelo caminho: Áustria" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "A primeira paragem e um bom aquecimento. O lago Neusiedl é pouco profundo e funciona com ventos de norte e noroeste, que chegam com as frentes e não com as térmicas. Na época alta paga-se a entrada na praia. Se quiseres parar ainda antes, tens [Nové Mlýny](/spot/nove-mlyny), no sul da Chéquia."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "Um lago lindo com um relvado para lançar o kite em Rindbach, perto de Ebensee. A térmica é fraca, normalmente de 10 a 15 nós, e acaba durante a tarde, por isso é uma paragem para quem tem foil ou kites grandes. O fundo desce logo a pique: tens de bolinar desde os primeiros metros."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "O maior lago do Tirol, apertado entre duas cadeias de montanhas. Compra a licença no posto de turismo local antes de entrares na água e lança o kite só nas zonas assinaladas. Quando sopra o foehn de sul, fica em terra: pode saltar de 10 para 50 nós em segundos."
+    },
+    { "type": "heading", "text": "Os lagos de altitude: Reschensee e Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "Um lago a 1500 m, famoso pela torre da igreja que sai da água. A térmica de sul é forte e constante. Só podes lançar o kite no relvado do clube, com um bilhete diário e uma prova do teu nível, por exemplo um cartão IKO ou VDWS. Sem cartão, podes fazer um teste pago na escola."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "Um kitesurfista a saltar na praia de kite do lago de Silvaplana",
+      "text": "O ponto alto da viagem. Num dia de sol, o vento de Maloja entra por volta do meio-dia e sopra a 20 a 25 nós durante a tarde. O lago fica a 1800 m, onde o ar é mais rarefeito, por isso usa um kite um tamanho acima do que usarias no mar. Precisas de licença, de um seguro de responsabilidade civil que cubra o kitesurf e de um passe pago para a praia de kite."
+    },
+    { "type": "heading", "text": "Os lagos quentes: Itália" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "Depois da Engadina, de repente parecem mesmo férias de verão: água mais quente, palmeiras e boa comida. A Breva, de sul, entra por volta do meio-dia e aguenta muitas vezes até ao fim da tarde. Lança o kite só nos sítios destinados a isso. Quando entra um norte forte depois de uma trovoada, faz uma pausa. Na outra margem, [Domaso](/spot/domaso-lago-di-como) tem mais escolas e alojamento."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "O sítio mais ventoso do lago de Garda, com dois ventos por dia: o Peler, de norte e forte, desde o amanhecer, e a Ora, de sul e mais suave, à tarde. É também a paragem com mais papelada: inscrição no clube, licença, seguro e atestado médico. Escreve ao clube antes de saíres de casa. Se for demasiado para um ou dois dias, salta o Garda e segue direto para Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "Um bom final, já perto do caminho para casa. A térmica de sul sopra mais ou menos do meio-dia até ao fim da tarde, e as escolas, o parque de campismo e a praia de Farra d'Alpago facilitam tudo. É o lago mais acessível da parte alpina da viagem. Mantém-te longe dos banhistas e atento às trovoadas da tarde."
+    },
+    { "type": "heading", "text": "Comparação" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "De quantos dias precisas" },
+    {
+      "type": "list",
+      "items": [
+        "**Duas semanas:** o circuito completo. Três noites em Silvaplana, três no lago de Como, duas em Santa Croce e o resto em paragens de uma ou duas noites.",
+        "**Dez dias:** salta o Traunsee e o lago de Garda.",
+        "**Uma semana:** Podersdorf, Reschensee e Silvaplana, e regresso pelo mesmo caminho.",
+        "**Um fim de semana prolongado:** só Podersdorf. Os Alpes ficam demasiado longe para três dias."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Não reserves tudo com antecedência. As térmicas precisam de sol, por isso, se vier chuva para a Engadina, segue para Itália um dia mais cedo."
+    },
+    { "type": "heading", "text": "O que preparar" },
+    {
+      "type": "list",
+      "items": [
+        "**Licença:** um cartão IKO ou VDWS. Sem ele, podem não te deixar entrar na água em Silvaplana, no Reschensee ou em Campione.",
+        "**Seguro:** de responsabilidade civil, que mencione o kitesurf e cubra a Suíça e a Itália, com um comprovativo em inglês ou alemão.",
+        "**Fato:** 5/4 mm para Silvaplana e Reschensee, onde a água continua fria no verão, e 3/2 ou 4/3 mm para os lagos italianos em julho e agosto.",
+        "**Kites:** 9 e 12 m² chegam para a maioria dos dias a um rider de cerca de 75 kg. Um foil ou um 15 m² salva os dias mais fracos.",
+        "**Estradas:** compra online as vinhetas da Chéquia e da Áustria. A austríaca agora é só digital. Em Itália pagas portagem nas autoestradas. Este percurso não usa autoestradas suíças, por isso não precisas da vinheta suíça.",
+        "**Dormir:** pernoitar na carrinha fora dos parques de campismo é proibido em muitos sítios junto aos lagos. Em julho e agosto, reserva o campismo com alguns dias de antecedência."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "As regras e os preços mudam de época para época. Antes de partires, vê o site do clube ou da escola local de cada lago."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual é o melhor lago dos Alpes para fazer kitesurf?",
+          "answer": "Silvaplana, na Suíça. Nos dias de sol de junho a setembro tem uma térmica forte e constante quase todas as tardes, e a praia de kite está bem organizada. Mas a água é fria e precisas de licença."
+        },
+        {
+          "question": "Qual é a melhor altura para uma viagem de kitesurf aos Alpes?",
+          "answer": "De meados de junho ao início de setembro, quando as térmicas funcionam melhor. Em junho e no início de setembro há menos gente do que em julho e agosto."
+        },
+        {
+          "question": "Os lagos alpinos são bons para principiantes?",
+          "answer": "Na maioria dos casos, não. A água é funda e fria, e as zonas de lançamento são pequenas. Para aprender, escolhe Podersdorf, no lago Neusiedl, onde a água é pouco profunda, ou uma escola em Santa Croce ou no lago de Como."
+        },
+        {
+          "question": "É preciso licença para fazer kitesurf nos lagos dos Alpes?",
+          "answer": "Em muitos deles, sim. Silvaplana, Reschensee e Campione, no lago de Garda, pedem uma prova do teu nível, normalmente um cartão IKO ou VDWS, e no Achensee tens de comprar uma autorização local. Leva também o comprovativo do seguro."
+        },
+        {
+          "question": "A que distância fica Silvaplana da Polónia?",
+          "answer": "De Katowice são cerca de 1250 km pelo nosso percurso, através da Áustria e do Reschensee, por isso conta com pelo menos uma noite pelo caminho."
+        },
+        {
+          "question": "Porque é que a previsão não mostra vento quando está a soprar no lago?",
+          "answer": "O vento destes lagos é térmico: o sol aquece o vale e o ar começa a mexer-se. Os modelos globais veem o terreno com pouco detalhe para o mostrarem. Olha para o sol e para as nuvens, para a estação ao vivo e para o que dizem os locais."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotos de Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), e [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), redimensionadas.*"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Kitesurfing on Alpine lakes: a road trip from Poland",
+  "description": "A kitesurfing road trip from Poland through the lakes of the Alps: Traunsee, Achensee, Reschensee, Silvaplana, Como, Garda and Santa Croce. Route, thermals and rules.",
+  "imageAlt": "Kites over Lake Silvaplana in the Engadin valley, with the Alps in the background",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best Alpine lakes for kitesurfing are **Silvaplana** in Switzerland and **Reschensee**, **Lake Como**, **Lake Garda** and **Santa Croce** in Italy. On sunny summer days they have thermal wind that starts at a similar hour every day. You can link them into one loop from Poland: about 2,700 km from Katowice and back, best done in two weeks between mid-June and early September."
+    },
+    {
+      "type": "text",
+      "text": "The route below starts with Lake Neusiedl, which is not in the Alps but breaks up the drive nicely. These are lakes for independent riders: the water is cold and deep, there is little room to launch, and several of them ask for a licence. If you are still learning, stay in Podersdorf or take lessons on the way."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    {
+      "type": "tip",
+      "text": "Forecast models often do not see thermal wind in narrow valleys. On a sunny day there may be 20 knots at Silvaplana while the forecast shows 6. Our guide explains [how to read a wind forecast](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "The route in short" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Katowice – Podersdorf:** 440 km, about 5 hours. From Wrocław it is 580 km, from Warsaw 720 km.",
+        "**Podersdorf – Traunsee:** 330 km, about 3.5 hours.",
+        "**Traunsee – Achensee:** 230 km, about 3 hours.",
+        "**Achensee – Reschensee:** 160 km, about 2 hours.",
+        "**Reschensee – Silvaplana:** 100 km, about 1.5 hours through the Engadin.",
+        "**Silvaplana – Colico on Lake Como:** 70 km, about 1.5 hours over the Maloja Pass.",
+        "**Colico – Campione on Lake Garda:** 190 km, about 3 hours.",
+        "**Campione – Santa Croce:** 190 km, just over 3 hours.",
+        "**Santa Croce – Katowice:** 970 km, about 11 hours. Split it in two and stop in Podersdorf again, which is 620 km away."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The times are without stops and traffic, and on summer Saturdays the Alpine roads are jammed. Try to drive in the morning: the thermal on most of these lakes starts around noon, so you can change lakes and still ride the same day."
+    },
+    { "type": "heading", "text": "On the way: Austria" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "The first stop and a good warm-up. Lake Neusiedl is shallow and works in northerly and north-westerly winds that come with weather fronts, not thermals. In season you pay for entry to the beach. If you want to break the drive even earlier, there is [Nové Mlýny](/spot/nove-mlyny) in the south of the Czech Republic."
+    },
+    {
+      "type": "spot",
+      "spot": "traunsee-ebensee",
+      "text": "A beautiful lake with a launch meadow at Rindbach, near Ebensee. The thermal is light, usually 10 to 15 knots, and ends in the afternoon, so it is a stop for foilers and for big kites. The bottom drops away at once: you have to ride upwind from the first metres."
+    },
+    {
+      "type": "spot",
+      "spot": "achensee",
+      "text": "The largest lake in Tyrol, squeezed between two mountain ranges. Buy a licence from the local tourist office before you go out, and launch only in the marked zones. When the southerly foehn blows, stay on the shore: it can jump from 10 to 50 knots in seconds."
+    },
+    { "type": "heading", "text": "The high lakes: Reschensee and Silvaplana" },
+    {
+      "type": "spot",
+      "spot": "reschensee-lago-di-resia",
+      "text": "A lake at 1,500 m, famous for the church tower sticking out of the water. The southerly thermal is strong and steady. You may launch only from the club meadow, with a day ticket and proof of your level, for example an IKO or VDWS card. Without a card you can take a paid check at the school."
+    },
+    {
+      "type": "spot",
+      "spot": "silvaplana",
+      "image": "articles/silvaplana-kite-beach.jpg",
+      "alt": "A kitesurfer jumping at the kite beach on Lake Silvaplana",
+      "text": "The highlight of the trip. On a sunny day the Maloja wind starts around noon and blows at 20 to 25 knots in the afternoon. The lake lies at 1,800 m, where the air is thinner, so take a kite one size bigger than at the sea. You need a licence, liability insurance that covers kitesurfing and a paid pass for the kite beach."
+    },
+    { "type": "heading", "text": "The warm lakes: Italy" },
+    {
+      "type": "spot",
+      "spot": "colico-lake-como",
+      "text": "After the Engadin it suddenly feels like a real summer holiday: warmer water, palm trees and good food. The southerly Breva starts around midday and often lasts until the evening. Launch only in the places meant for kites. When a strong northerly comes after a storm, take a break. On the other shore, [Domaso](/spot/domaso-lago-di-como) has more schools and places to stay."
+    },
+    {
+      "type": "spot",
+      "spot": "campione-del-garda",
+      "text": "The windiest place on Lake Garda, with two winds a day: the strong northerly Peler from dawn and the gentler southerly Ora in the afternoon. It is also the stop with the most paperwork: club membership, a licence, insurance and a medical certificate. Write to the club before you leave. If that is too much for a day or two, skip Garda and drive straight to Santa Croce."
+    },
+    {
+      "type": "spot",
+      "spot": "lago-di-santa-croce",
+      "text": "A good finish, close to the road home. The southerly thermal blows from about noon to the evening, and the schools, campsite and beach at Farra d'Alpago make life easy. This is the friendliest lake in the Alpine part of the trip. Keep away from the swimmers and watch out for afternoon storms."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "How many days you need" },
+    {
+      "type": "list",
+      "items": [
+        "**Two weeks:** the whole loop. Three nights in Silvaplana, three on Lake Como, two in Santa Croce and the rest as stops of one or two nights.",
+        "**Ten days:** skip Traunsee and Lake Garda.",
+        "**A week:** Podersdorf, Reschensee and Silvaplana, then back the same way.",
+        "**A long weekend:** Podersdorf only. The Alps are too far for three days."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Do not book everything in advance. The thermals need sun, so if rain is coming to the Engadin, move on to Italy a day earlier."
+    },
+    { "type": "heading", "text": "What to prepare" },
+    {
+      "type": "list",
+      "items": [
+        "**Licence:** an IKO or VDWS card. Without it you may not get onto the water at Silvaplana, Reschensee or Campione.",
+        "**Insurance:** third-party liability that names kitesurfing and covers Switzerland and Italy, with a confirmation in English or German.",
+        "**Wetsuit:** 5/4 mm for Silvaplana and Reschensee, where the water stays cold in summer, and 3/2 or 4/3 mm for the Italian lakes in July and August.",
+        "**Kites:** 9 and 12 m² are enough for most days for a rider of about 75 kg. A foil or a 15 m² will save the lighter ones.",
+        "**Roads:** buy the Czech and Austrian vignettes online. The Austrian one is now digital only. In Italy you pay motorway tolls. This route does not use Swiss motorways, so you do not need the Swiss vignette.",
+        "**Sleeping:** camping wild in a van is forbidden in many places by the lakes. In July and August book campsites a few days ahead."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Rules and prices change from season to season. Before you set off, check the website of the local club or school for each lake."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Which Alpine lake is the best for kitesurfing?",
+          "answer": "Silvaplana in Switzerland. On sunny days from June to September it has a strong, steady thermal almost every afternoon, and the kite beach is well organised. The water is cold, though, and you need a licence."
+        },
+        {
+          "question": "When is the best time for a kitesurfing trip to the Alps?",
+          "answer": "From mid-June to early September, when the thermals work best. June and early September are less crowded than July and August."
+        },
+        {
+          "question": "Are Alpine lakes good for beginners?",
+          "answer": "Mostly not. The water is deep and cold, and the launches are small. To learn, choose Podersdorf on Lake Neusiedl, where the water is shallow, or a school at Santa Croce or on Lake Como."
+        },
+        {
+          "question": "Do you need a licence to kitesurf on lakes in the Alps?",
+          "answer": "On many of them, yes. Silvaplana, Reschensee and Campione on Lake Garda ask for proof of your level, usually an IKO or VDWS card, and on Achensee you have to buy a local permit. Take proof of insurance with you as well."
+        },
+        {
+          "question": "How far is it from Poland to Silvaplana?",
+          "answer": "From Katowice it is about 1,250 km by our route through Austria and Reschensee, so plan at least one night on the way."
+        },
+        {
+          "question": "Why does the forecast show no wind when it is blowing on the lake?",
+          "answer": "The wind on these lakes is thermal: the sun heats the valley and the air starts to move. Global models see the terrain too roughly to show it. Look at the sun and the clouds, the live station and local knowledge."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Photos of Silvaplana: [Liyanglanfei](https://commons.wikimedia.org/wiki/File:Lake_Silvaplana_-_Kite_surfers%27_paradise.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), and [Thomas Link](https://commons.wikimedia.org/wiki/File:Kite-Wahnsinn_am_Silvaplana_See.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), resized.*"
+    }
+  ]
+}
