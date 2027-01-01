@@ -1,6 +1,6 @@
 {
-  "title": "Les 13 meilleurs spots de kitesurf en Europe",
-  "description": "Treize spots de kite européens qui valent le voyage, des lagunes de Sicile et de Sardaigne aux vagues de Cold Hawaii : vent, saison, niveau, dangers et vent en direct.",
+  "title": "Les 10 meilleurs spots de kitesurf en Europe",
+  "description": "Dix spots de kite européens qui valent le voyage, des lagunes de Sicile et de Sardaigne aux vagues de Cold Hawaii : vent, saison, niveau, dangers et vent en direct.",
   "imageAlt": "La lagune de Lo Stagnone en Sicile, l'un des meilleurs spots de kitesurf en eau plate d'Europe",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "On a choisi treize spots qui ne se ressemblent pas : plans d'eau, régimes de vent et mois différents. Le vent ci-dessous est en direct, donc cette page te dit aussi où ça souffle aujourd'hui."
+      "text": "On a choisi dix spots qui ne se ressemblent pas : plans d'eau, régimes de vent et mois différents. Le vent ci-dessous est en direct, donc cette page te dit aussi où ça souffle aujourd'hui."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "La réponse de la Sardaigne à Lo Stagnone, dans le sud-ouest de l'île. Le Mistral fait l'essentiel du travail et la lagune reste plate même quand il envoie fort. Une valeur sûre pour des premières vacances kite."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "La lagune de Courlande, en Lituanie, est bien moins connue que celles du sud, et ça fait partie de son charme. Eau plate, camping à côté du spot et ambiance détendue. Hors juillet et août, prévois une combinaison plus épaisse."
-    },
     { "type": "heading", "text": "Presqu'île de Hel" },
     {
       "type": "text",
-      "text": "Une étroite bande de sable d'environ 35 km de long, dans le nord de la Pologne. D'un côté la baie de Puck, plate et peu profonde, de l'autre la Baltique et ses vagues. Chałupy, Kuźnica et Jastarnia sont sur la même route et la même ligne de train, et les trois marchent surtout par vent d'ouest et de sud-ouest : choisis donc selon l'ambiance plutôt que selon le vent. D'autres spots du coin sont dans notre [guide de la Pologne](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Le premier village de la presqu'île, et celui qui vit le plus pour le kite. Les campings et les écoles se suivent le long de la baie : tu passes directement de la tente à l'eau. En haute saison, il y a du monde à terre comme sur l'eau. L'autre mise à l'eau populaire se trouve au camping [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Un petit village de pêcheurs entre Chałupy et Jastarnia, le plus calme des trois. La presqu'île est très étroite ici : quelques minutes à pied suffisent pour aller de la baie à la plage côté mer. La zone de décollage est petite, le parking est payant et il faut faire attention aux filets de pêche dans l'eau."
+      "text": "Une étroite bande de sable d'environ 35 km de long, dans le nord de la Pologne. D'un côté la baie de Puck, plate et peu profonde, de l'autre la Baltique et ses vagues. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) et Jastarnia sont sur la même route et la même ligne de train, et les trois marchent surtout par vent d'ouest et de sud-ouest : choisis donc selon l'ambiance plutôt que selon le vent. D'autres spots du coin sont dans notre [guide de la Pologne](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "La plus grande des trois localités, avec des commerces, des restaurants et un port, donc pratique aussi si tu voyages avec quelqu'un qui ne fait pas de kite. On a pied très loin dans la baie et les écoles sont nombreuses : un bon endroit pour débuter. En été, reste bien à l'écart des baigneurs."
+      "text": "Trois villages, mais un seul spot : la même baie et le même vent. Chałupy est celui qui vit le plus pour le kite, et le plus fréquenté. Kuźnica est le plus calme, mais la zone de décollage est petite et il faut faire attention aux filets de pêche dans l'eau. Jastarnia, dont tu vois le vent ci-dessous, est le plus grand, avec des commerces, des restaurants et un port. On a pied très loin dans la baie et les écoles sont nombreuses : un bon endroit pour débuter. En été, reste bien à l'écart des baigneurs."
     },
     { "type": "heading", "text": "Du vent fort et fiable" },
     {

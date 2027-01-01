@@ -1,6 +1,6 @@
 {
-  "title": "De 13 bedste kitesurfing-spots i Europa",
-  "description": "Tretten kitespots i Europa, der er turen værd, fra flade laguner på Sicilien og Sardinien til bølgerne i Cold Hawaii: bedste vind, sæson, niveau, farer og livevind.",
+  "title": "De 10 bedste kitesurfing-spots i Europa",
+  "description": "Ti kitespots i Europa, der er turen værd, fra flade laguner på Sicilien og Sardinien til bølgerne i Cold Hawaii: bedste vind, sæson, niveau, farer og livevind.",
   "imageAlt": "Lagunen Lo Stagnone på Sicilien, et af Europas bedste kitespots med fladt vand",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Vi har valgt tretten spots, der ikke ligner hinanden: forskelligt vand, forskellige vindsystemer og forskellige måneder. Vinden herunder er live, så du kan også bruge siden til at se, hvor det blæser i dag."
+      "text": "Vi har valgt ti spots, der ikke ligner hinanden: forskelligt vand, forskellige vindsystemer og forskellige måneder. Vinden herunder er live, så du kan også bruge siden til at se, hvor det blæser i dag."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Sardiniens svar på Lo Stagnone, i den sydvestlige ende af øen. Det er mest Mistral, der leverer vinden, og lagunen forbliver flad, selv når det blæser hårdt. Et sikkert valg til den første kiteferie."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Den Kuriske Lagune i Litauen er langt mindre kendt end lagunerne sydpå, og det er en del af charmen. Fladt vand, en campingplads ved spottet og en afslappet stemning. Tag en tykkere våddragt med uden for juli og august."
-    },
     { "type": "heading", "text": "Hel-halvøen" },
     {
       "type": "text",
-      "text": "En smal stribe sand i det nordlige Polen, omkring 35 km lang. På den ene side har du den lavvandede og flade Puckbugt, på den anden den åbne Østersø med bølger. Chałupy, Kuźnica og Jastarnia ligger ved samme vej og jernbane, og alle tre fungerer bedst i vestlig og sydvestlig vind. Vælg derfor efter stemningen og ikke efter vinden. Flere spots i området finder du i vores [guide til Polen](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Den første landsby på halvøen og den, der lever mest for kitesurfing. Campingpladser og skoler ligger langs bugten, så du kan gå direkte fra teltet ud på vandet. I højsæsonen er der trængsel både på land og på vandet. Det andet populære startsted er ved campingpladsen [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "En lille fiskerlandsby mellem Chałupy og Jastarnia og den roligste af de tre. Halvøen er meget smal her, så der er kun få minutters gang fra bugten til stranden ved det åbne hav. Startstedet er lille, parkeringen koster penge, og du skal holde øje med fiskenet i vandet."
+      "text": "En smal stribe sand i det nordlige Polen, omkring 35 km lang. På den ene side har du den lavvandede og flade Puckbugt, på den anden den åbne Østersø med bølger. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) og Jastarnia ligger ved samme vej og jernbane, og alle tre fungerer bedst i vestlig og sydvestlig vind. Vælg derfor efter stemningen og ikke efter vinden. Flere spots i området finder du i vores [guide til Polen](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Den største af de tre, med butikker, restauranter og havn, så her er også noget at lave for rejsefæller, der ikke kiter. Bugten er lavvandet langt ud, og der er masser af skoler, så det er et godt sted at begynde. Hold god afstand til badende om sommeren."
+      "text": "Tre landsbyer, men ét spot: samme bugt og samme vind. Chałupy lever mest for kitesurfing og har flest folk. Kuźnica er den roligste, men startstedet er lille, og du skal holde øje med fiskenet i vandet. Jastarnia, hvis vind du ser herunder, er den største, med butikker, restauranter og havn. Bugten er lavvandet langt ud, og der er masser af skoler, så det er et godt sted at begynde. Hold god afstand til badende om sommeren."
     },
     { "type": "heading", "text": "Kraftig og stabil vind" },
     {

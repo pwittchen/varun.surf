@@ -1,6 +1,6 @@
 {
-  "title": "13 najlepszych spotów kitesurfingowych w Europie",
-  "description": "Trzynaście europejskich spotów wartych wyjazdu, od płaskich lagun Sycylii i Sardynii po fale Cold Hawaii: najlepszy wiatr, sezon, poziom i zagrożenia, z wiatrem na żywo.",
+  "title": "10 najlepszych spotów kitesurfingowych w Europie",
+  "description": "Dziesięć europejskich spotów wartych wyjazdu, od płaskich lagun Sycylii i Sardynii po fale Cold Hawaii: najlepszy wiatr, sezon, poziom i zagrożenia, z wiatrem na żywo.",
   "imageAlt": "Laguna Lo Stagnone na Sycylii, jeden z najlepszych spotów z płaską wodą w Europie",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Wybraliśmy trzynaście miejsc, które mocno się od siebie różnią: wodą, wiatrem i sezonem. Dane o wietrze poniżej są na żywo, więc od razu sprawdzisz, gdzie dziś wieje."
+      "text": "Wybraliśmy dziesięć miejsc, które mocno się od siebie różnią: wodą, wiatrem i sezonem. Dane o wietrze poniżej są na żywo, więc od razu sprawdzisz, gdzie dziś wieje."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Sardyński odpowiednik Lo Stagnone, na południowym zachodzie wyspy. Zwykle wieje tu mistral, a laguna zostaje płaska nawet przy mocnym wietrze. Bezpieczny wybór na pierwszy wyjazd na kite'a."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Litewska część Zalewu Kurońskiego jest dużo mniej znana niż południowe laguny i to jej zaleta. Płaska woda, kemping przy samym spocie i luźna atmosfera. Poza lipcem i sierpniem weź grubszą piankę."
-    },
     { "type": "heading", "text": "Półwysep Helski" },
     {
       "type": "text",
-      "text": "Wąski pas piasku o długości około 35 km. Z jednej strony masz płytką i płaską Zatokę Pucką, z drugiej otwarty Bałtyk z falami. Chałupy, Kuźnica i Jastarnia leżą przy tej samej drodze i linii kolejowej, a wszystkie trzy najlepiej działają na zachód i południowy zachód. Wybieraj więc według klimatu miejsca, a nie wiatru. Więcej spotów w okolicy znajdziesz w [przewodniku po Polsce](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Pierwsza wieś na półwyspie i ta, która najmocniej żyje kitesurfingiem. Kempingi i szkoły ciągną się wzdłuż zatoki, więc z namiotu idziesz prosto na wodę. W sezonie jest tłoczno i na brzegu, i na wodzie. Drugie popularne miejsce do startu to kemping [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Mała rybacka wieś między Chałupami a Jastarnią, najspokojniejsza z całej trójki. Półwysep jest tu bardzo wąski, więc z zatoki na plażę nad otwartym morzem dojdziesz w kilka minut. Miejsca do startu jest niewiele, parking jest płatny, a w wodzie trzeba uważać na sieci rybackie."
+      "text": "Wąski pas piasku o długości około 35 km. Z jednej strony masz płytką i płaską Zatokę Pucką, z drugiej otwarty Bałtyk z falami. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) i Jastarnia leżą przy tej samej drodze i linii kolejowej, a wszystkie trzy najlepiej działają na zachód i południowy zachód. Wybieraj więc według klimatu miejsca, a nie wiatru. Więcej spotów w okolicy znajdziesz w [przewodniku po Polsce](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Największa z trzech miejscowości, ze sklepami, restauracjami i portem, więc nie będzie się tu nudzić także ktoś, kto nie pływa. Zatoka jest płytka daleko od brzegu, a szkół jest dużo, dlatego to dobre miejsce na początek. Latem trzymaj się z dala od kąpiących się."
+      "text": "Trzy miejscowości, ale jeden spot: ta sama zatoka i ten sam wiatr. Chałupy najmocniej żyją kitesurfingiem i jest tam najtłoczniej. Kuźnica jest najspokojniejsza, ale miejsca do startu ma niewiele, a w wodzie trzeba uważać na sieci rybackie. Jastarnia, z której wiatr widzisz poniżej, jest największa, ma sklepy, restauracje i port. Zatoka jest płytka daleko od brzegu, a szkół jest dużo, dlatego to dobre miejsce na początek. Latem trzymaj się z dala od kąpiących się."
     },
     { "type": "heading", "text": "Mocny i pewny wiatr" },
     {

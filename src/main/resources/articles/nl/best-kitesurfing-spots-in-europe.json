@@ -1,6 +1,6 @@
 {
-  "title": "De 13 beste kitesurfspots van Europa",
-  "description": "Dertien Europese kitespots die de reis waard zijn, van de vlakke lagunes van Sicilië en Sardinië tot de golven van Cold Hawaii: wind, seizoen, niveau, gevaren en livewind.",
+  "title": "De 10 beste kitesurfspots van Europa",
+  "description": "Tien Europese kitespots die de reis waard zijn, van de vlakke lagunes van Sicilië en Sardinië tot de golven van Cold Hawaii: wind, seizoen, niveau, gevaren en livewind.",
   "imageAlt": "De lagune Lo Stagnone op Sicilië, een van de beste kitespots met vlak water in Europa",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "We kozen dertien spots die echt van elkaar verschillen: ander water, andere windsystemen, andere maanden. De wind hieronder is live, dus je ziet op deze pagina ook meteen waar het vandaag waait."
+      "text": "We kozen tien spots die echt van elkaar verschillen: ander water, andere windsystemen, andere maanden. De wind hieronder is live, dus je ziet op deze pagina ook meteen waar het vandaag waait."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Het Sardijnse antwoord op Lo Stagnone, in het zuidwesten van het eiland. De Mistral doet het meeste werk en de lagune blijft vlak, ook als het hard waait. Een veilige keuze voor je eerste kitevakantie."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Het Koerse Haf in Litouwen is veel minder bekend dan de zuidelijke lagunes, en dat is een deel van de charme. Vlak water, een camping naast de spot en een relaxte sfeer. Neem buiten juli en augustus een dikker wetsuit mee."
-    },
     { "type": "heading", "text": "Schiereiland Hel" },
     {
       "type": "text",
-      "text": "Een smalle strook zand in het noorden van Polen, zo'n 35 km lang. Aan de ene kant heb je de ondiepe, vlakke Baai van Puck, aan de andere kant de open Oostzee met golven. Chałupy, Kuźnica en Jastarnia liggen aan dezelfde weg en spoorlijn, en alle drie werken ze het best bij westen- en zuidwestenwind. Kies dus op sfeer en niet op wind. Meer spots in de buurt vind je in onze [gids voor Polen](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Het eerste dorp op het schiereiland en het dorp waar het meest om kiten draait. Campings en scholen liggen langs de baai, dus je loopt vanuit je tent zo het water op. In het hoogseizoen is het druk, op de kant en op het water. De andere populaire launchplek is bij camping [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Een klein vissersdorp tussen Chałupy en Jastarnia, en het rustigste van de drie. Het schiereiland is hier heel smal, dus van de baai naar het strand aan de open zee is het maar een paar minuten lopen. De launchplek is klein, parkeren is betaald en in het water moet je opletten voor visnetten."
+      "text": "Een smalle strook zand in het noorden van Polen, zo'n 35 km lang. Aan de ene kant heb je de ondiepe, vlakke Baai van Puck, aan de andere kant de open Oostzee met golven. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) en Jastarnia liggen aan dezelfde weg en spoorlijn, en alle drie werken ze het best bij westen- en zuidwestenwind. Kies dus op sfeer en niet op wind. Meer spots in de buurt vind je in onze [gids voor Polen](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "De grootste van de drie, met winkels, restaurants en een haven, dus ook fijn als je reist met iemand die niet kitet. De baai blijft tot ver uit de kant ondiep en er zijn veel scholen, dus het is een goede plek om te beginnen. Blijf in de zomer ruim uit de buurt van zwemmers."
+      "text": "Drie dorpen, maar één spot: dezelfde baai en dezelfde wind. In Chałupy draait het meest om kiten en is het ook het drukst. Kuźnica is het rustigst, maar de launchplek is klein en in het water moet je opletten voor visnetten. Jastarnia, waarvan je hieronder de wind ziet, is het grootst, met winkels, restaurants en een haven. De baai blijft tot ver uit de kant ondiep en er zijn veel scholen, dus het is een goede plek om te beginnen. Blijf in de zomer ruim uit de buurt van zwemmers."
     },
     { "type": "heading", "text": "Harde, betrouwbare wind" },
     {

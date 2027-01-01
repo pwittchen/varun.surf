@@ -1,6 +1,6 @@
 {
-  "title": "I 13 migliori spot di kitesurf in Europa",
-  "description": "Tredici spot europei che valgono il viaggio, dalle lagune piatte di Sicilia e Sardegna alle onde di Cold Hawaii: vento, stagione, livello, pericoli e vento live.",
+  "title": "I 10 migliori spot di kitesurf in Europa",
+  "description": "Dieci spot europei che valgono il viaggio, dalle lagune piatte di Sicilia e Sardegna alle onde di Cold Hawaii: vento, stagione, livello, pericoli e vento live.",
   "imageAlt": "La laguna dello Stagnone in Sicilia, uno dei migliori spot di kitesurf con acqua piatta in Europa",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Abbiamo scelto tredici spot diversi tra loro: cambiano l'acqua, i venti e i mesi giusti. I dati del vento qui sotto sono live, quindi puoi usare questa pagina anche per vedere dove soffia oggi."
+      "text": "Abbiamo scelto dieci spot diversi tra loro: cambiano l'acqua, i venti e i mesi giusti. I dati del vento qui sotto sono live, quindi puoi usare questa pagina anche per vedere dove soffia oggi."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "La risposta sarda allo Stagnone, nel sud-ovest dell'isola. Il grosso del lavoro lo fa il Maestrale, e la laguna resta piatta anche quando soffia forte. Una scelta sicura per la prima vacanza kite."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "La laguna dei Curi, in Lituania, è molto meno conosciuta delle lagune del sud, e anche questo fa parte del suo fascino. Acqua piatta, un campeggio accanto allo spot e un'atmosfera rilassata. Fuori da luglio e agosto porta una muta più spessa."
-    },
     { "type": "heading", "text": "Penisola di Hel" },
     {
       "type": "text",
-      "text": "Una sottile striscia di sabbia nel nord della Polonia, lunga circa 35 km. Da un lato hai la baia di Puck, bassa e piatta, dall'altro il Baltico aperto con le onde. Chałupy, Kuźnica e Jastarnia si trovano sulla stessa strada e sulla stessa linea ferroviaria, e tutti e tre danno il meglio con vento da ovest e sud-ovest: scegli quindi in base all'atmosfera, non al vento. Altri spot della zona sono nella nostra [guida alla Polonia](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Il primo paese della penisola e quello che vive di più per il kite. Campeggi e scuole si susseguono lungo la baia, quindi dalla tenda vai dritto in acqua. In alta stagione c'è molta gente sia a terra sia in acqua. L'altro punto di partenza più frequentato è al campeggio [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Un piccolo villaggio di pescatori tra Chałupy e Jastarnia, il più tranquillo dei tre. Qui la penisola è molto stretta: dalla baia alla spiaggia sul mare aperto bastano pochi minuti a piedi. Lo spazio per decollare è poco, il parcheggio è a pagamento e in acqua bisogna fare attenzione alle reti da pesca."
+      "text": "Una sottile striscia di sabbia nel nord della Polonia, lunga circa 35 km. Da un lato hai la baia di Puck, bassa e piatta, dall'altro il Baltico aperto con le onde. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) e Jastarnia si trovano sulla stessa strada e sulla stessa linea ferroviaria, e tutti e tre danno il meglio con vento da ovest e sud-ovest: scegli quindi in base all'atmosfera, non al vento. Altri spot della zona sono nella nostra [guida alla Polonia](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Il più grande dei tre, con negozi, ristoranti e un porto, quindi comodo anche se viaggi con qualcuno che non fa kite. La baia resta bassa per un lungo tratto e le scuole sono tante, perciò è un buon posto per cominciare. In estate tieniti lontano dai bagnanti."
+      "text": "Tre paesi, ma un solo spot: la stessa baia e lo stesso vento. Chałupy è quello che vive di più per il kite ed è il più affollato. Kuźnica è il più tranquillo, ma lo spazio per decollare è poco e in acqua bisogna fare attenzione alle reti da pesca. Jastarnia, di cui vedi il vento qui sotto, è il più grande, con negozi, ristoranti e un porto. La baia resta bassa per un lungo tratto e le scuole sono tante, perciò è un buon posto per cominciare. In estate tieniti lontano dai bagnanti."
     },
     { "type": "heading", "text": "Vento forte e affidabile" },
     {

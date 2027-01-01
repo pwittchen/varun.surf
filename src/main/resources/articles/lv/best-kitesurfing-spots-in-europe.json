@@ -1,6 +1,6 @@
 {
-  "title": "13 labākās kaitborda vietas Eiropā",
-  "description": "Trīspadsmit Eiropas kaitborda spoti, kuru dēļ vērts braukt: no Sicīlijas un Sardīnijas lagūnām līdz Cold Hawaii viļņiem. Labākais vējš, sezona, līmenis, riski un vējš reāllaikā.",
+  "title": "10 labākās kaitborda vietas Eiropā",
+  "description": "Desmit Eiropas kaitborda spoti, kuru dēļ vērts braukt: no Sicīlijas un Sardīnijas lagūnām līdz Cold Hawaii viļņiem. Labākais vējš, sezona, līmenis, riski un vējš reāllaikā.",
   "imageAlt": "Lo Stagnone lagūna Sicīlijā, viens no labākajiem gluda ūdens kaitborda spotiem Eiropā",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Izvēlējāmies trīspadsmit spotus, kas cits no cita atšķiras: cits ūdens, citi vēji, citi mēneši. Zemāk vējš redzams reāllaikā, tāpēc šeit vari arī apskatīties, kur pūš šodien."
+      "text": "Izvēlējāmies desmit spotus, kas cits no cita atšķiras: cits ūdens, citi vēji, citi mēneši. Zemāk vējš redzams reāllaikā, tāpēc šeit vari arī apskatīties, kur pūš šodien."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Sardīnijas atbilde uz Lo Stagnone salas dienvidrietumos. Lielāko darba daļu paveic mistrāls, un lagūna paliek gluda arī tad, kad pūš stipri. Droša izvēle pirmajam kaitborda ceļojumam."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Kuršu joma Lietuvā ir daudz mazāk zināma nekā dienvidu lagūnas, un tā ir daļa no tās šarma. Gluds ūdens, kempings pie paša spota un nesteidzīga kompānija. Ja brauc ārpus jūlija un augusta, ņem līdzi biezāku hidrotērpu."
-    },
     { "type": "heading", "text": "Helas pussala" },
     {
       "type": "text",
-      "text": "Šaura smilšu josla Polijas ziemeļos, apmēram 35 km gara. Vienā pusē ir seklais un gludais Puckas līcis, otrā atklātā Baltijas jūra ar viļņiem. Chałupy, Kuźnica un Jastarnia atrodas pie viena ceļa un dzelzceļa līnijas, un visas trīs vislabāk strādā rietumu un dienvidrietumu vējā. Tāpēc izvēlies pēc noskaņas, nevis pēc vēja. Vairāk tuvējo spotu atradīsi mūsu [Polijas ceļvedī](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Pirmais ciems pussalā un tas, kurš visvairāk dzīvo ar kaitbordu. Kempingi un skolas stiepjas gar līci, tāpēc no telts ej pa taisno ūdenī. Sezonā cilvēku ir daudz gan krastā, gan uz ūdens. Otra iecienītākā starta vieta ir pie kempinga [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Mazs zvejnieku ciems starp Chałupy un Jastarnia, mierīgākais no visiem trim. Pussala šeit ir ļoti šaura, tāpēc no līča līdz atklātās jūras pludmalei ir tikai dažas minūtes kājām. Starta vieta ir neliela, stāvvieta ir par maksu, un ūdenī jāuzmanās no zvejas tīkliem."
+      "text": "Šaura smilšu josla Polijas ziemeļos, apmēram 35 km gara. Vienā pusē ir seklais un gludais Puckas līcis, otrā atklātā Baltijas jūra ar viļņiem. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) un Jastarnia atrodas pie viena ceļa un dzelzceļa līnijas, un visas trīs vislabāk strādā rietumu un dienvidrietumu vējā. Tāpēc izvēlies pēc noskaņas, nevis pēc vēja. Vairāk tuvējo spotu atradīsi mūsu [Polijas ceļvedī](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Lielākā no trim, ar veikaliem, restorāniem un ostu, tāpēc te būs ko darīt arī tam, kas nekaito. Līcis ir sekls tālu no krasta un skolu ir daudz, tādēļ šī ir laba vieta, kur sākt. Vasarā turies tālāk no peldētājiem."
+      "text": "Trīs ciemi, bet viens spots: tas pats līcis un tas pats vējš. Chałupy visvairāk dzīvo ar kaitbordu, un tur ir arī visvairāk cilvēku. Kuźnica ir mierīgākā, taču starta vieta ir neliela un ūdenī jāuzmanās no zvejas tīkliem. Jastarnia, kuras vēju redzi zemāk, ir lielākā, ar veikaliem, restorāniem un ostu. Līcis ir sekls tālu no krasta un skolu ir daudz, tādēļ šī ir laba vieta, kur sākt. Vasarā turies tālāk no peldētājiem."
     },
     { "type": "heading", "text": "Stiprs un uzticams vējš" },
     {

@@ -1,6 +1,6 @@
 {
-  "title": "Die 13 besten Kitespots in Europa",
-  "description": "Dreizehn Kitespots in Europa, für die sich die Reise lohnt, von den Lagunen Siziliens bis Cold Hawaii: bester Wind, Saison, Könnerstufe, Gefahren und Live-Wind.",
+  "title": "Die 10 besten Kitespots in Europa",
+  "description": "Zehn Kitespots in Europa, für die sich die Reise lohnt, von den Lagunen Siziliens bis Cold Hawaii: bester Wind, Saison, Könnerstufe, Gefahren und Live-Wind.",
   "imageAlt": "Die Lagune Lo Stagnone auf Sizilien, einer der besten Flachwasserspots Europas",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Wir haben dreizehn Spots ausgesucht, die sich wirklich unterscheiden: anderes Wasser, andere Windsysteme, andere Monate. Die Winddaten unten sind live, du kannst hier also auch nachschauen, wo es heute bläst."
+      "text": "Wir haben zehn Spots ausgesucht, die sich wirklich unterscheiden: anderes Wasser, andere Windsysteme, andere Monate. Die Winddaten unten sind live, du kannst hier also auch nachschauen, wo es heute bläst."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Sardiniens Antwort auf Lo Stagnone, im Südwesten der Insel. Die meiste Arbeit erledigt der Mistral, und die Lagune bleibt selbst dann glatt, wenn es richtig kachelt. Für den ersten Kiteurlaub eine sichere Wahl."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Das Kurische Haff in Litauen ist längst nicht so bekannt wie die Lagunen im Süden, und genau das macht einen Teil seines Charmes aus. Flachwasser, ein Campingplatz direkt am Spot und entspannte Leute. Außerhalb von Juli und August solltest du einen dickeren Neo einpacken."
-    },
     { "type": "heading", "text": "Halbinsel Hel" },
     {
       "type": "text",
-      "text": "Ein schmaler Sandstreifen im Norden Polens, rund 35 km lang. Auf der einen Seite liegt die flache, ruhige Putziger Bucht, auf der anderen die offene Ostsee mit Wellen. Chałupy, Kuźnica und Jastarnia liegen an derselben Straße und Bahnlinie, und alle drei funktionieren am besten bei West- und Südwestwind. Entscheide also nach der Atmosphäre, nicht nach dem Wind. Weitere Spots in der Nähe findest du in unserem [Guide zu Polen](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Das erste Dorf auf der Halbinsel und das, in dem sich am meisten ums Kiten dreht. Campingplätze und Schulen reihen sich an der Bucht, du gehst also vom Zelt direkt aufs Wasser. In der Hochsaison ist es an Land und auf dem Wasser voll. Der zweite beliebte Startplatz liegt am Campingplatz [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "Ein kleines Fischerdorf zwischen Chałupy und Jastarnia und das ruhigste der drei. Die Halbinsel ist hier sehr schmal, von der Bucht zum Strand an der offenen Ostsee sind es nur ein paar Minuten zu Fuß. Der Startplatz ist klein, der Parkplatz kostet Geld, und im Wasser musst du auf Fischernetze achten."
+      "text": "Ein schmaler Sandstreifen im Norden Polens, rund 35 km lang. Auf der einen Seite liegt die flache, ruhige Putziger Bucht, auf der anderen die offene Ostsee mit Wellen. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) und Jastarnia liegen an derselben Straße und Bahnlinie, und alle drei funktionieren am besten bei West- und Südwestwind. Entscheide also nach der Atmosphäre, nicht nach dem Wind. Weitere Spots in der Nähe findest du in unserem [Guide zu Polen](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Der größte der drei Orte, mit Läden, Restaurants und Hafen, also auch etwas für Mitreisende, die nicht kiten. Die Bucht ist bis weit hinaus flach und es gibt viele Schulen, deshalb ist das ein guter Ort für den Anfang. Halte im Sommer genug Abstand zu Badenden."
+      "text": "Drei Orte, aber ein Spot: dieselbe Bucht und derselbe Wind. In Chałupy dreht sich am meisten ums Kiten, dort ist es auch am vollsten. Kuźnica ist am ruhigsten, hat aber nur einen kleinen Startplatz, und im Wasser musst du auf Fischernetze achten. Jastarnia, dessen Wind du unten siehst, ist der größte Ort, mit Läden, Restaurants und Hafen. Die Bucht ist bis weit hinaus flach und es gibt viele Schulen, deshalb ist das ein guter Ort für den Anfang. Halte im Sommer genug Abstand zu Badenden."
     },
     { "type": "heading", "text": "Starker, zuverlässiger Wind" },
     {

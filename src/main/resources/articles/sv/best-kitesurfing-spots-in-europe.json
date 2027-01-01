@@ -1,6 +1,6 @@
 {
-  "title": "De 13 bästa spotsen för kitesurfing i Europa",
-  "description": "Tretton kitespots i Europa som är värda resan, från platta laguner på Sicilien och Sardinien till vågorna i Cold Hawaii: bästa vind, säsong, nivå, faror och livevind.",
+  "title": "De 10 bästa spotsen för kitesurfing i Europa",
+  "description": "Tio kitespots i Europa som är värda resan, från platta laguner på Sicilien och Sardinien till vågorna i Cold Hawaii: bästa vind, säsong, nivå, faror och livevind.",
   "imageAlt": "Lagunen Lo Stagnone på Sicilien, en av Europas bästa kitespots för flatvatten",
   "blocks": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Vi har valt tretton spots som skiljer sig från varandra: olika vatten, olika vindsystem och olika månader. Vinden nedan visas live, så du kan också använda sidan för att se var det blåser i dag."
+      "text": "Vi har valt tio spots som skiljer sig från varandra: olika vatten, olika vindsystem och olika månader. Vinden nedan visas live, så du kan också använda sidan för att se var det blåser i dag."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -24,30 +24,15 @@
       "spot": "punta-trettu",
       "text": "Sardiniens svar på Lo Stagnone, på öns sydvästra sida. Mistralen gör det mesta av jobbet och lagunen håller sig platt även när det blåser hårt. Ett säkert val för den första kiteresan."
     },
-    {
-      "type": "spot",
-      "spot": "svencele",
-      "text": "Kuriska sjön i Litauen är betydligt mindre känd än lagunerna söderut, och det är en del av charmen. Flatvatten, en camping vid spotten och avslappnad stämning. Ta med en tjockare våtdräkt om du åker utanför juli och augusti."
-    },
     { "type": "heading", "text": "Helhalvön" },
     {
       "type": "text",
-      "text": "En smal remsa sand i norra Polen, ungefär 35 km lång. På ena sidan har du den grunda och platta Puckbukten, på den andra öppna Östersjön med vågor. Chałupy, Kuźnica och Jastarnia ligger längs samma väg och järnväg, och alla tre fungerar bäst i västlig och sydvästlig vind. Välj därför efter stämningen och inte efter vinden. Fler spots i närheten hittar du i vår [guide till Polen](/article/best-kitesurfing-spots-in-poland)."
-    },
-    {
-      "type": "spot",
-      "spot": "chalupy-6",
-      "text": "Den första byn på halvön och den som lever mest för kitesurfing. Campingar och skolor ligger längs bukten, så du går direkt från tältet ut på vattnet. Under högsäsongen är det trångt både på land och på vattnet. Det andra populära startstället är vid campingen [Chałupy 3](/spot/chalupy-3)."
-    },
-    {
-      "type": "spot",
-      "spot": "kuznica",
-      "text": "En liten fiskeby mellan Chałupy och Jastarnia, och den lugnaste av de tre. Halvön är mycket smal här, så det tar bara några minuter att gå från bukten till stranden mot öppet hav. Startplatsen är liten, parkeringen kostar pengar och du måste se upp för fiskenät i vattnet."
+      "text": "En smal remsa sand i norra Polen, ungefär 35 km lång. På ena sidan har du den grunda och platta Puckbukten, på den andra öppna Östersjön med vågor. [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) och Jastarnia ligger längs samma väg och järnväg, och alla tre fungerar bäst i västlig och sydvästlig vind. Välj därför efter stämningen och inte efter vinden. Fler spots i närheten hittar du i vår [guide till Polen](/article/best-kitesurfing-spots-in-poland)."
     },
     {
       "type": "spot",
       "spot": "jastarnia",
-      "text": "Den största av de tre, med butiker, restauranger och hamn, så den passar även om du reser med någon som inte kitar. Bukten är grund långt ut och det finns många skolor, så det här är ett bra ställe att börja på. Håll gott avstånd till badande på sommaren."
+      "text": "Tre byar, men en spot: samma bukt och samma vind. Chałupy lever mest för kitesurfing och har mest folk. Kuźnica är lugnast, men startplatsen är liten och du måste se upp för fiskenät i vattnet. Jastarnia, vars vind du ser nedan, är störst, med butiker, restauranger och hamn. Bukten är grund långt ut och det finns många skolor, så det här är ett bra ställe att börja på. Håll gott avstånd till badande på sommaren."
     },
     { "type": "heading", "text": "Stark och pålitlig vind" },
     {
