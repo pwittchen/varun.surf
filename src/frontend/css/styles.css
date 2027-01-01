@@ -48,27 +48,29 @@
        ------------------------------------------------------------------------- */
 
     /* Background Colors (near-neutral "ink" greys, faint cool cast) */
-    --bg-primary: oklch(13.90% 0.0029 246.3);
-    --bg-secondary: oklch(17.63% 0.0052 248.1);
-    --bg-tertiary: oklch(21.26% 0.0067 258.4);
+    /* The sidebar and the header, one surface around the content panel: a step below it */
+    --bg-canvas: oklch(13.20% 0.0030 248.1);
+    --bg-primary: oklch(17.20% 0.0040 248.1);
+    --bg-secondary: oklch(20.40% 0.0056 250.0);
+    --bg-tertiary: oklch(24.00% 0.0072 258.4);
 
     /* Text Colors */
     --text-primary: oklch(96.37% 0.0017 247.8);
-    --text-secondary: oklch(64.88% 0.0146 262.4);
-    --text-tertiary: oklch(59.86% 0.0149 262.4);
+    --text-secondary: oklch(67.00% 0.0146 262.4);
+    --text-tertiary: oklch(62.50% 0.0149 262.4);
     --text-white: oklch(100.00% 0.0000 0.0);
     --text-black: oklch(0.00% 0.0000 0.0);
 
     /* Border Colors (hairlines, one step apart) */
-    --border-primary: oklch(23.42% 0.0065 258.4);
-    --border-secondary: oklch(28.00% 0.0102 260.7);
-    --border-hover: oklch(36.28% 0.0132 261.7);
+    --border-primary: oklch(26.20% 0.0072 258.4);
+    --border-secondary: oklch(30.80% 0.0106 260.7);
+    --border-hover: oklch(38.60% 0.0136 261.7);
 
     /* Skeleton placeholders: a block that reads against the card, and the sheen
        that sweeps across it. Not the border hairlines - those are tuned to be
        barely visible, which is the opposite of what a placeholder wants. */
-    --skeleton-base: oklch(26.72% 0.0086 255.6);
-    --skeleton-sheen: oklch(33.53% 0.0119 258.4);
+    --skeleton-base: oklch(29.00% 0.0090 255.6);
+    --skeleton-sheen: oklch(35.60% 0.0122 258.4);
 
     /* Accent Colors (wind/water cyan — distinct from green "firing" status) */
     --accent-primary: oklch(75.59% 0.1301 217.7);
@@ -77,16 +79,18 @@
     --accent-color: oklch(75.59% 0.1301 217.7);
 
     /* Card & Surface */
-    --card-bg: oklch(17.63% 0.0052 248.1);
+    --card-bg: oklch(20.40% 0.0056 250.0);
 
     /* Translucent surfaces (header, side rail) */
-    --surface-glass: rgba(9, 10, 12, 0.72);
+    --surface-glass: rgba(15, 17, 19, 0.72);
     --surface-glass-border: rgba(255, 255, 255, 0.07);
 
-    /* Radius Scale — tight, one step apart: chips 4, controls 6, surfaces 10 */
+    /* Radius Scale — tight, one step apart: chips 4, controls 6, surfaces 10,
+       the content panel 12 */
     --radius-sm: 4px;
     --radius-md: 6px;
     --radius-lg: 10px;
+    --radius-panel: 12px;
     --radius-pill: 999px;
 
     /* Sidebar (desktop / tablet); body.sidebar-collapsed swaps in the rail width */
@@ -94,6 +98,8 @@
     --sidebar-width-collapsed: 64px;
     /* Header box, border included */
     --header-height: 52px;
+    /* Canvas showing right of and below the content panel; only where there is a sidebar */
+    --frame-gap: 0px;
 
     /* Type Scale: five steps, everything on a page picks from these. Larger
        sizes are display type (the TV-like readouts) and stay literal. */
@@ -119,8 +125,8 @@
     --space-6: 24px;
 
     /* Button & Active Backgrounds */
-    --gradient-button: oklch(19.89% 0.0051 248.1);
-    --gradient-button-hover: oklch(23.74% 0.0073 248.1);
+    --gradient-button: oklch(22.60% 0.0060 250.0);
+    --gradient-button-hover: oklch(26.40% 0.0078 250.0);
     --gradient-active: oklch(44.35% 0.0759 219.2);
     --gradient-header: oklch(44.35% 0.0759 219.2);
 
@@ -238,6 +244,7 @@
        ------------------------------------------------------------------------- */
 
     /* Background Colors (warm paper neutrals) */
+    --bg-canvas: oklch(96.80% 0.0030 106.4);
     --bg-primary: oklch(100.00% 0.0000 0.0);
     --bg-secondary: oklch(97.56% 0.0026 106.4);
     --bg-tertiary: oklch(95.13% 0.0040 106.5);
@@ -425,19 +432,29 @@ textarea {
     padding: 20px;
 }
 
-/* Reserve room for the sidebar (desktop / tablet). The header takes the same
-   inset further down, so both centered columns land on the same pixels. It
-   tracks --sidebar-width, which body.sidebar-collapsed shrinks. */
+/* Reserve room for the sidebar and the canvas around the content panel (desktop /
+   tablet). The header takes the same insets further down, so both centered
+   columns land on the same pixels. The left one tracks --sidebar-width, which
+   body.sidebar-collapsed shrinks. */
 @media (min-width: 930px) {
+    :root {
+        --frame-gap: 8px;
+    }
+
     .main-content {
+        padding-right: calc(var(--frame-gap) + 20px);
+        padding-bottom: calc(var(--frame-gap) + 20px);
         padding-left: calc(var(--sidebar-width) + 20px);
     }
 
     /* Only animate once the stored collapsed state has been applied, so a
        collapsed sidebar does not visibly slide shut on every page load */
-    body.sidebar-ready .main-content,
-    body.sidebar-ready .fixed-header {
+    body.sidebar-ready .main-content {
         transition: padding-left var(--t-panel);
+    }
+
+    body.sidebar-ready .fixed-header {
+        transition: left var(--t-panel);
     }
 }
 
@@ -463,13 +480,19 @@ textarea {
 
 /* The header column has to sit exactly over the content column, so that the
    right edge of its controls (country / model dropdown, language switch) lines
-   up with the cards and tables below. That means the same left
-   inset for the sidebar — declared after the shorthand above, which is
-   !important and would otherwise win. */
+   up with the cards and tables below. It starts where the sidebar ends and
+   shares its canvas, so the two read as one surface with the content panel set
+   into it — declared after the rules above, which are !important and would
+   otherwise win. */
 @media (min-width: 930px) {
     .fixed-header {
-        padding: 0 20px !important;
-        padding-left: calc(var(--sidebar-width) + 20px) !important;
+        left: var(--sidebar-width) !important;
+        width: auto !important;
+        padding: 0 calc(var(--frame-gap) + 20px) 0 20px !important;
+        background: var(--bg-canvas) !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        border-bottom-color: transparent !important;
     }
 }
 
@@ -548,8 +571,8 @@ textarea {
    A classic app sidebar: a full-height column pinned to the left edge, holding
    the brand, the labelled navigation and a collapse switch. It lives outside
    .fixed-header in the DOM so position: fixed is resolved against the viewport
-   (the header's backdrop-filter would otherwise become the containing block)
-   and so it paints over the header, whose left inset it owns. Hidden at <=929px,
+   (the mobile header's backdrop-filter would otherwise become the containing
+   block). Hidden at <=929px,
    where its buttons move into the hamburger drawer.
    ---------------------------------------------------------------------------- */
 .side-menu {
@@ -558,14 +581,28 @@ textarea {
     bottom: 0;
     left: 0;
     width: var(--sidebar-width);
-    /* Same layer as the header, later in the DOM: the sidebar wins the overlap
-       while modals (10000) still cover both. */
-    z-index: 9999;
+    /* Just under the header (9999), which the content panel's frame would
+       otherwise paint over. */
+    z-index: 9998;
     display: flex;
     flex-direction: column;
-    background: var(--bg-secondary);
-    border-right: 1px solid var(--border-primary);
+    background: var(--bg-canvas);
     overflow: hidden;
+}
+
+/* The content panel's rounded outline. The page scrolls as a whole, so the panel
+   is not a box but a frame laid over it: a hairline, and a shadow wide enough to
+   paint the canvas over everything outside. Fixed, so the sidebar does not clip
+   it, and behind the sidebar's own entries. */
+.side-menu::before {
+    content: '';
+    position: fixed;
+    z-index: -1;
+    inset: var(--header-height) var(--frame-gap) var(--frame-gap) var(--sidebar-width);
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-panel);
+    box-shadow: 0 0 0 40px var(--bg-canvas);
+    pointer-events: none;
 }
 
 body.sidebar-collapsed {
@@ -577,8 +614,11 @@ body.sidebar-ready .side-menu {
     transition: width var(--t-panel);
 }
 
-/* Brand row, sized to the header so the rule under it continues the header's
-   bottom border across the viewport. Scoped to the sidebar: the whole row moves
+body.sidebar-ready .side-menu::before {
+    transition: left var(--t-panel);
+}
+
+/* Brand row, sized to the header so the two stay level. Scoped to the sidebar: the whole row moves
    into the header at <=929px, where it is only a wrapper for the wordmark. */
 .side-menu .sidebar-brand {
     flex: 0 0 auto;
@@ -586,8 +626,7 @@ body.sidebar-ready .side-menu {
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 0 18px;
-    border-bottom: 1px solid var(--border-primary);
+    padding: 0 16px;
     overflow: hidden;
 }
 
@@ -644,9 +683,7 @@ body.sidebar-collapsed .side-menu .header-title {
 }
 
 .sidebar-section + .sidebar-section {
-    margin-top: 12px;
-    padding-top: 12px;
-    border-top: 1px solid var(--border-primary);
+    margin-top: 20px;
 }
 
 /* Menu entries are full-width rows: icon, then label. They are chrome-less —
@@ -776,7 +813,6 @@ body.sidebar-collapsed .sidebar-label {
 .sidebar-footer {
     flex: 0 0 auto;
     padding: 8px;
-    border-top: 1px solid var(--border-primary);
 }
 
 /* Narrow desktop widths keep the icon rail either way (see syncCollapsed), so
@@ -3157,6 +3193,17 @@ body.forecasts-loading .skeleton-text {
     flex-direction: column;
 }
 
+/* On desktop the content panel is the spot's surface already, so the card around
+   the whole page drops its own and the sections lie straight on the panel. The
+   phone layout has no panel and keeps the card. */
+@media (min-width: 930px) {
+    body.spot-page #spotContainer .spot-card {
+        padding: 0 !important;
+        background: none;
+        border: none;
+    }
+}
+
 /* Spot Embedded Map */
 .spot-embedded-map {
     background: var(--bg-secondary);
@@ -3391,7 +3438,10 @@ body.forecasts-loading .skeleton-text {
 
 /* Spot info card styling */
 .spot-info-card {
+    padding: 10px;
     background: var(--bg-secondary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
 }
 
 .spot-info-card .info-grid {
@@ -3399,7 +3449,7 @@ body.forecasts-loading .skeleton-text {
 }
 
 .spot-info-card .info-item {
-    background: var(--bg-tertiary);
+    background: transparent;
     padding: 10px 14px;
     border-radius: 0;
 }
@@ -5882,7 +5932,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 @media (min-width: 930px) {
     #mapContainer {
         margin-top: 0;
-        height: calc(100vh - var(--header-height) - 60px);
+        height: calc(100vh - var(--header-height) - var(--frame-gap) - 60px);
     }
 }
 
@@ -5908,7 +5958,7 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
 #globeContainer {
     position: relative;
     width: 100%;
-    height: calc(100vh - var(--header-height) - 60px);
+    height: calc(100vh - var(--header-height) - var(--frame-gap) - 60px);
     margin: 0 0 20px;
     border-radius: var(--radius-lg);
     overflow: hidden;

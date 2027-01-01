@@ -309,8 +309,7 @@ const MINIMAL_HEADER_HTML = `
 `;
 
 // Insert the sidebar, before anything wires up its buttons. It goes after the
-// header: both are fixed on the same layer, so the later one wins the overlap —
-// and the sidebar owns the left inset the header leaves for it.
+// header, which starts where the sidebar ends.
 export function renderSidebar() {
     if (document.getElementById('sideMenu')) {
         return;
