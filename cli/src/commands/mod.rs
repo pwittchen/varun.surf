@@ -207,7 +207,7 @@ pub fn watch(ctx: &mut Ctx, seconds: Option<u64>, mut render: impl FnMut(&mut Ct
                     print!("\x1b[2J\x1b[H");
                 }
                 print!("{text}");
-                let stamp = chrono::Local::now().format("%H:%M:%S");
+                let stamp = jiff::ZonedDateTime::now().strftime("%H:%M:%S");
                 eprintln!(
                     "{}",
                     ctx.out.paint(

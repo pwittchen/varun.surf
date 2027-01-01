@@ -15,7 +15,7 @@ from the Spring Boot backend in the repository root: run every `cargo` command f
 - `clap` (derive) + `clap_complete` + `clap_mangen`, `reqwest` **blocking** with `rustls-tls`
   (no async runtime, no OpenSSL - the Linux binaries are static musl)
 - `serde`/`serde_json`, `toml`, `directories`, `comfy-table`, `owo-colors`, `dialoguer`,
-  `chrono`, `unicode-normalization`
+  `jiff`, `unicode-normalization`
 - `thiserror` in the library (`CliError`), mapped to exit codes in `main.rs`
 - Tests: `assert_cmd`, `predicates`, `tempfile`, and a hand-written mock HTTP server in `tests/cli.rs`
 - Keep the dependency tree small: every new crate needs a reason, and `deny.toml` allows

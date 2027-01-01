@@ -2,25 +2,25 @@
 //! clock in one of several formats; like the web page, it is read as the viewer's
 //! local time, and a reading 60 minutes old or more is stale.
 
-use chrono::NaiveDateTime;
+use jiff::civil::DateTime;
 
 pub const STALE_AFTER_MINUTES: i64 = 60;
 
 const FORMATS: [&str; 4] = ["%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%d.%m.%Y %H:%M", "%d/%m/%y %H:%M:%S"];
 
 /// The formats `date.js` `isConditionsOutdated` accepts. None when unparseable.
-pub fn parse_station_date(date: &str) -> Option<NaiveDateTime> {
+pub fn parse_station_date(date: &str) -> Option<DateTime> {
     let date = date.trim();
-    FORMATS.iter().find_map(|f| NaiveDateTime::parse_from_str(date, f).ok())
+    FORMATS.iter().find_map(|f| DateTime::strptime(f, date).ok())
 }
 
 /// Minutes since the reading, None when the date cannot be read.
-pub fn age_minutes(date: &str, now: NaiveDateTime) -> Option<i64> {
-    parse_station_date(date).map(|d| (now - d).num_minutes())
+pub fn age_minutes(date: &str, now: DateTime) -> Option<i64> {
+    parse_station_date(date).map(|d| d.duration_until(now).as_mins())
 }
 
 /// Same rule as the web page and the Android app: unreadable counts as stale.
-pub fn is_stale(date: Option<&str>, now: NaiveDateTime) -> bool {
+pub fn is_stale(date: Option<&str>, now: DateTime) -> bool {
     date.and_then(|d| age_minutes(d, now)).is_none_or(|age| age >= STALE_AFTER_MINUTES)
 }
 
@@ -35,16 +35,16 @@ pub fn format_age(minutes: i64) -> String {
     }
 }
 
-pub fn now_local() -> NaiveDateTime {
-    chrono::Local::now().naive_local()
+pub fn now_local() -> DateTime {
+    jiff::ZonedDateTime::now().datetime()
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
 
-    fn at(s: &str) -> NaiveDateTime {
-        NaiveDateTime::parse_from_str(s, "%Y-%m-%d %H:%M:%S").unwrap()
+    fn at(s: &str) -> DateTime {
+        DateTime::strptime("%Y-%m-%d %H:%M:%S", s).unwrap()
     }
 
     #[test]
@@ -54,6 +54,8 @@ mod tests {
         assert_eq!(parse_station_date("2026-10-29 22:15"), Some(expected));
         assert_eq!(parse_station_date("29.10.2026 22:15"), Some(expected));
         assert_eq!(parse_station_date(" 29/10/26 22:15:00 "), Some(expected));
+        assert_eq!(parse_station_date("9.1.2026 7:05"), Some(at("2026-01-09 07:05:00")));
+        assert_eq!(parse_station_date("2026-10-29 22:15:00 CET"), None);
         assert_eq!(parse_station_date("yesterday"), None);
     }
 
