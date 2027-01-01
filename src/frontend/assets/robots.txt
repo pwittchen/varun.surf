@@ -7,6 +7,8 @@ Allow: /
 
 # OpenAI GPT Crawler (ChatGPT, GPT-4, etc.)
 User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 Allow: /
 
 # Google Extended (Bard/Gemini AI training)
@@ -15,6 +17,8 @@ Allow: /
 
 # Anthropic Claude Crawler
 User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: anthropic-ai
 Allow: /
 
@@ -24,6 +28,7 @@ Allow: /
 
 # Perplexity AI Crawler
 User-agent: PerplexityBot
+User-agent: Perplexity-User
 Allow: /
 
 # Cohere AI Crawler

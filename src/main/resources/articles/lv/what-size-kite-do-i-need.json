@@ -1,0 +1,83 @@
+{
+  "title": "Kāda izmēra kaits man vajadzīgs? Ceļvedis ar kalkulatoru",
+  "description": "Kā izvēlēties kaita izmēru pēc svara, vēja un prasmēm: vienkārša formula, izmēru tabula mezglos, interaktīvs kalkulators un biežākās kļūdas.",
+  "imageAlt": "Kaiti, izklāti Kite Beach pludmalē Sal salā, Kaboverdē",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Vidēja līmeņa braucējam, kurš sver 75 kg, vajag aptuveni **12 m² kaitu pie 15 mezgliem**, **9 m² pie 20 mezgliem** un **7 m² no 25 mezgliem**. Ja sver citādi, sareizini savu svaru kilogramos ar 2,5 un izdali ar vēja ātrumu mezglos."
+    },
+    { "type": "heading", "text": "Aprēķini savu izmēru" },
+    {
+      "type": "text",
+      "text": "Pabīdi slīdņus. Rezultātu aprēķina pēc tās pašas formulas un noapaļo līdz izmēriem, kurus tiešām var nopirkt."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kaita izmērs pēc vēja un svara" },
+    {
+      "type": "text",
+      "text": "Vidēja līmeņa braucējam gludā ūdenī ar twin-tip dēli:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 mezgli:** 12 m² pie 60 kg, 15 m² pie 75 kg, 17 m² pie 90 kg",
+        "**15 mezgli:** 10 m² pie 60 kg, 12 m² pie 75 kg, 15 m² pie 90 kg",
+        "**20 mezgli:** 7 m² pie 60 kg, 9 m² pie 75 kg, 12 m² pie 90 kg",
+        "**25 mezgli:** 7 m² pie 60 kg un 75 kg, 9 m² pie 90 kg",
+        "**30 mezgli un vairāk:** 7 m² vai mazāk, un tikai pieredzējušiem"
+      ]
+    },
+    { "type": "heading", "text": "Kas maina atbildi" },
+    {
+      "type": "list",
+      "items": [
+        "**Brāzmas.** Izmēru izvēlies pēc brāzmām, nevis pēc vidējā vēja. Ja prognoze sola 16 mezglus ar brāzmām līdz 26, ņem mazāko kaitu.",
+        "**Viļņi.** Daļu spēka dod vilnis, tāpēc ņem par vienu izmēru mazāku.",
+        "**Dēlis.** Lielāks dēlis aiziet arī vājākā vējā. Ar foilu vari ņemt vairākus izmērus mazāku kaitu.",
+        "**Prasmes.** Iesācējam vajag pietiekamu vilkmi, lai pieceltos uz dēļa, bet mācīties vajadzētu mērenā vējā, nevis ar lielu kaitu stiprā.",
+        "**Temperatūra.** Auksts gaiss ir blīvāks, tāpēc tikpat ātrs vējš ziemā velk stiprāk nekā vasarā."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Šaubies starp diviem izmēriem? Ņem mazāko. Par maz spēka ir garlaicīgi, par daudz ir bīstami."
+    },
+    { "type": "heading", "text": "Cik kaitu vajag" },
+    {
+      "type": "text",
+      "text": "Lielākajai daļai pietiek ar diviem kaitiem: 9 un 12 m², ja sver ap 75 kg, vai par izmēru lielākiem vai mazākiem, ja esi smagāks vai vieglāks. Tie nosedz aptuveni 13 līdz 28 mezglus. Trešajam ir jēga tikai tad, kad zini, kā tev trūkst: 7 m² tādām vietām kā [Tarifa](/spot/tarifa-valdevaqueros) vai 15 līdz 17 m² vājam vasaras vējam, piemēram, [Helas pussalā](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Pārbaudi īstā spotā" },
+    {
+      "type": "text",
+      "text": "Šeit redzams vējš tagad un tuvākajās dienās četros ļoti atšķirīgos spotos. Izvēlies vienu, nolasi skaitli un izmēģini to kalkulatorā augstāk."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kāda izmēra kaitu iesācējam pirkt vispirms?",
+          "answer": "Ja sver ap 75 kg, parasti 12 m², ja ap 60 kg, tad 10 m². Vispirms pabeidz kursu: zināsi, kādā vējā brauc, un skola palīdzēs izvēlēties."
+        },
+        {
+          "question": "Vai kaitbordam pietiek ar 12 mezgliem?",
+          "answer": "Jā, ar lielu kaitu, aptuveni 15 m² pie 75 kg, un vēlams ar lielāku dēli. Vājākā vējā foils ir vienīgā saprātīgā izvēle."
+        },
+        {
+          "question": "Kāda izmēra kaits vajadzīgs pie 20 mezgliem?",
+          "answer": "Aptuveni 7 m² pie 60 kg, 9 m² pie 75 kg un 12 m² pie 90 kg, vidēja līmeņa braucējam gludā ūdenī. Stiprās brāzmās ņem par vienu izmēru mazāku."
+        },
+        {
+          "question": "Kā mezglus pārvērst metros sekundē?",
+          "answer": "Izdali mezglus ar divi. 20 mezgli ir aptuveni 10 m/s jeb 37 km/h."
+        }
+      ]
+    }
+  ]
+}

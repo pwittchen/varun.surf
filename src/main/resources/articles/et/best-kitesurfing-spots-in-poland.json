@@ -1,0 +1,111 @@
+{
+  "title": "Parimad lohesurfi kohad Poolas",
+  "description": "Kus Poolas lohesurfata: Heli poolsaare madal laguun, Läänemere lained ja järved lõunas. Parimad tuulesuunad, hooaeg, ohud ja tuul reaalajas.",
+  "imageAlt": "Lohesurf Pucki lahe laguunis Jastarnias Heli poolsaarel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Parim lohesurfi koht Poolas on **Heli poolsaar**, kus madal Pucki laht pakub ühel pool siledat vett ja avatud Läänemeri teisel pool laineid. **Jastarnia** ja **Chałupy** on läänetuule põhispotid, **Rewa** ja **Puck** katavad ülejäänud suunad ning lõunas sõidetakse veehoidlatel, näiteks **Goczałkowices**."
+    },
+    {
+      "type": "text",
+      "text": "Allpool on üheksa spotti, nende erinevused ja tuul, mida nad vajavad. Poolas loeb suund sama palju kui tugevus, nii et alusta edetabelist ja vaata siis spoti prognoosi."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Heli poolsaar ja Pucki laht" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Poolsaare kõige mitmekülgsem spott. Laguun on kaugele välja madal, koole on palju ja mereranda on lühike jalutuskäik, kui tuleb lainete isu. Algajale parim esimene valik."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Poola lohesurfi süda, kus kämpingud on otse vee ääres. Siin magatakse, süüakse ja pannakse varustus kokku laguunist mõne meetri kaugusel. Juulis ja augustis läheb kitsaks, nii et mine vara või sõida õhtul."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Pikk liivasäär, mis lõikub lahte. Selle suur eelis on sobivate tuulesuundade arv: kui Hel vajab läänetuult, siis Rewa töötab ka põhja- ja idatuulega."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Koht, mida meeles pidada idatuule päevadeks, kui poolsaare spotid pole oma parimas vormis. Madal vesi ja lihtne ligipääs linnast teevad sellest mugava õppimiskoha."
+    },
+    { "type": "heading", "text": "Avatud Läänemeri" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Lai rand, luited ja läänetuulega korralikud lained. See on hoopis teine ala kui laguunis: pead oskama kindlalt vastutuult tõusta ja teadma, kuidas rannamurdlainest läbi saada."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Metsaküla kauni ranna ja lainetega, mis tugeva läänetuulega ilusti puhtaks lähevad. Jälgi buune ja täpset tuulesuunda, sest mõni läänetuul puhub siin veidi maalt merele."
+    },
+    { "type": "heading", "text": "Järved lõunas" },
+    {
+      "type": "text",
+      "text": "Sileesiast või Wrocławist ei pea mere äärde sõitma. Sisemaal on tuul puhangulisem ja stardikohad väiksemad, nii et need spotid sobivad sõitjatele, kes saavad juba iseseisvalt hakkama."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Suur veehoidla Pszczyna lähedal ja Sileesia tuntuim spott. Töötab edelatuulega. Vette pääseb kitsast kohast ja ümberringi on puud, nii et kalda lähedal on tuul ebaühtlane. Kaugemal läheb paremaks."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Wrocławi koduspott. Piisavalt suur ja avatud, et lääne- või edelatuulega mugavalt sõita, aga stardiala on väike ja seal tuleb teistel silma peal hoida."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Opole lähedal asuv järv, kus on kaks spotti eri tuulesuundade jaoks. Põhjakallas töötab lõuna- ja edelatuulega, kuid rannad on väikesed ja puude tõttu on tuul kalda lähedal puhanguline. Kui puhub põhjast või loodest, mine [lõunakaldale](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Millal tulla ja mida kaasa võtta" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai ja juuni:** hea tuul ja vähe rahvast, aga vesi on veel külm. Kalipso 4/3 või 5/4 mm.",
+        "**Juuli ja august:** kõige soojem vesi ja kõige rohkem rahvast. Tuul on nõrgem, seega võta kaasa suur lohe.",
+        "**September ja oktoober:** tugevam tuul, tühjemad rannad ja septembris veel soe vesi.",
+        "**Talv:** ainult tõelistele fännidele, 6/5 mm kalipso, kapuutsi, kinnaste ja sussidega."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Osa Pucki lahest on kaitse all ja mõni rand on supelhooajal lohedele suletud. Loe spotis silte ja küsi kohalikust koolist, kust tohib startida."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus on Poolas kõige parem lohesurfi õppida?",
+          "answer": "Heli poolsaare Pucki lahe poolsel küljel, Jastarnias, Chałupys või [Kuźnicas](/spot/kuznica). Vesi on madal, sile ja merest soojem ning koole on palju."
+        },
+        {
+          "question": "Kas lohesurfi saab õppida järvel?",
+          "answer": "Järvel õppimine on halb mõte. Sisemaal on tuul puhanguline ja muudab tihti suunda, kaldal kasvavad puud ja stardiruumi on vähe, nii et algajal pole eksimiseks varu. Võta esimesed tunnid Pucki lahe ääres koolis, kus tuul on ühtlasem ja vesi madal, ning tule järvedele tagasi siis, kui sõidad juba iseseisvalt."
+        },
+        {
+          "question": "Milline tuul sobib Heli poolsaarele kõige paremini?",
+          "answer": "Lääne- ja edelatuul. Idatuulega on parem minna Pucki või Rewasse, teisele poole lahte."
+        },
+        {
+          "question": "Millal on Poolas lohesurfi hooaeg?",
+          "answer": "Maist septembrini, sooja kalipsoga aprillist oktoobrini. Kõige tugevam tuul on tavaliselt kevadel ja sügisel."
+        },
+        {
+          "question": "Kas Poolas saab järvedel lohesurfata?",
+          "answer": "Jah, näiteks Goczałkowices, Mietkówis või [Turawas](/spot/turawa-polnoc). Tuul on puhangulisem kui mere ääres, nii et esimesteks tundideks pole see parim koht. Igal veehoidlal on oma reeglid, seega uuri need enne minekut välja."
+        }
+      ]
+    }
+  ]
+}

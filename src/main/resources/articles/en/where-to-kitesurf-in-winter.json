@@ -1,0 +1,104 @@
+{
+  "title": "Where to go kitesurfing in winter: 9 spots for December to March",
+  "description": "Where to kitesurf from December to March: Egypt, Dakhla, Cape Verde, Tenerife, Cape Town, Zanzibar, Vietnam and the Caribbean, with wind, water temperature and live forecasts.",
+  "imageAlt": "Kites over the beach and palm trees in El Gouna, Egypt",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The most reliable winter wind is in **Cape Town** and on **Sal** in Cape Verde, both in the middle of their season from December to March. For warm, flat water go to **Dakhla**, **Zanzibar** or **El Gouna**, and for a short trip from Europe pick **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "The nine spots below are all worth a winter trip, but for different riders. Start with the ranking, which shows where it is blowing today, then read what each place is like."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Closest to Europe" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "The easy choice for a week in the sun: a shallow lagoon, warm water and a school on every corner. Winter is calmer here than the rest of the year, so bring your largest kite and count on some days without wind."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "The simplest winter trip for a European, with no visa and plenty of flights. The trade wind is strongest in summer and comes in spells in winter, and the bay has waves and rocks downwind, so it suits riders who already stay upwind."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "A huge flat lagoon between the desert and the Atlantic, with camps right on the water. The wind blows all year and the ocean side has waves, so a mixed group will not get bored. Evenings are cool, pack something warm."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Winter is the high season here. The trade wind is steady from November to May, the water is warm and there are serious waves near by. Better for confident riders than for a first course."
+    },
+    { "type": "heading", "text": "Southern Africa and Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "The wind capital of the winter. The Cape Doctor regularly blows above 25 knots in the afternoon, with Table Mountain in the background. The water is cold, so take a proper wetsuit, and bring your small kites."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "An hour and a half north of Cape Town, with the same wind and much flatter, warmer water. A good base for learning and freestyle, as long as you respect the tidal current."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "A turquoise lagoon behind a reef and water as warm as a bath. The winter wind, called Kaskazi, is gentle, so this is the place for a big kite and relaxed riding. Everything here depends on the tide: check the tables before you plan the day."
+    },
+    { "type": "heading", "text": "Further away" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "The north-east monsoon blows here from November to April and peaks exactly when Europe is darkest. Mornings are calm, the wind comes up around midday. Expect chop, waves and a shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "The kite capital of the Caribbean. In winter the trade wind is helped by an afternoon thermal, with chop inside the bay and waves on the reef. There are many schools and there is plenty to do when the wind drops."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "How to choose" },
+    {
+      "type": "list",
+      "items": [
+        "**You want to learn:** El Gouna, Langebaan or Dakhla. Shallow, flat water and many schools.",
+        "**You want strong wind:** Cape Town first, then Sal.",
+        "**You want waves:** Sal, Cape Town or Cabarete.",
+        "**You have only a week:** Tenerife, El Gouna or Dakhla. Long flights only pay off with two weeks.",
+        "**You want to ride without a wetsuit:** Zanzibar, Mui Ne or Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Not sure which kites to pack? Check the usual wind at the spot and use the [kite size guide and calculator](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where is the best wind for kitesurfing in January?",
+          "answer": "In Cape Town and on Sal in Cape Verde. Both are in the middle of their windy season, and Cape Town is the stronger of the two."
+        },
+        {
+          "question": "Where can you kitesurf in winter without a long flight from Europe?",
+          "answer": "In Tenerife, El Gouna in Egypt and Dakhla in Morocco. The wind there is less certain in winter than in summer, so check the forecast before you book a last-minute trip."
+        },
+        {
+          "question": "Is Egypt windy in winter?",
+          "answer": "Often, but less reliably than from March to October. On the Red Sea expect lighter wind and some calm days, and bring a large kite."
+        },
+        {
+          "question": "Can you kitesurf in Europe in winter?",
+          "answer": "Yes, on the Baltic, the North Sea or in [Tarifa](/spot/tarifa-valdevaqueros), with a 5/4 or 6/5 mm wetsuit. Storms bring strong, gusty wind, so it is a season for experienced riders. See [the best spots in Europe](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "¿Qué tamaño de cometa de kitesurf necesito? Tabla y calculadora",
+  "description": "Cómo elegir el tamaño de tu cometa de kitesurf según tu peso, el viento y tu nivel: fórmula sencilla, tabla de medidas en nudos, calculadora y errores más comunes.",
+  "imageAlt": "Cometas extendidas en Kite Beach, en la isla de Sal, Cabo Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Un rider de nivel intermedio de 75 kg necesita más o menos una **cometa de 12 m² con 15 nudos**, una de **9 m² con 20 nudos** y una de **7 m² a partir de 25 nudos**. Para cualquier otro peso, multiplica tus kilos por 2,5 y divide el resultado entre la velocidad del viento en nudos."
+    },
+    { "type": "heading", "text": "Calcula tu medida" },
+    {
+      "type": "text",
+      "text": "Mueve los controles. El resultado usa la misma fórmula y se redondea a medidas que de verdad puedes comprar."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Tamaños de cometa según el viento y el peso" },
+    {
+      "type": "text",
+      "text": "Para un rider intermedio, en agua plana y con twin tip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 nudos:** 12 m² con 60 kg, 15 m² con 75 kg, 17 m² con 90 kg",
+        "**15 nudos:** 10 m² con 60 kg, 12 m² con 75 kg, 15 m² con 90 kg",
+        "**20 nudos:** 7 m² con 60 kg, 9 m² con 75 kg, 12 m² con 90 kg",
+        "**25 nudos:** 7 m² con 60 kg y 75 kg, 9 m² con 90 kg",
+        "**30 nudos o más:** 7 m² o menos, y solo para riders con experiencia"
+      ]
+    },
+    { "type": "heading", "text": "Qué puede cambiar la respuesta" },
+    {
+      "type": "list",
+      "items": [
+        "**Rachas.** Elige la medida por las rachas, no por la media. Si la previsión da 16 nudos con rachas de 26, coge la cometa pequeña.",
+        "**Olas.** La ola ya te da potencia, así que baja una medida.",
+        "**Tabla.** Una tabla más grande arranca con menos viento. Con foil puedes usar una cometa varias medidas más pequeña.",
+        "**Nivel.** Un principiante necesita tracción suficiente para levantarse sobre la tabla, pero debe aprender con viento moderado, no con una cometa grande y viento fuerte.",
+        "**Temperatura.** El aire frío es más denso, así que con la misma velocidad el viento tira más en invierno que en verano."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "¿Dudas entre dos medidas? Coge la pequeña. Ir corto de potencia es aburrido; ir pasado es peligroso."
+    },
+    { "type": "heading", "text": "Cuántas cometas tener" },
+    {
+      "type": "text",
+      "text": "A la mayoría le basta con dos cometas: 9 y 12 m² si pesas unos 75 kg, y una medida por encima o por debajo si pesas más o menos que eso. Cubren aproximadamente de 13 a 28 nudos. La tercera solo tiene sentido cuando sabes qué te falta: una de 7 m² para sitios como [Tarifa](/spot/tarifa-valdevaqueros), o una de 15 a 17 m² para el viento flojo del verano, por ejemplo en la [península de Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Compruébalo en un spot real" },
+    {
+      "type": "text",
+      "text": "Este es el viento de ahora y de los próximos días en cuatro spots muy distintos. Elige uno, mira el dato y pruébalo en la calculadora de arriba."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Preguntas frecuentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "¿Qué tamaño de cometa debe comprar primero un principiante?",
+          "answer": "Para un rider de unos 75 kg, normalmente una de 12 m²; para unos 60 kg, una de 10 m². Termina antes el curso: sabrás con qué viento navegas y la escuela te ayudará a elegir."
+        },
+        {
+          "question": "¿Son suficientes 12 nudos para hacer kitesurf?",
+          "answer": "Sí, con una cometa grande, de unos 15 m² para un rider de 75 kg, y mejor con una tabla más grande. Por debajo de eso, lo único sensato es un foil."
+        },
+        {
+          "question": "¿Qué tamaño de cometa para 20 nudos?",
+          "answer": "Unos 7 m² para 60 kg, 9 m² para 75 kg y 12 m² para 90 kg, con nivel intermedio y agua plana. Si hay rachas fuertes, baja una medida."
+        },
+        {
+          "question": "¿Cómo paso de nudos a metros por segundo?",
+          "answer": "Divide los nudos entre dos. 20 nudos son unos 10 m/s, es decir, 37 km/h."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "10 parimat lohesurfi kohta Euroopas",
+  "description": "Kümme lohesurfispotti Euroopas, kuhu tasub sõita: Sitsiilia ja Sardiinia siledatest laguunidest Cold Hawaii laineteni. Parim tuul, hooaeg, tase, ohud ja tuul reaalajas.",
+  "imageAlt": "Lo Stagnone laguun Sitsiilias, üks Euroopa parimaid sileda veega lohesurfispotte",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Euroopa parimad lohesurfi kohad on **Tarifa**, kui tahad tugevat tuult aasta ringi, **Lo Stagnone** ja **Punta Trettu** sileda vee jaoks, **Sotavento**, kus passaattuul ei vea alt ka talvel, ning **Klitmøller** ja **Guincho** lainete jaoks. Algajale sobib kõige paremini madal laguun, lainespotid võivad oodata."
+    },
+    {
+      "type": "text",
+      "text": "Valisime kümme spotti, mis üksteisest erinevad: erinev vesi, erinevad tuulesüsteemid, erinevad kuud. Allpool näed tuult reaalajas, nii et siit saad vaadata ka seda, kus täna puhub."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Sile vesi ja laguunid" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Tohutu madal laguun Marsala lähedal Lääne-Sitsiilias. Vesi on piisavalt sile, et esimesi trikke õppida, ja piisavalt madal, et jalgsi tagasi tulla, kui need välja ei tule. Just sellepärast jõuab siia nii palju koole ja vabastiilisõitjaid. Hooaeg on üks Vahemere pikimaid."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardiinia vastus Lo Stagnonele, saare edelaosas. Enamasti teeb töö ära Mistral ja laguun jääb siledaks ka siis, kui puhub kõvasti. Kindel valik esimeseks lohepuhkuseks."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Kura laht Leedus on lõunapoolsetest laguunidest palju vähem tuntud ja see ongi osa selle võlust. Sile vesi, kämping spoti kõrval ja mõnus rahulik seltskond. Väljaspool juulit ja augustit võta kaasa paksem kalipso."
+    },
+    { "type": "heading", "text": "Tugev ja kindel tuul" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa asub Gibraltari väina kõige kitsamas kohas, mis surub kokku nii idast puhuva Levante kui ka läänest tuleva Poniente. Valdevaqueros töötab mõlemaga. Suvel on siin palju rahvast ja Levante võib olla halastamatu, nii et vaata enne starti puhanguid. Rohkem randu leiad meie [Hispaania juhendist](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passaattuul, soe vesi ja tõusulaguun, mis on sama lai kui rand ise. Õige veeseisuga saavad algajad põlvekõrguse sileda vee ja kogenud sõidavad samal ajal väljas. Tuul on siin sageli maatuul, seega ära mine kunagi kaugemale, kui suudad kindlalt tagasi tulla."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Tramontane'i kodu. See külm põhjakaare tuul võib puhuda mitu päeva järjest. Laguunide ja avamere vahel on vaid mõni minut autosõitu. Kõige tugevama tuulega päevadel on see koht kogenud sõitjatele, kellel on väikesed lohed."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Liivasäär Rhodose lõunatipus, ühel pool sile vesi, teisel pool lained. Meltemi puhub terve suve, just siis, kui suur osa Vahemerest on tuulevaikne."
+    },
+    { "type": "heading", "text": "Lained" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Cold Hawaii süda Taani Põhjamere rannikul. Lained on maailmatasemel, vesi on külm ja hoovused tõsised. Kui see tundub liiast, on Taanis ka leebe Ringkøbingi fjord [Hvide Sande](/spot/hvide-sande-south) juures."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Metsik Atlandi rand poole tunni kaugusel Lissabonist, kus suviti puhub Nortada. Suured lained, raske rannamurdlaine ja tugevad puhangud: vägev vaatepilt, aga ainult edasijõudnutele."
+    },
+    { "type": "heading", "text": "Sisemaa" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Tõestus, et merd polegi vaja. Neusiedli järv on Viinist tunni kaugusel ja nii madal, et peaaegu igal pool ulatuvad jalad põhja, ning loodetuul puhub üle järve ilma takistusteta. Loomulik esimene peatus Kesk-Euroopa sõitjatele."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Millal minna" },
+    {
+      "type": "list",
+      "items": [
+        "**Kevad (märtsist maini):** Sitsiilia, Sardiinia ja Lõuna-Prantsusmaa. Ühtlane tuul, vähem rahvast, jahe vesi.",
+        "**Suvi (juunist augustini):** Rhodos, Fuerteventura, Portugal ja Läänemeri.",
+        "**Sügis (septembrist novembrini):** taas Sitsiilia, Tarifa, kui rahvamassid on lahkunud, ja lainete jaoks Taani.",
+        "**Talv (detsembrist veebruarini):** Kanaari saared ja Tarifa. Mujal on vaja paksu kalipsot ja kannatust."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Enne pakkimist vaata meie [lohe suuruse juhendist](/article/what-size-kite-do-i-need), millist suurust sul vaja läheb. Sama sõitja võib Sitsiilias vajada 12 m² ja Tarifas 7 m² lohet."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus on Euroopas kõige parem lohesurfi õppida?",
+          "answer": "Madalas ja siledas laguunis, kus on koolid kohapeal. Klassikalised valikud on Lo Stagnone Sitsiilias ja Punta Trettu Sardiinias, Kesk-Euroopas aga [Jastarnia](/spot/jastarnia) laguun Poolas või Podersdorf Austrias."
+        },
+        {
+          "question": "Kus saab Euroopas talvel lohesurfata?",
+          "answer": "Kanaari saartel, eelkõige Fuerteventural ja Tenerifel, kus meri püsib umbes 18 kuni 20°C juures. Ka Tarifa töötab aasta ringi, kuid seal on külmem ja tuul vähem ettearvatav."
+        },
+        {
+          "question": "Milline Euroopa spott on kõige tuulisem?",
+          "answer": "Kõige rohkem tuuliseid päevi on teadaolevalt Tarifas ja Leucate'i ümbruse rannikul. Suvel on sama kindlad Meltemi Prasonisis ja passaattuul Fuerteventural."
+        },
+        {
+          "question": "Kui palju tuult on lohesurfiks vaja?",
+          "answer": "Enamik twintip-lauaga sõitjaid saab liikuma umbes 12 sõlmega. Mugav vahemik on 15 kuni 25 sõlme. Alla 12 sõlme on vaja foili või väga suurt lohet."
+        }
+      ]
+    }
+  ]
+}

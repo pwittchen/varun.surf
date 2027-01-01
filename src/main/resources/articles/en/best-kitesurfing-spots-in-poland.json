@@ -1,0 +1,111 @@
+{
+  "title": "The best kitesurfing spots in Poland",
+  "description": "Where to kitesurf in Poland: the shallow lagoon of the Hel Peninsula, Baltic waves and lakes in the south, with best wind directions, season, hazards and live wind.",
+  "imageAlt": "Kitesurfing on the Puck Bay lagoon in Jastarnia on the Hel Peninsula",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best place to kitesurf in Poland is the **Hel Peninsula**, where the shallow Puck Bay gives you flat water on one side and the open Baltic gives you waves on the other. **Jastarnia** and **Chałupy** are the main spots for a westerly, **Rewa** and **Puck** cover the other directions, and in the south people ride on reservoirs such as **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Below you will find nine spots, how they differ and which wind they need. In Poland the direction matters as much as the strength, so start with the ranking and then check the forecast for the spot."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Hel Peninsula and Puck Bay" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "The all-rounder of the peninsula. The lagoon is shallow for a long way out, there are plenty of schools, and the sea beach is a short walk away when you feel like waves. The best first choice for a beginner."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "The heart of the Polish kite scene, with campsites right on the water. Riders sleep, eat and rig within a few metres of the lagoon. In July and August it gets crowded, so go early or ride in the evening."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "A long spit of sand cutting into the bay. Its big advantage is the number of directions it accepts: when Hel needs a westerly, Rewa also works with a northerly or an easterly."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "The place to remember for easterly days, when the spots on the peninsula are not at their best. Shallow water and easy access from the town make it a comfortable spot for learning."
+    },
+    { "type": "heading", "text": "Open Baltic" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "A wide beach, dunes and proper waves in a westerly. It is a different sport than on the lagoon: you need to ride upwind with confidence and know how to get through the shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "A forest village with a beautiful beach and waves that clean up nicely in a strong westerly. Watch the groynes and the exact wind direction, as some westerlies blow slightly offshore here."
+    },
+    { "type": "heading", "text": "Lakes in the south" },
+    {
+      "type": "text",
+      "text": "You do not have to drive to the sea from Silesia or Wrocław. Inland wind is gustier and the launches are smaller, so treat these spots as places for riders who are already independent."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "A big reservoir near Pszczyna and the best known spot in Silesia. It works in a south-westerly. The way in is narrow and there are trees around, so the wind near the shore is uneven; it gets better further out."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "The home spot of Wrocław. Large and open enough to ride comfortably in a westerly or south-westerly, with a small launch area where you need to keep an eye on others."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "A lake near Opole with two spots for different directions. The north shore works in a southerly or south-westerly, but its beaches are small and the trees make the wind gusty near the shore. When it blows from the north or north-west, go to the [south shore](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "When to come and what to bring" },
+    {
+      "type": "list",
+      "items": [
+        "**May and June:** good wind and few people, but the water is still cold. A 4/3 or 5/4 mm wetsuit.",
+        "**July and August:** the warmest water and the biggest crowds. Wind is lighter, so bring a large kite.",
+        "**September and October:** stronger wind, emptier beaches and water that is still warm in September.",
+        "**Winter:** only for the keen, with a 6/5 mm wetsuit, hood, gloves and boots."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Parts of Puck Bay are protected and some beaches close to kites in the bathing season. Read the signs at the spot and ask at a local school where you may launch."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where is the best place to learn kitesurfing in Poland?",
+          "answer": "On the Puck Bay side of the Hel Peninsula, in Jastarnia, Chałupy or [Kuźnica](/spot/kuznica). The water is shallow, flat and warmer than the sea, and there are many schools."
+        },
+        {
+          "question": "Can you learn kitesurfing on a lake?",
+          "answer": "Learning on a lake is a bad idea. Inland wind is gusty and often changes direction, there are trees along the shore and little room to launch, so a beginner has no margin for mistakes. Take your first lessons at a school on Puck Bay, where the wind is steadier and the water is shallow, and come back to the lakes once you ride independently."
+        },
+        {
+          "question": "What wind is best for the Hel Peninsula?",
+          "answer": "West and south-west. In an easterly it is better to go to Puck or Rewa on the other side of the bay."
+        },
+        {
+          "question": "When is the kitesurfing season in Poland?",
+          "answer": "From May to September, and for riders with a warm wetsuit from April to October. The strongest wind usually comes in spring and autumn."
+        },
+        {
+          "question": "Can you kitesurf on lakes in Poland?",
+          "answer": "Yes, for example at Goczałkowice, Mietków or [Turawa](/spot/turawa-polnoc). The wind is gustier than at the sea, so it is not the best place for the first lessons. Each reservoir has its own rules, so check them before you go."
+        }
+      ]
+    }
+  ]
+}

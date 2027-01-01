@@ -1,0 +1,123 @@
+{
+  "title": "Kā lasīt vēja prognozi kaitbordam",
+  "description": "Kā lasīt vēja prognozi pirms kaitošanas: mezgli, brāzmas, vēja virziens, prognožu modeļi un vējš reāllaikā, ar kontrolsarakstu un īstām prognozēm, ar ko trenēties.",
+  "imageAlt": "Viļņi un kaiti stiprā vējā Łeba pludmalē Polijā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Skaties uz četrām lietām, tieši šādā secībā: **vēja ātrums** (lielākajai daļai der 12 līdz 25 mezgli), **brāzmas** (jo tuvāk vidējam vējam, jo labāk), **virziens** (side-onshore ir vislabākais, offshore ir bīstams) un **stundas**, cik ilgi pūtīs. Pēc tam tieši pirms izbraukšanas salīdzini prognozi ar vēju reāllaikā."
+    },
+    { "type": "heading", "text": "Vēja ātrums: ko nozīmē mezgli" },
+    {
+      "type": "text",
+      "text": "Kaitborda prognozēs vēju norāda mezglos. Viens mezgls ir aptuveni pusmetrs sekundē jeb 1,85 km/h. Vidusmēra braucējam, kurš sver 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Zem 8 mezgliem:** neviens nebrauc.",
+        "**8 līdz 11 mezgli:** tikai ar foilu.",
+        "**12 līdz 14 mezgli:** liels kaits, 12 līdz 17 m².",
+        "**15 līdz 18 mezgli:** vidējs kaits, 11 līdz 12 m².",
+        "**19 līdz 25 mezgli:** mazs kaits, 9 līdz 10 m².",
+        "**Virs 28 mezgliem:** 5 līdz 7 m², tikai pieredzējušiem."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Precīzs izmērs atkarīgs no tava svara un līmeņa. To vari aprēķināt [kaita izmēra ceļvedī](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Brāzmas: skaitlis, ko daudzi ignorē" },
+    {
+      "type": "text",
+      "text": "Prognoze rāda vidējo vēju un brāzmas. Ja tā sola 16 mezglus ar brāzmām līdz 19, vējš ir vienmērīgs un braukt ir tīrā bauda. Ja tā sola 16 ar brāzmām līdz 28, kaits tevi raustīs. Vienkāršs likums: esi uzmanīgs, kad brāzmas pārsniedz vidējo vēju vairāk nekā par pusi, un izvēlies kaitu pēc brāzmām."
+    },
+    { "type": "heading", "text": "Virziens: skaitlis, kas tevi pasargā" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** slīpi uz krastu. Vislabākais un visdrošākais.",
+        "**Sideshore:** gar krastu. Labs, bet jāprot braukt pret vēju.",
+        "**Onshore:** tieši uz krastu. Grūti tikt prom no krasta, un kļūdām ir maz vietas.",
+        "**Offshore:** no krasta uz ūdeni. Ja kaut kas saplīst, tevi nes prom no krasta. Nebrauc bez glābšanas laivas."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Prognoze rāda, **no kurienes** pūš vējš: W nozīmē no rietumiem. Tas pats rietumu vējš vienā pludmalē ir ideāls, bet citā bīstams, tāpēc vienmēr pārbaudi, kādi virzieni norādīti tavam spotam."
+    },
+    {
+      "type": "tip",
+      "text": "Iemācies sava mājas spota labos virzienus no galvas. Visbiežāk velti aizbrauc nepareiza virziena, nevis vāja vēja dēļ."
+    },
+    { "type": "heading", "text": "Prognožu modeļi: kāpēc divas lietotnes rāda atšķirīgi" },
+    {
+      "type": "text",
+      "text": "Prognozi aprēķina datormodelis. Globālie modeļi, piemēram, **GFS** un **IFS**, redz kopainu un labi der vairākām dienām uz priekšu. Reģionālajiem, piemēram, **ICON**, **AROME** vai **ICM**, ir blīvāks režģis, un tie labāk redz piekrasti, paugurus un termiku, bet tikai nākamajām divām līdz piecām dienām."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Kad modeļi sakrīt,** prognozei vari uzticēties vairāk.",
+        "**Kad tie atšķiras,** pagaidi nākamo atjauninājumu un vēl neņem brīvdienu.",
+        "**Līdz 2 dienām uz priekšu** prognoze parasti ir laba, **3 līdz 5 dienas** rāda tendenci, bet **tālāk par nedēļu** tas ir tikai mājiens."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Vietnē varun.surf modeli vari pārslēgt katra spota lapā, piemēram, [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Patrenējies ar īstām prognozēm" },
+    {
+      "type": "text",
+      "text": "Te ir pieci spoti ar ļoti atšķirīgu vēju. Apskaties, kur pūš tagad, tad pārslēdz uz 24 stundām un 3 dienām un vēro, kā mainās secība."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Tagad pabīdi slīdni kartē un vēro, kā vējš mainās stundu pēc stundas."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vējš reāllaikā: pēdējā pārbaude" },
+    {
+      "type": "text",
+      "text": "Prognoze ir paredzējums, bet meteostacija rāda, kas notiek patiesībā. Apskaties to stundu pirms izbraukšanas un vēlreiz spotā. Termiskais vējš bieži ir stiprāks, nekā rāda modelis, bet aiz meža vai paugura vējš ir vājāks."
+    },
+    { "type": "heading", "text": "Kontrolsaraksts pirms izbraukšanas" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Vai vidējais vējš der taviem kaitiem?",
+        "Vai brāzmas ir saprātīgas?",
+        "Vai virziens der šim spotam?",
+        "Vai vējš turēsies vismaz divas vai trīs stundas, kamēr ir gaišs?",
+        "Vai vismaz divi modeļi rāda to pašu?",
+        "Vai prognozē ir lietus vai pērkona negaiss? Pērkona negaisā nebrauc.",
+        "Vai meteostacija to apstiprina reāllaikā?"
+      ]
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kāds vēja ātrums ir labs kaitbordam?",
+          "answer": "Lielākajai daļai no 12 līdz 25 mezgliem. Iesācējiem vislabāk der vienmērīgs vējš no 12 līdz 18 mezgliem."
+        },
+        {
+          "question": "Cik dienas uz priekšu var uzticēties vēja prognozei?",
+          "answer": "Plānojot braukšanu, aptuveni divas dienas. Trīs līdz piecas dienas uz priekšu uztver to kā tendenci, bet visu, kas tālāk par nedēļu, kā mājienu."
+        },
+        {
+          "question": "Kurš vēja prognozes modelis ir labākais kaitbordam?",
+          "answer": "Viena labākā nav. Nākamajām divām dienām krasta tuvumā parasti precīzāks ir reģionālais modelis, bet ilgākam laikam izvēlies IFS vai GFS. Vislabāk ir salīdzināt divus."
+        },
+        {
+          "question": "Vai var kaitot, kad vējš pūš no krasta?",
+          "answer": "Bez glābšanas laivas nē. Tāds vējš nes tevi prom no krasta, un krasta tuvumā tas ir brāzmains."
+        }
+      ]
+    }
+  ]
+}

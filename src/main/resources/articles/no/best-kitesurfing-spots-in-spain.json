@@ -1,0 +1,102 @@
+{
+  "title": "De beste kitespottene i Spania",
+  "description": "Her kan du kite i Spania: Tarifa, Kanariøyene, Ebrodeltaet, Costa Brava og Mar Menor. Beste vind, sesong, nivå og farer, med vind live for hver spot.",
+  "imageAlt": "Kitere på stranden Los Lances i Tarifa i Spania",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den mest kjente spoten for kiting i Spania er **Tarifa**, med sterk vind hele året. Vil du ha jevn passatvind og varmt vann om vinteren, velger du **Kanariøyene**, først og fremst Fuerteventura og Tenerife. Skal du lære å kite, bør du velge en grunn lagune: **Mar Menor** ved Murcia eller **El Trabucador** i Ebrodeltaet."
+    },
+    {
+      "type": "text",
+      "text": "Spania har tre ulike vindområder: Gibraltarstredet, middelhavskysten og Kanariøyene. Når det er stille ett sted, blåser det som regel et av de andre. Se hvor det er vind nå:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa og Gibraltarstredet" },
+    {
+      "type": "text",
+      "text": "Her er det to vinder som bestemmer. **Levante** kommer fra øst og er varm, sterk og ofte kastete. **Poniente** kommer fra vest og er kjøligere, jevnere og snillere."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Den lange stranden rett ved byen, så du kan gå til spoten og ta tapas etterpå. Den er best i Poniente. Utenom sommeren er det plass til alle."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Bukta under den store sanddynen, ni kilometer fra Tarifa. Den fungerer i begge vindene, og på dager med svak Poniente er dette ofte den eneste stranden med nok trykk. Prisen er folkemengden i høysesongen."
+    },
+    { "type": "heading", "text": "Kanariøyene" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Her arrangeres verdenscupen, og lagunen fylles av tidevannet. Les tidevannstabellen like nøye som varselet: Når lagunen er tom, har nybegynnere ingen steder å kjøre."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "En vindfull by bygd rundt en bukt, populær blant både windsurfere og kitere. Chop og små bølger gjør den til et bra sted å gå videre til fra flatt vann. Pass på steinene nedvinds."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Tre kilometer med sand under 600 meter høye klipper, og noe av det flotteste landskapet du kan kite foran. Det er en bølgespot med strøm og shorebreak, så kom hit når du har erfaring."
+    },
+    { "type": "heading", "text": "Middelhavskysten" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Costa Brava på sitt mest praktiske: en sommertermikk som våkner rundt klokka tolv og holder seg til kvelden, ideell for kurs. Når den kalde Tramuntana kommer fra Pyreneene, er den samme stranden bare for eksperter."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "En stripe sand mellom havet og en lagune der vannet går til livet og er flatt som et speil. Det finnes ingenting ute på selve tangen, så ta med vann og noe som gir skygge, og ikke kjør ut når havet står høyt."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Europas store saltvannslagune som nesten ingen utenfor Spania snakker om. Ingen dønninger, varmt vann og en mild ettermiddagstermikk. Bra for de første timene og for de første meterne på foil."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Hvor bør du dra når?" },
+    {
+      "type": "list",
+      "items": [
+        "**Desember til februar:** Kanariøyene.",
+        "**Mars til mai:** Tarifa, Mar Menor og Ebrodeltaet.",
+        "**Juni til august:** Fuerteventura for sterk vind, Costa Brava for termikk og kurs.",
+        "**September til november:** Tarifa, når vannet er på sitt varmeste og folkemengdene er borte."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "De fleste spanske strender har merkede kitesoner i badesesongen, og bøtene er høyst reelle. Følg skiltene på stedet, og spør en skole hvis du er usikker."
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Passer Tarifa for nybegynnere?",
+          "answer": "Det går an å lære der, for skolene er gode, men vinden er sterk og kastete og det er mye folk på strendene. Mar Menor, El Trabucador eller Sant Pere Pescador om sommeren er enklere steder å begynne."
+        },
+        {
+          "question": "Hvilken måned er best for kiting i Tarifa?",
+          "answer": "Det blåser hele året. Mai, juni, september og oktober er et godt kompromiss mellom vind, temperatur og hvor mange det er på stranden."
+        },
+        {
+          "question": "Hva er forskjellen på Levante og Poniente?",
+          "answer": "Levante er østavinden i Gibraltarstredet: varm, sterk og kastete. Poniente er vestavinden: kjøligere og jevnere, og den blåser som regel side-onshore på strendene i Tarifa."
+        },
+        {
+          "question": "Hvilken av Kanariøyene er best for kiting?",
+          "answer": "Fuerteventura har det største utvalget, fra lagunen på Sotavento til revene i nord. Tenerife har El Médano, Lanzarote har bølgene i Famara, og Gran Canaria har den sterkeste vinden, ved [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

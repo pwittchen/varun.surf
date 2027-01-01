@@ -1,0 +1,83 @@
+{
+  "title": "Vilken kitestorlek behöver jag? Enkel guide med kalkylator",
+  "description": "Så väljer du kitestorlek efter vikt, vind och nivå: en enkel formel, storlekar för olika vindstyrkor i knop, en interaktiv kalkylator och de vanligaste misstagen.",
+  "imageAlt": "Kitar utlagda på Kite Beach på Sal, Kap Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "En kitare på medelnivå som väger 75 kg behöver ungefär en **12 m² kite vid 15 knop**, en **9 m² vid 20 knop** och en **7 m² från 25 knop och uppåt**. Väger du något annat multiplicerar du din vikt i kilo med 2,5 och delar med vindstyrkan i knop."
+    },
+    { "type": "heading", "text": "Räkna ut din storlek" },
+    {
+      "type": "text",
+      "text": "Dra i reglagen. Resultatet bygger på samma formel och avrundas till storlekar som faktiskt går att köpa."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kitestorlek efter vind och vikt" },
+    {
+      "type": "text",
+      "text": "För en kitare på medelnivå på flatvatten med twintip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 knop:** 12 m² vid 60 kg, 15 m² vid 75 kg, 17 m² vid 90 kg",
+        "**15 knop:** 10 m² vid 60 kg, 12 m² vid 75 kg, 15 m² vid 90 kg",
+        "**20 knop:** 7 m² vid 60 kg, 9 m² vid 75 kg, 12 m² vid 90 kg",
+        "**25 knop:** 7 m² vid 60 kg och 75 kg, 9 m² vid 90 kg",
+        "**30 knop och mer:** 7 m² eller mindre, och bara för erfarna kitare"
+      ]
+    },
+    { "type": "heading", "text": "Det här påverkar svaret" },
+    {
+      "type": "list",
+      "items": [
+        "**Byar.** Välj storlek efter byarna, inte efter medelvinden. Säger prognosen 16 knop med byar upp till 26 tar du den mindre kiten.",
+        "**Vågor.** Du får kraft från vågen, så gå ner en storlek.",
+        "**Bräda.** En större bräda kommer i gång i svagare vind. På foil kan du ta en kite som är flera storlekar mindre.",
+        "**Nivå.** En nybörjare behöver tillräckligt med drag för att komma upp på brädan, men bör lära sig i måttlig vind och inte med en stor kite i stark.",
+        "**Temperatur.** Kall luft är tätare, så samma vindstyrka drar hårdare på vintern än på sommaren."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Står du mellan två storlekar? Ta den mindre. För lite kraft är tråkigt, för mycket är farligt."
+    },
+    { "type": "heading", "text": "Hur många kitar behöver du?" },
+    {
+      "type": "text",
+      "text": "För de flesta räcker två kitar: 9 och 12 m² vid runt 75 kg, och en storlek upp eller ner om du är tyngre eller lättare. De täcker ungefär 13 till 28 knop. En tredje är meningsfull först när du vet vad du saknar: en 7 m² för ställen som [Tarifa](/spot/tarifa-valdevaqueros), eller en 15 till 17 m² för lätt sommarvind, till exempel på [Helhalvön](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Testa på en riktig spot" },
+    {
+      "type": "text",
+      "text": "Här är vinden nu och de kommande dagarna på fyra väldigt olika spots. Välj en, läs av siffran och testa den i kalkylatorn ovan."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Vanliga frågor" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Vilken kitestorlek ska en nybörjare köpa först?",
+          "answer": "Väger du runt 75 kg är det oftast en 12 m², och vid ungefär 60 kg en 10 m². Gå klart kursen först: då vet du vilken vind du kör i, och skolan hjälper dig att välja."
+        },
+        {
+          "question": "Räcker 12 knop för kitesurfing?",
+          "answer": "Ja, med en stor kite, ungefär 15 m² för en kitare på 75 kg, och gärna en större bräda. Under det är foil det enda vettiga alternativet."
+        },
+        {
+          "question": "Vilken kitestorlek vid 20 knop?",
+          "answer": "Ungefär 7 m² för 60 kg, 9 m² för 75 kg och 12 m² för 90 kg, för en kitare på medelnivå på flatvatten. Gå ner en storlek om byarna är hårda."
+        },
+        {
+          "question": "Hur räknar jag om knop till meter per sekund?",
+          "answer": "Dela knop med två. 20 knop är ungefär 10 m/s, eller 37 km/h."
+        }
+      ]
+    }
+  ]
+}

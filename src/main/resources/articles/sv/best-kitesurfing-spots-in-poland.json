@@ -1,0 +1,111 @@
+{
+  "title": "De bästa spotsen för kitesurfing i Polen",
+  "description": "Här kan du kitesurfa i Polen: Helhalvöns grunda lagun, Östersjövågor och sjöar i söder, med bästa vindriktning, säsong, faror och livevind.",
+  "imageAlt": "Kitesurfing på lagunen i Puckbukten vid Jastarnia på Helhalvön",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det bästa stället för kitesurfing i Polen är **Helhalvön**, där den grunda Puckbukten ger flatvatten på ena sidan och öppna Östersjön ger vågor på den andra. **Jastarnia** och **Chałupy** är de viktigaste spotsen i västvind, **Rewa** och **Puck** täcker övriga riktningar, och i söder kör man på dammsjöar som **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Nedan hittar du nio spots, vad som skiljer dem åt och vilken vind de behöver. I Polen betyder riktningen lika mycket som styrkan, så börja med rankningen och kolla sedan prognosen för spotten."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Helhalvön och Puckbukten" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Halvöns allround-spot. Lagunen är grund långt ut, det finns gott om skolor och havsstranden ligger en kort promenad bort när du är sugen på vågor. Bästa förstavalet för en nybörjare."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Hjärtat i den polska kitescenen, med campingar precis vid vattnet. Här sover, äter och riggar man några meter från lagunen. I juli och augusti blir det trångt, så gå ut tidigt eller kör på kvällen."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "En lång sandtunga som skär ut i bukten. Den stora fördelen är hur många vindriktningar den klarar: när Hel behöver västvind funkar Rewa även i nordlig och ostlig vind."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Stället att komma ihåg när det blåser ostligt och spotsen på halvön inte är som bäst. Grunt vatten och enkel väg från stan gör det till en bekväm spot att lära sig på."
+    },
+    { "type": "heading", "text": "Öppna Östersjön" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "En bred strand, sanddyner och riktiga vågor i västvind. Det är en annan sport än på lagunen: du måste kunna kryssa upp mot vinden utan problem och veta hur du tar dig ut genom shorebreaket."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "En by i skogen med en vacker strand och vågor som blir fina och rena i stark västvind. Håll koll på hövderna och den exakta vindriktningen, för vissa västvindar blåser lite frånlands här."
+    },
+    { "type": "heading", "text": "Sjöar i söder" },
+    {
+      "type": "text",
+      "text": "Du måste inte köra till havet från Schlesien eller Wrocław. Vinden i inlandet är byigare och startplatserna mindre, så se de här spotsen som ställen för dig som redan klarar dig själv."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "En stor dammsjö nära Pszczyna och Schlesiens mest kända spot. Den funkar i sydvästvind. Vägen ut är smal och det står träd runt om, så vinden är ojämn nära land. Längre ut blir den bättre."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Hemmaspotten för Wrocław. Stor och öppen nog för att köra bekvämt i väst- eller sydvästvind, men med en liten startyta där du behöver hålla koll på de andra."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "En sjö vid Opole med två spots för olika vindriktningar. Norra stranden fungerar i syd- och sydvästvind, men stränderna är små och träden gör vinden byig nära land. När det blåser från norr eller nordväst åker du till [södra stranden](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Jämförelse" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "När ska du åka och vad ska du ta med?" },
+    {
+      "type": "list",
+      "items": [
+        "**Maj och juni:** bra vind och lite folk, men vattnet är fortfarande kallt. Våtdräkt på 4/3 eller 5/4 mm.",
+        "**Juli och augusti:** varmast vatten och mest folk. Vinden är svagare, så ta med en stor kite.",
+        "**September och oktober:** starkare vind, tommare stränder och vatten som fortfarande är varmt i september.",
+        "**Vinter:** bara för de riktigt inbitna, med 6/5 mm våtdräkt, huva, handskar och skor."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Delar av Puckbukten är skyddade och vissa stränder stängs för kitare under badsäsongen. Läs skyltarna på spotten och fråga en lokal skola var du får starta."
+    },
+    { "type": "heading", "text": "Vanliga frågor" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Var är det bäst att lära sig kitesurfa i Polen?",
+          "answer": "På den sida av Helhalvön som vetter mot Puckbukten, i Jastarnia, Chałupy eller [Kuźnica](/spot/kuznica). Vattnet är grunt, platt och varmare än i havet, och det finns många skolor."
+        },
+        {
+          "question": "Kan man lära sig kitesurfa på en sjö?",
+          "answer": "Att lära sig på en sjö är en dålig idé. Vinden i inlandet är byig och byter ofta riktning, det står träd längs stranden och det finns lite plats att starta på, så en nybörjare har ingen marginal för misstag. Ta de första lektionerna på en skola vid Puckbukten, där vinden är jämnare och vattnet grunt, och kom tillbaka till sjöarna när du klarar dig själv."
+        },
+        {
+          "question": "Vilken vind är bäst på Helhalvön?",
+          "answer": "Väst och sydväst. I ostlig vind är det bättre att åka till Puck eller Rewa på andra sidan bukten."
+        },
+        {
+          "question": "När är det säsong för kitesurfing i Polen?",
+          "answer": "Från maj till september, och med en varm våtdräkt från april till oktober. Den starkaste vinden kommer oftast på våren och hösten."
+        },
+        {
+          "question": "Kan man kitesurfa på sjöar i Polen?",
+          "answer": "Ja, till exempel på Goczałkowice, Mietków eller [Turawa](/spot/turawa-polnoc). Vinden är byigare än vid havet, så det är inte det bästa stället för de första lektionerna. Varje sjö har sina egna regler, så kolla dem innan du åker."
+        }
+      ]
+    }
+  ]
+}

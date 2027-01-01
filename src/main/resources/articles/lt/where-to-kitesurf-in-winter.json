@@ -1,0 +1,104 @@
+{
+  "title": "Kur kaituoti žiemą: 9 spotai nuo gruodžio iki kovo",
+  "description": "Kur kaituoti gruodį–kovą: Egiptas, Dakhla, Žaliasis Kyšulys, Tenerifė, Keiptaunas, Zanzibaras, Vietnamas ir Karibai. Vėjas, vandens temperatūra ir prognozės.",
+  "imageAlt": "Aitvarai virš paplūdimio ir palmių El Gounoje, Egipte",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Patikimiausias žiemos vėjas pučia **Keiptaune** ir **Salo** saloje Žaliajame Kyšulyje: abiejose vietose nuo gruodžio iki kovo pats sezono vidurys. Jei nori šilto ir lygaus vandens, rinkis **Dakhlą**, **Zanzibarą** arba **El Gouną**, o trumpai kelionei iš Europos – **Tenerifę**."
+    },
+    {
+      "type": "text",
+      "text": "Visi devyni spotai žemiau verti žiemos kelionės, tik tinka skirtingiems kaiteriams. Pradėk nuo reitingo, kuris rodo, kur pučia šiandien, o tada perskaityk, kuo ypatinga kiekviena vieta."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Arčiausiai Europos" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Paprastas pasirinkimas savaitei saulėje: sekli lagūna, šiltas vanduo ir mokykla ant kiekvieno kampo. Žiemą čia ramiau nei kitu metų laiku, tad pasiimk didžiausią savo aitvarą ir būk pasiruošęs kelioms dienoms be vėjo."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Paprasčiausia žiemos kelionė europiečiui: vizos nereikia, o skrydžių daug. Pasatas stipriausias vasarą, o žiemą pučia su pertraukomis. Įlankoje yra bangų, o pavėjui – uolų, todėl vieta tinka tiems, kurie jau moka plaukti prieš vėją."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Didžiulė lygi lagūna tarp dykumos ir Atlanto su stovyklomis prie pat vandens. Vėjas pučia ištisus metus, o vandenyno pusėje yra bangų, tad skirtingo lygio kompanija nenuobodžiaus. Vakarai vėsūs, įsidėk ką nors šilto."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Žiema čia yra pats sezonas. Nuo lapkričio iki gegužės pasatas pastovus, vanduo šiltas, o netoliese yra rimtų bangų. Labiau tinka užtikrintai plaukiantiems nei pirmiesiems kursams."
+    },
+    { "type": "heading", "text": "Afrikos pietūs ir Zanzibaras" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Žiemos vėjo sostinė. Popiet Cape Doctor nuolat pučia stipriau nei 25 mazgai, o fone stūkso Stalo kalnas. Vanduo šaltas, tad pasiimk gerą hidrokostiumą ir mažus aitvarus."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Pusantros valandos į šiaurę nuo Keiptauno: tas pats vėjas, bet vanduo daug lygesnis ir šiltesnis. Gera bazė mokytis ir plaukioti freestyle, jei rimtai žiūri į potvynių srovę."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Turkio spalvos lagūna už rifo ir vanduo, šiltas kaip vonioje. Žiemos vėjas, vadinamas Kaskazi, švelnus, tad tai vieta dideliam aitvarui ir ramiam plaukiojimui. Čia viskas priklauso nuo potvynių ir atoslūgių: prieš planuodamas dieną pasižiūrėk lenteles."
+    },
+    { "type": "heading", "text": "Toliau nuo Europos" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Šiaurės rytų musonas čia pučia nuo lapkričio iki balandžio ir stipriausias būna kaip tik tada, kai Europoje tamsiausia. Rytais ramu, vėjas pakyla apie vidurdienį. Tikėkis trumpos bangos, didesnių bangų ir kranto mūšos."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibų kaitavimo sostinė. Žiemą pasatui padeda popietės terminis vėjas, įlankoje susidaro trumpa banga, o ant rifo – tikros bangos. Mokyklų daug, o kai vėjas nurimsta, yra ką veikti."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kaip išsirinkti" },
+    {
+      "type": "list",
+      "items": [
+        "**Nori mokytis:** El Gouna, Langebaan arba Dakhla. Seklus, lygus vanduo ir daug mokyklų.",
+        "**Nori stipraus vėjo:** pirmiausia Keiptaunas, tada Salas.",
+        "**Nori bangų:** Salas, Keiptaunas arba Cabarete.",
+        "**Turi tik savaitę:** Tenerifė, El Gouna arba Dakhla. Ilgas skrydis atsiperka tik tada, kai turi dvi savaites.",
+        "**Nori plaukioti be hidrokostiumo:** Zanzibaras, Mui Ne arba Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nežinai, kokius aitvarus pasiimti? Pasižiūrėk, koks vėjas spote įprastas, ir pasinaudok [aitvaro dydžio gidu su skaičiuokle](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur sausį geriausias vėjas kaitavimui?",
+          "answer": "Keiptaune ir Salo saloje Žaliajame Kyšulyje. Abiejose vietose pats vėjo sezono vidurys, o stipriau pučia Keiptaune."
+        },
+        {
+          "question": "Kur galima kaituoti žiemą be ilgo skrydžio iš Europos?",
+          "answer": "Tenerifėje, El Gounoje Egipte ir Dakhloje Maroke. Žiemą vėjas ten ne toks patikimas kaip vasarą, tad prieš užsisakydamas paskutinės minutės kelionę pasitikrink prognozę."
+        },
+        {
+          "question": "Ar žiemą Egipte pučia vėjas?",
+          "answer": "Dažnai, bet ne taip patikimai kaip nuo kovo iki spalio. Prie Raudonosios jūros tikėkis silpnesnio vėjo bei kelių ramių dienų ir pasiimk didelį aitvarą."
+        },
+        {
+          "question": "Ar galima žiemą kaituoti Europoje?",
+          "answer": "Taip, Baltijos jūroje, Šiaurės jūroje arba [Tarifoje](/spot/tarifa-valdevaqueros), su 5/4 arba 6/5 mm hidrokostiumu. Audros atneša stiprų ir gūsingą vėją, tad šis sezonas skirtas patyrusiems. Pasižiūrėk [geriausius Europos spotus](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

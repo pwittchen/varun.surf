@@ -1,0 +1,111 @@
+{
+  "title": "Os melhores spots de kitesurf da Polônia",
+  "description": "Onde fazer kitesurf na Polônia: a lagoa rasa da Península de Hel, as ondas do Báltico e as represas do sul, com melhor vento, temporada, perigos e vento ao vivo.",
+  "imageAlt": "Kitesurf na lagoa da Baía de Puck, em Jastarnia, na Península de Hel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "O melhor lugar para fazer kitesurf na Polônia é a **Península de Hel**, com a água lisa e rasa da Baía de Puck de um lado e as ondas do Báltico aberto do outro. **Jastarnia** e **Chałupy** são os spots principais com vento oeste, **Rewa** e **Puck** cobrem as outras direções e, no sul, a galera veleja em represas como a de **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Aqui estão nove spots, o que muda de um para o outro e de que vento cada um precisa. Na Polônia a direção importa tanto quanto a força, então comece pelo ranking e depois confira a previsão do spot."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Península de Hel e Baía de Puck" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "O mais completo da península. A lagoa é rasa até bem longe, não faltam escolas e, quando bater a vontade de pegar onda, a praia do lado do mar fica a uma caminhada curta. A melhor primeira escolha para iniciantes."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "O coração da cena polonesa do kite, com campings na beira da água. A galera dorme, come e monta o equipamento a poucos metros da lagoa. Em julho e agosto lota, então vá cedo ou veleje no fim do dia."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Uma longa língua de areia que avança pela baía. A grande vantagem é a quantidade de direções que ela aceita: enquanto Hel precisa de vento oeste, Rewa também funciona com norte ou leste."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "O lugar para lembrar nos dias de vento leste, quando os spots da península não estão no seu melhor. A água rasa e o acesso fácil a partir da cidade fazem dele um spot confortável para aprender."
+    },
+    { "type": "heading", "text": "Báltico aberto" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Praia larga, dunas e ondas de verdade com vento oeste. É outro esporte em relação à lagoa: você precisa orçar com segurança e saber passar o shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Um vilarejo no meio da floresta, com uma praia linda e ondas que ficam bem limpas com oeste forte. Fique de olho nos espigões e na direção exata do vento, porque alguns ventos de oeste entram levemente offshore aqui."
+    },
+    { "type": "heading", "text": "Represas do sul" },
+    {
+      "type": "text",
+      "text": "Saindo da Silésia ou da Breslávia, não precisa dirigir até o mar. No interior o vento é mais rajado e as áreas de decolagem são menores, então encare esses spots como lugares para quem já veleja com autonomia."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Uma grande represa perto de Pszczyna e o spot mais conhecido da Silésia. Funciona com sudoeste. A entrada é estreita e há árvores em volta, então o vento perto da margem é irregular. Mais para dentro, melhora."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "O spot local da Breslávia. Grande e aberta o bastante para velejar com conforto no oeste ou sudoeste, a represa tem uma área de decolagem pequena, onde você precisa prestar atenção nos outros."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Um lago perto de Opole com dois spots para direções diferentes. A margem norte funciona com vento sul e sudoeste, mas as praias são pequenas e as árvores deixam o vento rajado perto da margem. Quando sopra de norte ou noroeste, vá para a [margem sul](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Comparativo" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quando ir e o que levar" },
+    {
+      "type": "list",
+      "items": [
+        "**Maio e junho:** vento bom e pouca gente, mas a água ainda está fria. Roupa de borracha de 4/3 ou 5/4 mm.",
+        "**Julho e agosto:** a água mais quente e a maior lotação. O vento é mais fraco, então leve um kite grande.",
+        "**Setembro e outubro:** vento mais forte, praias mais vazias e água que em setembro ainda está quente.",
+        "**Inverno:** só para os mais fissurados, com roupa de neoprene de 6/5 mm, touca, luvas e botinhas."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Partes da Baía de Puck são áreas protegidas, e algumas praias fecham para o kite na temporada de banho. Leia as placas no spot e pergunte em uma escola local onde é permitido decolar."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual é o melhor lugar para aprender kitesurf na Polônia?",
+          "answer": "O lado da Baía de Puck na Península de Hel, em Jastarnia, Chałupy ou [Kuźnica](/spot/kuznica). A água é rasa, lisa e mais quente que a do mar, e há muitas escolas."
+        },
+        {
+          "question": "Dá para aprender kitesurf em um lago?",
+          "answer": "Aprender em um lago é uma má ideia. No interior o vento é rajado e muda de direção com frequência, há árvores na margem e pouco espaço para decolar, então um iniciante não tem margem para erros. Faça as primeiras aulas em uma escola na Baía de Puck, onde o vento é mais constante e a água é rasa, e volte aos lagos quando já velejar com autonomia."
+        },
+        {
+          "question": "Qual é o melhor vento para a Península de Hel?",
+          "answer": "Oeste e sudoeste. Com vento leste, é melhor ir para Puck ou Rewa, do outro lado da baía."
+        },
+        {
+          "question": "Quando é a temporada de kitesurf na Polônia?",
+          "answer": "De maio a setembro, e de abril a outubro para quem tem uma roupa de neoprene quente. O vento mais forte costuma vir na primavera e no outono."
+        },
+        {
+          "question": "Dá para fazer kitesurf em lagos na Polônia?",
+          "answer": "Sim, por exemplo em Goczałkowice, Mietków ou [Turawa](/spot/turawa-polnoc). O vento é mais rajado que no mar, então não é o melhor lugar para as primeiras aulas. Cada represa tem suas próprias regras, confira antes de ir."
+        }
+      ]
+    }
+  ]
+}

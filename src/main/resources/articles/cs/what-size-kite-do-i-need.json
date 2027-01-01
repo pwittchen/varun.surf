@@ -1,0 +1,83 @@
+{
+  "title": "Jak velký kite potřebuji? Jednoduchý návod s kalkulačkou",
+  "description": "Jak vybrat velikost kitu podle váhy, větru a úrovně: jednoduchý vzorec, tabulka velikostí v uzlech, interaktivní kalkulačka a nejčastější chyby.",
+  "imageAlt": "Kity rozložené na pláži Kite Beach na ostrově Sal, Kapverdy",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Mírně pokročilý jezdec se 75 kg potřebuje zhruba **kite 12 m² při 15 uzlech**, **9 m² při 20 uzlech** a **7 m² od 25 uzlů výš**. Pro jinou váhu vynásob svoje kilogramy číslem 2,5 a vyděl je rychlostí větru v uzlech."
+    },
+    { "type": "heading", "text": "Spočítej si svoji velikost" },
+    {
+      "type": "text",
+      "text": "Pohni posuvníky. Výsledek vychází ze stejného vzorce a zaokrouhluje se na velikosti, které se opravdu prodávají."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Velikost kitu podle větru a váhy" },
+    {
+      "type": "text",
+      "text": "Pro mírně pokročilého jezdce na hladké vodě s twintipem:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 uzlů:** 12 m² při 60 kg, 15 m² při 75 kg, 17 m² při 90 kg",
+        "**15 uzlů:** 10 m² při 60 kg, 12 m² při 75 kg, 15 m² při 90 kg",
+        "**20 uzlů:** 7 m² při 60 kg, 9 m² při 75 kg, 12 m² při 90 kg",
+        "**25 uzlů:** 7 m² při 60 kg i 75 kg, 9 m² při 90 kg",
+        "**30 uzlů a víc:** 7 m² nebo méně, a jen pro zkušené"
+      ]
+    },
+    { "type": "heading", "text": "Co výsledek mění" },
+    {
+      "type": "list",
+      "items": [
+        "**Nárazy.** Velikost vybírej podle nárazů, ne podle průměru. Když předpověď hlásí 16 uzlů s nárazy 26, vezmi si menší kite.",
+        "**Vlny.** Část síly ti dá vlna, takže jdi o velikost níž.",
+        "**Prkno.** Větší prkno se rozjede i ve slabším větru. Na foil si můžeš vzít kite o několik velikostí menší.",
+        "**Úroveň.** Začátečník potřebuje dost tahu, aby se na prkno postavil, učit by se ale měl v mírném větru, ne s velkým kitem v silném.",
+        "**Teplota.** Studený vzduch je hustší, takže stejně rychlý vítr táhne v zimě víc než v létě."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Váháš mezi dvěma velikostmi? Vezmi menší. Málo síly je nuda, moc síly je nebezpečné."
+    },
+    { "type": "heading", "text": "Kolik kitů si pořídit" },
+    {
+      "type": "text",
+      "text": "Většině lidí stačí dva kity: 9 a 12 m² při váze kolem 75 kg, o velikost víc nebo míň, pokud jsi těžší nebo lehčí. Pokryjí zhruba 13 až 28 uzlů. Třetí má smysl, až když víš, co ti chybí: 7 m² na místa jako [Tarifa](/spot/tarifa-valdevaqueros), nebo 15 až 17 m² na slabý letní vítr, třeba na [poloostrově Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Vyzkoušej to na skutečném spotu" },
+    {
+      "type": "text",
+      "text": "Tady vidíš vítr teď a v příštích dnech na čtyřech hodně odlišných spotech. Vyber si jeden, přečti si číslo a zadej ho do kalkulačky výše."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jakou velikost kitu si má začátečník koupit jako první?",
+          "answer": "Při váze kolem 75 kg obvykle 12 m², při zhruba 60 kg 10 m². Nejdřív ale dokonči kurz: budeš vědět, v jakém větru jezdíš, a škola ti s výběrem pomůže."
+        },
+        {
+          "question": "Stačí na kitesurfing 12 uzlů?",
+          "answer": "Ano, s velkým kitem, při 75 kg asi 15 m², a ideálně s větším prknem. Ve slabším větru dává smysl už jen foil."
+        },
+        {
+          "question": "Jaký kite na 20 uzlů?",
+          "answer": "Asi 7 m² při 60 kg, 9 m² při 75 kg a 12 m² při 90 kg, pro mírně pokročilého jezdce na hladké vodě. Při silných nárazech jdi o velikost níž."
+        },
+        {
+          "question": "Jak převedu uzly na metry za sekundu?",
+          "answer": "Vyděl uzly dvěma. 20 uzlů je asi 10 m/s, tedy 37 km/h."
+        }
+      ]
+    }
+  ]
+}

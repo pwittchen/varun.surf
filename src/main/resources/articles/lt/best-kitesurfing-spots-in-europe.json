@@ -1,0 +1,109 @@
+{
+  "title": "10 geriausių kaitavimo vietų Europoje",
+  "description": "Dešimt Europos kaitavimo spotų, dėl kurių verta keliauti: nuo ramių Sicilijos ir Sardinijos lagūnų iki Cold Hawaii bangų. Vėjas, sezonas, lygis, pavojai ir vėjas gyvai.",
+  "imageAlt": "Lo Stagnone lagūna Sicilijoje, vienas geriausių lygaus vandens kaitavimo spotų Europoje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Geriausios kaitavimo vietos Europoje: **Tarifa**, kur stipriai pučia ištisus metus, **Lo Stagnone** ir **Punta Trettu** lygiam vandeniui, **Sotavento**, kur pasatas nenuvilia ir žiemą, bei **Klitmøller** ir **Guincho** bangoms. Pradedantiesiems geriausia sekli lagūna, o bangų spotai palauks."
+    },
+    {
+      "type": "text",
+      "text": "Išrinkome dešimt vienas į kitą nepanašių spotų: kitoks vanduo, kitokie vėjai, kiti mėnesiai. Žemiau vėją matai gyvai, tad čia gali pasižiūrėti ir kur pučia šiandien."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Lygus vanduo ir lagūnos" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Didžiulė sekli lagūna prie Marsalos, Sicilijos vakaruose. Vanduo pakankamai lygus pirmiesiems triukams ir pakankamai seklus, kad nepavykus grįžtum pėsčiomis, todėl čia tiek daug mokyklų ir freestyle mėgėjų. Sezonas vienas ilgiausių prie Viduržemio jūros."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardinijos atsakas į Lo Stagnone, salos pietvakariuose. Didžiąją darbo dalį atlieka mistralis, o lagūna lieka lygi net tada, kai pučia stipriai. Patikimas pasirinkimas pirmosioms kaitavimo atostogoms."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Kuršių marios Lietuvoje kur kas mažiau žinomos nei pietų lagūnos, ir tai dalis jų žavesio. Lygus vanduo, kempingas prie pat spoto ir atsipalaidavusi kompanija. Ne liepą ir ne rugpjūtį pasiimk storesnį hidrokostiumą."
+    },
+    { "type": "heading", "text": "Stiprus ir patikimas vėjas" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa įsikūrusi siauriausioje Gibraltaro sąsiaurio vietoje, kuri sustiprina ir rytų Levante, ir vakarų Poniente. Valdevaqueros tinka abiem. Vasarą čia pilna žmonių, o Levante būna žiaurus, tad prieš startą pasitikrink gūsius. Daugiau paplūdimių rasi mūsų [Ispanijos gide](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasatas, šiltas vanduo ir potvynio lagūna per visą paplūdimio plotį. Kai vandens lygis tinkamas, pradedantieji turi lygų vandenį iki kelių, o patyrę plaukioja atviroje jūroje. Vėjas čia dažnai pučia nuo kranto, todėl niekada neplauk toliau, nei gali saugiai grįžti."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Tramontanos namai. Šis šaltas šiaurės vėjas gali pūsti kelias dienas be pertraukos. Lagūnas ir atvirą jūrą čia skiria vos kelios minutės automobiliu. Stipriausiomis dienomis tai vieta patyrusiems kaiteriams su mažais aitvarais."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Smėlio nerija pietiniame Rodo gale: vienoje pusėje lygus vanduo, kitoje bangos. Meltemi pučia visą vasarą, kaip tik tada, kai didelėje Viduržemio jūros dalyje ramu."
+    },
+    { "type": "heading", "text": "Bangos" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Cold Hawaii širdis Danijos Šiaurės jūros pakrantėje. Bangos pasaulinio lygio, vanduo šaltas, o srovės rimtos. Jei skamba per drąsiai, Danijoje yra ir ramus Ringkøbing fjordas prie [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Laukinis Atlanto paplūdimys už pusvalandžio nuo Lisabonos, kurį vasarą įsuka Nortada. Didelės bangos, sunki kranto mūša ir stiprūs gūsiai: įspūdinga, bet tik pažengusiems."
+    },
+    { "type": "heading", "text": "Toli nuo jūros" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Įrodymas, kad jūra nebūtina. Nezyderio ežeras, už valandos nuo Vienos, toks seklus, kad beveik visur gali stovėti, o šiaurės vakarų vėjas pučia per jį be kliūčių. Natūrali pirmoji stotelė Vidurio Europos kaiteriams."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada važiuoti" },
+    {
+      "type": "list",
+      "items": [
+        "**Pavasaris (kovas–gegužė):** Sicilija, Sardinija ir Prancūzijos pietūs. Pastovus vėjas, mažiau žmonių, vėsus vanduo.",
+        "**Vasara (birželis–rugpjūtis):** Rodas, Fuerteventūra, Portugalija ir Baltijos jūra.",
+        "**Ruduo (rugsėjis–lapkritis):** vėl Sicilija, Tarifa, kai išsiskirsto minios, ir Danija bangoms.",
+        "**Žiema (gruodis–vasaris):** Kanarų salos ir Tarifa. Kitur prireiks storo hidrokostiumo ir kantrybės."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Prieš kraudamasis daiktus pasitikrink, kokio dydžio reikia, mūsų [aitvaro dydžio gide](/article/what-size-kite-do-i-need). Tam pačiam žmogui Sicilijoje gali reikėti 12 m², o Tarifoje 7 m²."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Europoje geriausia mokytis kaituoti?",
+          "answer": "Seklioje lagūnoje su lygiu vandeniu ir mokyklomis vietoje. Klasika yra Lo Stagnone Sicilijoje ir Punta Trettu Sardinijoje, o Vidurio Europoje tinka [Jastarnios](/spot/jastarnia) lagūna Lenkijoje arba Podersdorf Austrijoje."
+        },
+        {
+          "question": "Kur Europoje galima kaituoti žiemą?",
+          "answer": "Kanarų salose, pirmiausia Fuerteventūroje ir Tenerifėje, kur jūra išlieka maždaug 18–20 °C. Tarifa irgi tinka visus metus, tik ten vėsiau ir vėjas sunkiau nuspėjamas."
+        },
+        {
+          "question": "Kuris Europos spotas vėjuočiausias?",
+          "answer": "Daugiausia vėjuotų dienų garsėja Tarifa ir pakrantė aplink Leucate. Vasarą ne mažiau patikimi Meltemi Prasonisi spote ir pasatas Fuerteventūroje."
+        },
+        {
+          "question": "Kiek vėjo reikia kaitavimui?",
+          "answer": "Dauguma su twintip lenta pradeda plaukti nuo maždaug 12 mazgų. Patogiausia, kai pučia 15–25 mazgai. Jei vėjo mažiau nei 12 mazgų, reikia foilo arba labai didelio aitvaro."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Jak czytać prognozę wiatru na kitesurfing",
+  "description": "Jak czytać prognozę wiatru przed sesją na kajcie: węzły, porywy, kierunek, modele pogodowe i odczyty na żywo. Z listą kontrolną i prawdziwymi prognozami do ćwiczenia.",
+  "imageAlt": "Fale i latawce przy mocnym wietrze w Łebie",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Sprawdź po kolei cztery rzeczy: **siłę wiatru** (większości osób pasuje od 12 do 25 węzłów), **porywy** (im bliżej średniej, tym lepiej), **kierunek** (najlepszy jest skośnie do brzegu, od lądu jest niebezpieczny) i **godziny**, w których wieje. Tuż przed wyjazdem porównaj prognozę z odczytem na żywo."
+    },
+    { "type": "heading", "text": "Siła wiatru: co znaczą węzły" },
+    {
+      "type": "text",
+      "text": "Prognozy dla kitesurferów podaje się w węzłach. Jeden węzeł to około pół metra na sekundę, czyli 1,85 km/h. Dla osoby o wadze 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Poniżej 8 węzłów:** nikt nie pływa.",
+        "**8-11 węzłów:** tylko foil.",
+        "**12-14 węzłów:** duży latawiec, 12-17 m².",
+        "**15-18 węzłów:** średni latawiec, 11-12 m².",
+        "**19-25 węzłów:** mały latawiec, 9-10 m².",
+        "**Powyżej 28 węzłów:** 5-7 m² i tylko dla doświadczonych."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Dokładny rozmiar zależy od wagi i umiejętności. Policzysz go w [poradniku o rozmiarze latawca](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Porywy: liczba, którą wszyscy pomijają" },
+    {
+      "type": "text",
+      "text": "Prognoza podaje średni wiatr i porywy. Przy 16 węzłach i porywach do 19 wiatr jest równy i pływa się przyjemnie. Przy 16 i porywach do 28 latawiec będzie tobą szarpał. Prosta zasada: uważaj, gdy porywy przekraczają średnią o więcej niż połowę, i dobieraj latawiec do porywów."
+    },
+    { "type": "heading", "text": "Kierunek: od niego zależy bezpieczeństwo" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** skośnie do brzegu. Najlepszy i najbezpieczniejszy.",
+        "**Sideshore:** wzdłuż brzegu. Dobry, ale trzeba umieć ostrzyć pod wiatr.",
+        "**Onshore:** prosto na plażę. Trudno odpłynąć, a na błędy jest mało miejsca.",
+        "**Offshore:** od lądu w stronę wody. Gdy coś się zepsuje, wiatr wynosi cię w morze. Nie pływaj bez łodzi asekuracyjnej."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Prognoza podaje, **skąd** wieje: W oznacza wiatr z zachodu. Ten sam zachodni wiatr na jednej plaży jest idealny, a na innej niebezpieczny, więc zawsze sprawdzaj kierunki podane dla swojego spotu."
+    },
+    {
+      "type": "tip",
+      "text": "Naucz się na pamięć dobrych kierunków dla swojego spotu. Większość zmarnowanych wyjazdów to wina złego kierunku, a nie słabego wiatru."
+    },
+    { "type": "heading", "text": "Modele pogodowe: czemu dwie aplikacje mówią co innego" },
+    {
+      "type": "text",
+      "text": "Prognozę liczy model komputerowy. Modele globalne, jak **GFS** i **IFS**, widzą szeroki obraz i sprawdzają się na kilka dni naprzód. Regionalne, jak **ICON**, **AROME** czy **ICM**, mają gęstszą siatkę i lepiej widzą wybrzeże, wzgórza i termikę, ale tylko na najbliższe dwa do pięciu dni."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Gdy modele są zgodne,** prognozie można bardziej zaufać.",
+        "**Gdy się różnią,** poczekaj na kolejną aktualizację i nie bierz jeszcze urlopu.",
+        "**Do 2 dni naprzód** prognoza jest zwykle dobra, **3-5 dni** pokazuje trend, a **powyżej tygodnia** to tylko wskazówka."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Na varun.surf model przełączysz na stronie każdego spotu, na przykład [Jastarni](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Poćwicz na prawdziwych prognozach" },
+    {
+      "type": "text",
+      "text": "Oto pięć spotów z zupełnie innym wiatrem. Zobacz, gdzie wieje teraz, a potem przełącz na 24 godziny i 3 dni i sprawdź, jak zmienia się kolejność."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Teraz przesuń suwak na mapie i zobacz, jak wiatr zmienia się z godziny na godzinę."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Wiatr na żywo: ostatnie sprawdzenie" },
+    {
+      "type": "text",
+      "text": "Prognoza to przewidywanie, a stacja pogodowa pokazuje, co dzieje się naprawdę. Zajrzyj do niej godzinę przed wyjazdem i jeszcze raz na miejscu. Termika bywa mocniejsza, niż podaje model, a za lasem czy wzgórzem wieje słabiej."
+    },
+    { "type": "heading", "text": "Lista kontrolna przed wyjazdem" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Czy średni wiatr pasuje do twoich latawców?",
+        "Czy porywy są rozsądne?",
+        "Czy kierunek pasuje do tego spotu?",
+        "Czy powieje co najmniej dwie, trzy godziny i za dnia?",
+        "Czy co najmniej dwa modele mówią to samo?",
+        "Czy w prognozie jest deszcz albo burza? W burzę się nie pływa.",
+        "Czy stacja na żywo to potwierdza?"
+      ]
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaki wiatr jest dobry na kitesurfing?",
+          "answer": "Dla większości osób od 12 do 25 węzłów. Początkującym najlepiej służy równe 12-18 węzłów."
+        },
+        {
+          "question": "Na ile dni naprzód można ufać prognozie wiatru?",
+          "answer": "Przy planowaniu sesji na około dwa dni. Prognozę na trzy do pięciu dni traktuj jak trend, a powyżej tygodnia jak wskazówkę."
+        },
+        {
+          "question": "Który model wiatru jest najlepszy na kitesurfing?",
+          "answer": "Nie ma jednego najlepszego. Na najbliższe dwa dni przy wybrzeżu dokładniejszy jest zwykle model regionalny, a na dłużej wybierz IFS albo GFS. Najlepiej porównać dwa."
+        },
+        {
+          "question": "Czy można pływać na kajcie przy wietrze od lądu?",
+          "answer": "Nie bez łodzi asekuracyjnej. Taki wiatr wynosi cię od brzegu, a przy samej plaży jest szarpany."
+        }
+      ]
+    }
+  ]
+}

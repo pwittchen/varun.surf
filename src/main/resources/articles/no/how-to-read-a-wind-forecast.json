@@ -1,0 +1,123 @@
+{
+  "title": "Slik leser du et vindvarsel for kiting",
+  "description": "Slik leser du vindvarselet før du skal kite: knop, vindkast, vindretning, værmodeller og vind live, med en sjekkliste og ekte varsler du kan øve deg på.",
+  "imageAlt": "Bølger og kiter i sterk vind i Łeba i Polen",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Se på fire ting, i denne rekkefølgen: **vindstyrke** (12 til 25 knop passer for de fleste), **vindkast** (jo nærmere snittet, desto bedre), **retning** (side-onshore er best, offshore er farlig) og hvor mange **timer** det varer. Sammenlign så varselet med vinden live rett før du drar."
+    },
+    { "type": "heading", "text": "Vindstyrke: hva knopene betyr" },
+    {
+      "type": "text",
+      "text": "Vindvarsler for kiting oppgis i knop. Én knop er omtrent en halv meter per sekund, eller 1,85 km/t. For en gjennomsnittlig kiter på 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Under 8 knop:** ingen kjører.",
+        "**8 til 11 knop:** bare foil.",
+        "**12 til 14 knop:** en stor kite, 12 til 17 m².",
+        "**15 til 18 knop:** en middels kite, 11 til 12 m².",
+        "**19 til 25 knop:** en liten kite, 9 til 10 m².",
+        "**Over 28 knop:** 5 til 7 m², bare for erfarne kitere."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Den nøyaktige størrelsen avhenger av vekten og nivået ditt. Du kan regne den ut i [guiden til kitestørrelser](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Vindkast: tallet folk overser" },
+    {
+      "type": "text",
+      "text": "Et varsel viser snittvinden og vindkastene. Står det 16 knop med kast opp mot 19, er vinden jevn og det er en fryd å kjøre. Står det 16 med kast opp mot 28, kommer kiten til å rykke deg rundt. En tommelfingerregel: Vær forsiktig når kastene er mer enn halvparten høyere enn snittet, og velg kite etter kastene."
+    },
+    { "type": "heading", "text": "Retning: tallet som holder deg trygg" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** på skrå inn mot stranden. Best og tryggest.",
+        "**Sideshore:** langs stranden. Bra, men du må klare å holde høyden.",
+        "**Onshore (pålandsvind):** rett inn mot stranden. Det er vanskelig å komme seg ut fra land, og det er lite plass til feil.",
+        "**Offshore (fralandsvind):** fra land og ut mot vannet. Hvis noe ryker, driver du utover. Ikke kjør uten redningsbåt."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Et varsel viser retningen vinden kommer **fra**: W betyr fra vest. Den samme vestavinden er perfekt på én strand og farlig på en annen, så sjekk alltid hvilke retninger som er oppgitt for spoten din."
+    },
+    {
+      "type": "tip",
+      "text": "Lær deg de gode retningene på hjemmespoten utenat. De fleste bomturer skyldes feil retning, ikke svak vind."
+    },
+    { "type": "heading", "text": "Værmodeller: hvorfor to apper er uenige" },
+    {
+      "type": "text",
+      "text": "Et varsel kommer fra en datamodell. Globale modeller som **GFS** og **IFS** ser det store bildet og er gode flere dager fram i tid. Regionale modeller, som **ICON**, **AROME** eller **ICM**, har et tettere rutenett og fanger opp kysten, åsene og termikken bedre, men bare for de neste to til fem dagene."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Når modellene er enige,** kan du stole mer på varselet.",
+        "**Når de er uenige,** venter du på neste oppdatering og tar ikke ut en fridag ennå.",
+        "**Opptil 2 dager fram** er et varsel som regel bra, **3 til 5 dager** viser en trend, og **mer enn en uke fram** er det bare et hint."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "På varun.surf kan du bytte modell på siden til hver spot, for eksempel [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Øv deg på ekte varsler" },
+    {
+      "type": "text",
+      "text": "Her er fem spotter med svært ulik vind. Se hvor det blåser nå, bytt så til 24 timer og 3 dager, og se hvordan rekkefølgen endrer seg."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Flytt nå glidebryteren på kartet og se hvordan vinden endrer seg time for time."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vind live: den siste sjekken" },
+    {
+      "type": "text",
+      "text": "Et varsel er en spådom, en værstasjon viser hva som faktisk skjer. Sjekk den en time før du drar, og en gang til på spoten. Termisk vind er ofte sterkere enn modellen sier, og vinden bak en skog eller en ås er svakere."
+    },
+    { "type": "heading", "text": "Sjekkliste før du drar" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Passer snittvinden til kitene dine?",
+        "Er vindkastene innenfor det fornuftige?",
+        "Passer retningen til denne spoten?",
+        "Varer vinden i minst to til tre timer, mens det er lyst?",
+        "Sier minst to modeller det samme?",
+        "Er det meldt regn eller tordenvær? I tordenvær kjører du ikke.",
+        "Bekrefter målestasjonen det live?"
+      ]
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvilken vindstyrke er bra for kiting?",
+          "answer": "12 til 25 knop for de fleste. Nybegynnere har det best i jevn vind på 12 til 18 knop."
+        },
+        {
+          "question": "Hvor mange dager fram kan man stole på et vindvarsel?",
+          "answer": "Omtrent to dager når du skal planlegge en økt. Tre til fem dager fram ser du på det som en trend, og alt over en uke som et hint."
+        },
+        {
+          "question": "Hvilken værmodell er best for kiting?",
+          "answer": "Det finnes ingen som alltid er best. For de neste to dagene er en regional modell som regel mer nøyaktig nær kysten, og for lengre perioder velger du IFS eller GFS. Det beste er å sammenligne to."
+        },
+        {
+          "question": "Kan man kite i fralandsvind?",
+          "answer": "Ikke uten redningsbåt. Fralandsvind skyver deg bort fra land, og nær land er den kastete."
+        }
+      ]
+    }
+  ]
+}

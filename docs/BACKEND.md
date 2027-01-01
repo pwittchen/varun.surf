@@ -661,6 +661,9 @@ LLM-Friendly Markdown (PUBLIC, no SESSION cookie required):
     - Returns 404 if spot id is unknown
     - Content-Type: text/markdown; charset=UTF-8
 
+  GET /llms/articles.md?language= and /llms/articles/{slug}.md?language=
+    - The articles as Markdown, English by default; 404 for an unknown slug
+
   GET /llms/wind.md?minWind=&hours=&country=&limit=
     - Every spot reaching a given wind speed in the hours ahead, strongest first
       (the data behind /api/v1/wind): first and last windy hour, how many hours
@@ -722,6 +725,7 @@ src/main/java/com/github/pwittchen/varun/
 ├── controller/                           # REST controllers
 │   ├── LlmController.java                # /llms/*.md (public Markdown for LLMs)
 │   ├── MetricsController.java            # /api/v1/metrics/*
+│   ├── ArticlesController.java           # /articles, /article/{slug} (docs/ARTICLES.md)
 │   ├── SeoController.java                # /spot/{slug}, /country/{name}, /sitemap.xml
 │   ├── SessionController.java            # /api/v1/session (hands out the SESSION cookie)
 │   ├── SponsorsController.java           # /api/v1/sponsors/*

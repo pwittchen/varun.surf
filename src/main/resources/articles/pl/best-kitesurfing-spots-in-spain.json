@@ -1,0 +1,102 @@
+{
+  "title": "Najlepsze spoty kitesurfingowe w Hiszpanii",
+  "description": "Gdzie pływać na kajcie w Hiszpanii: Tarifa, Wyspy Kanaryjskie, delta Ebro, Costa Brava i Mar Menor. Najlepszy wiatr, sezon, poziom i zagrożenia, z wiatrem na żywo.",
+  "imageAlt": "Kitesurferzy na plaży Los Lances w Tarifie w Hiszpanii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbardziej znany spot kitesurfingowy w Hiszpanii to **Tarifa**, gdzie mocno wieje przez cały rok. Jeśli zimą szukasz równego pasatu i ciepłej wody, wybierz **Wyspy Kanaryjskie**, przede wszystkim Fuerteventurę i Teneryfę. Do nauki najlepsza będzie płytka laguna: **Mar Menor** koło Murcji albo **El Trabucador** w delcie Ebro."
+    },
+    {
+      "type": "text",
+      "text": "Hiszpania ma trzy różne regiony wiatrowe: Cieśninę Gibraltarską, wybrzeże Morza Śródziemnego i Kanary. Gdy w jednym jest cisza, w innym zwykle wieje. Sprawdź, gdzie wieje teraz:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa i Cieśnina Gibraltarska" },
+    {
+      "type": "text",
+      "text": "Rządzą tu dwa wiatry. **Levante** wieje ze wschodu: jest ciepłe, mocne i często szarpane. **Poniente** wieje z zachodu: jest chłodniejsze, równiejsze i łatwiejsze."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Długa plaża tuż przy mieście, więc na spot idziesz pieszo, a po pływaniu na tapas. Najlepiej działa na Poniente. Poza latem miejsca wystarczy dla wszystkich."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Zatoka pod wielką wydmą, dziewięć kilometrów od Tarify. Działa na oba wiatry, a przy słabym Poniente to często jedyna plaża, na której wieje wystarczająco. W szczycie sezonu płacisz za to tłokiem."
+    },
+    { "type": "heading", "text": "Wyspy Kanaryjskie" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Miejsce zawodów Pucharu Świata z laguną, która napełnia się w czasie przypływu. Tabelę pływów sprawdzaj równie uważnie jak prognozę, bo bez wody w lagunie początkujący nie mają gdzie pływać."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Wietrzne miasteczko nad zatoką, lubiane przez windsurferów i kitesurferów. Czop i małe fale to dobry następny krok po płaskiej wodzie. Uważaj na skały po zawietrznej."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Trzy kilometry piasku pod 600-metrowymi klifami. Trudno o lepszy widok podczas pływania. To spot na fale, z prądami i przybojem, więc przyjedź tu z doświadczeniem."
+    },
+    { "type": "heading", "text": "Wybrzeże Morza Śródziemnego" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Najbardziej praktyczny spot na Costa Brava: letnia termika budzi się koło południa i trzyma do wieczora, co świetnie pasuje do nauki. Gdy z Pirenejów przychodzi zimna Tramuntana, ta sama plaża jest tylko dla ekspertów."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Wąski pas piasku między morzem a laguną, w której woda sięga pasa i jest gładka jak lustro. Na samej mierzei nie ma nic, więc zabierz wodę i coś na słońce. Nie wjeżdżaj, gdy poziom morza jest wysoki."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Duża słona laguna, o której poza Hiszpanią mało kto mówi. Nie ma tu fal, woda jest ciepła, a po południu rusza łagodna termika. Dobre miejsce na pierwsze lekcje i pierwsze metry na foilu."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiedy i gdzie jechać" },
+    {
+      "type": "list",
+      "items": [
+        "**Grudzień-luty:** Wyspy Kanaryjskie.",
+        "**Marzec-maj:** Tarifa, Mar Menor i delta Ebro.",
+        "**Czerwiec-sierpień:** Fuerteventura na mocny wiatr, Costa Brava na termikę i naukę.",
+        "**Wrzesień-listopad:** Tarifa, bo woda jest najcieplejsza, a tłumów już nie ma."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na większości hiszpańskich plaż w sezonie kąpielowym wyznacza się strefy dla latawców, a mandaty są prawdziwe. Trzymaj się oznaczeń, a w razie wątpliwości zapytaj w szkole."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Czy Tarifa nadaje się dla początkujących?",
+          "answer": "Da się tam nauczyć, bo szkoły są dobre, ale wiatr jest mocny i szarpany, a na plażach jest tłoczno. Łatwiej zacząć na Mar Menor, El Trabucador albo latem w Sant Pere Pescador."
+        },
+        {
+          "question": "Kiedy najlepiej jechać na kite'a do Tarify?",
+          "answer": "Wieje tam cały rok. Maj, czerwiec, wrzesień i październik to dobry kompromis między wiatrem, temperaturą i liczbą ludzi na plaży."
+        },
+        {
+          "question": "Czym się różni Levante od Poniente?",
+          "answer": "Levante to wschodni wiatr w Cieśninie Gibraltarskiej: ciepły, mocny i szarpany. Poniente to wiatr zachodni, chłodniejszy i równiejszy, który na plażach Tarify wieje zwykle skośnie do brzegu."
+        },
+        {
+          "question": "Która z Wysp Kanaryjskich jest najlepsza na kitesurfing?",
+          "answer": "Największy wybór daje Fuerteventura, od laguny Sotavento po rafy na północy. Na Teneryfie jest El Médano, na Lanzarote fale Famary, a na Gran Canarii najmocniejszy wiatr, koło [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "De beste kitesurfspots in Polen",
+  "description": "Kitesurfen in Polen: de ondiepe lagune van het schiereiland Hel, golven op de Oostzee en meren in het zuiden, met windrichting, seizoen, gevaren en livewind.",
+  "imageAlt": "Kitesurfen op de lagune van de Baai van Puck in Jastarnia, op het schiereiland Hel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De beste plek om te kitesurfen in Polen is het **schiereiland Hel**: aan de ene kant de ondiepe Baai van Puck met vlak water, aan de andere kant de open Oostzee met golven. **Jastarnia** en **Chałupy** zijn de belangrijkste spots bij westenwind, **Rewa** en **Puck** vangen de andere richtingen op, en in het zuiden wordt er gekitet op stuwmeren zoals **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Hieronder vind je negen spots, waarin ze verschillen en welke wind ze nodig hebben. In Polen telt de richting net zo zwaar als de windkracht. Begin dus bij de ranglijst en bekijk daarna de voorspelling van de spot."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Schiereiland Hel en de Baai van Puck" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "De allrounder van het schiereiland. De lagune blijft tot ver uit de kant ondiep, er zijn genoeg scholen en als je zin hebt in golven loop je zo naar het zeestrand. De beste eerste keuze voor een beginner."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Het hart van de Poolse kitescene, met campings direct aan het water. Je slaapt, eet en tuigt op binnen een paar meter van de lagune. In juli en augustus wordt het druk, dus ga vroeg of vaar 's avonds."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Een lange zandtong die de baai in steekt. Het grote voordeel is het aantal windrichtingen dat hier werkt: waar Hel westenwind nodig heeft, kun je in Rewa ook met noorden- of oostenwind het water op."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "De plek om te onthouden voor dagen met oostenwind, als de spots op het schiereiland niet op hun best zijn. Door het ondiepe water en de makkelijke toegang vanuit het stadje is het een prettige spot om te leren."
+    },
+    { "type": "heading", "text": "De open Oostzee" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Een breed strand, duinen en echte golven bij westenwind. Dit is een andere sport dan op de lagune: je moet goed hoogte kunnen lopen en weten hoe je door de shorebreak komt."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Een dorp in het bos met een prachtig strand en golven die bij harde westenwind mooi strak worden. Let op de strekdammen en de precieze windrichting, want sommige westenwinden zijn hier licht aflandig."
+    },
+    { "type": "heading", "text": "Meren in het zuiden" },
+    {
+      "type": "text",
+      "text": "Vanuit Silezië of Wrocław hoef je niet helemaal naar zee te rijden. In het binnenland is de wind vlageriger en zijn de launchplekken kleiner, dus zie dit als spots voor kiters die al zelfstandig varen."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Een groot stuwmeer bij Pszczyna en de bekendste spot van Silezië. Werkt met zuidwestenwind. De instap is smal en er staan bomen omheen, dus dicht bij de kant is de wind onrustig; verder op het water wordt het beter."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "De thuisspot van Wrocław. Groot en open genoeg om lekker te varen bij westen- of zuidwestenwind, met een kleine launchplek waar je goed op de anderen moet letten."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Een meer bij Opole met twee spots voor verschillende windrichtingen. De noordoever werkt bij zuiden- en zuidwestenwind, maar de strandjes zijn klein en door de bomen is de wind dicht bij de kant vlagerig. Waait het uit het noorden of noordwesten, ga dan naar de [zuidoever](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wanneer ga je en wat neem je mee" },
+    {
+      "type": "list",
+      "items": [
+        "**Mei en juni:** goede wind en weinig mensen, maar het water is nog koud. Een 4/3 of 5/4 mm wetsuit.",
+        "**Juli en augustus:** het warmste water en de grootste drukte. De wind is lichter, dus neem een grote kite mee.",
+        "**September en oktober:** meer wind, legere stranden en water dat in september nog warm is.",
+        "**Winter:** alleen voor de echte liefhebbers, met een 6/5 mm wetsuit, cap, handschoenen en schoentjes."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Delen van de Baai van Puck zijn beschermd en sommige stranden zijn in het badseizoen verboden voor kiters. Lees de borden op de spot en vraag bij een lokale school waar je mag oplaten."
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Waar kun je het best leren kitesurfen in Polen?",
+          "answer": "Aan de baaikant van het schiereiland Hel, in Jastarnia, Chałupy of [Kuźnica](/spot/kuznica). Het water is er ondiep, vlak en warmer dan de zee, en er zijn veel scholen."
+        },
+        {
+          "question": "Kun je leren kitesurfen op een meer?",
+          "answer": "Leren op een meer is een slecht idee. In het binnenland is de wind vlagerig en draait hij vaak, er staan bomen langs de oever en er is weinig ruimte om te launchen, dus een beginner kan zich geen fouten veroorloven. Neem je eerste lessen bij een school aan de Baai van Puck, waar de wind constanter is en het water ondiep, en kom terug naar de meren als je zelfstandig vaart."
+        },
+        {
+          "question": "Welke wind is het best voor het schiereiland Hel?",
+          "answer": "West en zuidwest. Bij oostenwind kun je beter naar Puck of Rewa, aan de andere kant van de baai."
+        },
+        {
+          "question": "Wanneer is het kitesurfseizoen in Polen?",
+          "answer": "Van mei tot en met september, en met een warm wetsuit van april tot en met oktober. De hardste wind komt meestal in de lente en de herfst."
+        },
+        {
+          "question": "Kun je in Polen op meren kitesurfen?",
+          "answer": "Ja, bijvoorbeeld op Goczałkowice, Mietków of [Turawa](/spot/turawa-polnoc). De wind is er vlageriger dan op zee, dus het is niet de beste plek voor je eerste lessen. Elk stuwmeer heeft eigen regels, dus check die voordat je gaat."
+        }
+      ]
+    }
+  ]
+}

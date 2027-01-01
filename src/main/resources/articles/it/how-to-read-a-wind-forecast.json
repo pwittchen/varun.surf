@@ -1,0 +1,123 @@
+{
+  "title": "Come leggere le previsioni del vento per il kitesurf",
+  "description": "Come leggere le previsioni del vento prima di un'uscita in kite: nodi, raffiche, direzione, modelli e vento live, con una checklist e previsioni vere per esercitarti.",
+  "imageAlt": "Onde e kite con vento forte a Łeba, in Polonia",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Guarda quattro cose, in quest'ordine: la **velocità del vento** (da 12 a 25 nodi va bene per la maggior parte dei kiter), le **raffiche** (più sono vicine alla media, meglio è), la **direzione** (side-onshore è la migliore, offshore è pericolosa) e le **ore** che dura. Poi, appena prima di partire, confronta la previsione con un dato live."
+    },
+    { "type": "heading", "text": "Velocità del vento: cosa significano i nodi" },
+    {
+      "type": "text",
+      "text": "Le previsioni per il kitesurf sono in nodi. Un nodo è circa mezzo metro al secondo, ovvero 1,85 km/h. Per un kiter medio di 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sotto gli 8 nodi:** non esce nessuno.",
+        "**Da 8 a 11 nodi:** solo foil.",
+        "**Da 12 a 14 nodi:** un kite grande, da 12 a 17 m².",
+        "**Da 15 a 18 nodi:** un kite medio, da 11 a 12 m².",
+        "**Da 19 a 25 nodi:** un kite piccolo, da 9 a 10 m².",
+        "**Sopra i 28 nodi:** da 5 a 7 m², solo per kiter esperti."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La misura esatta dipende dal tuo peso e dal tuo livello. Puoi calcolarla nella [guida alle misure del kite](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Raffiche: il numero che molti ignorano" },
+    {
+      "type": "text",
+      "text": "La previsione mostra il vento medio e le raffiche. Se dà 16 nodi con raffiche a 19, il vento è costante e uscire è un piacere. Se dà 16 con raffiche a 28, il kite ti strattonerà di continuo. Come regola pratica, fai attenzione quando le raffiche superano la media di più della metà, e scegli il kite in base alle raffiche."
+    },
+    { "type": "heading", "text": "Direzione: il numero che ti tiene al sicuro" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** in diagonale verso la spiaggia. La migliore e la più sicura.",
+        "**Sideshore:** lungo la spiaggia. Buona, ma devi saper tenere la bolina.",
+        "**Onshore (da mare):** dritto verso la spiaggia. È difficile allontanarsi dalla riva e c'è poco margine di errore.",
+        "**Offshore (da terra):** dalla terra verso l'acqua. Se si rompe qualcosa, vai alla deriva verso il largo. Non uscire senza una barca di soccorso."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La previsione indica la direzione **da cui** arriva il vento: W significa da ovest. Lo stesso vento da ovest è perfetto su una spiaggia e pericoloso su un'altra, quindi controlla sempre le direzioni indicate per il tuo spot."
+    },
+    {
+      "type": "tip",
+      "text": "Impara a memoria le direzioni buone del tuo spot di casa. La maggior parte delle trasferte a vuoto dipende dalla direzione sbagliata, non dal vento debole."
+    },
+    { "type": "heading", "text": "Modelli di previsione: perché due app non sono d'accordo" },
+    {
+      "type": "text",
+      "text": "Una previsione nasce da un modello al computer. I modelli globali, come **GFS** e **IFS**, vedono il quadro generale e vanno bene per diversi giorni. Quelli regionali, come **ICON**, **AROME** o **ICM**, hanno una griglia più fitta e vedono meglio la costa, le colline e i termici, ma solo per i prossimi due-cinque giorni."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Quando i modelli concordano,** puoi fidarti di più della previsione.",
+        "**Quando non concordano,** aspetta il prossimo aggiornamento e non prendere ancora ferie.",
+        "**Fino a 2 giorni** la previsione di solito è buona, **da 3 a 5 giorni** mostra una tendenza e **oltre una settimana** è solo un'indicazione."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Su varun.surf puoi cambiare modello nella pagina di ogni spot, per esempio [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Esercitati su previsioni vere" },
+    {
+      "type": "text",
+      "text": "Ecco cinque spot con venti molto diversi. Guarda dove soffia adesso, poi passa a 24 ore e a 3 giorni e osserva come cambia l'ordine."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Ora sposta il cursore sulla mappa e guarda il vento cambiare ora per ora."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vento live: l'ultimo controllo" },
+    {
+      "type": "text",
+      "text": "La previsione è una stima, la stazione meteo mostra cosa succede davvero. Guardala un'ora prima di partire e di nuovo sullo spot. Il vento termico è spesso più forte di quanto dica il modello, mentre dietro un bosco o una collina il vento è più debole."
+    },
+    { "type": "heading", "text": "La checklist prima di partire" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Il vento medio rientra nel range dei tuoi kite?",
+        "Le raffiche sono ragionevoli?",
+        "La direzione va bene per questo spot?",
+        "Il vento dura almeno due o tre ore, con la luce del giorno?",
+        "Almeno due modelli dicono la stessa cosa?",
+        "Sono previsti pioggia o temporali? Con il temporale non si esce.",
+        "La stazione live lo conferma?"
+      ]
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Quanti nodi servono per fare kitesurf?",
+          "answer": "Da 12 a 25 nodi per la maggior parte dei kiter. Per i principianti l'ideale è un vento costante da 12 a 18 nodi."
+        },
+        {
+          "question": "Con quanti giorni di anticipo sono affidabili le previsioni del vento?",
+          "answer": "Circa due giorni per programmare un'uscita. Da tre a cinque giorni prendile come una tendenza, oltre una settimana come un'indicazione."
+        },
+        {
+          "question": "Qual è il miglior modello di vento per il kitesurf?",
+          "answer": "Non ce n'è uno migliore in assoluto. Per i prossimi due giorni un modello regionale di solito è più preciso vicino alla costa; per periodi più lunghi scegli IFS o GFS. La cosa migliore è confrontarne due."
+        },
+        {
+          "question": "Si può fare kitesurf con vento da terra (offshore)?",
+          "answer": "Non senza una barca di soccorso. Il vento offshore ti spinge lontano dalla terra, e vicino a riva è rafficato."
+        }
+      ]
+    }
+  ]
+}

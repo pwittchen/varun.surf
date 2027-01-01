@@ -1,0 +1,109 @@
+{
+  "title": "10 labākās kaitborda vietas Eiropā",
+  "description": "Desmit Eiropas kaitborda spoti, kuru dēļ vērts braukt: no Sicīlijas un Sardīnijas lagūnām līdz Cold Hawaii viļņiem. Labākais vējš, sezona, līmenis, riski un vējš reāllaikā.",
+  "imageAlt": "Lo Stagnone lagūna Sicīlijā, viens no labākajiem gluda ūdens kaitborda spotiem Eiropā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Labākās kaitborda vietas Eiropā ir **Tarifa**, kur stiprs vējš pūš visu gadu, **Lo Stagnone** un **Punta Trettu** ar gludu ūdeni, **Sotavento**, kur pasāts neliek vilties arī ziemā, un **Klitmøller** un **Guincho** viļņu cienītājiem. Iesācējiem vislabāk derēs sekla lagūna, viļņu spoti var pagaidīt."
+    },
+    {
+      "type": "text",
+      "text": "Izvēlējāmies desmit spotus, kas cits no cita atšķiras: cits ūdens, citi vēji, citi mēneši. Zemāk vējš redzams reāllaikā, tāpēc šeit vari arī apskatīties, kur pūš šodien."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Gluds ūdens un lagūnas" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Milzīga, sekla lagūna pie Marsalas Sicīlijas rietumos. Ūdens ir pietiekami gluds pirmajiem trikiem un pietiekami sekls, lai pēc neveiksmes atnāktu atpakaļ kājām, tāpēc te ir tik daudz skolu un frīstaila braucēju. Sezona ir viena no garākajām Vidusjūrā."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardīnijas atbilde uz Lo Stagnone salas dienvidrietumos. Lielāko darba daļu paveic mistrāls, un lagūna paliek gluda arī tad, kad pūš stipri. Droša izvēle pirmajam kaitborda ceļojumam."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Kuršu joma Lietuvā ir daudz mazāk zināma nekā dienvidu lagūnas, un tā ir daļa no tās šarma. Gluds ūdens, kempings pie paša spota un nesteidzīga kompānija. Ja brauc ārpus jūlija un augusta, ņem līdzi biezāku hidrotērpu."
+    },
+    { "type": "heading", "text": "Stiprs un uzticams vējš" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa atrodas Gibraltāra šauruma šaurākajā vietā, kas pastiprina gan austrumu Levante, gan rietumu Poniente. Valdevaqueros strādā abos. Vasarā te ir pārpildīts un Levante mēdz būt nežēlīgs, tāpēc pirms starta pārbaudi brāzmas. Vairāk pludmaļu atradīsi mūsu [Spānijas ceļvedī](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasāts, silts ūdens un paisuma lagūna visas pludmales platumā. Pie pareizā ūdens līmeņa iesācējiem ir gluds ūdens līdz ceļiem, bet pieredzējušie brauc ārpusē. Vējš te bieži pūš no krasta, tāpēc nekad nebrauc tālāk, nekā vari droši tikt atpakaļ."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Tramontānas mājas. Šis aukstais ziemeļu vējš var pūst dienām no vietas. Starp lagūnām un atklātu jūru izvēlies dažu minūšu brauciena attālumā. Vējainākajās dienās šī ir vieta pieredzējušiem braucējiem ar maziem kaitiem."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Smilšu strēle Rodas dienvidu galā: vienā pusē gluds ūdens, otrā viļņi. Meltemi pūš visu vasaru, tieši tad, kad lielā daļā Vidusjūras ir bezvējš."
+    },
+    { "type": "heading", "text": "Viļņi" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Cold Hawaii sirds Dānijas Ziemeļjūras krastā. Viļņi ir pasaules līmeņa, ūdens auksts un straumes nopietnas. Ja tas izklausās par traku, Dānijā ir arī rāmais Ringkøbing fjords pie [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Mežonīga Atlantijas okeāna pludmale pusstundas attālumā no Lisabonas, ko vasarā darbina Nortada. Lieli viļņi, kas smagi lūst krastā, un stipras brāzmas: iespaidīgi un tikai pieredzējušiem."
+    },
+    { "type": "heading", "text": "Iekšzemē" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Pierādījums, ka jūra nav obligāta. Neusiedler See ezers stundas attālumā no Vīnes ir tik sekls, ka gandrīz visur var stāvēt, un ziemeļrietumu vējš pār to pūš bez šķēršļiem. Dabiska pirmā pietura Centrāleiropas kaitotājiem."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kad braukt" },
+    {
+      "type": "list",
+      "items": [
+        "**Pavasaris (no marta līdz maijam):** Sicīlija, Sardīnija un Francijas dienvidi. Vienmērīgs vējš, mazāk cilvēku, vēss ūdens.",
+        "**Vasara (no jūnija līdz augustam):** Roda, Fuerteventura, Portugāle un Baltijas jūra.",
+        "**Rudens (no septembra līdz novembrim):** atkal Sicīlija, Tarifa, kad pūļi ir prom, un Dānija viļņiem.",
+        "**Ziema (no decembra līdz februārim):** Kanāriju salas un Tarifa. Citur vajadzēs biezu hidrotērpu un pacietību."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pirms kravā somas, noskaidro vajadzīgo izmēru mūsu [kaita izmēra ceļvedī](/article/what-size-kite-do-i-need). Vienam un tam pašam braucējam Sicīlijā var vajadzēt 12 m², bet Tarifā 7 m²."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Eiropā vislabāk mācīties kaitbordu?",
+          "answer": "Seklā lagūnā ar gludu ūdeni un skolām uz vietas. Klasiskā izvēle ir Lo Stagnone Sicīlijā un Punta Trettu Sardīnijā, bet Centrāleiropā tā ir [Jastarnia](/spot/jastarnia) lagūna Polijā vai Podersdorf Austrijā."
+        },
+        {
+          "question": "Kur Eiropā var kaitot ziemā?",
+          "answer": "Kanāriju salās, galvenokārt Fuerteventurā un Tenerifē, kur jūras temperatūra turas ap 18 līdz 20 °C. Arī Tarifa strādā visu gadu, bet tur ir vēsāks un vējš grūtāk paredzams."
+        },
+        {
+          "question": "Kurš spots Eiropā ir visvējainākais?",
+          "answer": "Ar vislielāko vējaino dienu skaitu ir pazīstama Tarifa un piekraste ap Leucate. Vasarā tikpat uzticami ir Meltemi Prasonisi spotā un pasāts Fuerteventurā."
+        },
+        {
+          "question": "Cik stiprs vējš vajadzīgs kaitbordam?",
+          "answer": "Lielākā daļa ar twin-tip dēli sāk braukt no aptuveni 12 mezgliem. Ērtākais diapazons ir no 15 līdz 25 mezgliem. Zem 12 mezgliem vajag foilu vai ļoti lielu kaitu."
+        }
+      ]
+    }
+  ]
+}

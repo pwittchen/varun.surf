@@ -1,0 +1,102 @@
+{
+  "title": "Nejlepší kitespoty ve Španělsku",
+  "description": "Kam na kite ve Španělsku: Tarifa, Kanárské ostrovy, delta Ebra, Costa Brava a Mar Menor. Nejlepší vítr, sezóna, úroveň, nebezpečí a vítr živě pro každý spot.",
+  "imageAlt": "Kitesurfaři na pláži Los Lances v Tarifě ve Španělsku",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejznámější kitespot ve Španělsku je **Tarifa**, kde silně fouká celý rok. Za stálým pasátem a teplou vodou v zimě leť na **Kanárské ostrovy**, hlavně na Fuerteventuru a Tenerife. Na učení si vyber mělkou lagunu: **Mar Menor** u Murcie nebo **El Trabucador** v deltě Ebra."
+    },
+    {
+      "type": "text",
+      "text": "Španělsko má tři různé větrné oblasti: Gibraltarský průliv, středomořské pobřeží a Kanáry. Když je v jedné klid, v jiné obvykle fouká. Podívej se, kde má vítr právě teď:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa a Gibraltarský průliv" },
+    {
+      "type": "text",
+      "text": "Vládnou tu dva větry. **Levante** přichází z východu: je teplé, silné a často nárazové. **Poniente** přichází ze západu: je chladnější, stálejší a přívětivější."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Dlouhá pláž hned vedle města, takže na spot dojdeš pěšky a po ježdění zajdeš na tapas. Nejlepší je na Poniente. Mimo léto je tu místa pro všechny dost."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Zátoka pod velkou dunou, devět kilometrů od Tarify. Funguje na oba větry a při slabém Poniente je to často jediná pláž, kde fouká dost. V hlavní sezóně za to zaplatíš davem na vodě."
+    },
+    { "type": "heading", "text": "Kanárské ostrovy" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Dějiště světového poháru s lagunou, kterou plní příliv. Tabulku přílivu sleduj stejně pečlivě jako předpověď: když je laguna prázdná, začátečníci nemají kde jezdit."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Větrné městečko kolem zátoky, které mají rádi windsurfaři i kiteři. Chop a malé vlny z něj dělají dobré místo pro přechod z hladké vody. Pozor na skály po větru."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Tři kilometry písku pod 600metrovými útesy a jedny z nejkrásnějších kulis, před jakými se dá jezdit. Je to vlnový spot s proudy a shorebreakem, takže sem přijeď se zkušenostmi."
+    },
+    { "type": "heading", "text": "Středomořské pobřeží" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Costa Brava ve své nejpraktičtější podobě: letní termika se probudí kolem poledne a vydrží do večera, což je na lekce ideální. Když z Pyrenejí dorazí studená Tramuntana, patří stejná pláž jen expertům."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Pruh písku mezi mořem a lagunou, kde máš vodu po pás a hladkou jako zrcadlo. Na samotné kose nic není, takže si vezmi vodu a něco na stín. Když je hladina moře vysoko, autem tam nejezdi."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Velká evropská slaná laguna, o které se mimo Španělsko skoro nemluví. Žádné vlny, teplá voda a jemná odpolední termika. Hodí se na první lekce i na první metry na foilu."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kdy kam jet" },
+    {
+      "type": "list",
+      "items": [
+        "**Prosinec až únor:** Kanárské ostrovy.",
+        "**Březen až květen:** Tarifa, Mar Menor a delta Ebra.",
+        "**Červen až srpen:** Fuerteventura na silný vítr, Costa Brava na termiku a lekce.",
+        "**Září až listopad:** Tarifa, když je voda nejteplejší a davy jsou pryč."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Většina španělských pláží má během koupací sezóny vyznačené kitové zóny a pokuty se opravdu dávají. Řiď se místním značením, a když si nejsi jistý, zeptej se ve škole."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hodí se Tarifa pro začátečníky?",
+          "answer": "Naučit se tam dá, školy jsou dobré, ale vítr je silný a nárazový a na plážích je plno. Snáz se začíná na Mar Menor, El Trabucadoru nebo v létě v Sant Pere Pescador."
+        },
+        {
+          "question": "Který měsíc je na kitesurfing v Tarifě nejlepší?",
+          "answer": "Fouká celý rok. Květen, červen, září a říjen jsou dobrý kompromis mezi větrem, teplotou a počtem lidí na pláži."
+        },
+        {
+          "question": "Jaký je rozdíl mezi Levante a Poniente?",
+          "answer": "Levante je východní vítr v Gibraltarském průlivu: teplý, silný a nárazový. Poniente je západní vítr: chladnější a stálejší, na plážích v Tarifě obvykle fouká šikmo k břehu."
+        },
+        {
+          "question": "Který z Kanárských ostrovů je na kitesurfing nejlepší?",
+          "answer": "Největší výběr má Fuerteventura, od laguny Sotavento po útesy na severu. Tenerife nabízí El Médano, Lanzarote má vlny na Famaře a Gran Canaria nejsilnější vítr, a to u [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Koja veličina kitea mi treba? Vodič s kalkulatorom",
+  "description": "Kako odabrati veličinu kitea prema težini, vjetru i znanju: jednostavna formula, tablica veličina u čvorovima, interaktivni kalkulator i najčešće pogreške.",
+  "imageAlt": "Kiteovi rasprostrti na plaži Kite Beach na otoku Salu, Zelenortska Republika",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Rideru srednje razine od 75 kg treba otprilike **kite od 12 m² na 15 čvorova**, **9 m² na 20 čvorova** i **7 m² na 25 čvorova i više**. Za bilo koju drugu težinu pomnoži svoje kilograme s 2,5 i podijeli s brzinom vjetra u čvorovima."
+    },
+    { "type": "heading", "text": "Izračunaj svoju veličinu" },
+    {
+      "type": "text",
+      "text": "Pomakni klizače. Rezultat koristi istu formulu i zaokružen je na veličine koje stvarno možeš kupiti."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Veličina kitea prema vjetru i težini" },
+    {
+      "type": "text",
+      "text": "Za ridera srednje razine na ravnoj vodi, s twin tipom:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 čvorova:** 12 m² za 60 kg, 15 m² za 75 kg, 17 m² za 90 kg",
+        "**15 čvorova:** 10 m² za 60 kg, 12 m² za 75 kg, 15 m² za 90 kg",
+        "**20 čvorova:** 7 m² za 60 kg, 9 m² za 75 kg, 12 m² za 90 kg",
+        "**25 čvorova:** 7 m² za 60 kg i 75 kg, 9 m² za 90 kg",
+        "**30 čvorova i više:** 7 m² ili manje, i samo za iskusne"
+      ]
+    },
+    { "type": "heading", "text": "Što mijenja odgovor" },
+    {
+      "type": "list",
+      "items": [
+        "**Udari.** Veličinu biraj prema udarima, a ne prema prosjeku. Ako prognoza kaže 16 čvorova s udarima do 26, uzmi manji kite.",
+        "**Valovi.** Dio snage daje ti val, pa idi za jednu veličinu manje.",
+        "**Daska.** Veća daska kreće na slabijem vjetru. Na foilu možeš uzeti kite nekoliko veličina manji.",
+        "**Znanje.** Početniku treba dovoljno snage da se digne na dasku, ali učiti treba po umjerenom vjetru, a ne s velikim kiteom po jakom.",
+        "**Temperatura.** Hladan zrak je gušći, pa vjetar iste brzine zimi vuče jače nego ljeti."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Između dvije si veličine? Uzmi manju. Premalo snage je dosadno, previše je opasno."
+    },
+    { "type": "heading", "text": "Koliko kiteova imati" },
+    {
+      "type": "text",
+      "text": "Većini su dovoljna dva kitea: 9 i 12 m² za oko 75 kg, veličina više ili manje ako si teži ili lakši. Pokrivaju otprilike od 13 do 28 čvorova. Treći ima smisla tek kad znaš što ti nedostaje: 7 m² za mjesta kao što je [Tarifa](/spot/tarifa-valdevaqueros) ili 15 do 17 m² za slab ljetni vjetar, na primjer na [poluotoku Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Provjeri na stvarnom spotu" },
+    {
+      "type": "text",
+      "text": "Ovo je vjetar sada i u sljedećim danima na četiri vrlo različita spota. Odaberi jedan, pročitaj brojku i isprobaj je u kalkulatoru iznad."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koju veličinu kitea početnik treba kupiti prvu?",
+          "answer": "Za oko 75 kg obično 12 m², a za oko 60 kg 10 m². Najprije završi tečaj: znat ćeš po kakvom vjetru voziš, a škola će ti pomoći odabrati."
+        },
+        {
+          "question": "Je li 12 čvorova dovoljno za kitesurfing?",
+          "answer": "Da, s velikim kiteom, oko 15 m² za ridera od 75 kg, i po mogućnosti s većom daskom. Ispod toga foil je jedina razumna opcija."
+        },
+        {
+          "question": "Koja veličina kitea za 20 čvorova?",
+          "answer": "Oko 7 m² za 60 kg, 9 m² za 75 kg i 12 m² za 90 kg, za ridera srednje razine na ravnoj vodi. Kad su udari jaki, idi za jednu veličinu manje."
+        },
+        {
+          "question": "Kako pretvoriti čvorove u metre u sekundi?",
+          "answer": "Podijeli čvorove s dva. 20 čvorova je oko 10 m/s, odnosno 37 km/h."
+        }
+      ]
+    }
+  ]
+}

@@ -334,6 +334,15 @@ DOM Manipulation (vanilla JS)
 > Note: only the exact `/cli` path serves this page. The installer itself is
 > `/cli/install.sh`.
 
+#### 5b. Articles (`articles.html`)
+**URL Patterns**:
+- `/articles`, `/article/{slug}` - in English; `/{language}/articles`, `/{language}/article/{slug}` in the other languages
+
+The server fills the template with the whole article (`ArticleRenderer`); `page/articles.js` draws the widgets into
+the `data-widget` placeholders and refreshes their data every minute. The address decides the language
+(`state.setPageLanguage`), and the language switch navigates to the address of the picked one
+(`toolsPage.setup({onLanguagePick})`). Content and block types: [ARTICLES.md](ARTICLES.md).
+
 #### 6. Metrics Dashboard (`metrics.html`)
 **URL Pattern**:
 - `/metrics` - Application metrics dashboard (linked at the bottom of the status page)
@@ -768,6 +777,7 @@ function updateUrlForStarred() {
 - `/sources` → Data sources page
 - `/mcp` → MCP server page (`/tools` redirects here)
 - `/cli` → Command-line client page
+- `/articles`, `/article/{slug}` → Articles in English (`/pl/article/{slug}` and so on in the other languages)
 
 **Popstate Handling**:
 ```javascript

@@ -14,6 +14,7 @@ const HTML_ENTRIES = [
   { name: "sources", path: join(FRONTEND_DIR, "html/sources.html") },
   { name: "mcp", path: join(FRONTEND_DIR, "html/mcp.html") },
   { name: "cli", path: join(FRONTEND_DIR, "html/cli.html") },
+  { name: "articles", path: join(FRONTEND_DIR, "html/articles.html") },
   { name: "privacy", path: join(FRONTEND_DIR, "html/privacy.html") },
   { name: "metrics", path: join(FRONTEND_DIR, "html/metrics.html") },
   { name: "embed", path: join(FRONTEND_DIR, "html/embed.html") },
@@ -81,6 +82,7 @@ async function bundleJavaScript(): Promise<Map<string, string>> {
     join(FRONTEND_DIR, "js/page/sources.js"),
     join(FRONTEND_DIR, "js/page/mcp.js"),
     join(FRONTEND_DIR, "js/page/cli.js"),
+    join(FRONTEND_DIR, "js/page/articles.js"),
     join(FRONTEND_DIR, "js/page/privacy.js"),
     join(FRONTEND_DIR, "js/page/metrics.js"),
     join(FRONTEND_DIR, "js/page/embed.js"),
@@ -252,6 +254,10 @@ async function processHTML(
       `src="${jsMap.get("cli") || "/assets/cli.js"}"`
     );
     html = html.replace(
+      /src="\.\.\/js\/page\/articles\.js"/g,
+      `src="${jsMap.get("articles") || "/assets/articles.js"}"`
+    );
+    html = html.replace(
       /src="\.\.\/js\/page\/privacy\.js"/g,
       `src="${jsMap.get("privacy") || "/assets/privacy.js"}"`
     );
@@ -307,24 +313,13 @@ async function copyStaticAssets(): Promise<void> {
     }
   }
 
-  // Copy spot images if they exist
-  const spotImagesDir = join(FRONTEND_DIR, "images/spots");
-  const spotImagesGlob = new Bun.Glob("**/*.{png,jpg,jpeg}");
-
-  try {
-    const spotImages = await Array.fromAsync(spotImagesGlob.scan({ cwd: spotImagesDir, absolute: false }));
-    if (spotImages.length > 0) {
-      console.log("  Copying spot images...");
-      for (const img of spotImages) {
-        const srcPath = join(spotImagesDir, img);
-        const destPath = join(OUTPUT_DIR, "images/spots", img);
-        await Bun.write(destPath, Bun.file(srcPath));
-        console.log(`    images/spots/${img}`);
-      }
-    }
-  } catch {
-    // No spot images directory
+  // Spot photos (images/spots) and the pictures of the articles (images/articles)
+  const imagesDir = join(FRONTEND_DIR, "images");
+  const images = await Array.fromAsync(new Bun.Glob("**/*.{png,jpg,jpeg,webp,svg}").scan({ cwd: imagesDir }));
+  for (const img of images) {
+    await Bun.write(join(OUTPUT_DIR, "images", img), Bun.file(join(imagesDir, img)));
   }
+  console.log(`  ${images.length} images -> images/`);
 }
 
 async function build(): Promise<void> {

@@ -1,0 +1,102 @@
+{
+  "title": "Les meilleurs spots de kitesurf en Espagne",
+  "description": "Où faire du kitesurf en Espagne : Tarifa, les Canaries, le delta de l'Èbre, la Costa Brava et la Mar Menor. Vent, saison, niveau et dangers, avec le vent en direct.",
+  "imageAlt": "Des kitesurfeurs sur la plage de Los Lances à Tarifa, en Espagne",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le spot de kitesurf le plus connu d'Espagne est **Tarifa**, avec du vent fort toute l'année. Pour des alizés réguliers et une eau chaude en hiver, choisis les **Canaries**, surtout Fuerteventura et Tenerife. Pour apprendre, prends une lagune peu profonde : la **Mar Menor** près de Murcie ou **El Trabucador** dans le delta de l'Èbre."
+    },
+    {
+      "type": "text",
+      "text": "L'Espagne a trois zones de vent bien distinctes : le détroit de Gibraltar, la côte méditerranéenne et les Canaries. Quand l'une est à plat, une autre souffle en général. Regarde où il y a du vent en ce moment :"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa et le détroit de Gibraltar" },
+    {
+      "type": "text",
+      "text": "Deux vents font la loi ici. Le **Levante** vient de l'est : chaud, fort et souvent rafaleux. Le **Poniente** vient de l'ouest : plus frais, plus régulier et plus sympa."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "La longue plage juste à côté de la ville : tu vas au spot à pied et tu sors manger des tapas après. Elle donne le meilleur d'elle-même par Poniente. Hors été, il y a de la place pour tout le monde."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "La baie au pied de la grande dune, à neuf kilomètres de Tarifa. Elle marche avec les deux vents et, les jours de petit Poniente, c'est souvent la seule plage où il y a assez de puissance. En contrepartie, c'est bondé en haute saison."
+    },
+    { "type": "heading", "text": "Îles Canaries" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Une étape de Coupe du monde, avec une lagune qui se remplit avec la marée. Regarde l'horaire des marées aussi attentivement que les prévisions : lagune vide, les débutants n'ont nulle part où naviguer."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Une petite ville ventée construite autour d'une baie, appréciée des windsurfeurs comme des kiteurs. Du clapot et des petites vagues : un bon endroit pour passer à autre chose que l'eau plate. Attention aux rochers sous le vent."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Trois kilomètres de sable sous des falaises de 600 mètres, et l'un des plus beaux décors devant lesquels tu puisses naviguer. C'est un spot de vagues avec du courant et du shorebreak : viens avec de l'expérience."
+    },
+    { "type": "heading", "text": "Côte méditerranéenne" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "La Costa Brava dans sa version la plus pratique : un thermique d'été qui se réveille vers midi et tient jusqu'au soir, idéal pour les cours. Quand la Tramontane froide descend des Pyrénées, la même plage est réservée aux experts."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Un ruban de sable entre la mer et une lagune où l'eau arrive à la taille, plate comme un miroir. Il n'y a rien sur la langue de sable : apporte de l'eau et de quoi te faire de l'ombre, et n'y va pas en voiture quand la mer est haute."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "La grande lagune salée d'Europe dont presque personne ne parle hors d'Espagne. Pas de houle, une eau chaude et un thermique léger l'après-midi. Parfait pour les premiers cours et les premiers mètres en foil."
+    },
+    { "type": "heading", "text": "Comparatif" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quand partir, et où" },
+    {
+      "type": "list",
+      "items": [
+        "**De décembre à février :** les îles Canaries.",
+        "**De mars à mai :** Tarifa, la Mar Menor et le delta de l'Èbre.",
+        "**De juin à août :** Fuerteventura pour le vent fort, la Costa Brava pour les thermiques et les cours.",
+        "**De septembre à novembre :** Tarifa, quand l'eau est la plus chaude et que la foule est repartie."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pendant la saison de baignade, la plupart des plages espagnoles ont des zones de kite balisées, et les amendes tombent vraiment. Suis les panneaux et demande à une école en cas de doute."
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Tarifa convient-elle aux débutants ?",
+          "answer": "On peut y apprendre, car les écoles sont bonnes, mais le vent est fort et rafaleux et les plages sont chargées. La Mar Menor, El Trabucador ou Sant Pere Pescador en été sont des endroits plus faciles pour débuter."
+        },
+        {
+          "question": "Quel est le meilleur mois pour faire du kitesurf à Tarifa ?",
+          "answer": "Ça souffle toute l'année. Mai, juin, septembre et octobre sont un bon compromis entre le vent, la température et le monde sur la plage."
+        },
+        {
+          "question": "Quelle est la différence entre le Levante et le Poniente ?",
+          "answer": "Le Levante est le vent d'est du détroit de Gibraltar : chaud, fort et rafaleux. Le Poniente est le vent d'ouest : plus frais et plus régulier, généralement side-onshore sur les plages de Tarifa."
+        },
+        {
+          "question": "Quelle île des Canaries choisir pour le kitesurf ?",
+          "answer": "Fuerteventura a le plus grand choix, de la lagune de Sotavento aux reefs du nord. Tenerife propose El Médano, Lanzarote les vagues de Famara, et Grande Canarie le vent le plus fort, près de [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

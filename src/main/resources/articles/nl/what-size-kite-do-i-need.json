@@ -1,0 +1,83 @@
+{
+  "title": "Welke maat kite heb ik nodig? Gids met calculator",
+  "description": "Zo kies je de juiste kitemaat voor je gewicht, de wind en je niveau: een simpele formule, een maattabel in knopen, een interactieve calculator en de bekendste fouten.",
+  "imageAlt": "Kites op het strand van Kite Beach op Sal, Kaapverdië",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Een gemiddelde kiter van 75 kg heeft ongeveer een **12 m² kite nodig bij 15 knopen**, een **9 m² bij 20 knopen** en een **7 m² vanaf 25 knopen**. Weeg je meer of minder, vermenigvuldig dan je gewicht in kilo's met 2,5 en deel dat door de windsnelheid in knopen."
+    },
+    { "type": "heading", "text": "Bereken je maat" },
+    {
+      "type": "text",
+      "text": "Verschuif de schuifjes. De uitkomst komt uit dezelfde formule en is afgerond op maten die echt te koop zijn."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kitematen per wind en gewicht" },
+    {
+      "type": "text",
+      "text": "Voor een gemiddelde kiter op vlak water met een twintip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 knopen:** 12 m² bij 60 kg, 15 m² bij 75 kg, 17 m² bij 90 kg",
+        "**15 knopen:** 10 m² bij 60 kg, 12 m² bij 75 kg, 15 m² bij 90 kg",
+        "**20 knopen:** 7 m² bij 60 kg, 9 m² bij 75 kg, 12 m² bij 90 kg",
+        "**25 knopen:** 7 m² bij 60 kg en 75 kg, 9 m² bij 90 kg",
+        "**30 knopen en meer:** 7 m² of kleiner, en alleen voor ervaren kiters"
+      ]
+    },
+    { "type": "heading", "text": "Wat maakt het antwoord anders" },
+    {
+      "type": "list",
+      "items": [
+        "**Vlagen.** Kies je maat op de vlagen, niet op het gemiddelde. Geeft de voorspelling 16 knopen met vlagen tot 26, pak dan de kleinere kite.",
+        "**Golven.** Je vaart op de kracht van de golf, dus ga een maat kleiner.",
+        "**Board.** Een groter board komt met minder wind op gang. Op een foil kun je een kite nemen die een paar maten kleiner is.",
+        "**Niveau.** Een beginner heeft genoeg trekkracht nodig om op het board te komen, maar leert het best bij matige wind, niet met een grote kite in harde wind.",
+        "**Temperatuur.** Koude lucht heeft een hogere dichtheid, dus bij dezelfde windsnelheid trekt je kite in de winter harder dan in de zomer."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Twijfel je tussen twee maten? Neem de kleinste. Te weinig power is saai, te veel is gevaarlijk."
+    },
+    { "type": "heading", "text": "Hoeveel kites heb je nodig" },
+    {
+      "type": "text",
+      "text": "Voor de meeste kiters zijn twee kites genoeg: 9 en 12 m² rond de 75 kg, een maat groter of kleiner als je zwaarder of lichter bent. Daarmee dek je ongeveer 13 tot 28 knopen. Een derde heeft pas zin als je weet wat je mist: een 7 m² voor plekken als [Tarifa](/spot/tarifa-valdevaqueros), of een 15 tot 17 m² voor lichte zomerwind, bijvoorbeeld op het [schiereiland Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Test het op een echte spot" },
+    {
+      "type": "text",
+      "text": "Hier zie je de wind van nu en de komende dagen op vier heel verschillende spots. Kies er een, lees het getal af en vul het in de calculator hierboven in."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welke maat kite koop je als beginner het eerst?",
+          "answer": "Weeg je rond de 75 kg, dan meestal een 12 m², en bij ongeveer 60 kg een 10 m². Maak eerst je cursus af: dan weet je in welke wind je vaart, en de school helpt je kiezen."
+        },
+        {
+          "question": "Is 12 knopen genoeg om te kitesurfen?",
+          "answer": "Ja, met een grote kite, ongeveer 15 m² voor een kiter van 75 kg, en het liefst een groter board. Daaronder is een foil de enige zinnige optie."
+        },
+        {
+          "question": "Welke maat kite bij 20 knopen?",
+          "answer": "Ongeveer 7 m² bij 60 kg, 9 m² bij 75 kg en 12 m² bij 90 kg, voor een gemiddelde kiter op vlak water. Bij harde vlagen ga je een maat kleiner."
+        },
+        {
+          "question": "Hoe reken je knopen om naar meter per seconde?",
+          "answer": "Deel het aantal knopen door twee. 20 knopen is ongeveer 10 m/s, oftewel 37 km/u."
+        }
+      ]
+    }
+  ]
+}

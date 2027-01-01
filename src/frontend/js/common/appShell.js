@@ -11,6 +11,7 @@ import { PLAY_STORE_URL } from './androidApp.js';
 import { THEME_ICON_MOON, THEME_ICON_SUN } from './constants.js';
 import { LANGUAGES } from './languages.js';
 import { setupLanguageSelect } from './languageSelect.js';
+import { buildArticlesUrl } from './routing.js';
 import * as state from './state.js';
 import * as translations from './translations.js';
 
@@ -69,6 +70,11 @@ const SIDEBAR_HTML = `
             <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 17h.01M12 17h.01M16 17h.01"/></svg>
             <span class="sidebar-label" id="kiteSizeToggleSidebarLabel">Calculator</span>
         </button>
+        <a class="theme-toggle sidebar-item sidebar-link" id="articlesLink" href="/articles" title="Articles">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14"/></svg>
+            <span class="sidebar-label" id="articlesLinkSidebarLabel">Articles</span>
+            <span class="drawer-label" id="articlesLinkLabel">Articles</span>
+        </a>
     </div>
     <!-- How the spots list is shown and filtered. The main page mounts these in
          its header toolbar (mountModes); elsewhere they have no list to act on
@@ -408,6 +414,11 @@ export function setupLanguageSwitch(onChange) {
 export function updateLanguageSwitch() {
     const language = state.getLanguage();
     document.documentElement.lang = language;
+
+    const articlesLink = document.getElementById('articlesLink');
+    if (articlesLink) {
+        articlesLink.href = buildArticlesUrl(language);
+    }
 
     const hint = document.getElementById('settingsLanguageHint');
     if (hint) {

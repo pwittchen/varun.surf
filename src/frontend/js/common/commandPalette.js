@@ -32,6 +32,7 @@ const COMMANDS = [
     {button: 'liveStationsToggle', label: 'liveStationsTooltip'},
     {button: 'kiteSizeToggle', label: 'kiteSizeToggleTooltip'},
     {button: 'randomSpotToggle', label: 'randomSpotTooltip'},
+    {button: 'articlesLink', label: 'sidebarArticles', chord: 'a'},
     {button: 'themeToggle', label: 'themeToggleTooltip'},
     {button: 'statusLink', label: 'sidebarStatus'},
     {button: 'sourcesLink', label: 'sidebarSources'},

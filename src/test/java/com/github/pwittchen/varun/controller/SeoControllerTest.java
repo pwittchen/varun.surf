@@ -1,5 +1,6 @@
 package com.github.pwittchen.varun.controller;
 
+import com.github.pwittchen.varun.data.articles.ArticlesDataProvider;
 import com.github.pwittchen.varun.data.spots.SpotSlugs;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.service.AggregatorService;
@@ -25,7 +26,7 @@ class SeoControllerTest {
     private WebTestClient client;
 
     @BeforeEach
-    void setUp() {
+    void setUp() throws Exception {
         Spot kuznica = SpotSlugs.assign(List.of(new Gson().fromJson("""
                 {"name": "Kuźnica", "country": "Poland", "windguruUrl": "https://www.windguru.cz/123"}
                 """, Spot.class))).getFirst();
@@ -37,12 +38,17 @@ class SeoControllerTest {
         }
         when(aggregatorService.getSpots()).thenReturn(List.of(kuznica));
 
-        SeoController controller = new SeoController(aggregatorService, new SeoService());
+        SeoController controller = new SeoController(
+                aggregatorService, new SeoService(), new ArticlesDataProvider(new Gson()));
         // The real templates exist only once the frontend is built
         for (String template : List.of("spotTemplate", "tvTemplate", "indexTemplate")) {
             ReflectionTestUtils.setField(controller, template, TEMPLATE);
         }
-        client = WebTestClient.bindToController(controller).build();
+        // The sitemap, articles in every language included, is over the client's default 256 KB
+        client = WebTestClient.bindToController(controller)
+                .configureClient()
+                .codecs(codecs -> codecs.defaultCodecs().maxInMemorySize(16 * 1024 * 1024))
+                .build();
     }
 
     @Test

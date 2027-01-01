@@ -1,0 +1,123 @@
+{
+  "title": "Hoe lees je een windvoorspelling voor kitesurfen?",
+  "description": "Zo lees je de windvoorspelling voor je kitesessie: knopen, vlagen, windrichting, weermodellen en live metingen, met een checklist en echte voorbeelden.",
+  "imageAlt": "Golven en kites bij harde wind in Łeba, Polen",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kijk naar vier dingen, in deze volgorde: **windsnelheid** (12 tot 25 knopen is voor de meeste kiters goed), **vlagen** (hoe dichter bij het gemiddelde, hoe beter), **richting** (side-onshore is het best, offshore is gevaarlijk) en het aantal **uren** dat de wind aanhoudt. Vergelijk de voorspelling daarna met een live meting, vlak voordat je vertrekt."
+    },
+    { "type": "heading", "text": "Windsnelheid: wat zeggen de knopen" },
+    {
+      "type": "text",
+      "text": "Windvoorspellingen voor kitesurfen zijn in knopen. Een knoop is ongeveer een halve meter per seconde, oftewel 1,85 km/u. Voor een gemiddelde kiter van 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Onder 8 knopen:** niemand vaart.",
+        "**8 tot 11 knopen:** alleen met een foil.",
+        "**12 tot 14 knopen:** een grote kite, 12 tot 17 m².",
+        "**15 tot 18 knopen:** een middelgrote kite, 11 tot 12 m².",
+        "**19 tot 25 knopen:** een kleine kite, 9 tot 10 m².",
+        "**Boven 28 knopen:** 5 tot 7 m², alleen voor ervaren kiters."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "De precieze maat hangt af van je gewicht en niveau. Je rekent hem uit in de [gids voor kitematen](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Vlagen: het getal waar mensen overheen kijken" },
+    {
+      "type": "text",
+      "text": "Een voorspelling geeft de gemiddelde wind en de vlagen. Staat er 16 knopen met vlagen tot 19, dan is de wind constant en is het heerlijk varen. Staat er 16 met vlagen tot 28, dan rukt de kite je alle kanten op. Als vuistregel: pas op als de vlagen meer dan de helft boven het gemiddelde liggen, en kies je kite op de vlagen."
+    },
+    { "type": "heading", "text": "Windrichting: het gegeven dat je veilig houdt" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** schuin naar het strand toe. Het best en het veiligst.",
+        "**Sideshore:** langs het strand. Goed, maar je moet wel hoogte kunnen houden.",
+        "**Onshore:** aanlandig, recht op het strand. Je komt moeilijk van de kant weg en er is weinig ruimte voor fouten.",
+        "**Offshore:** aflandig, van het land naar het water. Gaat er iets kapot, dan drijf je af naar open water. Ga niet het water op zonder reddingsboot."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Een voorspelling geeft de richting waar de wind **vandaan** komt: W betekent uit het westen. Dezelfde westenwind is op het ene strand perfect en op het andere gevaarlijk, dus check altijd welke richtingen er bij jouw spot staan."
+    },
+    {
+      "type": "tip",
+      "text": "Leer de goede windrichtingen van je thuisspot uit je hoofd. De meeste ritten voor niets komen door de verkeerde richting, niet door te weinig wind."
+    },
+    { "type": "heading", "text": "Weermodellen: waarom twee apps iets anders zeggen" },
+    {
+      "type": "text",
+      "text": "Een voorspelling komt uit een computermodel. Wereldwijde modellen zoals **GFS** en **IFS** zien het grote plaatje en zijn goed voor meerdere dagen vooruit. Regionale modellen, zoals **ICON**, **AROME** of **ICM**, hebben een fijner raster en zien de kust, heuvels en thermiek beter, maar alleen voor de komende twee tot vijf dagen."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Zijn de modellen het eens,** dan kun je meer op de voorspelling vertrouwen.",
+        "**Zijn ze het oneens,** wacht dan op de volgende update en neem nog geen vrije dag op.",
+        "**Tot 2 dagen vooruit** is een voorspelling meestal goed, **3 tot 5 dagen** geeft een trend, en **verder dan een week** is het niet meer dan een aanwijzing."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Op varun.surf kun je op de pagina van elke spot van model wisselen, bijvoorbeeld bij [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Oefen met echte voorspellingen" },
+    {
+      "type": "text",
+      "text": "Hier zijn vijf spots met heel verschillende wind. Kijk waar het nu waait, schakel dan naar 24 uur en 3 dagen en zie hoe de volgorde verandert."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Verschuif nu de schuif op de kaart en kijk hoe de wind van uur tot uur verandert."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Live wind: de laatste check" },
+    {
+      "type": "text",
+      "text": "Een voorspelling is een verwachting, een weerstation laat zien wat er echt gebeurt. Kijk er een uur voor vertrek op en nog een keer op de spot. Thermische wind is vaak harder dan het model zegt, en achter een bos of heuvel is de wind zwakker."
+    },
+    { "type": "heading", "text": "Checklist voor je vertrekt" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Past de gemiddelde wind bij je kites?",
+        "Zijn de vlagen te doen?",
+        "Is de richting goed voor deze spot?",
+        "Houdt de wind minstens twee of drie uur aan, bij daglicht?",
+        "Zeggen minstens twee modellen hetzelfde?",
+        "Staat er regen of onweer in de voorspelling? Bij onweer ga je niet het water op.",
+        "Bevestigt het live weerstation het?"
+      ]
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welke windsnelheid is goed om te kitesurfen?",
+          "answer": "12 tot 25 knopen voor de meeste kiters. Beginners zijn het best af met een constante wind van 12 tot 18 knopen."
+        },
+        {
+          "question": "Hoeveel dagen vooruit is een windvoorspelling betrouwbaar?",
+          "answer": "Ongeveer twee dagen als je een sessie wilt plannen. Drie tot vijf dagen vooruit zie je het als een trend, en alles verder dan een week als een aanwijzing."
+        },
+        {
+          "question": "Welk windmodel is het best voor kitesurfen?",
+          "answer": "Er is niet één beste model. Voor de komende twee dagen is een regionaal model bij de kust meestal nauwkeuriger, en voor langere periodes kies je IFS of GFS. Vergelijk er het liefst twee."
+        },
+        {
+          "question": "Kun je kitesurfen met aflandige wind?",
+          "answer": "Niet zonder reddingsboot. Aflandige wind duwt je van het land af, en dicht bij de kant is hij vlagerig."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Windvorhersage lesen: So geht es beim Kitesurfen",
+  "description": "So liest du die Windvorhersage vor der Kitesession: Knoten, Böen, Windrichtung, Wettermodelle und Live-Werte, mit Checkliste und echten Vorhersagen zum Üben.",
+  "imageAlt": "Wellen und Kites bei starkem Wind in Łeba, Polen",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Achte auf vier Dinge, und zwar in dieser Reihenfolge: **Windstärke** (12 bis 25 Knoten passen für die meisten), **Böen** (je näher am Mittelwind, desto besser), **Richtung** (side-onshore ist am besten, offshore ist gefährlich) und die **Stunden**, die der Wind hält. Kurz bevor du losfährst, vergleichst du die Vorhersage noch mit einem Live-Messwert."
+    },
+    { "type": "heading", "text": "Windstärke: Was die Knoten bedeuten" },
+    {
+      "type": "text",
+      "text": "Windvorhersagen zum Kitesurfen stehen in Knoten. Ein Knoten ist etwa ein halber Meter pro Sekunde oder 1,85 km/h. Für einen durchschnittlichen Kiter mit 75 kg heißt das:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Unter 8 Knoten:** Niemand fährt.",
+        "**8 bis 11 Knoten:** nur mit Foil.",
+        "**12 bis 14 Knoten:** großer Kite, 12 bis 17 m².",
+        "**15 bis 18 Knoten:** mittlerer Kite, 11 bis 12 m².",
+        "**19 bis 25 Knoten:** kleiner Kite, 9 bis 10 m².",
+        "**Über 28 Knoten:** 5 bis 7 m², nur für erfahrene Kiter."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Die genaue Größe hängt von deinem Gewicht und deinem Können ab. Ausrechnen kannst du sie in unserem [Guide zur Kitegröße](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Böen: die Zahl, die gern übersehen wird" },
+    {
+      "type": "text",
+      "text": "Eine Vorhersage zeigt den Mittelwind und die Böen. Stehen da 16 Knoten mit Böen bis 19, ist der Wind konstant und das Fahren macht Spaß. Stehen da 16 mit Böen bis 28, reißt dich der Kite hin und her. Als Faustregel gilt: Sei vorsichtig, wenn die Böen mehr als die Hälfte über dem Mittelwind liegen, und wähl den Kite nach den Böen."
+    },
+    { "type": "heading", "text": "Windrichtung: die Angabe, die dich schützt" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** schräg auflandig, also diagonal zum Strand hin. Am besten und am sichersten.",
+        "**Sideshore:** parallel zum Strand. Gut, aber du musst Höhe laufen können.",
+        "**Onshore:** auflandig, direkt auf den Strand zu. Du kommst schwer vom Ufer weg und hast wenig Spielraum für Fehler.",
+        "**Offshore:** ablandig, vom Land aufs Wasser. Geht etwas kaputt, treibst du hinaus. Fahr nicht ohne Rettungsboot."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Die Vorhersage gibt an, **woher** der Wind kommt: W heißt aus Westen. Derselbe Westwind ist an einem Strand perfekt und am anderen gefährlich, also prüf immer, welche Richtungen für deinen Spot angegeben sind."
+    },
+    {
+      "type": "tip",
+      "text": "Lern die guten Windrichtungen deines Homespots auswendig. Die meisten Fahrten umsonst gehen auf die falsche Richtung zurück, nicht auf zu wenig Wind."
+    },
+    { "type": "heading", "text": "Wettermodelle: Warum zwei Apps sich widersprechen" },
+    {
+      "type": "text",
+      "text": "Eine Vorhersage stammt aus einem Computermodell. Globale Modelle wie **GFS** und **IFS** sehen das große Ganze und taugen für mehrere Tage im Voraus. Regionale Modelle wie **ICON**, **AROME** oder **ICM** haben ein engeres Gitter und erfassen Küste, Hügel und Thermik besser, aber nur für die nächsten zwei bis fünf Tage."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sind sich die Modelle einig,** kannst du der Vorhersage eher vertrauen.",
+        "**Sind sie sich nicht einig,** warte auf das nächste Update und nimm dir noch keinen Urlaubstag.",
+        "**Bis 2 Tage im Voraus** ist eine Vorhersage meist gut, **3 bis 5 Tage** zeigen einen Trend und **nach mehr als einer Woche** ist sie nur noch ein Anhaltspunkt."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Auf varun.surf kannst du das Modell auf der Seite jedes Spots umschalten, zum Beispiel bei [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Üben mit echten Vorhersagen" },
+    {
+      "type": "text",
+      "text": "Hier sind fünf Spots mit ganz unterschiedlichem Wind. Schau, wo es gerade bläst, schalte dann auf 24 Stunden und 3 Tage um und sieh dir an, wie sich die Reihenfolge ändert."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Schieb jetzt den Regler auf der Karte und beobachte, wie sich der Wind Stunde für Stunde ändert."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Live-Wind: der letzte Check" },
+    {
+      "type": "text",
+      "text": "Eine Vorhersage ist eine Prognose, eine Wetterstation zeigt, was wirklich los ist. Schau eine Stunde vor der Abfahrt drauf und am Spot noch einmal. Thermischer Wind ist oft stärker, als das Modell sagt, und hinter einem Wald oder Hügel ist der Wind schwächer."
+    },
+    { "type": "heading", "text": "Checkliste vor der Abfahrt" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Liegt der Mittelwind im Bereich deiner Kites?",
+        "Sind die Böen im Rahmen?",
+        "Passt die Richtung zu diesem Spot?",
+        "Hält der Wind mindestens zwei bis drei Stunden, und zwar bei Tageslicht?",
+        "Sagen mindestens zwei Modelle dasselbe?",
+        "Ist Regen oder ein Gewitter vorhergesagt? Bei Gewitter wird nicht gekitet.",
+        "Bestätigt die Live-Station das Ganze?"
+      ]
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welche Windstärke ist gut zum Kitesurfen?",
+          "answer": "12 bis 25 Knoten für die meisten. Anfänger sind bei konstanten 12 bis 18 Knoten am besten aufgehoben."
+        },
+        {
+          "question": "Wie viele Tage im Voraus ist eine Windvorhersage zuverlässig?",
+          "answer": "Etwa zwei Tage, wenn du eine Session planst. Drei bis fünf Tage im Voraus ist sie ein Trend, und alles jenseits einer Woche ist nur ein Anhaltspunkt."
+        },
+        {
+          "question": "Welches Windmodell ist das beste zum Kitesurfen?",
+          "answer": "Das eine beste Modell gibt es nicht. Für die nächsten zwei Tage ist in Küstennähe meist ein regionales Modell genauer, für längere Zeiträume nimm IFS oder GFS. Am besten vergleichst du zwei."
+        },
+        {
+          "question": "Kann man bei ablandigem Wind kitesurfen?",
+          "answer": "Nicht ohne Rettungsboot. Ablandiger Wind treibt dich vom Land weg, und in Ufernähe ist er böig."
+        }
+      ]
+    }
+  ]
+}

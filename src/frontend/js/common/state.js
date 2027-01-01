@@ -95,7 +95,17 @@ export function toggleTheme(isTvMode = false) {
 // LANGUAGE MANAGEMENT
 // ============================================================================
 
+// Set on the pages whose address says which language they are in (the articles)
+let pageLanguage = null;
+
+export function setPageLanguage(lang) {
+    pageLanguage = lang;
+}
+
 export function getLanguage(isTvMode = false) {
+    if (pageLanguage) {
+        return pageLanguage;
+    }
     const key = isTvMode ? STORAGE_KEYS.TV_LANGUAGE : STORAGE_KEYS.LANGUAGE;
     // The visitor's own pick first, then the browser's language, English when
     // the app does not speak it

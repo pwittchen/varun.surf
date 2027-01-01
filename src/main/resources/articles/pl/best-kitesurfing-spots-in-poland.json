@@ -1,0 +1,111 @@
+{
+  "title": "Najlepsze spoty kitesurfingowe w Polsce",
+  "description": "Gdzie pływać na kajcie w Polsce: płytka zatoka na Półwyspie Helskim, bałtyckie fale i jeziora na południu. Najlepsze kierunki wiatru, sezon, zagrożenia i wiatr na żywo.",
+  "imageAlt": "Kitesurfing na Zatoce Puckiej w Jastarni na Półwyspie Helskim",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najlepszym miejscem na kitesurfing w Polsce jest **Półwysep Helski**: z jednej strony masz płytką Zatokę Pucką z płaską wodą, a z drugiej otwarty Bałtyk z falami. Na zachodni wiatr jedzie się do **Jastarni** i **Chałup**, inne kierunki ogarniają **Rewa** i **Puck**, a na południu kraju pływa się na zbiornikach takich jak **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Poniżej znajdziesz dziewięć spotów: czym się różnią i jakiego wiatru potrzebują. W Polsce kierunek jest równie ważny jak siła, więc zacznij od rankingu, a potem sprawdź prognozę dla konkretnego miejsca."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Półwysep Helski i Zatoka Pucka" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najbardziej uniwersalny spot na półwyspie. Zatoka jest płytka daleko od brzegu, szkół nie brakuje, a gdy najdzie Cię ochota na fale, na plażę od strony morza dojdziesz spacerem. Najlepszy wybór na początek."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Serce polskiej sceny kite'owej, z kempingami nad samą wodą. Śpisz, jesz i rozkładasz sprzęt kilka metrów od zatoki. W lipcu i sierpniu robi się ciasno, więc pływaj rano albo wieczorem."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Długi, piaszczysty cypel wcinający się w zatokę. Jego największa zaleta to liczba kierunków: Hel potrzebuje zachodu, a Rewa działa też przy wietrze z północy i ze wschodu."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Miejsce na wschodni wiatr, czyli na dni, kiedy spoty na półwyspie działają słabiej. Płytka woda i łatwy dojazd z miasta sprawiają, że wygodnie się tu uczyć."
+    },
+    { "type": "heading", "text": "Otwarty Bałtyk" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Szeroka plaża, wydmy i porządne fale przy zachodnim wietrze. To inny sport niż na zatoce: musisz pewnie pływać pod wiatr i umieć przejść przez przybój."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Wieś w lesie z piękną plażą i falami, które przy mocnym zachodnim wietrze ładnie się układają. Uważaj na ostrogi i dokładny kierunek, bo zachodni wiatr bywa tu lekko odbrzegowy."
+    },
+    { "type": "heading", "text": "Jeziora na południu" },
+    {
+      "type": "text",
+      "text": "Ze Śląska czy Wrocławia nie trzeba jechać nad morze. W głębi lądu wiatr jest bardziej szarpany, a miejsca do startu mniejsze, więc to spoty dla osób, które pływają już samodzielnie."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Duży zbiornik koło Pszczyny i najbardziej znany spot na Śląsku. Działa na południowy zachód. Wejście jest wąskie, a wokół rosną drzewa, przez co przy brzegu wieje nierówno. Dalej na wodzie jest lepiej."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domowy spot Wrocławia. Zbiornik jest duży i otwarty, więc przy wietrze z zachodu i południowego zachodu pływa się wygodnie. Miejsca do startu jest mało, dlatego zwracaj uwagę na innych."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Jezioro pod Opolem z dwoma spotami na różne kierunki. Północny brzeg działa przy wietrze z południa i południowego zachodu, ale plaże są tu małe, a przez drzewa wiatr przy brzegu szarpie. Gdy wieje z północy lub północnego zachodu, jedź na [południowy brzeg](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiedy jechać i co zabrać" },
+    {
+      "type": "list",
+      "items": [
+        "**Maj i czerwiec:** dobry wiatr i mało ludzi, ale woda jest jeszcze zimna. Pianka 4/3 albo 5/4 mm.",
+        "**Lipiec i sierpień:** najcieplejsza woda i największy tłok. Wieje słabiej, więc weź duży latawiec.",
+        "**Wrzesień i październik:** mocniejszy wiatr, puste plaże, a we wrześniu woda jest jeszcze ciepła.",
+        "**Zima:** tylko dla zawziętych, w piance 6/5 mm z kapturem, rękawicach i butach."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Część Zatoki Puckiej jest pod ochroną, a niektóre plaże są w sezonie kąpielowym zamknięte dla latawców. Przeczytaj tablice na miejscu i zapytaj w lokalnej szkole, gdzie wolno startować."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie w Polsce najlepiej uczyć się kitesurfingu?",
+          "answer": "Na Półwyspie Helskim od strony Zatoki Puckiej: w Jastarni, Chałupach albo [Kuźnicy](/spot/kuznica). Woda jest tam płytka, płaska i cieplejsza niż w morzu, a szkół jest dużo."
+        },
+        {
+          "question": "Czy można uczyć się kitesurfingu na jeziorze?",
+          "answer": "Nauka na jeziorze to zły pomysł. Wiatr w głębi lądu jest szarpany i często zmienia kierunek, przy brzegu rosną drzewa, a miejsca do startu jest mało, więc początkujący nie ma marginesu na błędy. Pierwsze lekcje weź w szkole nad Zatoką Pucką, gdzie wiatr jest równiejszy, a woda płytka, i wróć na jeziora, gdy będziesz pływać samodzielnie."
+        },
+        {
+          "question": "Jaki wiatr jest najlepszy na Hel?",
+          "answer": "Zachodni i południowo-zachodni. Przy wschodnim lepiej pojechać do Pucka albo Rewy, po drugiej stronie zatoki."
+        },
+        {
+          "question": "Kiedy jest sezon na kitesurfing w Polsce?",
+          "answer": "Od maja do września, a w ciepłej piance od kwietnia do października. Najmocniej wieje zwykle wiosną i jesienią."
+        },
+        {
+          "question": "Czy w Polsce można pływać na kajcie na jeziorach?",
+          "answer": "Tak, na przykład w Goczałkowicach, Mietkowie czy na [Turawie](/spot/turawa-polnoc). Wiatr jest tam bardziej szarpany niż nad morzem, więc na pierwsze lekcje lepiej wybrać inne miejsce. Każdy zbiornik ma własne zasady, sprawdź je przed wyjazdem."
+        }
+      ]
+    }
+  ]
+}

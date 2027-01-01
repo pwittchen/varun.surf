@@ -1,0 +1,83 @@
+{
+  "title": "Hvilken kitestørrelse trenger jeg? Enkel guide med kalkulator",
+  "description": "Slik velger du kitestørrelse etter vekt, vind og nivå: en enkel formel, størrelser for ulike vindstyrker i knop, en interaktiv kalkulator og de vanligste feilene.",
+  "imageAlt": "Kiter lagt ut på Kite Beach på Sal, Kapp Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "En viderekommen kiter på 75 kg trenger omtrent en **12 m² kite ved 15 knop**, en **9 m² ved 20 knop** og en **7 m² fra 25 knop og oppover**. Veier du noe annet, ganger du vekten din i kilo med 2,5 og deler på vindstyrken i knop."
+    },
+    { "type": "heading", "text": "Regn ut størrelsen din" },
+    {
+      "type": "text",
+      "text": "Dra i glidebryterne. Resultatet bruker den samme formelen og rundes av til størrelser som faktisk er i salg."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kitestørrelse etter vind og vekt" },
+    {
+      "type": "text",
+      "text": "For en viderekommen kiter på flatt vann med twintip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 knop:** 12 m² ved 60 kg, 15 m² ved 75 kg, 17 m² ved 90 kg",
+        "**15 knop:** 10 m² ved 60 kg, 12 m² ved 75 kg, 15 m² ved 90 kg",
+        "**20 knop:** 7 m² ved 60 kg, 9 m² ved 75 kg, 12 m² ved 90 kg",
+        "**25 knop:** 7 m² ved 60 kg og 75 kg, 9 m² ved 90 kg",
+        "**30 knop og mer:** 7 m² eller mindre, og bare for erfarne kitere"
+      ]
+    },
+    { "type": "heading", "text": "Dette påvirker svaret" },
+    {
+      "type": "list",
+      "items": [
+        "**Vindkast.** Velg størrelse etter kastene, ikke etter snittet. Sier varselet 16 knop med kast opp mot 26, tar du den minste kiten.",
+        "**Bølger.** Du får kraft fra bølgen, så gå ned en størrelse.",
+        "**Brett.** Et større brett kommer i gang i mindre vind. På foil kan du ta en kite som er flere størrelser mindre.",
+        "**Nivå.** En nybegynner trenger nok drag til å komme opp på brettet, men bør lære i moderat vind og ikke med en stor kite i sterk vind.",
+        "**Temperatur.** Kald luft er tettere, så den samme vindstyrken drar hardere om vinteren enn om sommeren."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Står du mellom to størrelser? Ta den minste. For lite kraft er kjedelig, for mye er farlig."
+    },
+    { "type": "heading", "text": "Hvor mange kiter trenger du?" },
+    {
+      "type": "text",
+      "text": "For de fleste er to kiter nok: 9 og 12 m² ved rundt 75 kg, og en størrelse opp eller ned hvis du er tyngre eller lettere. De dekker omtrent 13 til 28 knop. En tredje gir først mening når du vet hva du mangler: en 7 m² for steder som [Tarifa](/spot/tarifa-valdevaqueros), eller en 15 til 17 m² for lett sommervind, for eksempel på [Helhalvøya](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Sjekk det på en ekte spot" },
+    {
+      "type": "text",
+      "text": "Her er vinden nå og de neste dagene på fire svært ulike spotter. Velg en, les av tallet og prøv det i kalkulatoren over."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvilken kitestørrelse bør en nybegynner kjøpe først?",
+          "answer": "Veier du rundt 75 kg, er det som regel en 12 m², og ved omtrent 60 kg en 10 m². Fullfør kurset først: Da vet du hvilken vind du kjører i, og skolen hjelper deg med å velge."
+        },
+        {
+          "question": "Er 12 knop nok til å kite?",
+          "answer": "Ja, med en stor kite, omtrent 15 m² for en kiter på 75 kg, og helst et større brett. Under det er foil det eneste fornuftige alternativet."
+        },
+        {
+          "question": "Hvilken kitestørrelse ved 20 knop?",
+          "answer": "Omtrent 7 m² for 60 kg, 9 m² for 75 kg og 12 m² for 90 kg, for en viderekommen kiter på flatt vann. Gå ned en størrelse hvis kastene er kraftige."
+        },
+        {
+          "question": "Hvordan regner jeg om knop til meter per sekund?",
+          "answer": "Del knop på to. 20 knop er omtrent 10 m/s, eller 37 km/t."
+        }
+      ]
+    }
+  ]
+}

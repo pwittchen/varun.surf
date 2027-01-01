@@ -1,0 +1,109 @@
+{
+  "title": "10 najlepszych spotów kitesurfingowych w Europie",
+  "description": "Dziesięć europejskich spotów wartych wyjazdu, od płaskich lagun Sycylii i Sardynii po fale Cold Hawaii: najlepszy wiatr, sezon, poziom i zagrożenia, z wiatrem na żywo.",
+  "imageAlt": "Laguna Lo Stagnone na Sycylii, jeden z najlepszych spotów z płaską wodą w Europie",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najlepsze spoty kitesurfingowe w Europie to **Tarifa**, jeśli szukasz mocnego wiatru przez cały rok, **Lo Stagnone** i **Punta Trettu** na płaską wodę, **Sotavento** na zimowy wyjazd z pasatem oraz **Klitmøller** i **Guincho** na fale. Początkującym najlepiej będzie na płytkiej lagunie, na fale przyjdzie czas."
+    },
+    {
+      "type": "text",
+      "text": "Wybraliśmy dziesięć miejsc, które mocno się od siebie różnią: wodą, wiatrem i sezonem. Dane o wietrze poniżej są na żywo, więc od razu sprawdzisz, gdzie dziś wieje."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Płaska woda i laguny" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Ogromna, płytka laguna koło Marsali na zachodzie Sycylii. Woda jest tak płaska, że dobrze uczy się na niej pierwszych trików, i tak płytka, że po nieudanej próbie wracasz pieszo. Dlatego jest tu tyle szkół i freestyle'owców. Sezon należy do najdłuższych nad Morzem Śródziemnym."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardyński odpowiednik Lo Stagnone, na południowym zachodzie wyspy. Zwykle wieje tu mistral, a laguna zostaje płaska nawet przy mocnym wietrze. Bezpieczny wybór na pierwszy wyjazd na kite'a."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Litewska część Zalewu Kurońskiego jest dużo mniej znana niż południowe laguny i to jej zaleta. Płaska woda, kemping przy samym spocie i luźna atmosfera. Poza lipcem i sierpniem weź grubszą piankę."
+    },
+    { "type": "heading", "text": "Mocny i pewny wiatr" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa leży w najwęższym miejscu Cieśniny Gibraltarskiej, która przyspiesza zarówno wschodnie Levante, jak i zachodnie Poniente. Valdevaqueros działa na oba. Latem jest tłoczno, a Levante potrafi dać w kość, więc przed startem sprawdź porywy. Więcej plaż znajdziesz w [przewodniku po Hiszpanii](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasat, ciepła woda i laguna, która pojawia się razem z przypływem. Przy dobrym stanie wody początkujący pływają na płaskim po kolana, a doświadczeni na zewnątrz. Wiatr często wieje tu od brzegu, więc nie odpływaj dalej, niż jesteś w stanie bezpiecznie wrócić."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Królestwo tramontany, zimnego wiatru z północy, który potrafi wiać wiele dni z rzędu. W kilka minut przejedziesz autem z laguny nad otwarte morze. W najmocniejsze dni to miejsce dla doświadczonych, z małymi latawcami."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Piaszczysty cypel na południowym krańcu Rodos: z jednej strony płaska woda, z drugiej fale. Meltemi wieje tu całe lato, dokładnie wtedy, gdy na dużej części Morza Śródziemnego panuje cisza."
+    },
+    { "type": "heading", "text": "Fale" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Serce Cold Hawaii na duńskim wybrzeżu Morza Północnego. Fale są światowej klasy, woda zimna, a prądy poważne. Jeśli to za dużo, w Danii jest też spokojny Ringkøbing Fjord przy [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Dzika atlantycka plaża pół godziny od Lizbony, którą latem napędza Nortada. Duże fale, mocny przybój i silne porywy. Widowiskowo, ale tylko dla zaawansowanych."
+    },
+    { "type": "heading", "text": "Spot w głębi lądu" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Dowód na to, że morze nie jest konieczne. Jezioro Nezyderskie, godzinę od Wiednia, jest tak płytkie, że prawie wszędzie da się stanąć, a północno-zachodni wiatr nie trafia na nim na żadne przeszkody. Z południa Polski dojedziesz tu szybciej niż na Hel."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiedy jechać" },
+    {
+      "type": "list",
+      "items": [
+        "**Wiosna (marzec-maj):** Sycylia, Sardynia i południe Francji. Stabilny wiatr, mniej ludzi, chłodna woda.",
+        "**Lato (czerwiec-sierpień):** Rodos, Fuerteventura, Portugalia i Bałtyk.",
+        "**Jesień (wrzesień-listopad):** znowu Sycylia, Tarifa już bez tłumów i Dania na fale.",
+        "**Zima (grudzień-luty):** Wyspy Kanaryjskie i Tarifa. Wszędzie indziej potrzebujesz grubej pianki i cierpliwości."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Zanim się spakujesz, sprawdź w naszym [poradniku](/article/what-size-kite-do-i-need), jaki rozmiar latawca będzie Ci potrzebny. Ta sama osoba może potrzebować 12 m² na Sycylii i 7 m² w Tarifie."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie w Europie najlepiej uczyć się kitesurfingu?",
+          "answer": "Na płytkiej i płaskiej lagunie, na której działają szkoły. Klasyka to Lo Stagnone na Sycylii i Punta Trettu na Sardynii, a bliżej nas zatoka w [Jastarni](/spot/jastarnia) albo austriacki Podersdorf."
+        },
+        {
+          "question": "Gdzie w Europie można pływać na kajcie zimą?",
+          "answer": "Na Wyspach Kanaryjskich, przede wszystkim na Fuerteventurze i Teneryfie, gdzie woda ma około 18-20°C. Tarifa też działa cały rok, ale jest tam chłodniej i mniej przewidywalnie."
+        },
+        {
+          "question": "Który spot w Europie jest najbardziej wietrzny?",
+          "answer": "Z największej liczby wietrznych dni słyną Tarifa i okolice Leucate. Latem równie pewne są meltemi na Prasonisi i pasat na Fuerteventurze."
+        },
+        {
+          "question": "Ile musi wiać, żeby pływać na kajcie?",
+          "answer": "Na zwykłej desce większość osób zaczyna od około 12 węzłów, a najwygodniej pływa się przy 15-25 węzłach. Poniżej 12 węzłów potrzebujesz foila albo bardzo dużego latawca."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Kitesurfen im Winter: 9 Spots für Dezember bis März",
+  "description": "Wohin zum Kiten von Dezember bis März? Ägypten, Dakhla, Kap Verde, Teneriffa, Kapstadt, Sansibar, Vietnam und Karibik, mit Wind, Wassertemperatur und Live-Daten.",
+  "imageAlt": "Kites über dem Strand und den Palmen in El Gouna, Ägypten",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den zuverlässigsten Wind im Winter haben **Kapstadt** und **Sal** (Kap Verde), beide stecken von Dezember bis März mitten in der Saison. Für warmes Flachwasser geht es nach **Dakhla**, **Sansibar** oder **El Gouna**, und für einen kurzen Trip ab Europa nimmst du **Teneriffa**."
+    },
+    {
+      "type": "text",
+      "text": "Alle neun Spots lohnen sich für eine Winterreise, aber nicht für dieselben Kiter. Fang mit dem Ranking an, das dir zeigt, wo es heute bläst, und lies dann, wie es an den einzelnen Orten ist."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Am nächsten an Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Die unkomplizierte Wahl für eine Woche Sonne: eine flache Lagune, warmes Wasser und an jeder Ecke eine Schule. Im Winter ist es hier ruhiger als im Rest des Jahres, also pack deinen größten Kite ein und rechne mit ein paar Tagen ohne Wind."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Der einfachste Wintertrip für Europäer, ohne Visum und mit vielen Flügen. Der Passat ist im Sommer am stärksten und kommt im Winter phasenweise. In der Bucht gibt es Wellen und in Lee Felsen, der Spot passt also zu Kitern, die schon sicher Höhe laufen."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Eine riesige, glatte Lagune zwischen Wüste und Atlantik, mit Camps direkt am Wasser. Der Wind bläst das ganze Jahr und auf der Ozeanseite gibt es Wellen, da langweilt sich auch eine gemischte Gruppe nicht. Abends wird es kühl, pack etwas Warmes ein."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Im Winter ist hier Hochsaison. Der Passat weht von November bis Mai konstant, das Wasser ist warm und ganz in der Nähe laufen ernsthafte Wellen. Eher etwas für sichere Kiter als für den ersten Kurs."
+    },
+    { "type": "heading", "text": "Südliches Afrika und Sansibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Die Windhauptstadt des Winters. Der Cape Doctor bläst nachmittags regelmäßig mit über 25 Knoten, im Hintergrund steht der Tafelberg. Das Wasser ist kalt, also nimm einen ordentlichen Neo und deine kleinen Kites mit."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Anderthalb Stunden nördlich von Kapstadt, mit demselben Wind, aber viel flacherem und wärmerem Wasser. Eine gute Basis zum Lernen und für Freestyle, solange du die Gezeitenströmung ernst nimmst."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Eine türkisfarbene Lagune hinter einem Riff und Wasser, so warm wie in der Badewanne. Der Winterwind heißt Kaskazi und ist sanft, das hier ist also der Ort für einen großen Kite und entspanntes Fahren. Alles hängt von den Gezeiten ab: Schau in die Gezeitentabelle, bevor du den Tag planst."
+    },
+    { "type": "heading", "text": "Weiter weg" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Der Nordostmonsun bläst hier von November bis April und erreicht seinen Höhepunkt genau dann, wenn es in Europa am dunkelsten ist. Morgens ist es ruhig, gegen Mittag kommt der Wind. Stell dich auf Chop, Wellen und Shorebreak ein."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Die Kitehauptstadt der Karibik. Im Winter hilft nachmittags die Thermik dem Passat nach, mit Chop in der Bucht und Wellen am Riff. Es gibt viele Schulen, und wenn der Wind einschläft, wird dir trotzdem nicht langweilig."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "So findest du den richtigen Spot" },
+    {
+      "type": "list",
+      "items": [
+        "**Du willst Kiten lernen:** El Gouna, Langebaan oder Dakhla. Stehtiefes Flachwasser und viele Schulen.",
+        "**Du willst starken Wind:** zuerst Kapstadt, dann Sal.",
+        "**Du willst Wellen:** Sal, Kapstadt oder Cabarete.",
+        "**Du hast nur eine Woche:** Teneriffa, El Gouna oder Dakhla. Lange Flüge lohnen sich erst ab zwei Wochen.",
+        "**Du willst ohne Neo fahren:** Sansibar, Mui Ne oder Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Du weißt nicht, welche Kites mitsollen? Schau nach, wie viel Wind am Spot üblich ist, und nutze unseren [Guide zur Kitegröße mit Rechner](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo gibt es im Januar den besten Wind zum Kitesurfen?",
+          "answer": "In Kapstadt und auf Sal (Kap Verde). Beide sind dann mitten in der Windsaison, und in Kapstadt bläst es stärker."
+        },
+        {
+          "question": "Wo kann man im Winter ohne Langstreckenflug kitesurfen?",
+          "answer": "Auf Teneriffa, in El Gouna in Ägypten und in Dakhla in Marokko. Der Wind ist dort im Winter weniger sicher als im Sommer, schau dir also die Vorhersage an, bevor du last minute buchst."
+        },
+        {
+          "question": "Gibt es in Ägypten im Winter genug Wind zum Kiten?",
+          "answer": "Oft ja, aber weniger zuverlässig als von März bis Oktober. Rechne am Roten Meer mit leichterem Wind und einigen Flautentagen und nimm einen großen Kite mit."
+        },
+        {
+          "question": "Kann man im Winter in Europa kitesurfen?",
+          "answer": "Ja, an der Ostsee, an der Nordsee oder in [Tarifa](/spot/tarifa-valdevaqueros), mit einem Neo in 5/4 oder 6/5 mm. Stürme bringen starken, böigen Wind, deshalb ist das eine Saison für erfahrene Kiter. Mehr dazu unter [die besten Kitespots in Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

@@ -47,6 +47,9 @@ const MODAL_HTML_IDS = [
 // the placeholders in the HTML into the current language.
 let onLanguageChange = null;
 
+// A page with an address per language goes there instead of redrawing itself
+let onLanguagePick = null;
+
 function markCurrentPage() {
     const path = window.location.pathname.replace(/\/+$/, '') || '/';
     const current = document.querySelector(`#sideMenu .sidebar-link[href="${path}"]`);
@@ -102,7 +105,7 @@ function setupTheme() {
 
 function setupLanguage() {
     updateTranslations();
-    appShell.setupLanguageSwitch(updateTranslations);
+    appShell.setupLanguageSwitch(onLanguagePick || updateTranslations);
 }
 
 // The calculator modal brings its own close/escape handling (calculator.js)
@@ -131,9 +134,11 @@ function setupInfoModal() {
 // Build the chrome and wire it up. Call first thing on load, before the page
 // fills in its own content. `options.onLanguageChange` is a callback the page
 // uses to redraw the copy it renders itself; it runs once here and again on
-// every language switch. Resolves once the page's language is loaded and applied.
+// every language switch. `options.onLanguagePick` takes the picked language over
+// entirely, for the pages that have an address in each. Resolves once the page's language is loaded and applied.
 export async function setup(options = {}) {
     onLanguageChange = options.onLanguageChange || null;
+    onLanguagePick = options.onLanguagePick || null;
 
     state.applyTheme(state.getTheme());
 

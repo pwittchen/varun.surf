@@ -1,0 +1,123 @@
+{
+  "title": "Sådan læser du en vindprognose til kitesurfing",
+  "description": "Lær at læse vindprognosen før en kitesession: knob, vindstød, vindretning, vejrmodeller og livemålinger, med en tjekliste og rigtige prognoser, du kan øve dig på.",
+  "imageAlt": "Bølger og kites i kraftig vind i Łeba i Polen",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Se på fire ting i denne rækkefølge: **vindstyrke** (12 til 25 knob passer til de fleste), **vindstød** (jo tættere på gennemsnittet, jo bedre), **retning** (side-onshore er bedst, offshore er farligt) og hvor mange **timer** vinden holder. Sammenlign så prognosen med en livemåling, lige før du kører hjemmefra."
+    },
+    { "type": "heading", "text": "Vindstyrke: hvad betyder knobene?" },
+    {
+      "type": "text",
+      "text": "Vindprognoser til kitesurfing er i knob. En knob er cirka en halv meter i sekundet eller 1,85 km/t. For en gennemsnitlig kiter på 75 kg gælder:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Under 8 knob:** ingen kører.",
+        "**8 til 11 knob:** kun foil.",
+        "**12 til 14 knob:** en stor kite, 12 til 17 m².",
+        "**15 til 18 knob:** en mellemstor kite, 11 til 12 m².",
+        "**19 til 25 knob:** en lille kite, 9 til 10 m².",
+        "**Over 28 knob:** 5 til 7 m², kun for erfarne kitere."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Den præcise størrelse afhænger af din vægt og dit niveau. Du kan regne den ud i vores [guide til kitestørrelser](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Vindstød: tallet, mange overser" },
+    {
+      "type": "text",
+      "text": "En prognose viser gennemsnitsvinden og vindstødene. Står der 16 knob med vindstød op til 19, er vinden stabil, og det er en fornøjelse at køre. Står der 16 med vindstød op til 28, rykker kiten rundt med dig. Som tommelfingerregel skal du passe på, når vindstødene ligger mere end halvdelen over gennemsnittet, og vælge kite efter vindstødene."
+    },
+    { "type": "heading", "text": "Vindretning: det, der holder dig i sikkerhed" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** skråt ind mod stranden. Den bedste og den sikreste.",
+        "**Sideshore:** langs stranden. God, men du skal kunne holde højde.",
+        "**Onshore:** pålands, lige ind på stranden. Det er svært at komme væk fra land, og der er ikke meget plads til fejl.",
+        "**Offshore:** fralands, fra land og ud over vandet. Går noget i stykker, driver du til havs. Kør ikke uden en redningsbåd."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "En prognose viser den retning, vinden kommer **fra**: W betyder fra vest. Den samme vestenvind er perfekt på én strand og farlig på en anden, så tjek altid, hvilke retninger der er angivet for dit spot."
+    },
+    {
+      "type": "tip",
+      "text": "Lær de gode vindretninger på dit hjemmespot udenad. De fleste forgæves ture skyldes den forkerte retning, ikke for lidt vind."
+    },
+    { "type": "heading", "text": "Vejrmodeller: derfor er to apps uenige" },
+    {
+      "type": "text",
+      "text": "En prognose kommer fra en computermodel. Globale modeller som **GFS** og **IFS** ser det store billede og er gode flere dage frem. Regionale modeller som **ICON**, **AROME** eller **ICM** har et finere net og er bedre til at se kysten, bakker og termik, men kun for de næste to til fem dage."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Når modellerne er enige,** kan du stole mere på prognosen.",
+        "**Når de er uenige,** så vent på næste opdatering, og tag ikke en fridag endnu.",
+        "**Op til 2 dage frem** er en prognose som regel god, **3 til 5 dage** viser en tendens, og **ud over en uge** er den kun et fingerpeg."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "På varun.surf kan du skifte model på siden for hvert spot, for eksempel [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Øv dig på rigtige prognoser" },
+    {
+      "type": "text",
+      "text": "Her er fem spots med meget forskellig vind. Se, hvor det blæser nu, skift så til 24 timer og 3 dage, og læg mærke til, hvordan rækkefølgen ændrer sig."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Træk nu i skyderen på kortet, og se vinden ændre sig time for time."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Livevind: det sidste tjek" },
+    {
+      "type": "text",
+      "text": "En prognose er en forudsigelse, en vejrstation viser, hvad der faktisk sker. Kig på den en time før afgang og igen på spottet. Termisk vind er ofte kraftigere, end modellen siger, og bag en skov eller en bakke er vinden svagere."
+    },
+    { "type": "heading", "text": "Tjekliste, før du tager afsted" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Passer gennemsnitsvinden til dine kites?",
+        "Er vindstødene til at leve med?",
+        "Passer retningen til spottet?",
+        "Holder vinden mindst to eller tre timer, mens det er lyst?",
+        "Siger mindst to modeller det samme?",
+        "Er der regn eller torden i prognosen? I tordenvejr kiter man ikke.",
+        "Bekræfter livestationen det?"
+      ]
+    },
+    { "type": "heading", "text": "Ofte stillede spørgsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor meget vind er godt til kitesurfing?",
+          "answer": "12 til 25 knob for de fleste. Begyndere har det bedst i stabile 12 til 18 knob."
+        },
+        {
+          "question": "Hvor mange dage frem kan man stole på en vindprognose?",
+          "answer": "Cirka to dage, når du skal planlægge en session. Tre til fem dage frem er den en tendens, og alt ud over en uge er kun et fingerpeg."
+        },
+        {
+          "question": "Hvilken vindmodel er bedst til kitesurfing?",
+          "answer": "Der er ikke én, der er bedst. For de næste to dage er en regional model som regel mere præcis tæt på kysten, og til længere perioder vælger du IFS eller GFS. Det er bedst at sammenligne to."
+        },
+        {
+          "question": "Kan man kitesurfe i fralandsvind?",
+          "answer": "Ikke uden en redningsbåd. Fralandsvind skubber dig væk fra land, og tæt på kysten er den byget."
+        }
+      ]
+    }
+  ]
+}

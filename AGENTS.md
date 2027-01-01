@@ -348,6 +348,7 @@ chatClient.prompt().user(prompt)
   `country` (name or slug) and `limit` (default 20, max 100)
 - `GET /llms/countries.md` - Country index
 - `GET /llms/countries/{slug}.md` - Spots in one country
+- `GET /llms/articles.md`, `GET /llms/articles/{slug}.md` - The articles; `language` picks one of the 18 (default English)
 
 The wind documents render the same grid-aligned hourly data `/api/v1/forecast/{wgId}`
 and `/api/v1/wind` serve. `LlmController.renderWindForecast` and
@@ -383,6 +384,7 @@ and `/api/v1/wind` serve. `LlmController.renderWindForecast` and
   `/api/v1/wind`), reduced to the spots that reach a given wind speed, with the
   hours, peak wind, gusts and direction; optionally scoped to one country
 - `list_countries`, `get_spots_by_country`, `get_status`
+- `list_articles`, `get_article` - the articles (`ArticleMcpTools`)
 
 **Configuration**:
 - Registered as a `ToolCallbackProvider` in `config/McpConfig.java`
@@ -679,7 +681,8 @@ src/main/java/com/github/pwittchen/varun/
 │   ├── StatusController.java       # /api/v1/status, /api/v1/health
 │   ├── MetricsController.java      # /api/v1/metrics endpoints
 │   ├── LlmController.java          # /llms/*.md (Markdown for LLMs)
-│   └── SeoController.java          # /spot/{slug}, /country/{name}, /sitemap.xml
+│   ├── SeoController.java          # /spot/{slug}, /country/{name}, /sitemap.xml
+│   └── ArticlesController.java     # /articles, /article/{slug}, see docs/ARTICLES.md
 ├── data/                            # Data providers
 │   ├── spots/
 │   │   ├── JsonSpotsDataProvider.java
@@ -786,6 +789,8 @@ Implemented features (complete):
 - MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command, JSON config
   and llms.txt; /tools redirects to it
 - CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
+- Articles (/articles, "Articles" in the sidebar) in every language, each at its own address, rendered on the
+  server with live wind, maps and the calculator built in; stored as JSON, see docs/ARTICLES.md
 - Short link /android redirecting to the app's Google Play listing (`WebConfig`)
 - Health check history (90 data points, 1-minute intervals)
 - Session cookie authentication (API access gated behind SESSION cookie)
@@ -821,7 +826,7 @@ Implemented features (complete):
   /api/v1/status the first time the modal opens and cached for the session
 - Sidebar navigation shared by every page, with a mobile drawer
 - Command palette (Ctrl/Cmd+K) on every page with the sidebar: spots, countries
-  and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O" for the views
+  and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O/A" for the views
   and J/K, Enter and F to walk, open and star spots on the main page
 - View switch and filter chips in the main page header (desktop); theme and
   language in a settings menu at the bottom of the sidebar

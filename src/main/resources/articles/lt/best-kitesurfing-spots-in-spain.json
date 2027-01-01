@@ -1,0 +1,102 @@
+{
+  "title": "Geriausios kaitavimo vietos Ispanijoje",
+  "description": "Kur kaituoti Ispanijoje: Tarifa, Kanarų salos, Ebro delta, Costa Brava ir Mar Menor. Geriausias vėjas, sezonas, lygis, pavojai ir vėjas gyvai kiekviename spote.",
+  "imageAlt": "Kaiteriai Los Lances paplūdimyje Tarifoje, Ispanijoje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Žinomiausias kaitavimo spotas Ispanijoje yra **Tarifa**, kur stipriai pučia ištisus metus. Jei žiemą nori pastovaus pasato ir šilto vandens, rinkis **Kanarų salas**, pirmiausia Fuerteventūrą ir Tenerifę. Mokytis geriausia seklioje lagūnoje: **Mar Menor** prie Mursijos arba **El Trabucador** Ebro deltoje."
+    },
+    {
+      "type": "text",
+      "text": "Ispanijoje yra trys skirtingi vėjo regionai: Gibraltaro sąsiauris, Viduržemio jūros pakrantė ir Kanarai. Kai viename ramu, kitame dažniausiai pučia. Pažiūrėk, kur vėjo yra dabar:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa ir Gibraltaro sąsiauris" },
+    {
+      "type": "text",
+      "text": "Čia karaliauja du vėjai. **Levante** ateina iš rytų: šiltas, stiprus ir dažnai gūsingas. **Poniente** ateina iš vakarų: vėsesnis, pastovesnis ir draugiškesnis."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Ilgas paplūdimys prie pat miesto, tad į spotą nueisi pėsčiomis, o paplaukiojęs užsuksi tapas užkandžių. Geriausia čia pučiant Poniente. Ne vasarą vietos užtenka visiems."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Įlanka po didžiąja kopa, devyni kilometrai nuo Tarifos. Tinka abu vėjai, o kai Poniente silpnas, dažnai tai vienintelis paplūdimys, kur vėjo pakanka. Už tai sezono įkarštyje sumoki žmonių spūstimi."
+    },
+    { "type": "heading", "text": "Kanarų salos" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasaulio taurės varžybų vieta su lagūna, kurią pripildo potvynis. Potvynių lentelę tikrink taip pat atidžiai kaip prognozę: kai lagūna tuščia, pradedantieji neturi kur plaukioti."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Vėjuotas miestelis aplink įlanką, kurį mėgsta ir burlentininkai, ir kaiteriai. Trumpos ir nedidelės bangos čia puikiai tinka kitam žingsniui po lygaus vandens. Saugokis uolų pavėjui."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Trys kilometrai smėlio po 600 metrų uolomis ir vienas gražiausių vaizdų, prieš kuriuos gali plaukioti. Tai bangų spotas su srovėmis ir kranto mūša, tad atvyk jau turėdamas patirties."
+    },
+    { "type": "heading", "text": "Viduržemio jūros pakrantė" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Praktiškiausias Costa Brava veidas: vasaros terminis vėjas pabunda apie vidurdienį ir laikosi iki vakaro, idealu pamokoms. Kai nuo Pirėnų atslenka šalta Tramuntana, tas pats paplūdimys tinka tik ekspertams."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Smėlio juosta tarp jūros ir lagūnos, kur vanduo siekia juosmenį ir yra lygus kaip veidrodis. Pačioje nerijoje nieko nėra, tad pasiimk vandens ir ką nors pavėsiui, o kai jūros lygis aukštas, automobiliu nevažiuok."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Didelė Europos sūraus vandens lagūna, apie kurią už Ispanijos ribų beveik niekas nekalba. Jokių bangų, šiltas vanduo ir švelnus popietės terminis vėjas. Tinka pirmosioms pamokoms ir pirmiesiems metrams su foilu."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada ir kur važiuoti" },
+    {
+      "type": "list",
+      "items": [
+        "**Gruodis–vasaris:** Kanarų salos.",
+        "**Kovas–gegužė:** Tarifa, Mar Menor ir Ebro delta.",
+        "**Birželis–rugpjūtis:** Fuerteventūra stipriam vėjui, Costa Brava terminiam vėjui ir pamokoms.",
+        "**Rugsėjis–lapkritis:** Tarifa, kai vanduo šilčiausias, o minios jau išvažiavusios."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Daugumoje Ispanijos paplūdimių maudymosi sezonu pažymimos aitvarų zonos, o baudos tikrai skiriamos. Laikykis vietos ženklų, o jei abejoji, paklausk mokykloje."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Ar Tarifa tinka pradedantiesiems?",
+          "answer": "Mokytis ten galima, nes mokyklos geros, bet vėjas stiprus ir gūsingas, o paplūdimiai pilni. Lengviau pradėti Mar Menor, El Trabucador arba vasarą Sant Pere Pescador."
+        },
+        {
+          "question": "Kuris mėnuo geriausias kaitavimui Tarifoje?",
+          "answer": "Pučia ištisus metus. Gegužė, birželis, rugsėjis ir spalis yra geras kompromisas tarp vėjo, temperatūros ir žmonių skaičiaus paplūdimyje."
+        },
+        {
+          "question": "Kuo skiriasi Levante ir Poniente?",
+          "answer": "Levante yra rytų vėjas Gibraltaro sąsiauryje: šiltas, stiprus ir gūsingas. Poniente yra vakarų vėjas: vėsesnis ir pastovesnis, Tarifos paplūdimiuose dažniausiai pučia įstrižai į krantą."
+        },
+        {
+          "question": "Kuri Kanarų sala geriausia kaitavimui?",
+          "answer": "Didžiausias pasirinkimas Fuerteventūroje, nuo Sotavento lagūnos iki rifų šiaurėje. Tenerifėje yra El Médano, Lansarotėje – Famara bangos, o Gran Kanarijoje pučia stipriausias vėjas, prie [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

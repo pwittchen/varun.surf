@@ -1,0 +1,109 @@
+{
+  "title": "Los 10 mejores spots de kitesurf de Europa",
+  "description": "Diez spots de kitesurf en Europa que merecen el viaje, de las lagunas de Sicilia a las olas de Cold Hawaii: mejor viento, temporada, nivel, peligros y viento en directo.",
+  "imageAlt": "La laguna de Lo Stagnone, en Sicilia, uno de los mejores spots de agua plana de Europa",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Los mejores spots de kitesurf de Europa son **Tarifa**, por su viento fuerte todo el año; **Lo Stagnone** y **Punta Trettu**, por el agua plana; **Sotavento**, para una escapada de invierno con alisios; y **Klitmøller** y **Guincho**, por las olas. Si estás empezando, lo mejor es una laguna poco profunda; los spots de olas pueden esperar."
+    },
+    {
+      "type": "text",
+      "text": "Hemos elegido diez spots muy distintos entre sí: distinta agua, distintos regímenes de viento, distintos meses. El viento que ves abajo es en directo, así que esta página también te sirve para saber dónde sopla hoy."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Agua plana y lagunas" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Una laguna enorme y poco profunda cerca de Marsala, en el oeste de Sicilia. El agua es lo bastante plana para aprender los primeros trucos, y cubre tan poco que puedes volver andando cuando no salen. Por eso acaban aquí tantas escuelas y tantos riders de freestyle. La temporada es de las más largas del Mediterráneo."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "La respuesta de Cerdeña a Lo Stagnone, en el suroeste de la isla. El mistral hace casi todo el trabajo y la laguna sigue plana incluso cuando sopla con ganas. Una apuesta segura para tu primer viaje de kite."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "La laguna de Curlandia, en Lituania, es mucho menos conocida que las lagunas del sur, y ahí está parte de su encanto. Agua plana, un camping junto al spot y muy buen ambiente. Fuera de julio y agosto, llévate un neopreno más grueso."
+    },
+    { "type": "heading", "text": "Viento fuerte y constante" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa está en el punto más angosto del estrecho de Gibraltar, que encajona tanto el Levante, del este, como el Poniente, del oeste. Valdevaqueros funciona con los dos. En verano se llena y el Levante puede ser brutal, así que mira las rachas antes de salir. Tienes más playas en nuestra [guía de España](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Alisios, agua templada y una laguna de marea tan ancha como la propia playa. Con la marea adecuada, los principiantes tienen agua plana por la rodilla mientras los experimentados navegan fuera. Aquí el viento suele ser offshore, así que no te alejes más de lo que puedas volver con seguridad."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "La casa de la Tramontana, un viento frío del norte que puede soplar durante días sin parar. En pocos minutos de coche puedes elegir entre lagunas y mar abierto. Los días más fuertes es un sitio para riders con experiencia y cometas pequeñas."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Una lengua de arena en el extremo sur de Rodas, con agua plana a un lado y olas al otro. El Meltemi sopla todo el verano, justo cuando buena parte del Mediterráneo está en calma."
+    },
+    { "type": "heading", "text": "Olas" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "El corazón de Cold Hawaii, en la costa danesa del mar del Norte. Las olas son de primer nivel mundial, el agua está fría y las corrientes van en serio. Si te parece demasiado, Dinamarca también tiene el tranquilo fiordo de Ringkøbing, en torno a [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Una playa atlántica salvaje a media hora de Lisboa, movida por la Nortada del verano. Olas grandes, una orillera potente y rachas fuertes: espectacular, y solo para riders avanzados."
+    },
+    { "type": "heading", "text": "Interior" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "La prueba de que no hace falta mar. El lago Neusiedl, a una hora de Viena, es tan poco profundo que se hace pie casi en todas partes, y el viento del noroeste lo cruza sin obstáculos. La primera parada natural para los riders de Europa Central."
+    },
+    { "type": "heading", "text": "Comparativa" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Cuándo ir" },
+    {
+      "type": "list",
+      "items": [
+        "**Primavera (marzo a mayo):** Sicilia, Cerdeña y el sur de Francia. Viento constante, menos gente, agua fresca.",
+        "**Verano (junio a agosto):** Rodas, Fuerteventura, Portugal y el Báltico.",
+        "**Otoño (septiembre a noviembre):** Sicilia otra vez, Tarifa cuando ya se ha ido la gente y Dinamarca para las olas.",
+        "**Invierno (diciembre a febrero):** Canarias y Tarifa. En el resto necesitas un neopreno grueso y paciencia."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Antes de hacer la maleta, mira qué medida necesitas en nuestra [guía de tamaños de cometa](/article/what-size-kite-do-i-need). El mismo rider puede necesitar 12 m² en Sicilia y 7 m² en Tarifa."
+    },
+    { "type": "heading", "text": "Preguntas frecuentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "¿Cuál es el mejor sitio de Europa para aprender kitesurf?",
+          "answer": "Una laguna plana y poco profunda con escuelas en el propio spot. Lo Stagnone, en Sicilia, y Punta Trettu, en Cerdeña, son los clásicos; en Europa Central, la laguna de [Jastarnia](/spot/jastarnia), en Polonia, o Podersdorf, en Austria."
+        },
+        {
+          "question": "¿Dónde se puede hacer kitesurf en Europa en invierno?",
+          "answer": "En Canarias, sobre todo en Fuerteventura y Tenerife, donde el mar se mantiene en torno a los 18 a 20°C. Tarifa también funciona todo el año, pero es más fría y menos previsible."
+        },
+        {
+          "question": "¿Cuál es el spot con más viento de Europa?",
+          "answer": "Tarifa y la costa de Leucate son conocidas por tener el mayor número de días de viento. En verano, el Meltemi en Prasonisi y los alisios en Fuerteventura son igual de fiables."
+        },
+        {
+          "question": "¿Cuánto viento hace falta para hacer kitesurf?",
+          "answer": "Con un twin tip, la mayoría empieza a navegar con unos 12 nudos. El rango cómodo va de 15 a 25 nudos. Por debajo de 12 nudos necesitas un foil o una cometa muy grande."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Gdzie na kitesurfing zimą: 9 spotów od grudnia do marca",
+  "description": "Gdzie pływać na kajcie od grudnia do marca: Egipt, Dakhla, Wyspy Zielonego Przylądka, Teneryfa, Kapsztad, Zanzibar, Wietnam i Karaiby. Wiatr, temperatura wody i prognoza na żywo.",
+  "imageAlt": "Latawce nad plażą i palmami w El Gounie w Egipcie",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Zimą najpewniej wieje w **Kapsztadzie** i na wyspie **Sal** na Wyspach Zielonego Przylądka. W obu miejscach od grudnia do marca trwa środek sezonu. Po ciepłą i płaską wodę leć do **Dakhli**, na **Zanzibar** albo do **El Gouny**, a na krótki wyjazd z Europy wybierz **Teneryfę**."
+    },
+    {
+      "type": "text",
+      "text": "Każdy z dziewięciu spotów poniżej jest wart zimowego wyjazdu, ale każdy pasuje komuś innemu. Zacznij od rankingu, który pokazuje, gdzie wieje dziś, a potem przeczytaj, jak jest na miejscu."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Najbliżej Europy" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Prosty wybór na tydzień w słońcu: płytka laguna, ciepła woda i szkoły na każdym kroku. Zimą wieje tu słabiej niż w reszcie roku, więc zabierz największy latawiec i licz się z dniami bez wiatru."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Najłatwiejszy zimowy wyjazd z Europy: bez wizy i z wieloma lotami. Pasat jest najmocniejszy latem, a zimą wieje z przerwami. W zatoce są fale i skały po zawietrznej, więc to miejsce dla osób, które pewnie ostrzą pod wiatr."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Ogromna płaska laguna między pustynią a Atlantykiem, z kempami nad samą wodą. Wieje przez cały rok, a po stronie oceanu są fale, więc grupa o różnym poziomie nie będzie się nudzić. Wieczory są chłodne, weź coś ciepłego."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Zima to tutaj szczyt sezonu. Pasat wieje równo od listopada do maja, woda jest ciepła, a w okolicy są porządne fale. Lepsze miejsce dla pewnych siebie niż na pierwszy kurs."
+    },
+    { "type": "heading", "text": "Południe Afryki i Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Zimowa stolica wiatru. Cape Doctor regularnie przekracza po południu 25 węzłów, a w tle masz Górę Stołową. Woda jest zimna, więc weź porządną piankę i małe latawce."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Półtorej godziny na północ od Kapsztadu, z tym samym wiatrem, ale znacznie bardziej płaską i cieplejszą wodą. Dobra baza do nauki i freestyle'u, o ile pamiętasz o prądach pływowych."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Turkusowa laguna za rafą i woda ciepła jak w wannie. Zimowy wiatr, Kaskazi, jest łagodny, więc to miejsce na duży latawiec i spokojne pływanie. Wszystko zależy tu od pływów: sprawdź tabele, zanim zaplanujesz dzień."
+    },
+    { "type": "heading", "text": "Dalej od domu" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Monsun północno-wschodni wieje od listopada do kwietnia, najmocniej wtedy, gdy w Europie jest najciemniej. Rano jest spokojnie, wiatr wstaje koło południa. Nastaw się na czop, fale i przybój przy brzegu."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Kitesurfingowa stolica Karaibów. Zimą pasat wspiera popołudniowa termika: w zatoce jest czop, a na rafie fale. Szkół jest dużo, a gdy wiatr siada, jest co robić na lądzie."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Jak wybrać" },
+    {
+      "type": "list",
+      "items": [
+        "**Chcesz się uczyć:** El Gouna, Langebaan albo Dakhla. Płytka, płaska woda i dużo szkół.",
+        "**Chcesz mocnego wiatru:** najpierw Kapsztad, potem Sal.",
+        "**Chcesz fal:** Sal, Kapsztad albo Cabarete.",
+        "**Masz tylko tydzień:** Teneryfa, El Gouna albo Dakhla. Długi lot opłaca się dopiero na dwa tygodnie.",
+        "**Chcesz pływać bez pianki:** Zanzibar, Mui Ne albo Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nie wiesz, które latawce spakować? Sprawdź, ile zwykle wieje na miejscu, i użyj [poradnika z kalkulatorem rozmiaru](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie najlepiej wieje na kitesurfing w styczniu?",
+          "answer": "W Kapsztadzie i na wyspie Sal na Wyspach Zielonego Przylądka. W obu miejscach trwa wtedy środek wietrznego sezonu, a w Kapsztadzie wieje mocniej."
+        },
+        {
+          "question": "Gdzie pływać zimą bez długiego lotu z Europy?",
+          "answer": "Na Teneryfie, w El Gounie w Egipcie i w Dakhli w Maroku. Zimą wiatr jest tam mniej pewny niż latem, więc przed wyjazdem last minute sprawdź prognozę."
+        },
+        {
+          "question": "Czy zimą w Egipcie wieje?",
+          "answer": "Często, ale mniej pewnie niż od marca do października. Nad Morzem Czerwonym nastaw się na słabszy wiatr i kilka dni ciszy. Weź duży latawiec."
+        },
+        {
+          "question": "Czy zimą można pływać na kajcie w Europie?",
+          "answer": "Tak, na Bałtyku, Morzu Północnym albo w [Tarifie](/spot/tarifa-valdevaqueros), w piance 5/4 lub 6/5 mm. Sztormy przynoszą mocny i szarpany wiatr, więc to sezon dla doświadczonych. Zobacz [najlepsze spoty w Europie](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

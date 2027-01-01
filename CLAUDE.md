@@ -52,7 +52,8 @@ Spring Boot Backend API (/api/v1/*)
     ├─→ /api/v1/metrics (application metrics)
     ├─→ /api/v1/health (health check)
     ├─→ /api/v1/session (hands out the SESSION cookie the rest of the API needs)
-    └─→ /llms/*.md (LLM-friendly Markdown for spots, countries and wind)
+    ├─→ /api/v1/articles/{slug}/spots (live data of the spots an article shows)
+    └─→ /llms/*.md (LLM-friendly Markdown for spots, countries, wind and articles)
     ↓
 AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
     ├─→ ForecastService → Windguru micro API (GFS & IFS models)
@@ -295,6 +296,12 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
    - The page is told its spot's id in `<meta name="spot-id">`, which `getSpotIdFromUrl`
      (`routing.js`) reads, since the API is asked by id
 
+    - `ArticlesController` serves the articles: `GET /articles` (the list) and `GET /article/{slug}` in English and
+      `/{language}/articles`, `/{language}/article/{slug}` in the others, rendered by `ArticleRenderer` into the
+      `articles.html` template, `/llms/articles.md`, `/llms/articles/{slug}.md?language=<code>`, and
+      `GET /api/v1/articles/{slug}/spots` (live data of an article's spots, caches only).
+      The MCP tools `list_articles` and `get_article` (`ArticleMcpTools`) return the same Markdown
+
 14. **McpToolService** (`service/mcp/McpToolService.java`, `config/McpConfig.java`)
    - Exposes the spot data as MCP tools: `list_spots`, `get_spot`, `get_wind_forecast`,
      `find_spot_by_name`, `find_windy_spots`, `list_countries`, `get_spots_by_country`,
@@ -377,6 +384,12 @@ AggregatorService (core orchestrator with Java 25 StructuredTaskScope)
 - `en.json` and `pl.json` also hold the optional `llmComment`
 - Loaded on startup by `SpotInfoTranslations`; `JsonSpotsDataProvider` puts the English and Polish ones
   into each `Spot` as `spotInfo` / `spotInfoPL`, so the API carries them. A changed English text needs all of them changed too
+
+### articles/
+- Location: `src/main/resources/articles/` - `index.json`, `<language>/<slug>.json` and `labels/<language>.json`,
+  loaded on startup by `ArticlesDataProvider`. Pictures come from `src/frontend/images/`
+- How to add one and every block type: `docs/ARTICLES.md`. Every article is required in all 18 languages
+  (`ArticlesDataProviderTest`)
 
 ### External APIs
 - **micro.windguru.cz**: Text-based forecast exports (parsed with regex)
@@ -628,6 +641,8 @@ src/main/java/com/github/pwittchen/varun/
 - [x] MCP page (/mcp, "MCP" in the sidebar) with the MCP endpoint, install command, JSON config
       and llms.txt; /tools redirects to it
 - [x] CLI page (/cli, "CLI" in the sidebar) with the CLI install command and examples
+- [x] Articles (/articles, "Articles" in the sidebar) in every language, each at its own address, rendered on the
+      server with live wind, maps and the calculator built in; stored as JSON, see docs/ARTICLES.md
 - [x] Privacy policy page (/privacy) covering the website and the Android app,
       linked from the info modal, the app's About screen and the Play listing
 - [x] Short link /android redirecting to the app's Google Play listing (`WebConfig`)
@@ -676,7 +691,7 @@ src/main/java/com/github/pwittchen/varun/
       /api/v1/status the first time the modal opens)
 - [x] Sidebar navigation shared by every page, with a mobile drawer
 - [x] Command palette (Ctrl/Cmd+K) on every page with the sidebar: spots, countries
-      and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O" for the views
+      and commands (`common/commandPalette.js`), plus "G then S/G/L/M/O/A" for the views
       and J/K, Enter and F to walk, open and star spots on the main page
 - [x] View switch and filter chips in the main page header (desktop); theme and
       language in a settings menu at the bottom of the sidebar
@@ -957,6 +972,7 @@ For comprehensive project documentation, refer to these additional files:
 
 - **README.md**: User-facing project description, feature list, build instructions, deployment guide, and CI/CD setup
 - **docs/BACKEND.md**: Detailed backend architecture with ASCII diagrams, system flow visualization, data model specifications, caching strategy, concurrency patterns, and API endpoint reference
+- **docs/ARTICLES.md**: How to add an article, its block types and what they show
 - **docs/FRONTEND.md**: Complete frontend architecture documentation including component structure, routing strategy, state management, styling patterns, i18n implementation, performance optimizations, and build process
 - **AGENTS.md**: AI coding assistant context with detailed technical specifications, development guidelines, and implementation notes (alternative to this file for different AI tools)
 

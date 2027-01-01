@@ -1,0 +1,83 @@
+{
+  "title": "Quelle taille d'aile de kitesurf choisir ? Guide et calculateur",
+  "description": "Comment choisir la taille de ton aile de kite selon ton poids, le vent et ton niveau : une formule simple, un tableau en nœuds, un calculateur et les erreurs courantes.",
+  "imageAlt": "Ailes étalées sur Kite Beach à Sal, au Cap-Vert",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Un rider intermédiaire de 75 kg a besoin d'environ **12 m² pour 15 nœuds**, **9 m² pour 20 nœuds** et **7 m² à partir de 25 nœuds**. Pour tout autre poids, multiplie ton poids en kilos par 2,5 et divise le résultat par la vitesse du vent en nœuds."
+    },
+    { "type": "heading", "text": "Calcule ta taille" },
+    {
+      "type": "text",
+      "text": "Bouge les curseurs. Le résultat utilise la même formule, arrondie aux tailles qu'on trouve vraiment dans le commerce."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Tailles d'aile selon le vent et le poids" },
+    {
+      "type": "text",
+      "text": "Pour un rider intermédiaire sur eau plate en twin-tip :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 nœuds :** 12 m² pour 60 kg, 15 m² pour 75 kg, 17 m² pour 90 kg",
+        "**15 nœuds :** 10 m² pour 60 kg, 12 m² pour 75 kg, 15 m² pour 90 kg",
+        "**20 nœuds :** 7 m² pour 60 kg, 9 m² pour 75 kg, 12 m² pour 90 kg",
+        "**25 nœuds :** 7 m² pour 60 kg et 75 kg, 9 m² pour 90 kg",
+        "**30 nœuds et plus :** 7 m² ou moins, et seulement pour les riders expérimentés"
+      ]
+    },
+    { "type": "heading", "text": "Ce qui change la réponse" },
+    {
+      "type": "list",
+      "items": [
+        "**Les rafales.** Choisis ta taille en fonction des rafales, pas de la moyenne. Si les prévisions annoncent 16 nœuds avec des rafales à 26, prends l'aile la plus petite.",
+        "**Les vagues.** Tu profites de la puissance de la vague, donc descends d'une taille.",
+        "**La planche.** Une planche plus grande démarre avec moins de vent. En foil, tu peux prendre une aile plus petite de plusieurs tailles.",
+        "**Le niveau.** Un débutant a besoin d'assez de traction pour se lever sur la planche, mais il doit apprendre dans un vent modéré, pas avec une grande aile dans du vent fort.",
+        "**La température.** L'air froid est plus dense : à vitesse de vent égale, ça tire plus fort en hiver qu'en été."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tu hésites entre deux tailles ? Prends la plus petite. Sous-toilé, on s'ennuie ; surtoilé, on se met en danger."
+    },
+    { "type": "heading", "text": "Combien d'ailes avoir" },
+    {
+      "type": "text",
+      "text": "Pour la plupart des riders, deux ailes suffisent : 9 et 12 m² autour de 75 kg, une taille au-dessus ou en dessous si tu es plus lourd ou plus léger. Elles couvrent à peu près de 13 à 28 nœuds. Une troisième n'a de sens que si tu sais ce qui te manque : une 7 m² pour des endroits comme [Tarifa](/spot/tarifa-valdevaqueros), ou une 15 à 17 m² pour le petit temps d'été, par exemple sur la [presqu'île de Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Teste sur un vrai spot" },
+    {
+      "type": "text",
+      "text": "Voici le vent actuel et celui des prochains jours sur quatre spots très différents. Choisis-en un, lis le chiffre et essaie-le dans le calculateur ci-dessus."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Quelle taille d'aile acheter en premier quand on débute ?",
+          "answer": "Pour un rider d'environ 75 kg, en général une 12 m², ou une 10 m² autour de 60 kg. Termine d'abord ton stage : tu sauras dans quel vent tu navigues et l'école t'aidera à choisir."
+        },
+        {
+          "question": "Est-ce que 12 nœuds suffisent pour faire du kitesurf ?",
+          "answer": "Oui, avec une grande aile, environ 15 m² pour un rider de 75 kg, et de préférence une planche plus grande. En dessous, le foil est la seule option raisonnable."
+        },
+        {
+          "question": "Quelle taille d'aile pour 20 nœuds ?",
+          "answer": "Environ 7 m² pour 60 kg, 9 m² pour 75 kg et 12 m² pour 90 kg, pour un rider intermédiaire sur eau plate. Si ça rafale fort, descends d'une taille."
+        },
+        {
+          "question": "Comment convertir des nœuds en mètres par seconde ?",
+          "answer": "Divise les nœuds par deux. 20 nœuds font environ 10 m/s, soit 37 km/h."
+        }
+      ]
+    }
+  ]
+}

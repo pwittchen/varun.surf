@@ -1,0 +1,123 @@
+{
+  "title": "Kuidas lugeda tuuleprognoosi lohesurfi jaoks",
+  "description": "Kuidas enne lohesurfi tuuleprognoosi lugeda: sõlmed, puhangud, tuule suund, ilmamudelid ja tuul reaalajas. Lisaks kontrollnimekiri ja päris prognoosid harjutamiseks.",
+  "imageAlt": "Lained ja lohed tugevas tuules Łebas Poolas",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Vaata nelja asja, just selles järjekorras: **tuule kiirus** (enamikule sobib 12 kuni 25 sõlme), **puhangud** (mida lähemal keskmisele, seda parem), **suund** (side-onshore on parim, offshore on ohtlik) ja **tunnid**, mil tuul püsib. Vahetult enne minekut võrdle prognoosi reaalajas mõõdetud tuulega."
+    },
+    { "type": "heading", "text": "Tuule kiirus: mida sõlmed tähendavad" },
+    {
+      "type": "text",
+      "text": "Lohesurfi prognoosides antakse tuul sõlmedes. Üks sõlm on umbes pool meetrit sekundis ehk 1,85 km/h. Keskmisele 75 kg kaaluvale sõitjale:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Alla 8 sõlme:** keegi ei sõida.",
+        "**8 kuni 11 sõlme:** ainult foil.",
+        "**12 kuni 14 sõlme:** suur lohe, 12 kuni 17 m².",
+        "**15 kuni 18 sõlme:** keskmine lohe, 11 kuni 12 m².",
+        "**19 kuni 25 sõlme:** väike lohe, 9 kuni 10 m².",
+        "**Üle 28 sõlme:** 5 kuni 7 m², ainult kogenud sõitjatele."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Täpne suurus sõltub sinu kaalust ja tasemest. Selle saad välja arvutada [lohe suuruse juhendis](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Puhangud: number, mida kiputakse eirama" },
+    {
+      "type": "text",
+      "text": "Prognoos näitab keskmist tuult ja puhanguid. Kui seal on 16 sõlme ja puhangud kuni 19, on tuul ühtlane ja sõit puhas nauding. Kui seal on 16 ja puhangud kuni 28, hakkab lohe sind sakutama. Rusikareegel: ole ettevaatlik, kui puhangud ületavad keskmist rohkem kui poole võrra, ja vali lohe puhangute järgi."
+    },
+    { "type": "heading", "text": "Suund: number, mis hoiab sind ohutuna" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** kaldu ranna poole. Parim ja kõige ohutum.",
+        "**Sideshore:** piki randa. Hea, aga pead oskama kõrgust hoida.",
+        "**Onshore:** otse randa. Kaldast on raske eemale saada ja eksimiseks on vähe ruumi.",
+        "**Offshore ehk maatuul:** maalt vee poole. Kui midagi puruneb, triivid kaldast eemale. Ära sõida ilma päästepaadita."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Prognoos näitab suunda, **kust** tuul puhub: W tähendab läänest. Sama läänetuul on ühes rannas ideaalne ja teises ohtlik, nii et vaata alati, millised suunad sinu spotile sobivad."
+    },
+    {
+      "type": "tip",
+      "text": "Jäta oma koduspoti head suunad pähe. Enamik asjatuid sõite tuleb valest suunast, mitte nõrgast tuulest."
+    },
+    { "type": "heading", "text": "Ilmamudelid: miks kaks äppi näitavad erinevat tuult" },
+    {
+      "type": "text",
+      "text": "Prognoosi koostab arvutimudel. Globaalsed mudelid, nagu **GFS** ja **IFS**, näevad suurt pilti ja sobivad mitmeks päevaks ette. Piirkondlikel mudelitel, nagu **ICON**, **AROME** või **ICM**, on tihedam võrgustik ja need näevad rannikut, künkaid ja termilist tuult paremini, aga ainult järgmise kahe kuni viie päeva jaoks."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Kui mudelid näitavad sama,** võid prognoosi rohkem usaldada.",
+        "**Kui need lahknevad,** oota järgmist uuendust ja ära võta veel vaba päeva.",
+        "**Kuni 2 päeva ette** on prognoos tavaliselt hea, **3 kuni 5 päeva** näitab suundumust ja **üle nädala** on see ainult vihje."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Saidil varun.surf saad mudelit vahetada iga spoti lehel, näiteks [Jastarnias](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Harjuta päris prognoosidega" },
+    {
+      "type": "text",
+      "text": "Siin on viis väga erineva tuulega spotti. Vaata, kus praegu puhub, vali siis 24 tundi ja 3 päeva ning jälgi, kuidas järjestus muutub."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Nüüd liiguta kaardil liugurit ja vaata, kuidas tuul tund-tunnilt muutub."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Tuul reaalajas: viimane kontroll" },
+    {
+      "type": "text",
+      "text": "Prognoos on ennustus, ilmajaam näitab, mis päriselt toimub. Vaata seda tund enne minekut ja uuesti spotis. Termiline tuul on sageli tugevam, kui mudel näitab, ja metsa või künka taga on tuul nõrgem."
+    },
+    { "type": "heading", "text": "Kontrollnimekiri enne minekut" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Kas keskmine tuul sobib sinu lohedele?",
+        "Kas puhangud on mõistlikud?",
+        "Kas suund sobib sellele spotile?",
+        "Kas tuul püsib vähemalt kaks-kolm tundi ja valges?",
+        "Kas vähemalt kaks mudelit näitavad sama?",
+        "Kas prognoosis on vihma või äikest? Äikesega ei sõideta.",
+        "Kas ilmajaam kinnitab seda reaalajas?"
+      ]
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Milline tuule kiirus sobib lohesurfiks?",
+          "answer": "Enamikule 12 kuni 25 sõlme. Algajale on parim ühtlane tuul, 12 kuni 18 sõlme."
+        },
+        {
+          "question": "Mitu päeva ette saab tuuleprognoosi usaldada?",
+          "answer": "Sõidu plaanimiseks umbes kaks päeva. Kolm kuni viis päeva ette võta seda kui suundumust ja kõike, mis on üle nädala, kui vihjet."
+        },
+        {
+          "question": "Milline ilmamudel on lohesurfiks parim?",
+          "answer": "Üht parimat ei ole. Järgmise kahe päeva kohta on piirkondlik mudel ranniku lähedal tavaliselt täpsem, pikemaks ajaks vali IFS või GFS. Kõige parem on võrrelda kahte."
+        },
+        {
+          "question": "Kas maatuulega saab lohesurfata?",
+          "answer": "Ilma päästepaadita mitte. Maatuul lükkab sind kaldast eemale ja kalda lähedal on see puhanguline."
+        }
+      ]
+    }
+  ]
+}

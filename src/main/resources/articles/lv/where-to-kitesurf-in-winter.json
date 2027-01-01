@@ -1,0 +1,104 @@
+{
+  "title": "Kur kaitot ziemā: 9 spoti no decembra līdz martam",
+  "description": "Kur kaitot no decembra līdz martam: Ēģipte, Dakhla, Kaboverde, Tenerife, Keiptauna, Zanzibāra, Vjetnama un Karību jūra. Vējš, ūdens temperatūra un prognozes.",
+  "imageAlt": "Kaiti virs pludmales un palmām El Gouna, Ēģiptē",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Visuzticamākais ziemas vējš ir **Keiptaunā** un **Sal** salā Kaboverdē: abās vietās no decembra līdz martam ir pats sezonas vidus. Ja gribi siltu un gludu ūdeni, izvēlies **Dakhla**, **Zanzibāru** vai **El Gouna**, bet īsam braucienam no Eiropas – **Tenerifi**."
+    },
+    {
+      "type": "text",
+      "text": "Visi deviņi spoti zemāk ir ziemas ceļojuma vērti, tikai dažādiem braucējiem. Sāc ar vējaināko spotu sarakstu, kas rāda, kur pūš šodien, un tad izlasi, kāda ir katra vieta."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Vistuvāk Eiropai" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Vienkārša izvēle nedēļai saulē: sekla lagūna, silts ūdens un skola uz katra stūra. Ziemā te ir mierīgāk nekā pārējā gadā, tāpēc ņem līdzi savu lielāko kaitu un rēķinies ar dažām dienām bez vēja."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Eiropietim vienkāršākais ziemas ceļojums: vīzu nevajag, un lidojumu ir daudz. Pasāts visstiprākais ir vasarā, bet ziemā tas pūš ar pārtraukumiem. Līcī ir viļņi un pa vējam klintis, tāpēc vieta der tiem, kas jau prot braukt pret vēju."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Milzīga, gluda lagūna starp tuksnesi un Atlantijas okeānu ar nometnēm pie paša ūdens. Vējš pūš visu gadu, un okeāna pusē ir viļņi, tāpēc dažāda līmeņa kompānijai garlaicīgi nebūs. Vakari ir vēsi, paņem līdzi kaut ko siltu."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Ziema te ir pati sezona. No novembra līdz maijam pasāts ir vienmērīgs, ūdens ir silts, un netālu ir nopietni viļņi. Vairāk piemērota pārliecinātiem braucējiem nekā pirmajam kursam."
+    },
+    { "type": "heading", "text": "Āfrikas dienvidi un Zanzibāra" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Ziemas vēja galvaspilsēta. Pēcpusdienās Cape Doctor regulāri pūš stiprāk par 25 mezgliem, un fonā ir Galda kalns. Ūdens ir auksts, tāpēc ņem līdzi kārtīgu hidrotērpu un savus mazos kaitus."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Pusotras stundas brauciena attālumā uz ziemeļiem no Keiptaunas: tas pats vējš, bet daudz gludāks un siltāks ūdens. Laba bāze, kur mācīties un braukt frīstailu, ja vien respektē paisuma un bēguma straumi."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Tirkīza krāsas lagūna aiz rifa un ūdens, silts kā vannā. Ziemas vējš, ko sauc par Kaskazi, ir maigs, tāpēc šī ir vieta lielam kaitam un nesteidzīgai braukšanai. Te viss atkarīgs no paisuma un bēguma: pirms plāno dienu, apskati tabulas."
+    },
+    { "type": "heading", "text": "Tālāk no Eiropas" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Ziemeļaustrumu musons te pūš no novembra līdz aprīlim un visstiprākais ir tieši tad, kad Eiropā ir vistumšākais. Rītos ir bezvējš, vējš pieņemas spēkā ap pusdienlaiku. Rēķinies ar īsiem vilnīšiem, lielākiem viļņiem un tādiem, kas lūst pašā krastā."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karību jūras kaitborda galvaspilsēta. Ziemā pasātam palīdz pēcpusdienas termika, līcī ir īsi vilnīši, bet uz rifa – viļņi. Skolu ir daudz, un, kad vējš norimst, netrūkst ko darīt."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kā izvēlēties" },
+    {
+      "type": "list",
+      "items": [
+        "**Gribi mācīties:** El Gouna, Langebaan vai Dakhla. Sekls, gluds ūdens un daudz skolu.",
+        "**Gribi stipru vēju:** vispirms Keiptauna, tad Sal.",
+        "**Gribi viļņus:** Sal, Keiptauna vai Cabarete.",
+        "**Tev ir tikai nedēļa:** Tenerife, El Gouna vai Dakhla. Garš lidojums atmaksājas tikai tad, ja tev ir divas nedēļas.",
+        "**Gribi braukt bez hidrotērpa:** Zanzibāra, Mui Ne vai Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nezini, kurus kaitus ņemt līdzi? Apskaties, kāds vējš spotā ir ierasts, un izmanto [kaita izmēra ceļvedi ar kalkulatoru](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur janvārī ir labākais vējš kaitbordam?",
+          "answer": "Keiptaunā un Sal salā Kaboverdē. Abās vietās ir pats vēja sezonas vidus, un stiprāks vējš ir Keiptaunā."
+        },
+        {
+          "question": "Kur var kaitot ziemā bez gara lidojuma no Eiropas?",
+          "answer": "Tenerifē, El Gouna spotā Ēģiptē un Dakhla lagūnā Marokā. Ziemā vējš tur nav tik drošs kā vasarā, tāpēc pirms pēdējā brīža ceļojuma rezervēšanas pārbaudi prognozi."
+        },
+        {
+          "question": "Vai Ēģiptē ziemā pūš vējš?",
+          "answer": "Bieži, bet ne tik uzticami kā no marta līdz oktobrim. Pie Sarkanās jūras rēķinies ar vājāku vēju un dažām bezvēja dienām un ņem līdzi lielu kaitu."
+        },
+        {
+          "question": "Vai Eiropā var kaitot ziemā?",
+          "answer": "Jā, Baltijas jūrā, Ziemeļjūrā vai [Tarifā](/spot/tarifa-valdevaqueros), ar 5/4 vai 6/5 mm hidrotērpu. Vētras atnes stipru un brāzmainu vēju, tāpēc šī sezona ir pieredzējušiem braucējiem. Apskati [labākos spotus Eiropā](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

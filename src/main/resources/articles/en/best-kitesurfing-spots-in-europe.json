@@ -1,0 +1,109 @@
+{
+  "title": "The 10 best kitesurfing spots in Europe",
+  "description": "Ten European kite spots worth the trip, from the flat lagoons of Sicily and Sardinia to the waves of Cold Hawaii: best wind, season, level and hazards, with live wind.",
+  "imageAlt": "Lo Stagnone lagoon in Sicily, one of the best flat-water kite spots in Europe",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best kitesurfing spots in Europe are **Tarifa** for strong wind all year, **Lo Stagnone** and **Punta Trettu** for flat water, **Sotavento** for a winter-proof trade wind trip, and **Klitmøller** and **Guincho** for waves. Beginners are best off in a shallow lagoon; the wave spots can wait."
+    },
+    {
+      "type": "text",
+      "text": "We picked ten spots that differ from one another: different water, different wind systems, different months. The wind below is live, so you can also use this page to see where it blows today."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Flat water and lagoons" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "A huge, shallow lagoon near Marsala in western Sicily. The water is flat enough to learn your first tricks on and shallow enough to walk back when they fail, which is why so many schools and freestyle riders end up here. The season is one of the longest in the Mediterranean."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardinia's answer to Lo Stagnone, in the south-west of the island. The Mistral does most of the work and the lagoon stays flat even when it blows hard. A safe choice for a first kite holiday."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "The Curonian Lagoon in Lithuania is far less known than the southern lagoons, and that is part of its charm. Flat water, a campsite by the spot and a relaxed crowd. Bring a thicker wetsuit outside July and August."
+    },
+    { "type": "heading", "text": "Strong, reliable wind" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa sits at the narrowest point of the Strait of Gibraltar, which squeezes both the easterly Levante and the westerly Poniente. Valdevaqueros works in both of them. In summer it is crowded and the Levante can be brutal, so check the gusts before you launch. More beaches are in our [guide to Spain](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Trade wind, warm water and a tidal lagoon as wide as the beach itself. At the right tide beginners get knee-deep flat water while the experienced ride outside. The wind here is often offshore, so never go out further than you can safely get back from."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Home of the Tramontane, a cold northerly that can blow for days on end. You choose between lagoons and the open sea within a few minutes' drive. On the strongest days this is a place for experienced riders with small kites."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "A sand spit at the southern tip of Rhodes with flat water on one side and waves on the other. The Meltemi blows through the summer, exactly when much of the Mediterranean is calm."
+    },
+    { "type": "heading", "text": "Waves" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "The heart of Cold Hawaii on the Danish North Sea coast. The waves are world class, the water is cold and the currents are serious. If that sounds like too much, Denmark also has the gentle Ringkøbing Fjord around [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "A wild Atlantic beach half an hour from Lisbon, powered by the summer Nortada. Big waves, a heavy shorebreak and strong gusts: spectacular, and only for advanced riders."
+    },
+    { "type": "heading", "text": "Inland" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Proof that you do not need a sea. Lake Neusiedl, an hour from Vienna, is so shallow that you can stand almost everywhere, and the north-westerly blows across it without obstacles. A natural first stop for riders from Central Europe."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "When to go" },
+    {
+      "type": "list",
+      "items": [
+        "**Spring (March to May):** Sicily, Sardinia and the south of France. Steady wind, fewer people, cool water.",
+        "**Summer (June to August):** Rhodes, Fuerteventura, Portugal and the Baltic.",
+        "**Autumn (September to November):** Sicily again, Tarifa after the crowds have left, and Denmark for waves.",
+        "**Winter (December to February):** the Canary Islands and Tarifa. Elsewhere you need a thick wetsuit and patience."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Before you pack, check what size you need with our [kite size guide](/article/what-size-kite-do-i-need). The same rider may need 12 m² in Sicily and 7 m² in Tarifa."
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "What is the best place in Europe to learn kitesurfing?",
+          "answer": "A shallow, flat lagoon with schools on site. Lo Stagnone in Sicily and Punta Trettu in Sardinia are the classic choices; in Central Europe it is the lagoon at [Jastarnia](/spot/jastarnia) in Poland or Podersdorf in Austria."
+        },
+        {
+          "question": "Where in Europe can you kitesurf in winter?",
+          "answer": "In the Canary Islands, above all on Fuerteventura and Tenerife, where the sea stays at around 18 to 20°C. Tarifa also works all year, but it is colder and less predictable."
+        },
+        {
+          "question": "Which spot in Europe is the windiest?",
+          "answer": "Tarifa and the coast around Leucate are known for the largest number of windy days. In summer the Meltemi at Prasonisi and the trade wind on Fuerteventura are just as dependable."
+        },
+        {
+          "question": "How much wind do you need for kitesurfing?",
+          "answer": "Most riders on a twin tip start at about 12 knots. The comfortable range is 15 to 25 knots. Below 12 knots you need a foil or a very large kite."
+        }
+      ]
+    }
+  ]
+}

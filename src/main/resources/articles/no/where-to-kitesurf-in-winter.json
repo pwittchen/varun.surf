@@ -1,0 +1,104 @@
+{
+  "title": "Hvor kan du kite om vinteren? 9 spotter fra desember til mars",
+  "description": "Her kan du kite fra desember til mars: Egypt, Dakhla, Kapp Verde, Tenerife, Cape Town, Zanzibar, Vietnam og Karibia, med vind, vanntemperatur og varsel live.",
+  "imageAlt": "Kiter over stranden og palmene i El Gouna i Egypt",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den mest pålitelige vintervinden finner du i **Cape Town** og på **Sal** på Kapp Verde. Begge er midt i sesongen fra desember til mars. Vil du ha varmt og flatt vann, drar du til **Dakhla**, **Zanzibar** eller **El Gouna**, og for en kort tur fra Europa velger du **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Alle de ni spottene nedenfor er verdt en vintertur, men de passer for ulike kitere. Start med rangeringen, som viser hvor det blåser i dag, og les så hvordan hvert sted er."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Nærmest Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Det enkle valget for en uke i sola: en grunn lagune, varmt vann og en skole på hvert hjørne. Vinteren er roligere her enn resten av året, så ta med den største kiten din og regn med noen dager uten vind."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Den enkleste vinterturen for europeere, uten visum og med mange fly. Passatvinden er sterkest om sommeren og kommer i perioder om vinteren. Bukta har bølger, og det ligger steiner nedvinds, så den passer for deg som allerede holder høyden."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "En enorm, flat lagune mellom ørkenen og Atlanterhavet, med leirer helt nede ved vannet. Det blåser hele året, og på havsiden er det bølger, så en gruppe med ulikt nivå kommer ikke til å kjede seg. Kveldene er kjølige, så pakk noe varmt."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Her er vinteren høysesong. Passatvinden er jevn fra november til mai, vannet er varmt, og det er skikkelige bølger i nærheten. Bedre for trygge kitere enn for det første kurset."
+    },
+    { "type": "heading", "text": "Det sørlige Afrika og Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Vinterens vindhovedstad. Cape Doctor blåser jevnlig over 25 knop om ettermiddagen, med Taffelberget i bakgrunnen. Vannet er kaldt, så ta med en skikkelig våtdrakt og de små kitene dine."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Halvannen time nord for Cape Town, med den samme vinden og mye flatere og varmere vann. En god base for læring og freestyle, så lenge du har respekt for tidevannsstrømmen."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "En turkis lagune bak et rev og vann så varmt som i et badekar. Vintervinden, som heter Kaskazi, er mild, så dette er stedet for en stor kite og avslappet kjøring. Alt her avhenger av tidevannet: Sjekk tabellene før du planlegger dagen."
+    },
+    { "type": "heading", "text": "Lenger unna" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Nordøstmonsunen blåser her fra november til april og er på topp akkurat når Europa er på det mørkeste. Morgenene er stille, og vinden kommer rundt midt på dagen. Regn med chop, bølger og shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibias kitehovedstad. Om vinteren får passatvinden hjelp av termikk om ettermiddagen, med chop inne i bukta og bølger på revet. Det er mange skoler og nok å finne på når vinden løyer."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Slik velger du" },
+    {
+      "type": "list",
+      "items": [
+        "**Du vil lære å kite:** El Gouna, Langebaan eller Dakhla. Grunt, flatt vann og mange skoler.",
+        "**Du vil ha sterk vind:** først Cape Town, så Sal.",
+        "**Du vil ha bølger:** Sal, Cape Town eller Cabarete.",
+        "**Du har bare en uke:** Tenerife, El Gouna eller Dakhla. Lange flyreiser lønner seg først når du har to uker.",
+        "**Du vil kite uten våtdrakt:** Zanzibar, Mui Ne eller Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Usikker på hvilke kiter du skal pakke? Sjekk den vanlige vinden på spoten og bruk [guiden til kitestørrelser med kalkulator](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor er det best vind for kiting i januar?",
+          "answer": "I Cape Town og på Sal på Kapp Verde. Begge er midt i vindsesongen, og av de to har Cape Town sterkest vind."
+        },
+        {
+          "question": "Hvor kan man kite om vinteren uten lang flytur fra Europa?",
+          "answer": "På Tenerife, i El Gouna i Egypt og i Dakhla i Marokko. Vinden er mindre sikker der om vinteren enn om sommeren, så sjekk varselet før du bestiller en tur i siste liten."
+        },
+        {
+          "question": "Blåser det i Egypt om vinteren?",
+          "answer": "Ofte, men mindre pålitelig enn fra mars til oktober. Ved Rødehavet må du regne med svakere vind og noen stille dager, så ta med en stor kite."
+        },
+        {
+          "question": "Kan man kite i Europa om vinteren?",
+          "answer": "Ja, i Østersjøen, i Nordsjøen eller i [Tarifa](/spot/tarifa-valdevaqueros), med våtdrakt på 5/4 eller 6/5 mm. Stormene gir sterk og kastete vind, så det er en sesong for erfarne kitere. Se [de beste spottene i Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

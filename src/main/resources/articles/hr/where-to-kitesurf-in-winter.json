@@ -1,0 +1,104 @@
+{
+  "title": "Gdje na kitesurfing zimi: 9 spotova od prosinca do ožujka",
+  "description": "Gdje kitati od prosinca do ožujka: Egipat, Dakhla, Zelenortska Republika, Tenerife, Cape Town, Zanzibar, Vijetnam i Karibi, uz vjetar, temperaturu mora i prognozu.",
+  "imageAlt": "Kiteovi iznad plaže i palmi u El Gouni, Egipat",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Zimi je vjetar najpouzdaniji u **Cape Townu** i na **Salu** u Zelenortskoj Republici: oba su od prosinca do ožujka usred sezone. Za toplu i ravnu vodu idi u **Dakhlu**, na **Zanzibar** ili u **El Gounu**, a za kratak put iz Europe odaberi **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Svih devet spotova u nastavku vrijedi zimskog puta, ali svaki za drukčijeg ridera. Kreni od ljestvice, koja pokazuje gdje puše danas, pa pročitaj kakvo je koje mjesto."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Najbliže Europi" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Lak izbor za tjedan dana na suncu: plitka laguna, topla voda i škola na svakom uglu. Zima je ovdje mirnija od ostatka godine, pa ponesi svoj najveći kite i računaj na pokoji dan bez vjetra."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Najjednostavniji zimski put za Europljane, bez vize i s puno letova. Pasat je najjači ljeti, a zimi puše s prekidima. U zaljevu ima valova, a niz vjetar i stijena, pa odgovara riderima koji već znaju voziti uz vjetar."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Golema ravna laguna između pustinje i Atlantika, s kampovima na samoj vodi. Puše cijele godine, a na oceanskoj strani ima valova, pa se ni ekipa različitih razina neće dosađivati. Večeri su svježe, ponesi nešto toplo."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Zima je ovdje glavna sezona. Pasat je postojan od studenoga do svibnja, voda je topla, a u blizini su ozbiljni valovi. Bolje za sigurne ridere nego za prvi tečaj."
+    },
+    { "type": "heading", "text": "Južna Afrika i Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Zimska prijestolnica vjetra. Cape Doctor poslijepodne redovito puše preko 25 čvorova, s planinom Table Mountain u pozadini. Voda je hladna, pa uzmi pravo neoprensko odijelo i ponesi male kiteove."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Sat i pol sjeverno od Cape Towna, s istim vjetrom i puno ravnijom i toplijom vodom. Dobra baza za učenje i freestyle, pod uvjetom da poštuješ plimnu struju."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Tirkizna laguna iza grebena i voda topla kao u kadi. Zimski vjetar, zvan Kaskazi, blag je, pa je ovo mjesto za velik kite i opuštenu vožnju. Ovdje sve ovisi o plimi i oseki: provjeri tablice prije nego što isplaniraš dan."
+    },
+    { "type": "heading", "text": "Dalje od Europe" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Sjeveroistočni monsun puše ovdje od studenoga do travnja, a najjači je baš kad je u Europi najmračnije. Jutra su mirna, vjetar se digne oko podneva. Očekuj chop, valove i shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Kite prijestolnica Kariba. Zimi pasatu poslijepodne pomaže termika, s chopom unutar zaljeva i valovima na grebenu. Škola ima mnogo, a ima se što raditi i kad vjetar stane."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kako odabrati" },
+    {
+      "type": "list",
+      "items": [
+        "**Želiš učiti:** El Gouna, Langebaan ili Dakhla. Plitka, ravna voda i puno škola.",
+        "**Želiš jak vjetar:** najprije Cape Town, zatim Sal.",
+        "**Želiš valove:** Sal, Cape Town ili Cabarete.",
+        "**Imaš samo tjedan dana:** Tenerife, El Gouna ili Dakhla. Dugi letovi isplate se tek uz dva tjedna.",
+        "**Želiš voziti bez neoprena:** Zanzibar, Mui Ne ili Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ne znaš koje kiteove spakirati? Provjeri kakav je vjetar na spotu uobičajen i posluži se našim [vodičem za veličinu kitea s kalkulatorom](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje je najbolji vjetar za kitesurfing u siječnju?",
+          "answer": "U Cape Townu i na Salu u Zelenortskoj Republici. Oba su usred vjetrovite sezone, a u Cape Townu puše jače."
+        },
+        {
+          "question": "Gdje se može kitati zimi bez dugog leta iz Europe?",
+          "answer": "Na Tenerifeu, u El Gouni u Egiptu i u Dakhli u Maroku. Vjetar je ondje zimi manje siguran nego ljeti, pa provjeri prognozu prije nego što rezerviraš put u zadnji čas."
+        },
+        {
+          "question": "Puše li u Egiptu zimi?",
+          "answer": "Često, ali manje pouzdano nego od ožujka do listopada. Na Crvenom moru očekuj slabiji vjetar i pokoji dan bonace te ponesi velik kite."
+        },
+        {
+          "question": "Može li se zimi kitati u Europi?",
+          "answer": "Može, na Baltiku, na Sjevernom moru ili u [Tarifi](/spot/tarifa-valdevaqueros), u neoprenskom odijelu od 5/4 ili 6/5 mm. Oluje donose jak i mahovit vjetar, pa je to sezona za iskusne ridere. Pogledaj [najbolje spotove u Europi](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

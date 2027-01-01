@@ -1,0 +1,123 @@
+{
+  "title": "Kaip skaityti vėjo prognozę kaitavimui",
+  "description": "Kaip skaityti vėjo prognozę prieš kaituojant: mazgai, gūsiai, vėjo kryptis, prognozių modeliai ir vėjas gyvai, su kontroliniu sąrašu ir tikromis prognozėmis.",
+  "imageAlt": "Bangos ir aitvarai pučiant stipriam vėjui Łeboje, Lenkijoje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Žiūrėk į keturis dalykus, būtent tokia tvarka: **vėjo greitį** (daugumai tinka nuo 12 iki 25 mazgų), **gūsius** (kuo arčiau vidurkio, tuo geriau), **kryptį** (side-onshore geriausia, offshore pavojinga) ir kiek **valandų** pūs. Tada prieš pat išvažiuodamas palygink prognozę su vėju gyvai."
+    },
+    { "type": "heading", "text": "Vėjo greitis: ką reiškia mazgai" },
+    {
+      "type": "text",
+      "text": "Kaitavimo prognozėse vėjas nurodomas mazgais. Vienas mazgas yra maždaug pusė metro per sekundę, arba 1,85 km/h. Vidutiniam kaiteriui, sveriančiam 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mažiau nei 8 mazgai:** niekas neplaukioja.",
+        "**8–11 mazgų:** tik su foilu.",
+        "**12–14 mazgų:** didelis aitvaras, 12–17 m².",
+        "**15–18 mazgų:** vidutinis aitvaras, 11–12 m².",
+        "**19–25 mazgai:** mažas aitvaras, 9–10 m².",
+        "**Daugiau nei 28 mazgai:** 5–7 m², tik patyrusiems."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tikslus dydis priklauso nuo tavo svorio ir lygio. Apskaičiuoti jį gali [aitvaro dydžio gide](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Gūsiai: skaičius, kurį daug kas praleidžia" },
+    {
+      "type": "text",
+      "text": "Prognozė rodo vidutinį vėją ir gūsius. Jei joje 16 mazgų, o gūsiai iki 19, vėjas pastovus ir plaukioti vienas malonumas. Jei 16, o gūsiai iki 28, aitvaras tave tampys. Paprasta taisyklė: būk atsargus, kai gūsiai viršija vidurkį daugiau nei per pusę, ir aitvarą rinkis pagal gūsius."
+    },
+    { "type": "heading", "text": "Kryptis: skaičius, kuris saugo tave" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** įstrižai į krantą. Geriausia ir saugiausia.",
+        "**Sideshore:** išilgai kranto. Gerai, bet turi mokėti plaukti prieš vėją.",
+        "**Onshore:** tiesiai į krantą. Sunku nuo jo atsitraukti, o klaidoms vietos mažai.",
+        "**Offshore:** nuo kranto į vandenį. Jei kas nors sulūš, tave neš tolyn nuo kranto. Neplaukiok be gelbėjimo katerio."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Prognozė rodo, **iš kur** pučia vėjas: W reiškia iš vakarų. Tas pats vakarų vėjas viename paplūdimyje puikus, o kitame pavojingas, todėl visada pasitikrink, kokios kryptys nurodytos tavo spotui."
+    },
+    {
+      "type": "tip",
+      "text": "Geras savo namų spoto kryptis išmok mintinai. Dažniausiai tuščiai nuvažiuojama dėl netinkamos krypties, o ne dėl silpno vėjo."
+    },
+    { "type": "heading", "text": "Prognozių modeliai: kodėl dvi programėlės rodo skirtingai" },
+    {
+      "type": "text",
+      "text": "Prognozę skaičiuoja kompiuterinis modelis. Globalūs modeliai, pavyzdžiui, **GFS** ir **IFS**, mato bendrą vaizdą ir tinka kelioms dienoms į priekį. Regioninių, pavyzdžiui, **ICON**, **AROME** ar **ICM**, tinklelis tankesnis, todėl jie geriau mato pakrantę, kalvas ir terminį vėją, bet tik artimiausioms dviem–penkioms dienoms."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Kai modeliai sutaria,** prognoze gali pasitikėti labiau.",
+        "**Kai nesutaria,** palauk kito atnaujinimo ir dar neimk laisvos dienos.",
+        "**Iki 2 dienų į priekį** prognozė paprastai gera, **3–5 dienos** rodo tendenciją, o **toliau nei savaitė** tai tik užuomina."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Svetainėje varun.surf modelį gali pakeisti kiekvieno spoto puslapyje, pavyzdžiui, [Jastarnios](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Pasitreniruok su tikromis prognozėmis" },
+    {
+      "type": "text",
+      "text": "Štai penki spotai, kuriuose vėjas labai skirtingas. Pažiūrėk, kur pučia dabar, tada perjunk į 24 valandas ir 3 dienas ir stebėk, kaip keičiasi eiliškumas."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Dabar pastumk slankiklį žemėlapyje ir stebėk, kaip vėjas keičiasi valanda po valandos."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vėjas gyvai: paskutinis patikrinimas" },
+    {
+      "type": "text",
+      "text": "Prognozė yra spėjimas, o meteorologijos stotelė rodo, kas vyksta iš tikrųjų. Pažiūrėk į ją valandą prieš išvažiuodamas ir dar kartą spote. Terminis vėjas dažnai stipresnis, nei rodo modelis, o už miško ar kalvos vėjas silpnesnis."
+    },
+    { "type": "heading", "text": "Ką patikrinti prieš išvažiuojant" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Ar vidutinis vėjas tinka tavo aitvarams?",
+        "Ar gūsiai ne per stiprūs?",
+        "Ar kryptis tinka šiam spotui?",
+        "Ar vėjas laikysis bent dvi ar tris valandas, kol šviesu?",
+        "Ar bent du modeliai rodo tą patį?",
+        "Ar prognozėje yra lietaus arba perkūnijos? Per perkūniją neplaukiojama.",
+        "Ar tai patvirtina stotelė gyvai?"
+      ]
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koks vėjo greitis tinka kaitavimui?",
+          "answer": "Daugumai nuo 12 iki 25 mazgų. Pradedantiesiems geriausias pastovus 12–18 mazgų vėjas."
+        },
+        {
+          "question": "Kiek dienų į priekį galima pasitikėti vėjo prognoze?",
+          "answer": "Planuojant plaukiojimą – maždaug dvi dienas. Trijų–penkių dienų prognozę vertink kaip tendenciją, o viską, kas toliau nei savaitė, kaip užuominą."
+        },
+        {
+          "question": "Kuris prognozės modelis geriausias kaitavimui?",
+          "answer": "Vieno geriausio nėra. Artimiausioms dviem dienoms prie kranto paprastai tikslesnis regioninis modelis, o ilgesniam laikui rinkis IFS arba GFS. Geriausia palyginti du."
+        },
+        {
+          "question": "Ar galima kaituoti, kai vėjas pučia nuo kranto?",
+          "answer": "Be gelbėjimo katerio – ne. Toks vėjas neša tave tolyn nuo kranto, o prie kranto jis gūsingas."
+        }
+      ]
+    }
+  ]
+}

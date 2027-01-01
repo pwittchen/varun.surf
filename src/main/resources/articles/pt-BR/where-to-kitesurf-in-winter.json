@@ -1,0 +1,104 @@
+{
+  "title": "Onde velejar de kite no inverno europeu: 9 spots de dezembro a março",
+  "description": "Onde velejar de kite no inverno europeu, de dezembro a março: Egito, Dakhla, Cabo Verde, Tenerife, Cidade do Cabo, Zanzibar, Vietnã e Caribe, com vento e previsão.",
+  "imageAlt": "Kites sobre a praia e os coqueiros de El Gouna, no Egito",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De dezembro a março é verão no Brasil, mas inverno no hemisfério norte. Nessa época, o vento mais confiável está na **Cidade do Cabo** e na ilha do **Sal**, em Cabo Verde, as duas em plena temporada. Para água lisa e quente, vá para **Dakhla**, **Zanzibar** ou **El Gouna**. Para uma viagem curta saindo da Europa, escolha **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Os nove spots abaixo valem a viagem no inverno europeu, mas cada um combina com um tipo de velejador. Comece pelo ranking, que mostra onde está ventando hoje, e depois leia como é cada lugar."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Mais perto da Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A escolha fácil para uma semana de sol: lagoa rasa, água quente e uma escola em cada esquina. No inverno de lá venta menos que no resto do ano, então leve seu maior kite e já conte com alguns dias sem vento."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "A viagem de inverno mais simples para quem é da Europa, sem visto e com muitos voos. O alísio é mais forte no verão europeu e, no inverno, vem em períodos. A baía tem ondas e pedras a sotavento, então é para quem já veleja bem no contravento."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Uma lagoa lisa e gigante entre o deserto e o Atlântico, com kite camps na beira da água. Venta o ano todo e o lado do oceano tem ondas, então uma turma de níveis diferentes não fica entediada. À noite esfria, leve um agasalho."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Aqui, o inverno do hemisfério norte é alta temporada. O alísio é constante de novembro a maio, a água é quente e tem onda de verdade por perto. Melhor para quem já veleja com segurança do que para um primeiro curso."
+    },
+    { "type": "heading", "text": "Sul da África e Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "A capital do vento de dezembro a março, quando é inverno na Europa e verão por lá. O Cape Doctor passa dos 25 nós com frequência à tarde, com a Montanha da Mesa ao fundo. A água é gelada, então leve uma boa roupa de neoprene e seus kites pequenos."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Uma hora e meia ao norte da Cidade do Cabo, com o mesmo vento e água bem mais lisa e menos fria. Uma boa base para aprender e para o freestyle, desde que você respeite a corrente da maré."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Uma lagoa azul-turquesa atrás de um recife, com água quente como a de uma banheira. O vento dessa época, chamado Kaskazi, é suave, então é lugar de kite grande e velejo relax. Aqui tudo depende da maré: consulte a tábua antes de planejar o dia."
+    },
+    { "type": "heading", "text": "Mais longe da Europa" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "A monção de nordeste sopra aqui de novembro a abril e chega ao auge bem na época mais escura do inverno europeu. De manhã fica calmo, e o vento entra por volta do meio-dia. Espere mar mexido, ondas e shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "A capital do kite no Caribe. No inverno do hemisfério norte, o térmico da tarde reforça o alísio, com água mexida dentro da baía e ondas no recife. Há muitas escolas e não falta o que fazer quando o vento cai."
+    },
+    { "type": "heading", "text": "Comparativo" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Como escolher" },
+    {
+      "type": "list",
+      "items": [
+        "**Você quer aprender:** El Gouna, Langebaan ou Dakhla. Água rasa e lisa e muitas escolas.",
+        "**Você quer vento forte:** primeiro a Cidade do Cabo, depois o Sal.",
+        "**Você quer ondas:** Sal, Cidade do Cabo ou Cabarete.",
+        "**Você está na Europa e só tem uma semana:** Tenerife, El Gouna ou Dakhla. Voo longo só compensa com duas semanas.",
+        "**Você quer velejar sem neoprene:** Zanzibar, Mui Ne ou Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Não sabe quais kites levar? Veja o vento típico do spot e use o [guia de tamanho de kite com calculadora](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Onde tem o melhor vento para kitesurf em janeiro?",
+          "answer": "Entre estes spots, na Cidade do Cabo e na ilha do Sal, em Cabo Verde. Os dois estão no meio da temporada de vento, e a Cidade do Cabo é o mais forte."
+        },
+        {
+          "question": "Onde velejar de kite no inverno europeu sem pegar um voo longo saindo da Europa?",
+          "answer": "Em Tenerife, em El Gouna, no Egito, e em Dakhla, no Marrocos. Nesses lugares o vento é menos garantido no inverno do que no verão europeu, então confira a previsão antes de fechar uma viagem de última hora."
+        },
+        {
+          "question": "Venta no Egito no inverno?",
+          "answer": "Muitas vezes sim, mas com menos regularidade do que de março a outubro. No Mar Vermelho, espere vento mais fraco e alguns dias parados, e leve um kite grande."
+        },
+        {
+          "question": "Dá para fazer kitesurf na Europa no inverno?",
+          "answer": "Dá, no Báltico, no Mar do Norte ou em [Tarifa](/spot/tarifa-valdevaqueros), com roupa de neoprene de 5/4 ou 6/5 mm. As tempestades trazem vento forte e rajado, então é época para velejadores experientes. Veja [os melhores spots da Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

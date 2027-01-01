@@ -1,0 +1,83 @@
+{
+  "title": "Kui suurt lohet ma vajan? Lihtne juhend ja kalkulaator",
+  "description": "Kuidas valida lohe suurust kaalu, tuule ja oskuste järgi: lihtne valem, suurused eri tuultele sõlmedes, interaktiivne kalkulaator ja levinumad vead.",
+  "imageAlt": "Lohed laotatuna Kite Beachil Sali saarel Cabo Verdel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kesktasemel sõitja, kes kaalub 75 kg, vajab umbes **12 m² lohet 15 sõlmega**, **9 m² lohet 20 sõlmega** ja **7 m² lohet alates 25 sõlmest**. Muu kaalu puhul korruta oma kaal kilogrammides 2,5-ga ja jaga tuule kiirusega sõlmedes."
+    },
+    { "type": "heading", "text": "Arvuta oma suurus" },
+    {
+      "type": "text",
+      "text": "Liiguta liugureid. Kalkulaator kasutab sama valemit ja ümardab tulemuse suurusteni, mida päriselt müüakse."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Lohe suurus tuule ja kaalu järgi" },
+    {
+      "type": "text",
+      "text": "Kesktasemel sõitjale siledal veel twintip-lauaga:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 sõlme:** 12 m² 60 kg puhul, 15 m² 75 kg puhul, 17 m² 90 kg puhul",
+        "**15 sõlme:** 10 m² 60 kg puhul, 12 m² 75 kg puhul, 15 m² 90 kg puhul",
+        "**20 sõlme:** 7 m² 60 kg puhul, 9 m² 75 kg puhul, 12 m² 90 kg puhul",
+        "**25 sõlme:** 7 m² 60 kg ja 75 kg puhul, 9 m² 90 kg puhul",
+        "**30 sõlme ja rohkem:** 7 m² või väiksem, ja ainult kogenud sõitjatele"
+      ]
+    },
+    { "type": "heading", "text": "Mis vastust muudab" },
+    {
+      "type": "list",
+      "items": [
+        "**Puhangud.** Vali suurus puhangute, mitte keskmise tuule järgi. Kui prognoos lubab 16 sõlme ja puhanguid kuni 26, võta väiksem lohe.",
+        "**Lained.** Jõudu saad ka lainest, seega võta number väiksem.",
+        "**Laud.** Suurem laud hakkab sõitma nõrgema tuulega. Foilil võid võtta mitu numbrit väiksema lohe.",
+        "**Oskused.** Algaja vajab piisavalt tõmmet, et lauale püsti saada, aga õppida tasub mõõduka tuulega, mitte suure lohega tugevas tuules.",
+        "**Temperatuur.** Külm õhk on tihedam, nii et sama tugev tuul tõmbab talvel kõvemini kui suvel."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Kõhkled kahe suuruse vahel? Võta väiksem. Liiga vähe jõudu on igav, liiga palju on ohtlik."
+    },
+    { "type": "heading", "text": "Mitut lohet on vaja" },
+    {
+      "type": "text",
+      "text": "Enamikule piisab kahest lohest: umbes 75 kg puhul 9 ja 12 m², raskemal või kergemal sõitjal number suurem või väiksem. Need katavad umbes 13 kuni 28 sõlme. Kolmandal on mõtet alles siis, kui tead, millest puudu jääb: 7 m² sellistesse kohtadesse nagu [Tarifa](/spot/tarifa-valdevaqueros) või 15 kuni 17 m² nõrga suvetuule jaoks, näiteks [Heli poolsaarele](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Proovi päris spoti peal" },
+    {
+      "type": "text",
+      "text": "Siin on praegune ja lähipäevade tuul neljas väga erinevas spotis. Vali üks, vaata numbrit ja proovi seda ülal olevas kalkulaatoris."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Millise suurusega lohe peaks algaja esimesena ostma?",
+          "answer": "Umbes 75 kg kaaluvale sõitjale tavaliselt 12 m², umbes 60 kg puhul 10 m². Lõpeta enne kursus: siis tead, millise tuulega sõidad, ja kool aitab valida."
+        },
+        {
+          "question": "Kas 12 sõlme on lohesurfiks piisav?",
+          "answer": "Jah, suure lohega, 75 kg sõitjale umbes 15 m², ja soovitavalt suurema lauaga. Sellest nõrgema tuulega on foil ainus mõistlik valik."
+        },
+        {
+          "question": "Kui suur lohe 20 sõlmega?",
+          "answer": "Kesktasemel sõitjale siledal veel umbes 7 m² 60 kg puhul, 9 m² 75 kg puhul ja 12 m² 90 kg puhul. Tugevate puhangutega võta number väiksem."
+        },
+        {
+          "question": "Kuidas teisendada sõlmed meetriteks sekundis?",
+          "answer": "Jaga sõlmed kahega. 20 sõlme on umbes 10 m/s ehk 37 km/h."
+        }
+      ]
+    }
+  ]
+}

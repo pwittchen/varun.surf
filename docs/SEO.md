@@ -8,10 +8,10 @@
 - [x] Structured data (JSON-LD)
 - [x] Canonical URLs for individual spot pages
 - [ ] Correct canonical URLs for country pages
-- [ ] Server-side rendering of essential content
+- [ ] Server-side rendering of essential content (done for the articles)
 - [ ] Internal linking optimization
 - [x] SEO-friendly URLs (`/spot/jastarnia`; id URLs redirect with a 301)
-- [ ] Multilingual SEO
+- [ ] Multilingual SEO (done for the articles: an address per language, `hreflang`, sitemap)
 - [ ] Google Search Console indexing audit
 
 ## P0 — Critical improvements

@@ -1,0 +1,123 @@
+{
+  "title": "How to read a wind forecast for kitesurfing",
+  "description": "How to read a wind forecast before a kite session: knots, gusts, wind direction, forecast models and live readings, with a checklist and real forecasts to practise on.",
+  "imageAlt": "Waves and kites in a strong wind in Łeba, Poland",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Look at four things, in this order: **wind speed** (12 to 25 knots suits most riders), **gusts** (the closer to the average, the better), **direction** (side-onshore is best, offshore is dangerous) and the **hours** it lasts. Then compare the forecast with a live reading just before you leave."
+    },
+    { "type": "heading", "text": "Wind speed: what the knots mean" },
+    {
+      "type": "text",
+      "text": "Kitesurfing forecasts are given in knots. One knot is about half a metre per second, or 1.85 km/h. For an average 75 kg rider:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Below 8 knots:** nobody rides.",
+        "**8 to 11 knots:** foil only.",
+        "**12 to 14 knots:** a large kite, 12 to 17 m².",
+        "**15 to 18 knots:** a medium kite, 11 to 12 m².",
+        "**19 to 25 knots:** a small kite, 9 to 10 m².",
+        "**Above 28 knots:** 5 to 7 m², only for experienced riders."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "The exact size depends on your weight and level. You can work it out in the [kite size guide](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Gusts: the number people ignore" },
+    {
+      "type": "text",
+      "text": "A forecast shows the average wind and the gusts. If it says 16 knots with gusts to 19, the wind is steady and riding is a pleasure. If it says 16 with gusts to 28, the kite will jerk you around. As a rule of thumb, be careful when gusts exceed the average by more than half, and choose the kite for the gusts."
+    },
+    { "type": "heading", "text": "Direction: the number that keeps you safe" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** diagonally towards the beach. The best and the safest.",
+        "**Sideshore:** along the beach. Good, but you need to stay upwind.",
+        "**Onshore:** straight at the beach. It is hard to get away from the shore and there is little room for mistakes.",
+        "**Offshore:** from the land to the water. If something breaks, you drift out. Do not ride without a rescue boat."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "A forecast gives the direction the wind comes **from**: W means from the west. The same westerly is perfect on one beach and dangerous on another, so always check the directions listed for your spot."
+    },
+    {
+      "type": "tip",
+      "text": "Learn the good directions of your home spot by heart. Most wasted trips are caused by the wrong direction, not by weak wind."
+    },
+    { "type": "heading", "text": "Forecast models: why two apps disagree" },
+    {
+      "type": "text",
+      "text": "A forecast comes from a computer model. Global models such as **GFS** and **IFS** see the big picture and are good for several days ahead. Regional ones, such as **ICON**, **AROME** or **ICM**, have a denser grid and see the coast, hills and thermals better, but only for the next two to five days."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**When models agree,** you can trust the forecast more.",
+        "**When they disagree,** wait for the next update and do not take a day off yet.",
+        "**Up to 2 days ahead** a forecast is usually good, **3 to 5 days** shows a trend, and **beyond a week** it is only a hint."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "On varun.surf you can switch the model on the page of every spot, for example [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Practise on real forecasts" },
+    {
+      "type": "text",
+      "text": "Here are five spots with very different wind. See where it blows now, then switch to 24 hours and 3 days and check how the order changes."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Now move the slider on the map and watch the wind change hour by hour."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Live wind: the final check" },
+    {
+      "type": "text",
+      "text": "A forecast is a prediction, a weather station shows what is really happening. Look at it an hour before you leave and again at the spot. Thermal wind is often stronger than the model says, and wind behind a forest or a hill is weaker."
+    },
+    { "type": "heading", "text": "A checklist before you leave" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Is the average wind in the range of your kites?",
+        "Are the gusts reasonable?",
+        "Does the direction suit this spot?",
+        "Does the wind last at least two or three hours, in daylight?",
+        "Do at least two models say the same?",
+        "Is there rain or a thunderstorm in the forecast? In a thunderstorm you do not ride.",
+        "Does the live station confirm it?"
+      ]
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "What wind speed is good for kitesurfing?",
+          "answer": "12 to 25 knots for most riders. Beginners are best off in a steady 12 to 18 knots."
+        },
+        {
+          "question": "How many days ahead can you trust a wind forecast?",
+          "answer": "About two days for planning a session. Three to five days ahead treat it as a trend, and anything beyond a week as a hint."
+        },
+        {
+          "question": "Which wind model is best for kitesurfing?",
+          "answer": "There is no single best one. For the coming two days a regional model is usually more accurate near the coast, and for longer periods choose IFS or GFS. It is best to compare two."
+        },
+        {
+          "question": "Can you kitesurf in offshore wind?",
+          "answer": "Not without a rescue boat. An offshore wind pushes you away from the land, and near the shore it is gusty."
+        }
+      ]
+    }
+  ]
+}

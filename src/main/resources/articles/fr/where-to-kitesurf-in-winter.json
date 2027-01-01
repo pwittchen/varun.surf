@@ -1,0 +1,104 @@
+{
+  "title": "Où faire du kitesurf en hiver : 9 spots de décembre à mars",
+  "description": "Où partir en kite de décembre à mars : Égypte, Dakhla, Cap-Vert, Tenerife, Le Cap, Zanzibar, Vietnam et Caraïbes, avec vent, température de l'eau et prévisions.",
+  "imageAlt": "Des ailes au-dessus de la plage et des palmiers d'El Gouna, en Égypte",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "En hiver, le vent le plus fiable souffle au **Cap** et à **Sal**, au Cap-Vert : de décembre à mars, les deux sont en pleine saison. Pour de l'eau plate et chaude, vise **Dakhla**, **Zanzibar** ou **El Gouna**. Pour un trip court depuis l'Europe, choisis **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Les neuf spots ci-dessous valent tous un voyage en hiver, mais pas pour les mêmes riders. Commence par le classement, qui montre où ça souffle aujourd'hui, puis lis à quoi ressemble chaque endroit."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Au plus près de l'Europe" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Le choix facile pour une semaine au soleil : une lagune peu profonde, de l'eau chaude et une école à chaque coin de rue. L'hiver est plus calme ici que le reste de l'année, alors prends ta plus grande aile et attends-toi à quelques jours sans vent."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Le trip d'hiver le plus simple pour un Européen : pas de visa et plein de vols. Les alizés sont plus forts en été et soufflent par périodes en hiver. La baie a des vagues, et des rochers sous le vent : c'est un spot pour ceux qui savent déjà remonter au vent."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Une immense lagune plate entre le désert et l'Atlantique, avec des camps juste au bord de l'eau. Le vent souffle toute l'année et il y a des vagues côté océan, donc un groupe de niveaux différents ne s'ennuiera pas. Les soirées sont fraîches, prends quelque chose de chaud."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Ici, l'hiver, c'est la haute saison. Les alizés sont réguliers de novembre à mai, l'eau est chaude et il y a de sérieuses vagues tout près. Mieux pour un rider à l'aise que pour un premier stage."
+    },
+    { "type": "heading", "text": "Afrique australe et Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "La capitale du vent en hiver. L'après-midi, le Cape Doctor dépasse régulièrement les 25 nœuds, avec la montagne de la Table en toile de fond. L'eau est froide : prends une vraie combinaison, et tes petites ailes."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "À une heure et demie au nord du Cap, avec le même vent et une eau bien plus plate et plus chaude. Une bonne base pour apprendre et pour le freestyle, à condition de respecter le courant de marée."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Une lagune turquoise derrière un récif, avec une eau chaude comme un bain. Le vent d'hiver, le Kaskazi, est doux : c'est l'endroit pour une grande aile et des sessions tranquilles. Ici, tout dépend de la marée : regarde les horaires avant de prévoir ta journée."
+    },
+    { "type": "heading", "text": "Plus loin" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "La mousson de nord-est souffle ici de novembre à avril et atteint son maximum pile quand l'Europe est la plus sombre. Les matinées sont calmes, le vent se lève vers midi. Attends-toi à du clapot, des vagues et un shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "La capitale du kite dans les Caraïbes. En hiver, un thermique renforce les alizés l'après-midi, avec du clapot dans la baie et des vagues sur le récif. Il y a beaucoup d'écoles et de quoi s'occuper quand le vent tombe."
+    },
+    { "type": "heading", "text": "Comparatif" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Comment choisir" },
+    {
+      "type": "list",
+      "items": [
+        "**Tu veux apprendre :** El Gouna, Langebaan ou Dakhla. De l'eau plate et peu profonde, et beaucoup d'écoles.",
+        "**Tu veux du vent fort :** Le Cap d'abord, puis Sal.",
+        "**Tu veux des vagues :** Sal, Le Cap ou Cabarete.",
+        "**Tu n'as qu'une semaine :** Tenerife, El Gouna ou Dakhla. Les longs vols ne valent le coup qu'à partir de deux semaines.",
+        "**Tu veux naviguer sans combinaison :** Zanzibar, Mui Ne ou Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tu ne sais pas quelles ailes emporter ? Regarde le vent habituel du spot et utilise notre [guide des tailles d'aile avec calculateur](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Où trouver le meilleur vent pour le kitesurf en janvier ?",
+          "answer": "Au Cap et à Sal, au Cap-Vert. Les deux sont en pleine saison de vent, et c'est au Cap que ça souffle le plus fort."
+        },
+        {
+          "question": "Où faire du kitesurf en hiver sans long vol depuis l'Europe ?",
+          "answer": "À Tenerife, à El Gouna en Égypte et à Dakhla au Maroc. Le vent y est moins sûr en hiver qu'en été, donc regarde les prévisions avant de réserver un départ de dernière minute."
+        },
+        {
+          "question": "Y a-t-il du vent en Égypte en hiver ?",
+          "answer": "Souvent, mais c'est moins fiable que de mars à octobre. Sur la mer Rouge, attends-toi à un vent plus léger et à quelques jours calmes, et prends une grande aile."
+        },
+        {
+          "question": "Peut-on faire du kitesurf en Europe en hiver ?",
+          "answer": "Oui, sur la Baltique, en mer du Nord ou à [Tarifa](/spot/tarifa-valdevaqueros), avec une combinaison 5/4 ou 6/5 mm. Les tempêtes apportent un vent fort et rafaleux : c'est une saison pour riders expérimentés. Vois aussi [les meilleurs spots d'Europe](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

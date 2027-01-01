@@ -1,0 +1,109 @@
+{
+  "title": "Die 10 besten Kitespots in Europa",
+  "description": "Zehn Kitespots in Europa, für die sich die Reise lohnt, von den Lagunen Siziliens bis Cold Hawaii: bester Wind, Saison, Könnerstufe, Gefahren und Live-Wind.",
+  "imageAlt": "Die Lagune Lo Stagnone auf Sizilien, einer der besten Flachwasserspots Europas",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Die besten Kitespots in Europa sind **Tarifa** für starken Wind das ganze Jahr über, **Lo Stagnone** und **Punta Trettu** für Flachwasser, **Sotavento** für einen Wintertrip mit Passatwind sowie **Klitmøller** und **Guincho** für Wellen. Als Anfänger bist du in einer stehtiefen Lagune am besten aufgehoben, die Wellenspots laufen dir nicht weg."
+    },
+    {
+      "type": "text",
+      "text": "Wir haben zehn Spots ausgesucht, die sich wirklich unterscheiden: anderes Wasser, andere Windsysteme, andere Monate. Die Winddaten unten sind live, du kannst hier also auch nachschauen, wo es heute bläst."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Flachwasser und Lagunen" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Eine riesige, flache Lagune bei Marsala im Westen Siziliens. Das Wasser ist glatt genug für die ersten Tricks und so flach, dass du zu Fuß zurückkommst, wenn sie schiefgehen. Kein Wunder, dass hier so viele Schulen und Freestyler landen. Die Saison gehört zu den längsten im Mittelmeerraum."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardiniens Antwort auf Lo Stagnone, im Südwesten der Insel. Die meiste Arbeit erledigt der Mistral, und die Lagune bleibt selbst dann glatt, wenn es richtig kachelt. Für den ersten Kiteurlaub eine sichere Wahl."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Das Kurische Haff in Litauen ist längst nicht so bekannt wie die Lagunen im Süden, und genau das macht einen Teil seines Charmes aus. Flachwasser, ein Campingplatz direkt am Spot und entspannte Leute. Außerhalb von Juli und August solltest du einen dickeren Neo einpacken."
+    },
+    { "type": "heading", "text": "Starker, zuverlässiger Wind" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa liegt an der engsten Stelle der Straße von Gibraltar, und die wirkt wie eine Düse: für den Levante aus Osten genauso wie für den Poniente aus Westen. Valdevaqueros funktioniert bei beiden. Im Sommer ist es voll und der Levante kann brutal werden, schau dir also die Böen an, bevor du startest. Weitere Strände findest du in unserem [Guide zu Spanien](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passatwind, warmes Wasser und eine Gezeitenlagune, so breit wie der Strand selbst. Beim richtigen Wasserstand üben Anfänger im knietiefen Flachwasser, während die Erfahrenen draußen fahren. Der Wind kommt hier oft ablandig, also fahr nie weiter raus, als du sicher zurückkommst."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Die Heimat der Tramontane, eines kalten Nordwinds, der tagelang durchblasen kann. Zwischen Lagunen und offenem Meer liegen nur ein paar Autominuten. An den stärksten Tagen ist das ein Revier für erfahrene Kiter mit kleinen Schirmen."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Eine Sandzunge an der Südspitze von Rhodos, mit Flachwasser auf der einen und Wellen auf der anderen Seite. Der Meltemi bläst den ganzen Sommer, also genau dann, wenn in weiten Teilen des Mittelmeers Flaute herrscht."
+    },
+    { "type": "heading", "text": "Wellen" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Das Herz von Cold Hawaii an der dänischen Nordseeküste. Die Wellen sind Weltklasse, das Wasser ist kalt und die Strömungen sind ernst zu nehmen. Klingt dir das nach zu viel? Dänemark hat auch den zahmen Ringkøbing Fjord rund um [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Ein wilder Atlantikstrand eine halbe Stunde von Lissabon, angetrieben von der sommerlichen Nortada. Große Wellen, heftiger Shorebreak und starke Böen: spektakulär, aber nur etwas für Könner."
+    },
+    { "type": "heading", "text": "Binnenrevier" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Der Beweis, dass es nicht immer das Meer sein muss. Der Neusiedler See, eine Stunde von Wien, ist so flach, dass du fast überall stehen kannst, und der Nordwestwind weht ohne Hindernisse darüber. Für Kiter aus Mitteleuropa die naheliegende erste Station."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Beste Reisezeit" },
+    {
+      "type": "list",
+      "items": [
+        "**Frühling (März bis Mai):** Sizilien, Sardinien und Südfrankreich. Konstanter Wind, weniger Leute, kühles Wasser.",
+        "**Sommer (Juni bis August):** Rhodos, Fuerteventura, Portugal und die Ostsee.",
+        "**Herbst (September bis November):** noch einmal Sizilien, Tarifa nach dem großen Ansturm und Dänemark für Wellen.",
+        "**Winter (Dezember bis Februar):** die Kanaren und Tarifa. Überall sonst brauchst du einen dicken Neo und Geduld."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Schau vor dem Packen in unseren [Guide zur Kitegröße](/article/what-size-kite-do-i-need), welche Größe du brauchst. Derselbe Kiter kann auf Sizilien 12 m² und in Tarifa 7 m² brauchen."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo kann man in Europa am besten Kitesurfen lernen?",
+          "answer": "In einer flachen, stehtiefen Lagune mit Schulen vor Ort. Die Klassiker sind Lo Stagnone auf Sizilien und Punta Trettu auf Sardinien, in Mitteleuropa die Lagune von [Jastarnia](/spot/jastarnia) in Polen oder Podersdorf in Österreich."
+        },
+        {
+          "question": "Wo kann man in Europa im Winter kiten?",
+          "answer": "Auf den Kanaren, vor allem auf Fuerteventura und Teneriffa, wo das Meer bei etwa 18 bis 20°C bleibt. Auch Tarifa funktioniert das ganze Jahr, ist aber kälter und weniger berechenbar."
+        },
+        {
+          "question": "Welcher Kitespot in Europa ist der windigste?",
+          "answer": "Tarifa und die Küste rund um Leucate sind für die meisten Windtage bekannt. Im Sommer sind der Meltemi in Prasonisi und der Passat auf Fuerteventura genauso verlässlich."
+        },
+        {
+          "question": "Wie viel Wind braucht man zum Kitesurfen?",
+          "answer": "Mit dem Twintip geht es für die meisten bei etwa 12 Knoten los. Angenehm sind 15 bis 25 Knoten. Unter 12 Knoten brauchst du ein Foil oder einen sehr großen Kite."
+        }
+      ]
+    }
+  ]
+}

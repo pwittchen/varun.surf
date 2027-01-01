@@ -1,0 +1,104 @@
+{
+  "title": "Dónde hacer kitesurf en invierno: 9 spots de diciembre a marzo",
+  "description": "Dónde hacer kitesurf de diciembre a marzo: Egipto, Dakhla, Cabo Verde, Tenerife, Ciudad del Cabo, Zanzíbar, Vietnam y el Caribe, con viento, agua y previsión.",
+  "imageAlt": "Cometas sobre la playa y las palmeras de El Gouna, Egipto",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "El viento más fiable del invierno está en **Ciudad del Cabo** y en la isla de **Sal**, en Cabo Verde: de diciembre a marzo, las dos están en plena temporada. Si buscas agua plana y templada, vete a **Dakhla**, **Zanzíbar** o **El Gouna**. Para un viaje corto desde Europa, elige **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Los nueve spots de abajo merecen un viaje en invierno, pero no son para el mismo tipo de rider. Empieza por la clasificación, que muestra dónde sopla hoy, y luego lee cómo es cada sitio."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Lo más cerca de Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "La opción fácil para una semana de sol: una laguna poco profunda, agua templada y una escuela en cada esquina. En invierno sopla menos que el resto del año, así que llévate tu cometa más grande y cuenta con algún día sin viento."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "El viaje de invierno más sencillo para un europeo, sin visado y con muchos vuelos. El alisio sopla más fuerte en verano y en invierno va por periodos. La bahía tiene olas y rocas a sotavento, así que es para riders que ya ciñen bien."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Una enorme laguna de agua plana entre el desierto y el Atlántico, con campamentos a pie de agua. Hay viento todo el año y en el lado del océano hay olas, así que un grupo con niveles distintos no se aburre. Las noches son frescas: llévate algo de abrigo."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Aquí el invierno es temporada alta. El alisio es constante de noviembre a mayo, el agua está templada y cerca hay olas serias. Mejor para riders con soltura que para un primer curso."
+    },
+    { "type": "heading", "text": "Sur de África y Zanzíbar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "La capital del viento en invierno. El Cape Doctor supera a menudo los 25 nudos por la tarde, con la Montaña de la Mesa de fondo. El agua está fría, así que lleva un buen neopreno y tus cometas pequeñas."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "A hora y media al norte de Ciudad del Cabo, con el mismo viento y un agua mucho más plana y menos fría. Una buena base para aprender y para el freestyle, siempre que respetes la corriente de la marea."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Una laguna turquesa detrás de un arrecife, con el agua caliente como una bañera. El viento de invierno, llamado Kaskazi, es suave, así que es el sitio para una cometa grande y navegar sin prisas. Aquí todo depende de la marea: mira las tablas antes de planear el día."
+    },
+    { "type": "heading", "text": "Más lejos" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "El monzón del noreste sopla aquí de noviembre a abril y alcanza su máximo justo cuando Europa está más oscura. Las mañanas son tranquilas y el viento entra hacia el mediodía. Cuenta con chop, olas y orillera."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "La capital del kite en el Caribe. En invierno, el térmico de la tarde refuerza el alisio, con chop dentro de la bahía y olas en el arrecife. Hay muchas escuelas y mucho que hacer cuando baja el viento."
+    },
+    { "type": "heading", "text": "Comparativa" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Cómo elegir" },
+    {
+      "type": "list",
+      "items": [
+        "**Quieres aprender:** El Gouna, Langebaan o Dakhla. Agua plana, poca profundidad y muchas escuelas.",
+        "**Quieres viento fuerte:** primero Ciudad del Cabo, después Sal.",
+        "**Quieres olas:** Sal, Ciudad del Cabo o Cabarete.",
+        "**Solo tienes una semana:** Tenerife, El Gouna o Dakhla. Los vuelos largos solo compensan con dos semanas.",
+        "**Quieres navegar sin neopreno:** Zanzíbar, Mui Ne o Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "¿No sabes qué cometas llevar? Mira el viento habitual del spot y usa la [guía de tamaños de cometa con calculadora](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Preguntas frecuentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "¿Dónde hay mejor viento para hacer kitesurf en enero?",
+          "answer": "En Ciudad del Cabo y en la isla de Sal, en Cabo Verde. Las dos están en plena temporada de viento, y Ciudad del Cabo es la más fuerte."
+        },
+        {
+          "question": "¿Dónde hacer kitesurf en invierno sin un vuelo largo desde Europa?",
+          "answer": "En Tenerife, en El Gouna (Egipto) y en Dakhla (Marruecos). Allí el viento es menos seguro en invierno que en verano, así que mira la previsión antes de reservar un viaje de última hora."
+        },
+        {
+          "question": "¿Hay viento en Egipto en invierno?",
+          "answer": "A menudo sí, pero es menos fiable que de marzo a octubre. En el mar Rojo cuenta con viento más flojo y algunos días de calma, y llévate una cometa grande."
+        },
+        {
+          "question": "¿Se puede hacer kitesurf en Europa en invierno?",
+          "answer": "Sí, en el Báltico, en el mar del Norte o en [Tarifa](/spot/tarifa-valdevaqueros), con un neopreno de 5/4 o 6/5 mm. Los temporales traen viento fuerte y racheado, así que es una época para riders con experiencia. Mira [los mejores spots de Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

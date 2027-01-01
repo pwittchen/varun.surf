@@ -451,6 +451,8 @@ Both paths are public (no session cookie required), same as `/llms/*.md`.
 | `find_windy_spots` | Scan every spot's hourly wind at once for the ones reaching a given wind speed, optionally within one country |
 | `list_countries` | List all countries with spot counts |
 | `get_spots_by_country` | List spots in a country by slug (e.g. `poland`, `czech-republic`) |
+| `list_articles` | List the guides with their titles, summaries and slugs |
+| `get_article` | One guide as Markdown, in any language of the website |
 | `get_status` | Quick summary of spots / countries / live stations counts |
 
 ### claude code installation
@@ -510,6 +512,8 @@ These endpoints are **not** gated by the session cookie (unlike `/api/v1/**`) an
 | `GET /llms/wind.md` | Every spot reaching a given wind speed in the hours ahead, strongest first |
 | `GET /llms/countries.md` | Index of all countries with spot counts |
 | `GET /llms/countries/{slug}.md` | Spots available in the given country |
+| `GET /llms/articles.md` | Index of the articles (`language`, default `en`) |
+| `GET /llms/articles/{slug}.md` | One article (`language`, default `en`) |
 
 The country `{slug}` is the lowercased country name with spaces replaced by hyphens (e.g. `poland`, `czech-republic`).
 All responses are served as `text/markdown; charset=UTF-8` and use the same in-memory caches as the JSON API.
@@ -523,6 +527,11 @@ The two wind documents read the same grid-aligned hourly forecast `/api/v1/forec
 | `/llms/wind.md` | `minWind` (knots, default 12), `hours` (ahead, default 24), `country` (name or slug), `limit` (default 20, max 100) |
 
 An unknown spot or country answers 404; a span longer than the forecast reaches is trimmed to what there is.
+
+## articles
+
+The guides at [/articles](https://varun.surf/articles) are JSON files in `src/main/resources/articles/`, one per
+article and language. [docs/ARTICLES.md](docs/ARTICLES.md) explains how to add one.
 
 ## android app
 

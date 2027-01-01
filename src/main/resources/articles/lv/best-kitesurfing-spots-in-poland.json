@@ -1,0 +1,111 @@
+{
+  "title": "Labākās kaitborda vietas Polijā",
+  "description": "Kur kaitot Polijā: Helas pussalas seklā lagūna, Baltijas jūras viļņi un ezeri dienvidos. Labākie vēja virzieni, sezona, riski un vējš reāllaikā.",
+  "imageAlt": "Kaitbords Puckas līča lagūnā Jastarnia spotā Helas pussalā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Labākā vieta kaitbordam Polijā ir **Helas pussala**: vienā pusē seklais Puckas līcis ar gludu ūdeni, otrā atklātā Baltijas jūra ar viļņiem. Rietumu vējā galvenie spoti ir **Jastarnia** un **Chałupy**, pārējos virzienus nosedz **Rewa** un **Puck**, bet dienvidos kaito ūdenskrātuvēs, piemēram, **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Zemāk atradīsi deviņus spotus, ar ko tie atšķiras un kāds vējš tiem vajadzīgs. Polijā virziens ir tikpat svarīgs kā stiprums, tāpēc sāc ar vējaināko spotu sarakstu un tad apskati konkrētā spota prognozi."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Helas pussala un Puckas līcis" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Pussalas universālais spots. Lagūna ir sekla tālu no krasta, skolu ir daudz, un, kad sagribas viļņus, līdz jūras pludmalei ir īss gājiens. Labākā pirmā izvēle iesācējam."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Polijas kaitborda dzīves sirds ar kempingiem pie paša ūdens. Te guļ, ēd un gatavo kaitus dažu metru attālumā no lagūnas. Jūlijā un augustā ir pilns ar cilvēkiem, tāpēc nāc agri vai brauc vakarā."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Gara smilšu strēle, kas iestiepjas līcī. Tās lielā priekšrocība ir derīgo vēja virzienu skaits: kamēr Helai vajag rietumu vēju, Rewa strādā arī ziemeļu un austrumu vējā."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Vieta, ko atcerēties austrumu vēja dienās, kad pussalas spoti nav savā labākajā formā. Sekls ūdens un ērta piekļuve no pilsētas padara to par patīkamu vietu, kur mācīties."
+    },
+    { "type": "heading", "text": "Atklātā Baltijas jūra" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Plata pludmale, kāpas un kārtīgi viļņi rietumu vējā. Tas ir cits sports nekā lagūnā: jāprot droši braukt pret vēju un jāzina, kā tikt cauri krastā lūstošajiem viļņiem."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Meža ciemats ar skaistu pludmali un viļņiem, kas stiprā rietumu vējā jauki sakārtojas. Uzmanies no būnām un seko precīzam vēja virzienam, jo daži rietumu vēji te pūš nedaudz no krasta."
+    },
+    { "type": "heading", "text": "Ezeri dienvidos" },
+    {
+      "type": "text",
+      "text": "No Silēzijas vai Vroclavas nav obligāti jābrauc līdz jūrai. Iekšzemē vējš ir brāzmaināks un starta vietas mazākas, tāpēc šie spoti domāti tiem, kas jau brauc patstāvīgi."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Liela ūdenskrātuve pie Pščinas un pazīstamākais spots Silēzijā. Strādā dienvidrietumu vējā. Ieeja ir šaura un apkārt aug koki, tāpēc pie krasta vējš ir nevienmērīgs, bet tālāk kļūst labāks."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Vroclavas kaitotāju mājas spots. Pietiekami liels un atklāts, lai ērti brauktu rietumu vai dienvidrietumu vējā, bet starta vieta ir maza, tāpēc seko līdzi citiem."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Ezers pie Opoles ar diviem spotiem dažādiem vēja virzieniem. Ziemeļu krasts der dienvidu un dienvidrietumu vējā, bet pludmales ir mazas, un koku dēļ vējš krasta tuvumā ir brāzmains. Kad pūš no ziemeļiem vai ziemeļrietumiem, brauc uz [dienvidu krastu](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kad braukt un ko ņemt līdzi" },
+    {
+      "type": "list",
+      "items": [
+        "**Maijs un jūnijs:** labs vējš un maz cilvēku, bet ūdens vēl auksts. Hidrotērps 4/3 vai 5/4 mm.",
+        "**Jūlijs un augusts:** siltākais ūdens un lielākie pūļi. Vējš ir vājāks, tāpēc ņem lielu kaitu.",
+        "**Septembris un oktobris:** stiprāks vējš, tukšākas pludmales, un septembrī ūdens vēl ir silts.",
+        "**Ziema:** tikai īstiem entuziastiem, ar 6/5 mm hidrotērpu, kapuci, cimdiem un zābakiem."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Daļa Puckas līča ir aizsargājama, un dažas pludmales peldsezonā kaitiem ir slēgtas. Izlasi zīmes spotā un vietējā skolā pajautā, kur drīkst startēt."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Polijā vislabāk mācīties kaitbordu?",
+          "answer": "Helas pussalas pusē, kas vērsta pret Puckas līci: Jastarnia, Chałupy vai [Kuźnica](/spot/kuznica). Ūdens ir sekls, gluds un siltāks nekā jūrā, un skolu ir daudz."
+        },
+        {
+          "question": "Vai kaitot var mācīties ezerā?",
+          "answer": "Mācīties ezerā ir slikta doma. Iekšzemē vējš ir brāzmains un bieži maina virzienu, krastā aug koki un starta vietas ir maz, tāpēc iesācējam nav rezerves kļūdām. Pirmās nodarbības ņem skolā pie Puckas līča, kur vējš ir vienmērīgāks un ūdens sekls, un atgriezies pie ezeriem, kad brauksi patstāvīgi."
+        },
+        {
+          "question": "Kāds vējš ir vislabākais Helas pussalai?",
+          "answer": "Rietumu un dienvidrietumu. Austrumu vējā labāk brauc uz Puck vai Rewa spotu līča otrā pusē."
+        },
+        {
+          "question": "Kad Polijā ir kaitborda sezona?",
+          "answer": "No maija līdz septembrim, bet ar siltu hidrotērpu no aprīļa līdz oktobrim. Stiprākais vējš parasti ir pavasarī un rudenī."
+        },
+        {
+          "question": "Vai Polijā var kaitot ezeros?",
+          "answer": "Jā, piemēram, Goczałkowice, Mietków vai [Turawa](/spot/turawa-polnoc) spotā. Vējš ir brāzmaināks nekā pie jūras, tāpēc pirmajām nodarbībām tā nav labākā vieta. Katrai ūdenskrātuvei ir savi noteikumi, noskaidro tos pirms brauciena."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Kam na kitesurfing v zimě: 9 spotů na prosinec až březen",
+  "description": "Kam za kitem od prosince do března: Egypt, Dakhla, Kapverdy, Tenerife, Kapské Město, Zanzibar, Vietnam a Karibik, k tomu vítr, teplota vody a živá předpověď.",
+  "imageAlt": "Kity nad pláží a palmami v El Gouně v Egyptě",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejspolehlivější zimní vítr má **Kapské Město** a ostrov **Sal** na Kapverdách, oba jsou od prosince do března uprostřed sezóny. Za teplou a hladkou vodou jeď do **Dakhly**, na **Zanzibar** nebo do **El Gouny** a na krátký výlet z Evropy vyber **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Všech devět spotů níže stojí v zimě za cestu, ale každý pro jiného jezdce. Začni žebříčkem, který ukazuje, kde fouká dnes, a pak si přečti, jaké to na kterém místě je."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Nejblíž k Evropě" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Snadná volba na týden na slunci: mělká laguna, teplá voda a škola na každém rohu. V zimě tu fouká míň než ve zbytku roku, takže si vezmi svůj největší kite a počítej s pár dny bez větru."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Pro Evropana nejjednodušší zimní výlet, bez víza a se spoustou letů. Pasát je nejsilnější v létě, v zimě fouká s přestávkami. V zátoce jsou vlny a po větru skály, takže se hodí pro jezdce, kteří už umí stoupat proti větru."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Obrovská hladká laguna mezi pouští a Atlantikem, s kempy přímo u vody. Fouká tu celý rok a na straně oceánu jsou vlny, takže se nebude nudit ani parta s různou úrovní. Večery jsou chladné, přibal něco teplého."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Zima je tu hlavní sezóna. Pasát fouká stabilně od listopadu do května, voda je teplá a kousek vedle jsou pořádné vlny. Lepší pro jezdce, kteří si věří, než na první kurz."
+    },
+    { "type": "heading", "text": "Jižní Afrika a Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Zimní hlavní město větru. Cape Doctor tu odpoledne běžně fouká přes 25 uzlů a v pozadí máš Stolovou horu. Voda je studená, takže si vezmi pořádný neopren a k tomu malé kity."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Hodinu a půl severně od Kapského Města, se stejným větrem a mnohem hladší a teplejší vodou. Dobrá základna na učení i freestyle, pokud respektuješ přílivový proud."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Tyrkysová laguna za útesem a voda teplá jako ve vaně. Zimní vítr zvaný Kaskazi je mírný, takže tohle je místo na velký kite a pohodové ježdění. Všechno se tu řídí přílivem: než si naplánuješ den, podívej se do tabulek."
+    },
+    { "type": "heading", "text": "Dál od Evropy" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Severovýchodní monzun tu fouká od listopadu do dubna a vrcholí přesně ve chvíli, kdy je v Evropě největší tma. Rána jsou klidná, vítr se zvedne kolem poledne. Čekej chop, vlny a shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Hlavní město kitu v Karibiku. V zimě pasátu odpoledne pomáhá termika, uvnitř zátoky je chop a na útesu vlny. Škol je tu hodně a je co dělat, i když vítr vypne."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Jak vybrat" },
+    {
+      "type": "list",
+      "items": [
+        "**Chceš se učit:** El Gouna, Langebaan nebo Dakhla. Mělká, hladká voda a hodně škol.",
+        "**Chceš silný vítr:** nejdřív Kapské Město, pak Sal.",
+        "**Chceš vlny:** Sal, Kapské Město nebo Cabarete.",
+        "**Máš jen týden:** Tenerife, El Gouna nebo Dakhla. Dlouhý let se vyplatí, až když máš dva týdny.",
+        "**Chceš jezdit bez neoprenu:** Zanzibar, Mui Ne nebo Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nevíš, které kity sbalit? Zjisti si, jak na spotu obvykle fouká, a použij našeho [průvodce velikostí kitu s kalkulačkou](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde v lednu nejlíp fouká na kitesurfing?",
+          "answer": "V Kapském Městě a na ostrově Sal na Kapverdách. Obě místa jsou uprostřed větrné sezóny a v Kapském Městě fouká silněji."
+        },
+        {
+          "question": "Kam v zimě na kitesurfing bez dlouhého letu z Evropy?",
+          "answer": "Na Tenerife, do El Gouny v Egyptě a do Dakhly v Maroku. V zimě je tam vítr méně jistý než v létě, takže se před rezervací last minute podívej na předpověď."
+        },
+        {
+          "question": "Fouká v Egyptě v zimě?",
+          "answer": "Často, ale méně spolehlivě než od března do října. U Rudého moře čekej slabší vítr a pár dní bezvětří a vezmi si velký kite."
+        },
+        {
+          "question": "Dá se v zimě jezdit na kitu v Evropě?",
+          "answer": "Ano, na Baltu, na Severním moři nebo v [Tarifě](/spot/tarifa-valdevaqueros), s neoprenem 5/4 nebo 6/5 mm. Bouře přinášejí silný a nárazový vítr, takže je to sezóna pro zkušené jezdce. Podívej se na [nejlepší spoty v Evropě](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

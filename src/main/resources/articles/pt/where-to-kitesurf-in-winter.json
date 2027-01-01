@@ -1,0 +1,104 @@
+{
+  "title": "Onde fazer kitesurf no inverno: 9 spots de dezembro a março",
+  "description": "Onde fazer kitesurf de dezembro a março: Egito, Dakhla, Cabo Verde, Tenerife, Cidade do Cabo, Zanzibar, Vietname e Caraíbas, com vento, água e previsão ao vivo.",
+  "imageAlt": "Kites sobre a praia e as palmeiras de El Gouna, no Egito",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "O vento mais fiável do inverno está na **Cidade do Cabo** e na ilha do **Sal**, em Cabo Verde, ambas em plena época de dezembro a março. Se queres água lisa e quente, vai a **Dakhla**, **Zanzibar** ou **El Gouna**. Para uma viagem curta a partir da Europa, escolhe **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Os nove spots em baixo valem todos uma viagem de inverno, mas não servem todos aos mesmos riders. Começa pela classificação, que mostra onde está a soprar hoje, e depois lê como é cada sítio."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Mais perto da Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A escolha fácil para uma semana ao sol: uma lagoa pouco profunda, água quente e uma escola em cada esquina. No inverno há menos vento do que no resto do ano, por isso leva o teu kite maior e conta com alguns dias parados."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "A viagem de inverno mais simples para um europeu, sem visto e com muitos voos. Os alísios são mais fortes no verão e no inverno aparecem por períodos. A baía tem ondas e rochas a sotavento, por isso é para riders que já bolinam bem."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Uma lagoa enorme e lisa entre o deserto e o Atlântico, com campos de kite mesmo em cima da água. Há vento todo o ano e o lado do oceano tem ondas, por isso um grupo com níveis diferentes não se aborrece. As noites são frescas, leva um agasalho."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Aqui o inverno é época alta. Os alísios são constantes de novembro a maio, a água é quente e há ondas a sério ali perto. Melhor para riders já à vontade do que para um primeiro curso."
+    },
+    { "type": "heading", "text": "África Austral e Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "A capital do vento no inverno. O Cape Doctor passa muitas vezes dos 25 nós à tarde, com a Montanha da Mesa ao fundo. A água é fria, por isso leva um fato a sério e os teus kites pequenos."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "A hora e meia a norte da Cidade do Cabo, com o mesmo vento e água muito mais lisa e menos fria. Uma boa base para aprender e para freestyle, desde que respeites a corrente da maré."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Uma lagoa turquesa atrás de um recife, com água quente como a de uma banheira. O vento de inverno, chamado Kaskazi, é suave, por isso este é o sítio para um kite grande e para velejar com calma. Aqui tudo depende da maré: vê as tabelas antes de planeares o dia."
+    },
+    { "type": "heading", "text": "Mais longe" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "A monção de nordeste sopra aqui de novembro a abril e atinge o pico precisamente quando a Europa está mais escura. As manhãs são calmas e o vento entra por volta do meio-dia. Conta com chop, ondas e shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "A capital do kite nas Caraíbas. No inverno, a térmica da tarde dá uma ajuda aos alísios, com chop dentro da baía e ondas no recife. Há muitas escolas e muito que fazer quando o vento cai."
+    },
+    { "type": "heading", "text": "Comparação" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Como escolher" },
+    {
+      "type": "list",
+      "items": [
+        "**Queres aprender:** El Gouna, Langebaan ou Dakhla. Água lisa e pouco profunda e muitas escolas.",
+        "**Queres vento forte:** primeiro a Cidade do Cabo, depois o Sal.",
+        "**Queres ondas:** Sal, Cidade do Cabo ou Cabarete.",
+        "**Só tens uma semana:** Tenerife, El Gouna ou Dakhla. Os voos longos só compensam com duas semanas.",
+        "**Queres velejar sem fato:** Zanzibar, Mui Ne ou Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Não sabes que kites levar? Vê o vento habitual do spot e usa o [guia de tamanhos de kite com calculadora](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Onde há melhor vento para fazer kitesurf em janeiro?",
+          "answer": "Na Cidade do Cabo e na ilha do Sal, em Cabo Verde. Ambas estão em plena época de vento, e a Cidade do Cabo é a mais forte das duas."
+        },
+        {
+          "question": "Onde fazer kitesurf no inverno sem um voo longo a partir da Europa?",
+          "answer": "Em Tenerife, em El Gouna, no Egito, e em Dakhla, em Marrocos. O vento aí é menos certo no inverno do que no verão, por isso vê a previsão antes de marcares uma viagem de última hora."
+        },
+        {
+          "question": "Há vento no Egito no inverno?",
+          "answer": "Muitas vezes sim, mas é menos fiável do que de março a outubro. No mar Vermelho conta com vento mais fraco e alguns dias sem vento, e leva um kite grande."
+        },
+        {
+          "question": "Dá para fazer kitesurf na Europa no inverno?",
+          "answer": "Sim, no Báltico, no mar do Norte ou em [Tarifa](/spot/tarifa-valdevaqueros), com um fato de 5/4 ou 6/5 mm. As tempestades trazem vento forte e rajado, por isso é uma época para riders experientes. Vê [os melhores spots da Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Jak číst předpověď větru na kitesurfing",
+  "description": "Jak číst předpověď větru, než vyrazíš na kite: uzly, nárazy, směr větru, předpovědní modely a živá měření, k tomu kontrolní seznam a skutečné předpovědi na trénink.",
+  "imageAlt": "Vlny a kity v silném větru v polské Łebě",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Dívej se na čtyři věci v tomhle pořadí: **rychlost větru** (většině jezdců sedí 12 až 25 uzlů), **nárazy** (čím blíž průměru, tím líp), **směr** (nejlepší je side-onshore, offshore je nebezpečný) a **hodiny**, po které vítr vydrží. A těsně před odjezdem porovnej předpověď s živým měřením."
+    },
+    { "type": "heading", "text": "Rychlost větru: co znamenají uzly" },
+    {
+      "type": "text",
+      "text": "Předpovědi na kitesurfing jsou v uzlech. Jeden uzel je asi půl metru za sekundu, tedy 1,85 km/h. Pro průměrného jezdce se 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Pod 8 uzlů:** nikdo nejezdí.",
+        "**8 až 11 uzlů:** jen foil.",
+        "**12 až 14 uzlů:** velký kite, 12 až 17 m².",
+        "**15 až 18 uzlů:** střední kite, 11 až 12 m².",
+        "**19 až 25 uzlů:** malý kite, 9 až 10 m².",
+        "**Nad 28 uzlů:** 5 až 7 m², jen pro zkušené jezdce."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Přesná velikost závisí na tvé váze a úrovni. Spočítáš si ji v našem [průvodci velikostí kitu](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Nárazy: číslo, které lidi přehlížejí" },
+    {
+      "type": "text",
+      "text": "Předpověď ukazuje průměrný vítr a nárazy. Když hlásí 16 uzlů s nárazy 19, vítr je stabilní a ježdění je radost. Když hlásí 16 s nárazy 28, kite s tebou bude pořádně škubat. Obecně platí: dávej si pozor, když nárazy převyšují průměr o víc než polovinu, a kite vybírej podle nárazů."
+    },
+    { "type": "heading", "text": "Směr: číslo, které tě udrží v bezpečí" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** šikmo k pláži. Nejlepší a nejbezpečnější.",
+        "**Sideshore:** podél pláže. Dobrý, ale musíš umět stoupat proti větru.",
+        "**Onshore:** přímo na pláž. Od břehu se těžko dostaneš a na chyby je málo místa.",
+        "**Offshore:** z pevniny na vodu. Když se něco rozbije, odnese tě to od břehu. Bez záchranného člunu nejezdi."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Předpověď udává směr, **odkud** vítr fouká: W znamená od západu. Stejný západní vítr je na jedné pláži ideální a na druhé nebezpečný, takže si vždycky ověř směry uvedené u tvého spotu."
+    },
+    {
+      "type": "tip",
+      "text": "Nauč se dobré směry svého domácího spotu nazpaměť. Za většinu zbytečných cest může špatný směr, ne slabý vítr."
+    },
+    { "type": "heading", "text": "Předpovědní modely: proč se dvě aplikace neshodnou" },
+    {
+      "type": "text",
+      "text": "Předpověď vychází z počítačového modelu. Globální modely jako **GFS** a **IFS** vidí celkový obraz a hodí se na několik dní dopředu. Regionální modely jako **ICON**, **AROME** nebo **ICM** mají hustší síť a líp vidí pobřeží, kopce a termiku, ale jen na příštích dva až pět dní."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Když se modely shodují,** můžeš předpovědi věřit víc.",
+        "**Když se neshodují,** počkej na další aktualizaci a dovolenou si zatím neber.",
+        "**Do 2 dnů** dopředu bývá předpověď dobrá, **na 3 až 5 dní** ukazuje trend a **na víc než týden** je to jen náznak."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Na varun.surf můžeš model přepnout na stránce každého spotu, třeba u [Jastarnie](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Vyzkoušej si to na skutečných předpovědích" },
+    {
+      "type": "text",
+      "text": "Tady je pět spotů s hodně odlišným větrem. Podívej se, kde fouká teď, pak přepni na 24 hodin a 3 dny a sleduj, jak se pořadí mění."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Teď pohni posuvníkem na mapě a dívej se, jak se vítr mění hodinu po hodině."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Živý vítr: poslední kontrola" },
+    {
+      "type": "text",
+      "text": "Předpověď je odhad, meteostanice ukazuje, co se opravdu děje. Podívej se na ni hodinu před odjezdem a pak znovu na spotu. Termický vítr bývá silnější, než říká model, a za lesem nebo kopcem je vítr slabší."
+    },
+    { "type": "heading", "text": "Kontrolní seznam před odjezdem" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Je průměrný vítr v rozsahu tvých kitů?",
+        "Jsou nárazy rozumné?",
+        "Sedí směr tomuhle spotu?",
+        "Vydrží vítr aspoň dvě nebo tři hodiny, a to za světla?",
+        "Říkají aspoň dva modely totéž?",
+        "Je v předpovědi déšť nebo bouřka? Za bouřky se nejezdí.",
+        "Potvrzuje to živá stanice?"
+      ]
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaký vítr je dobrý na kitesurfing?",
+          "answer": "Pro většinu jezdců 12 až 25 uzlů. Začátečníkům je nejlíp ve stabilních 12 až 18 uzlech."
+        },
+        {
+          "question": "Na kolik dní dopředu se dá věřit předpovědi větru?",
+          "answer": "Při plánování ježdění asi na dva dny. Předpověď na tři až pět dní ber jako trend a cokoli nad týden jako náznak."
+        },
+        {
+          "question": "Který předpovědní model je na kitesurfing nejlepší?",
+          "answer": "Jeden nejlepší není. Na příští dva dny bývá u pobřeží přesnější regionální model, na delší dobu vyber IFS nebo GFS. Nejlepší je porovnat dva."
+        },
+        {
+          "question": "Dá se jezdit na kitu při offshore větru?",
+          "answer": "Bez záchranného člunu ne. Offshore vítr tě tlačí od pevniny a u břehu je nárazový."
+        }
+      ]
+    }
+  ]
+}

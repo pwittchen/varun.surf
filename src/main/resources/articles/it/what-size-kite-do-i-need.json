@@ -1,0 +1,83 @@
+{
+  "title": "Che misura di kite mi serve? Guida semplice con calcolatore",
+  "description": "Come scegliere la misura del kite in base a peso, vento e livello: una formula semplice, una tabella delle misure in nodi, il calcolatore e gli errori più comuni.",
+  "imageAlt": "Kite stesi sulla Kite Beach di Sal, Capo Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "A un kiter intermedio di 75 kg servono all'incirca un **kite da 12 m² con 15 nodi**, un **9 m² con 20 nodi** e un **7 m² da 25 nodi in su**. Per qualsiasi altro peso, moltiplica i tuoi chili per 2,5 e dividi per la velocità del vento in nodi."
+    },
+    { "type": "heading", "text": "Calcola la tua misura" },
+    {
+      "type": "text",
+      "text": "Sposta i cursori. Il risultato usa la stessa formula ed è arrotondato alle misure che si trovano davvero in commercio."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Misure del kite in base a vento e peso" },
+    {
+      "type": "text",
+      "text": "Per un kiter intermedio su acqua piatta con un twin tip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 nodi:** 12 m² per 60 kg, 15 m² per 75 kg, 17 m² per 90 kg",
+        "**15 nodi:** 10 m² per 60 kg, 12 m² per 75 kg, 15 m² per 90 kg",
+        "**20 nodi:** 7 m² per 60 kg, 9 m² per 75 kg, 12 m² per 90 kg",
+        "**25 nodi:** 7 m² per 60 kg e 75 kg, 9 m² per 90 kg",
+        "**30 nodi e oltre:** 7 m² o meno, e solo per kiter esperti"
+      ]
+    },
+    { "type": "heading", "text": "Cosa cambia il risultato" },
+    {
+      "type": "list",
+      "items": [
+        "**Raffiche.** Scegli la misura in base alle raffiche, non alla media. Se la previsione dà 16 nodi con raffiche a 26, prendi il kite più piccolo.",
+        "**Onde.** Sfrutti anche la spinta dell'onda, quindi scendi di una misura.",
+        "**Tavola.** Una tavola più grande parte con meno vento. In foil puoi usare un kite più piccolo di diverse misure.",
+        "**Livello.** Un principiante ha bisogno di abbastanza trazione per alzarsi sulla tavola, ma deve imparare con vento moderato, non con un kite grande nel vento forte.",
+        "**Temperatura.** L'aria fredda è più densa, quindi a parità di nodi in inverno il kite tira di più che in estate."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "In dubbio tra due misure? Prendi la più piccola. Con poca potenza ci si annoia, con troppa ci si fa male."
+    },
+    { "type": "heading", "text": "Quanti kite avere" },
+    {
+      "type": "text",
+      "text": "Alla maggior parte dei kiter ne bastano due: 9 e 12 m² intorno ai 75 kg, una misura in più o in meno se pesi di più o di meno. Coprono all'incirca da 13 a 28 nodi. Il terzo ha senso solo quando sai cosa ti manca: un 7 m² per posti come [Tarifa](/spot/tarifa-valdevaqueros), oppure un 15-17 m² per il vento leggero estivo, per esempio sulla [penisola di Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Provalo su uno spot vero" },
+    {
+      "type": "text",
+      "text": "Ecco il vento di adesso e dei prossimi giorni in quattro spot molto diversi. Scegline uno, leggi il numero e provalo nel calcolatore qui sopra."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Che misura di kite deve comprare per prima un principiante?",
+          "answer": "Per chi pesa intorno ai 75 kg di solito un 12 m², oppure un 10 m² per circa 60 kg. Prima però finisci il corso: saprai con che vento esci e la scuola ti aiuterà a scegliere."
+        },
+        {
+          "question": "12 nodi bastano per fare kitesurf?",
+          "answer": "Sì, con un kite grande, circa 15 m² per un kiter di 75 kg, e meglio se con una tavola più grande. Al di sotto l'unica opzione sensata è il foil."
+        },
+        {
+          "question": "Che misura di kite con 20 nodi?",
+          "answer": "Circa 7 m² per 60 kg, 9 m² per 75 kg e 12 m² per 90 kg, per un kiter intermedio su acqua piatta. Con raffiche forti scendi di una misura."
+        },
+        {
+          "question": "Come si convertono i nodi in metri al secondo?",
+          "answer": "Dividi i nodi per due. 20 nodi sono circa 10 m/s, ovvero 37 km/h."
+        }
+      ]
+    }
+  ]
+}

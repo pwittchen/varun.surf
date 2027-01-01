@@ -1,0 +1,109 @@
+{
+  "title": "10 najboljih kitesurfing spotova u Europi",
+  "description": "Deset europskih kite spotova vrijednih puta, od ravnih laguna Sicilije i Sardinije do valova Cold Hawaiija: najbolji vjetar, sezona, razina, opasnosti i vjetar uživo.",
+  "imageAlt": "Laguna Lo Stagnone na Siciliji, jedan od najboljih europskih kite spotova s ravnom vodom",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbolji kitesurfing spotovi u Europi su **Tarifa** za jak vjetar cijele godine, **Lo Stagnone** i **Punta Trettu** za ravnu vodu, **Sotavento** za pasat i usred zime te **Klitmøller** i **Guincho** za valove. Početnicima je najbolje u plitkoj laguni, a spotovi s valovima mogu pričekati."
+    },
+    {
+      "type": "text",
+      "text": "Odabrali smo deset spotova koji se međusobno razlikuju: druga voda, drugi vjetrovi, drugi mjeseci. Vjetar u nastavku je uživo, pa ovdje možeš vidjeti i gdje puše danas."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ravna voda i lagune" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Golema plitka laguna kod Marsale na zapadu Sicilije. Voda je dovoljno ravna za prve trikove i dovoljno plitka da se pješice vratiš kad ne uspiju, pa se ovdje okuplja toliko škola i freestyle ridera. Sezona je među najdužima na Mediteranu."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardinijski odgovor na Lo Stagnone, na jugozapadu otoka. Najveći dio posla odradi maestral, a laguna ostaje ravna i kad jako puše. Siguran izbor za prvi kite odmor."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Kuronska laguna u Litvi puno je manje poznata od južnih laguna i to joj je dio šarma. Ravna voda, kamp uz spot i opuštena ekipa. Izvan srpnja i kolovoza ponesi deblje neoprensko odijelo."
+    },
+    { "type": "heading", "text": "Jak i pouzdan vjetar" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa leži na najužem dijelu Gibraltarskog tjesnaca, koji pojačava i istočni Levante i zapadni Poniente. Valdevaqueros radi na oba. Ljeti je gužva, a Levante zna biti brutalan, pa prije starta provjeri udare. Više plaža naći ćeš u našem [vodiču za Španjolsku](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasat, topla voda i plimna laguna široka koliko i sama plaža. Kad je plima prava, početnici imaju ravnu vodu do koljena, a iskusni voze vani. Vjetar ovdje često puše s kopna, pa nikad ne idi dalje nego što se možeš sigurno vratiti."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Dom Tramontane, hladnog sjevernjaka koji zna puhati danima. Između laguna i otvorenog mora biraš unutar nekoliko minuta vožnje. Kad je najjače, ovo je mjesto za iskusne ridere s malim kiteovima."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Pješčani jezik na južnom vrhu Rodosa, s ravnom vodom na jednoj strani i valovima na drugoj. Meltemi puše cijelo ljeto, baš kad je na velikom dijelu Mediterana bonaca."
+    },
+    { "type": "heading", "text": "Valovi" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Srce Cold Hawaiija na danskoj obali Sjevernog mora. Valovi su svjetska klasa, voda je hladna, a struje ozbiljne. Ako ti to zvuči previše, Danska ima i blagi Ringkøbing Fjord kod mjesta [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Divlja atlantska plaža pola sata od Lisabona koju ljeti pokreće Nortada. Veliki valovi, težak shorebreak i jaki udari: spektakularno, i samo za napredne."
+    },
+    { "type": "heading", "text": "Na kopnu" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Dokaz da ti more ne treba. Nežidersko jezero, sat vremena od Beča, toliko je plitko da gotovo svugdje možeš stajati, a sjeverozapadnjak preko njega puše bez prepreka. Prirodna prva postaja za kitere iz srednje Europe."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada ići" },
+    {
+      "type": "list",
+      "items": [
+        "**Proljeće (od ožujka do svibnja):** Sicilija, Sardinija i jug Francuske. Postojan vjetar, manje ljudi, svježa voda.",
+        "**Ljeto (od lipnja do kolovoza):** Rodos, Fuerteventura, Portugal i Baltik.",
+        "**Jesen (od rujna do studenoga):** opet Sicilija, Tarifa nakon što se gužve raziđu i Danska za valove.",
+        "**Zima (od prosinca do veljače):** Kanarski otoci i Tarifa. Drugdje ti trebaju debelo neoprensko odijelo i strpljenje."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Prije pakiranja provjeri koja ti veličina treba u našem [vodiču za veličinu kitea](/article/what-size-kite-do-i-need). Istom rideru na Siciliji može trebati 12 m², a u Tarifi 7 m²."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje je u Europi najbolje učiti kitesurfing?",
+          "answer": "U plitkoj laguni s ravnom vodom i školama na samom spotu. Klasični izbori su Lo Stagnone na Siciliji i Punta Trettu na Sardiniji, a u srednjoj Europi laguna u mjestu [Jastarnia](/spot/jastarnia) u Poljskoj ili Podersdorf u Austriji."
+        },
+        {
+          "question": "Gdje se u Europi može kitati zimi?",
+          "answer": "Na Kanarskim otocima, prije svega na Fuerteventuri i Tenerifeu, gdje more ostaje na otprilike 18 do 20 °C. I Tarifa radi cijele godine, ali je hladnija i manje predvidljiva."
+        },
+        {
+          "question": "Koji je spot u Europi najvjetrovitiji?",
+          "answer": "Po najvećem broju vjetrovitih dana poznati su Tarifa i obala oko Leucatea. Ljeti su jednako pouzdani Meltemi na Prasonisiju i pasat na Fuerteventuri."
+        },
+        {
+          "question": "Koliko vjetra treba za kitesurfing?",
+          "answer": "Većina na twin tipu kreće na oko 12 čvorova. Ugodan raspon je od 15 do 25 čvorova. Ispod 12 čvorova treba ti foil ili jako velik kite."
+        }
+      ]
+    }
+  ]
+}

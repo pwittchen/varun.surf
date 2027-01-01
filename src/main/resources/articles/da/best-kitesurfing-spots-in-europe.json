@@ -1,0 +1,109 @@
+{
+  "title": "De 10 bedste kitesurfing-spots i Europa",
+  "description": "Ti kitespots i Europa, der er turen værd, fra flade laguner på Sicilien og Sardinien til bølgerne i Cold Hawaii: bedste vind, sæson, niveau, farer og livevind.",
+  "imageAlt": "Lagunen Lo Stagnone på Sicilien, et af Europas bedste kitespots med fladt vand",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De bedste kitesurfing-spots i Europa er **Tarifa**, hvis du vil have kraftig vind hele året, **Lo Stagnone** og **Punta Trettu** til fladt vand, **Sotavento** til en tur med sikker passatvind også om vinteren, og **Klitmøller** og **Guincho** til bølger. Er du begynder, skal du gå efter en lavvandet lagune. Bølgespottene kan vente."
+    },
+    {
+      "type": "text",
+      "text": "Vi har valgt ti spots, der ikke ligner hinanden: forskelligt vand, forskellige vindsystemer og forskellige måneder. Vinden herunder er live, så du kan også bruge siden til at se, hvor det blæser i dag."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Fladt vand og laguner" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "En kæmpestor, lavvandet lagune ved Marsala på det vestlige Sicilien. Vandet er fladt nok til at lære de første tricks og lavt nok til, at du kan gå tilbage, når de ikke lykkes. Derfor ender så mange skoler og freestylere her. Sæsonen er en af de længste i Middelhavet."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardiniens svar på Lo Stagnone, i den sydvestlige ende af øen. Det er mest Mistral, der leverer vinden, og lagunen forbliver flad, selv når det blæser hårdt. Et sikkert valg til den første kiteferie."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Den Kuriske Lagune i Litauen er langt mindre kendt end lagunerne sydpå, og det er en del af charmen. Fladt vand, en campingplads ved spottet og en afslappet stemning. Tag en tykkere våddragt med uden for juli og august."
+    },
+    { "type": "heading", "text": "Kraftig og stabil vind" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa ligger på det smalleste sted i Gibraltarstrædet, som presser både Levante fra øst og Poniente fra vest sammen. Valdevaqueros fungerer i begge. Om sommeren er her mange mennesker, og Levante kan være brutal, så tjek vindstødene, før du går på vandet. Du finder flere strande i vores [guide til Spanien](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passatvind, varmt vand og en tidevandslagune lige så bred som selve stranden. Når tidevandet passer, får begyndere fladt vand til knæene, mens de erfarne kører udenfor. Vinden er ofte fralands her, så tag aldrig længere ud, end du sikkert kan komme tilbage fra."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Hjemsted for Tramontane, en kold nordenvind, der kan blæse i dagevis. Du kan vælge mellem laguner og åbent hav inden for få minutters kørsel. På de hårdeste dage er det et sted for erfarne kitere med små kites."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "En sandtange på Rhodos' sydspids med fladt vand på den ene side og bølger på den anden. Meltemi blæser hele sommeren, præcis når store dele af Middelhavet ligger stille."
+    },
+    { "type": "heading", "text": "Bølger" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Hjertet af Cold Hawaii ved den danske vestkyst. Bølgerne er i verdensklasse, vandet er koldt, og strømmen skal tages alvorligt. Lyder det af for meget, har Danmark også den fredelige Ringkøbing Fjord ved [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "En vild atlanterhavsstrand en halv time fra Lissabon, drevet af sommerens Nortada. Store bølger, et hårdt shorebreak og kraftige vindstød: spektakulært, og kun for avancerede kitere."
+    },
+    { "type": "heading", "text": "Inde i landet" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Beviset på, at du ikke behøver et hav. Neusiedler See, en time fra Wien, er så lavvandet, at du kan bunde næsten overalt, og nordvestenvinden har frit løb hen over søen. Et oplagt første stop for kitere fra Centraleuropa."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Hvornår skal du tage afsted?" },
+    {
+      "type": "list",
+      "items": [
+        "**Forår (marts til maj):** Sicilien, Sardinien og Sydfrankrig. Stabil vind, færre mennesker og køligt vand.",
+        "**Sommer (juni til august):** Rhodos, Fuerteventura, Portugal og Østersøen.",
+        "**Efterår (september til november):** Sicilien igen, Tarifa, når de mange turister er rejst hjem, og Danmark til bølger.",
+        "**Vinter (december til februar):** De Kanariske Øer og Tarifa. Alle andre steder kræver det en tyk våddragt og tålmodighed."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tjek i vores [guide til kitestørrelser](/article/what-size-kite-do-i-need), hvilken størrelse du skal bruge, før du pakker. Den samme kiter kan have brug for 12 m² på Sicilien og 7 m² i Tarifa."
+    },
+    { "type": "heading", "text": "Ofte stillede spørgsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor i Europa er det bedst at lære at kitesurfe?",
+          "answer": "I en lavvandet, flad lagune med skoler på stedet. Lo Stagnone på Sicilien og Punta Trettu på Sardinien er de klassiske valg. I Centraleuropa er det lagunen ved [Jastarnia](/spot/jastarnia) i Polen eller Podersdorf i Østrig."
+        },
+        {
+          "question": "Hvor i Europa kan man kitesurfe om vinteren?",
+          "answer": "På De Kanariske Øer, først og fremmest Fuerteventura og Tenerife, hvor havet holder omkring 18 til 20°C. Tarifa fungerer også hele året, men det er koldere og mindre forudsigeligt."
+        },
+        {
+          "question": "Hvilket spot i Europa har mest vind?",
+          "answer": "Tarifa og kysten omkring Leucate er kendt for at have flest dage med vind. Om sommeren er Meltemi ved Prasonisi og passatvinden på Fuerteventura lige så pålidelige."
+        },
+        {
+          "question": "Hvor meget vind skal der til for at kitesurfe?",
+          "answer": "De fleste på twintip kommer i gang ved omkring 12 knob. Det er behageligt fra 15 til 25 knob. Under 12 knob skal du have en foil eller en meget stor kite."
+        }
+      ]
+    }
+  ]
+}

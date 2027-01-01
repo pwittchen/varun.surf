@@ -1,0 +1,111 @@
+{
+  "title": "Nejlepší kitespoty v Polsku",
+  "description": "Kam na kite v Polsku: mělká laguna poloostrova Hel, vlny na Baltu a jezera na jihu. Nejlepší směry větru, sezóna, nebezpečí a vítr živě.",
+  "imageAlt": "Kitesurfing v laguně Puckého zálivu v Jastarnii na poloostrově Hel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejlepší místo na kite v Polsku je **poloostrov Hel**: na jedné straně máš hladkou vodu mělkého Puckého zálivu, na druhé vlny otevřeného Baltu. Na západní vítr jsou hlavní spoty **Jastarnia** a **Chałupy**, ostatní směry pokryjí **Rewa** a **Puck** a na jihu se jezdí na přehradách, třeba na **Goczałkowicích**."
+    },
+    {
+      "type": "text",
+      "text": "Níže najdeš devět spotů, čím se liší a jaký vítr potřebují. V Polsku záleží na směru stejně jako na síle, takže začni žebříčkem a pak se podívej na předpověď pro konkrétní spot."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Poloostrov Hel a Pucký záliv" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Univerzál celého poloostrova. Laguna je mělká daleko od břehu, škol je tu spousta, a když dostaneš chuť na vlny, pláž u moře je kousek pěšky. Nejlepší první volba pro začátečníka."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Srdce polské kitové scény s kempy přímo u vody. Spí se, jí a chystá vybavení pár metrů od laguny. V červenci a srpnu je tu narváno, takže přijď brzy ráno, nebo jezdi až večer."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Dlouhá písečná kosa zařezaná do zálivu. Její velkou výhodou je, kolik směrů větru bere: zatímco Hel potřebuje západ, Rewa funguje i na severní a východní vítr."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Místo, na které si vzpomeň, když fouká z východu a spoty na poloostrově nejsou v nejlepší formě. Mělká voda a snadný přístup z města z něj dělají pohodlný spot na učení."
+    },
+    { "type": "heading", "text": "Otevřený Balt" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Široká pláž, duny a při západním větru pořádné vlny. Je to jiný sport než v laguně: musíš s jistotou stoupat proti větru a vědět, jak projet shorebreakem."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Vesnice v lese s krásnou pláží a vlnami, které se při silném západním větru hezky srovnají. Pozor na výhony a na přesný směr větru, protože některé západní větry tu foukají mírně od břehu."
+    },
+    { "type": "heading", "text": "Jezera na jihu" },
+    {
+      "type": "text",
+      "text": "Ze Slezska ani z Vratislavi nemusíš jezdit až k moři. Ve vnitrozemí je vítr nárazovější a místa na start jsou menší, takže tyhle spoty ber jako místa pro ty, kdo už jezdí samostatně."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Velká přehrada u Pštiny a nejznámější spot ve Slezsku. Funguje na jihozápadní vítr. Vstup do vody je úzký a kolem rostou stromy, takže u břehu je vítr neklidný. Dál od břehu se to zlepší."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domácí spot Vratislavi. Je dost velký a otevřený, aby se na západní nebo jihozápadní vítr jezdilo pohodlně. Prostor na start je malý, takže dávej pozor na ostatní."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Jezero u Opolí se dvěma spoty na různé směry. Severní břeh funguje na jižní a jihozápadní vítr, pláže jsou tu ale malé a kvůli stromům je vítr u břehu nárazový. Když fouká ze severu nebo severozápadu, jeď na [jižní břeh](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kdy přijet a co si vzít" },
+    {
+      "type": "list",
+      "items": [
+        "**Květen a červen:** dobrý vítr a málo lidí, voda je ale ještě studená. Neopren 4/3 nebo 5/4 mm.",
+        "**Červenec a srpen:** nejteplejší voda a nejvíc lidí. Fouká slaběji, takže si vezmi velký kite.",
+        "**Září a říjen:** silnější vítr, prázdnější pláže a v září ještě teplá voda.",
+        "**Zima:** jen pro nadšence, s neoprenem 6/5 mm, kuklou, rukavicemi a botami."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Části Puckého zálivu jsou chráněné a některé pláže jsou během koupací sezóny pro kity zavřené. Přečti si cedule na spotu a v místní škole se zeptej, kde smíš startovat."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se v Polsku nejlépe naučíš kitesurfing?",
+          "answer": "Na straně poloostrova Hel obrácené do Puckého zálivu, v Jastarnii, Chałupách nebo [Kuźnici](/spot/kuznica). Voda je tu mělká, hladká a teplejší než v moři a škol je hodně."
+        },
+        {
+          "question": "Dá se kitesurfing učit na jezeře?",
+          "answer": "Učit se na jezeře je špatný nápad. Vítr ve vnitrozemí je nárazový a často mění směr, u břehu rostou stromy a na start je málo místa, takže začátečník nemá žádný prostor pro chyby. První lekce si vezmi ve škole u Puckého zálivu, kde je vítr stabilnější a voda mělká, a na jezera se vrať, až budeš jezdit samostatně."
+        },
+        {
+          "question": "Jaký vítr je nejlepší pro poloostrov Hel?",
+          "answer": "Západní a jihozápadní. Při východním větru jeď radši do Pucku nebo do Rewy na druhé straně zálivu."
+        },
+        {
+          "question": "Kdy je v Polsku kitesurfingová sezóna?",
+          "answer": "Od května do září, s teplým neoprenem od dubna do října. Nejsilněji obvykle fouká na jaře a na podzim."
+        },
+        {
+          "question": "Dá se v Polsku jezdit na kitu i na jezerech?",
+          "answer": "Ano, třeba na Goczałkowicích, Mietkowě nebo [Turawě](/spot/turawa-polnoc). Vítr je nárazovější než u moře, takže na první lekce to není nejlepší místo. Každá přehrada má vlastní pravidla, zjisti si je předem."
+        }
+      ]
+    }
+  ]
+}

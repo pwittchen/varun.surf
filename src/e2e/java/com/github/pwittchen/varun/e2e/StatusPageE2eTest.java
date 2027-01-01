@@ -98,7 +98,7 @@ class StatusPageE2eTest extends BaseE2eTest {
             .setTimeout(DEFAULT_TIMEOUT));
 
         assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
-            .isEqualTo(List.of("https://play.google.com/store/apps/details?id=surf.varun.app",
+            .isEqualTo(List.of("/articles", "https://play.google.com/store/apps/details?id=surf.varun.app",
                 "/status", "/sources", "/mcp", "/cli"));
 
         Locator active = page.locator("#sideMenu [aria-current='page']");

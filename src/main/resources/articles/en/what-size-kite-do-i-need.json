@@ -1,0 +1,83 @@
+{
+  "title": "What size kite do I need? A simple guide with a calculator",
+  "description": "How to choose a kite size for your weight, the wind and your level: a simple formula, a size table in knots, an interactive calculator and the most common mistakes.",
+  "imageAlt": "Kites laid out on Kite Beach on Sal, Cape Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "A 75 kg intermediate rider needs roughly a **12 m² kite at 15 knots**, a **9 m² at 20 knots** and a **7 m² at 25 knots and above**. For any other weight, multiply your weight in kilograms by 2.5 and divide it by the wind speed in knots."
+    },
+    { "type": "heading", "text": "Work out your size" },
+    {
+      "type": "text",
+      "text": "Move the sliders. The result uses the same formula and is rounded to sizes you can actually buy."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kite sizes by wind and weight" },
+    {
+      "type": "text",
+      "text": "For an intermediate rider on flat water with a twin tip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 knots:** 12 m² at 60 kg, 15 m² at 75 kg, 17 m² at 90 kg",
+        "**15 knots:** 10 m² at 60 kg, 12 m² at 75 kg, 15 m² at 90 kg",
+        "**20 knots:** 7 m² at 60 kg, 9 m² at 75 kg, 12 m² at 90 kg",
+        "**25 knots:** 7 m² at 60 kg and 75 kg, 9 m² at 90 kg",
+        "**30 knots and more:** 7 m² or smaller, and only for experienced riders"
+      ]
+    },
+    { "type": "heading", "text": "What changes the answer" },
+    {
+      "type": "list",
+      "items": [
+        "**Gusts.** Choose the size for the gusts, not for the average. If the forecast says 16 knots with gusts to 26, take the smaller kite.",
+        "**Waves.** You ride with the power of the wave, so go one size down.",
+        "**Board.** A bigger board gets going in less wind. On a foil you can take a kite several sizes smaller.",
+        "**Level.** A beginner needs enough pull to get up on the board, but should learn in moderate wind, not on a big kite in a strong one.",
+        "**Temperature.** Cold air is denser, so the same wind speed pulls harder in winter than in summer."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Between two sizes? Take the smaller one. Too little power is boring, too much is dangerous."
+    },
+    { "type": "heading", "text": "How many kites to own" },
+    {
+      "type": "text",
+      "text": "For most riders two kites are enough: 9 and 12 m² at around 75 kg, one size up or down if you are heavier or lighter. They cover roughly 13 to 28 knots. A third one only makes sense when you know what you are missing: a 7 m² for places like [Tarifa](/spot/tarifa-valdevaqueros), or a 15 to 17 m² for light summer wind, for example on the [Hel Peninsula](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Check it on a real spot" },
+    {
+      "type": "text",
+      "text": "Here is the wind now and in the coming days on four very different spots. Pick one, read the number and try it in the calculator above."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "What size kite should a beginner buy first?",
+          "answer": "For a rider of around 75 kg usually a 12 m², or 10 m² for about 60 kg. Finish the course first: you will know what wind you ride in, and the school will help you choose."
+        },
+        {
+          "question": "Is 12 knots enough for kitesurfing?",
+          "answer": "Yes, with a large kite, about 15 m² for a 75 kg rider, and preferably a bigger board. Below that a foil is the only sensible option."
+        },
+        {
+          "question": "What kite size for 20 knots?",
+          "answer": "About 7 m² for 60 kg, 9 m² for 75 kg and 12 m² for 90 kg, for an intermediate rider on flat water. In strong gusts go one size down."
+        },
+        {
+          "question": "How do I convert knots to metres per second?",
+          "answer": "Divide knots by two. 20 knots is about 10 m/s, or 37 km/h."
+        }
+      ]
+    }
+  ]
+}

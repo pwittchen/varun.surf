@@ -1,0 +1,83 @@
+{
+  "title": "Kokio dydžio aitvaro man reikia? Gidas su skaičiuokle",
+  "description": "Kaip pasirinkti jėgos aitvaro dydį pagal svorį, vėją ir lygį: paprasta formulė, dydžių lentelė mazgais, interaktyvi skaičiuoklė ir dažniausios klaidos.",
+  "imageAlt": "Aitvarai, išdėlioti Kite Beach paplūdimyje Salo saloje, Žaliasis Kyšulys",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Vidutinio lygio kaiteriui, sveriančiam 75 kg, reikia maždaug **12 m² aitvaro pučiant 15 mazgų**, **9 m² pučiant 20 mazgų** ir **7 m² nuo 25 mazgų**. Jei sveri kitaip, savo svorį kilogramais padaugink iš 2,5 ir padalyk iš vėjo greičio mazgais."
+    },
+    { "type": "heading", "text": "Apskaičiuok savo dydį" },
+    {
+      "type": "text",
+      "text": "Pastumk slankiklius. Rezultatas skaičiuojamas pagal tą pačią formulę ir suapvalinamas iki dydžių, kuriuos iš tikrųjų gali nusipirkti."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Aitvaro dydis pagal vėją ir svorį" },
+    {
+      "type": "text",
+      "text": "Vidutinio lygio kaiteriui, lygiame vandenyje, su twintip lenta:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 mazgų:** 12 m² sveriant 60 kg, 15 m² sveriant 75 kg, 17 m² sveriant 90 kg",
+        "**15 mazgų:** 10 m² sveriant 60 kg, 12 m² sveriant 75 kg, 15 m² sveriant 90 kg",
+        "**20 mazgų:** 7 m² sveriant 60 kg, 9 m² sveriant 75 kg, 12 m² sveriant 90 kg",
+        "**25 mazgai:** 7 m² sveriant 60 kg ir 75 kg, 9 m² sveriant 90 kg",
+        "**30 mazgų ir daugiau:** 7 m² arba mažiau, ir tik patyrusiems"
+      ]
+    },
+    { "type": "heading", "text": "Kas keičia rezultatą" },
+    {
+      "type": "list",
+      "items": [
+        "**Gūsiai.** Dydį rinkis pagal gūsius, o ne pagal vidurkį. Jei prognozėje 16 mazgų, o gūsiai iki 26, imk mažesnį aitvarą.",
+        "**Bangos.** Dalį jėgos duoda banga, todėl rinkis vienu dydžiu mažesnį.",
+        "**Lenta.** Didesnė lenta pajuda pučiant silpnesniam vėjui. Su foilu gali imti keliais dydžiais mažesnį aitvarą.",
+        "**Lygis.** Pradedančiajam reikia pakankamai traukos, kad atsistotų ant lentos, bet mokytis reikėtų pučiant vidutiniam vėjui, o ne su dideliu aitvaru stipriame.",
+        "**Temperatūra.** Šaltas oras tankesnis, todėl tokio paties greičio vėjas žiemą traukia stipriau nei vasarą."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dvejoji tarp dviejų dydžių? Imk mažesnį. Kai jėgos per mažai, nuobodu, kai per daug – pavojinga."
+    },
+    { "type": "heading", "text": "Kiek aitvarų turėti" },
+    {
+      "type": "text",
+      "text": "Daugumai užtenka dviejų aitvarų: 9 ir 12 m², jei sveri apie 75 kg, arba vienu dydžiu didesnių ar mažesnių, jei esi sunkesnis ar lengvesnis. Jie tinka maždaug nuo 13 iki 28 mazgų. Trečias prasmingas tik tada, kai žinai, ko trūksta: 7 m² tokioms vietoms kaip [Tarifa](/spot/tarifa-valdevaqueros) arba 15–17 m² silpnam vasaros vėjui, pavyzdžiui, [Helio pusiasalyje](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Išbandyk su tikru spotu" },
+    {
+      "type": "text",
+      "text": "Štai vėjas dabar ir artimiausiomis dienomis keturiuose labai skirtinguose spotuose. Pasirink vieną, pažiūrėk skaičių ir įvesk jį į skaičiuoklę viršuje."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kokio dydžio pirmą aitvarą pirkti pradedančiajam?",
+          "answer": "Sveriant apie 75 kg paprastai 12 m², sveriant apie 60 kg – 10 m². Pirmiausia baik kursus: žinosi, kokiame vėjyje plaukioji, o mokykla padės išsirinkti."
+        },
+        {
+          "question": "Ar kaitavimui užtenka 12 mazgų?",
+          "answer": "Taip, su dideliu aitvaru, maždaug 15 m² sveriant 75 kg, ir geriausia su didesne lenta. Kai vėjo mažiau, vienintelis protingas pasirinkimas yra foilas."
+        },
+        {
+          "question": "Koks aitvaro dydis tinka 20 mazgų vėjui?",
+          "answer": "Maždaug 7 m² sveriant 60 kg, 9 m² sveriant 75 kg ir 12 m² sveriant 90 kg, vidutinio lygio kaiteriui lygiame vandenyje. Jei gūsiai stiprūs, rinkis vienu dydžiu mažesnį."
+        },
+        {
+          "question": "Kaip mazgus paversti metrais per sekundę?",
+          "answer": "Mazgus padalyk iš dviejų. 20 mazgų yra apie 10 m/s, arba 37 km/h."
+        }
+      ]
+    }
+  ]
+}

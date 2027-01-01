@@ -1,13 +1,18 @@
 package com.github.pwittchen.varun.service.seo;
 
+import com.github.pwittchen.varun.data.articles.ArticlesDataProvider;
+import com.github.pwittchen.varun.model.article.Article;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.model.spot.SpotInfo;
+import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
+import com.github.pwittchen.varun.service.articles.ArticleUrls;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+import java.util.function.Function;
 import java.util.regex.Pattern;
 
 /**
@@ -110,13 +115,15 @@ public class SeoService {
     }
 
     /**
-     * Builds an XML sitemap listing the homepage and every spot and country page.
+     * Builds an XML sitemap listing the homepage, every spot and country page, and the
+     * articles in every language, each pointing at its translations.
      */
-    public String buildSitemap(List<Spot> spots) {
+    public String buildSitemap(List<Spot> spots, ArticlesDataProvider articles) {
         String today = LocalDate.now().toString();
         StringBuilder sb = new StringBuilder();
         sb.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
-        sb.append("<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n");
+        sb.append("<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"");
+        sb.append(" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">\n");
 
         appendUrl(sb, BASE_URL + "/", today, "hourly", "1.0");
 
@@ -133,8 +140,42 @@ public class SeoService {
                 .forEach(spot -> appendUrl(sb,
                         spotUrl(spot), today, "hourly", "0.8"));
 
+        appendArticles(sb, articles);
+
         sb.append("</urlset>\n");
         return sb.toString();
+    }
+
+    private void appendArticles(StringBuilder sb, ArticlesDataProvider articles) {
+        List<AnalysisLanguage> languages = List.of(AnalysisLanguage.values());
+        for (AnalysisLanguage language : languages) {
+            List<Article> written = articles.all(language);
+            written.stream()
+                    .map(article -> article.entry().updated())
+                    .max(Comparator.naturalOrder())
+                    .ifPresent(updated -> appendTranslatedUrl(sb, language, languages, ArticleUrls::index, updated));
+            for (Article article : written) {
+                appendTranslatedUrl(sb, language, articles.languages(article.slug()),
+                        translation -> ArticleUrls.article(article.slug(), translation), article.entry().updated());
+            }
+        }
+    }
+
+    private void appendTranslatedUrl(
+            StringBuilder sb,
+            AnalysisLanguage language,
+            List<AnalysisLanguage> translations,
+            Function<AnalysisLanguage, String> path,
+            String lastmod
+    ) {
+        sb.append("  <url>\n");
+        sb.append("    <loc>").append(BASE_URL).append(path.apply(language)).append("</loc>\n");
+        for (AnalysisLanguage translation : translations) {
+            sb.append("    <xhtml:link rel=\"alternate\" hreflang=\"").append(translation.code())
+                    .append("\" href=\"").append(BASE_URL).append(path.apply(translation)).append("\"/>\n");
+        }
+        sb.append("    <lastmod>").append(lastmod).append("</lastmod>\n");
+        sb.append("  </url>\n");
     }
 
     private void appendUrl(StringBuilder sb, String loc, String lastmod, String changefreq, String priority) {

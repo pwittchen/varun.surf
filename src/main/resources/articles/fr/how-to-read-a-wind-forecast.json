@@ -1,0 +1,123 @@
+{
+  "title": "Comment lire les prévisions de vent pour le kitesurf",
+  "description": "Comment lire les prévisions de vent avant une session : nœuds, rafales, direction, modèles météo et vent en direct, avec une checklist et de vraies prévisions.",
+  "imageAlt": "Vagues et ailes de kite dans un vent fort à Łeba, en Pologne",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Regarde quatre choses, dans cet ordre : la **vitesse du vent** (12 à 25 nœuds conviennent à la plupart des riders), les **rafales** (plus elles sont proches de la moyenne, mieux c'est), la **direction** (side-onshore, c'est l'idéal ; offshore, c'est dangereux) et le nombre d'**heures** où ça tient. Puis compare les prévisions avec une mesure en direct juste avant de partir."
+    },
+    { "type": "heading", "text": "Vitesse du vent : ce que veulent dire les nœuds" },
+    {
+      "type": "text",
+      "text": "Les prévisions pour le kitesurf sont données en nœuds. Un nœud fait environ un demi-mètre par seconde, soit 1,85 km/h. Pour un rider moyen de 75 kg :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Moins de 8 nœuds :** personne ne navigue.",
+        "**8 à 11 nœuds :** en foil uniquement.",
+        "**12 à 14 nœuds :** une grande aile, 12 à 17 m².",
+        "**15 à 18 nœuds :** une aile moyenne, 11 à 12 m².",
+        "**19 à 25 nœuds :** une petite aile, 9 à 10 m².",
+        "**Plus de 28 nœuds :** 5 à 7 m², seulement pour les riders expérimentés."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La taille exacte dépend de ton poids et de ton niveau. Tu peux la calculer dans notre [guide des tailles d'aile](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Rafales : le chiffre qu'on oublie" },
+    {
+      "type": "text",
+      "text": "Les prévisions donnent le vent moyen et les rafales. Si elles annoncent 16 nœuds avec des rafales à 19, le vent est régulier et c'est un plaisir de naviguer. Si elles annoncent 16 avec des rafales à 28, l'aile va te secouer dans tous les sens. En règle générale, méfie-toi quand les rafales dépassent la moyenne de plus de la moitié, et choisis ton aile en fonction des rafales."
+    },
+    { "type": "heading", "text": "Direction : le chiffre qui te garde en sécurité" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore :** en diagonale vers la plage. Le mieux et le plus sûr.",
+        "**Sideshore :** le long de la plage. C'est bien, mais il faut savoir remonter au vent.",
+        "**Onshore :** droit sur la plage. On a du mal à s'éloigner du bord et la marge d'erreur est faible.",
+        "**Offshore :** de la terre vers l'eau. Si quelque chose casse, tu dérives vers le large. Ne navigue pas sans bateau de sécurité."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Les prévisions indiquent **d'où** vient le vent : W veut dire de l'ouest. Le même vent d'ouest est parfait sur une plage et dangereux sur une autre, donc vérifie toujours les directions indiquées pour ton spot."
+    },
+    {
+      "type": "tip",
+      "text": "Apprends par cœur les bonnes directions de ton spot habituel. La plupart des trajets pour rien viennent d'une mauvaise direction, pas d'un vent trop faible."
+    },
+    { "type": "heading", "text": "Modèles météo : pourquoi deux applis ne disent pas la même chose" },
+    {
+      "type": "text",
+      "text": "Une prévision sort d'un modèle informatique. Les modèles globaux comme **GFS** et **IFS** voient la situation d'ensemble et sont bons à plusieurs jours. Les modèles régionaux, comme **ICON**, **AROME** ou **ICM**, ont une maille plus fine et voient mieux la côte, le relief et les thermiques, mais seulement pour les deux à cinq prochains jours."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Quand les modèles sont d'accord,** tu peux faire davantage confiance aux prévisions.",
+        "**Quand ils ne sont pas d'accord,** attends la prochaine mise à jour et ne pose pas encore ta journée.",
+        "**Jusqu'à 2 jours,** les prévisions sont en général bonnes, **de 3 à 5 jours** elles donnent une tendance, et **au-delà d'une semaine** ce n'est qu'une indication."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Sur varun.surf, tu peux changer de modèle sur la page de chaque spot, par exemple [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Entraîne-toi sur de vraies prévisions" },
+    {
+      "type": "text",
+      "text": "Voici cinq spots où le vent est très différent. Regarde où ça souffle maintenant, puis passe à 24 heures et à 3 jours et vois comment l'ordre change."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Maintenant, bouge le curseur sur la carte et regarde le vent changer heure par heure."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vent en direct : la dernière vérification" },
+    {
+      "type": "text",
+      "text": "Les prévisions annoncent, une station météo montre ce qui se passe vraiment. Regarde-la une heure avant de partir, puis encore une fois sur le spot. Le vent thermique est souvent plus fort que ce que dit le modèle, et derrière une forêt ou une colline le vent est plus faible."
+    },
+    { "type": "heading", "text": "La checklist avant de partir" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Est-ce que le vent moyen est dans la plage de tes ailes ?",
+        "Est-ce que les rafales restent raisonnables ?",
+        "Est-ce que la direction convient à ce spot ?",
+        "Est-ce que le vent tient au moins deux ou trois heures, de jour ?",
+        "Est-ce qu'au moins deux modèles disent la même chose ?",
+        "Est-ce que la pluie ou un orage sont annoncés ? Par temps d'orage, on ne navigue pas.",
+        "Est-ce que la station en direct confirme ?"
+      ]
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Quelle vitesse de vent pour faire du kitesurf ?",
+          "answer": "12 à 25 nœuds pour la plupart des riders. Pour un débutant, le mieux est un vent régulier de 12 à 18 nœuds."
+        },
+        {
+          "question": "À combien de jours les prévisions de vent sont-elles fiables ?",
+          "answer": "Environ deux jours pour prévoir une session. De trois à cinq jours, prends-les comme une tendance, et au-delà d'une semaine comme une simple indication."
+        },
+        {
+          "question": "Quel est le meilleur modèle météo pour le kitesurf ?",
+          "answer": "Il n'y en a pas un seul. Pour les deux prochains jours, un modèle régional est en général plus précis près de la côte ; pour plus loin, choisis IFS ou GFS. Le mieux est d'en comparer deux."
+        },
+        {
+          "question": "Peut-on faire du kitesurf par vent offshore ?",
+          "answer": "Pas sans bateau de sécurité. Un vent offshore t'éloigne de la terre, et près du bord il est rafaleux."
+        }
+      ]
+    }
+  ]
+}

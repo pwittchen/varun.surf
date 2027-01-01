@@ -1,0 +1,109 @@
+{
+  "title": "10 nejlepších kitespotů v Evropě",
+  "description": "Deset evropských kitespotů, které stojí za cestu, od klidných lagun Sicílie a Sardinie po vlny Cold Hawaii: nejlepší vítr, sezóna, úroveň, nebezpečí a vítr živě.",
+  "imageAlt": "Laguna Lo Stagnone na Sicílii, jeden z nejlepších evropských kitespotů s hladkou vodou",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejlepší kitespoty v Evropě jsou **Tarifa** se silným větrem po celý rok, **Lo Stagnone** a **Punta Trettu** s hladkou vodou, **Sotavento**, kam můžeš za pasátem i v zimě, a **Klitmøller** a **Guincho** na vlny. Začátečníkům bude nejlíp v mělké laguně, vlnové spoty počkají."
+    },
+    {
+      "type": "text",
+      "text": "Vybrali jsme deset spotů, které se od sebe liší: jiná voda, jiné větrné systémy, jiné měsíce. Vítr níže je živý, takže tu rovnou zjistíš, kde fouká dnes."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Hladká voda a laguny" },
+    {
+      "type": "spot",
+      "spot": "lo-stagnone",
+      "text": "Obrovská mělká laguna u Marsaly na západě Sicílie. Voda je dost hladká na první triky a dost mělká na to, abys po nepovedeném pokusu došel zpátky pěšky. Proto tu najdeš tolik škol a freestylistů. Sezóna patří k nejdelším ve Středomoří."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardinská odpověď na Lo Stagnone na jihozápadě ostrova. Většinu práce odvede Mistral a laguna zůstává hladká, i když pořádně fouká. Sázka na jistotu pro první dovolenou s kitem."
+    },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Kurský záliv v Litvě je mnohem méně známý než jižní laguny a i to k jeho kouzlu patří. Hladká voda, kemp přímo u spotu a pohodová parta lidí. Mimo červenec a srpen si vezmi tlustší neopren."
+    },
+    { "type": "heading", "text": "Silný a spolehlivý vítr" },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Tarifa leží v nejužším místě Gibraltarského průlivu, který zesiluje východní Levante i západní Poniente. Valdevaqueros funguje na oba. V létě je tu plno a Levante umí být brutální, takže si před startem zkontroluj nárazy. Další pláže najdeš v našem [průvodci po Španělsku](/article/best-kitesurfing-spots-in-spain)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasát, teplá voda a přílivová laguna široká jako celá pláž. Při správném stavu vody mají začátečníci hladinu po kolena a bez vln, zatímco zkušení jezdí venku. Vítr tu často fouká od břehu, takže nikdy nejezdi dál, než odkud se bezpečně vrátíš."
+    },
+    {
+      "type": "spot",
+      "spot": "leucate",
+      "text": "Domov Tramontany, studeného severního větru, který dokáže foukat celé dny v kuse. Mezi lagunami a otevřeným mořem si vybíráš v okruhu pár minut autem. V nejsilnějších dnech je to místo pro zkušené jezdce s malými kity."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Písečná kosa na jižním cípu Rhodu, z jedné strany hladká voda, z druhé vlny. Meltemi tu fouká celé léto, tedy přesně ve chvíli, kdy je ve velké části Středomoří bezvětří."
+    },
+    { "type": "heading", "text": "Vlny" },
+    {
+      "type": "spot",
+      "spot": "klitmoller",
+      "text": "Srdce Cold Hawaii na dánském pobřeží Severního moře. Vlny jsou světové, voda studená a proudy se nesmí podceňovat. Jestli ti to zní jako moc, Dánsko má i klidný Ringkøbing Fjord u [Hvide Sande](/spot/hvide-sande-south)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Divoká atlantská pláž půl hodiny od Lisabonu, kterou v létě pohání Nortada. Velké vlny, těžký shorebreak a silné nárazy: nádherná podívaná, ale jen pro pokročilé."
+    },
+    { "type": "heading", "text": "Vnitrozemí" },
+    {
+      "type": "spot",
+      "spot": "podersdorf",
+      "text": "Důkaz, že moře nepotřebuješ. Neziderské jezero hodinu od Vídně je tak mělké, že se skoro všude postavíš, a severozápadní vítr přes něj fouká bez překážek. Přirozená první zastávka pro jezdce ze střední Evropy."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kdy kam vyrazit" },
+    {
+      "type": "list",
+      "items": [
+        "**Jaro (březen až květen):** Sicílie, Sardinie a jih Francie. Stálý vítr, méně lidí, chladná voda.",
+        "**Léto (červen až srpen):** Rhodos, Fuerteventura, Portugalsko a Balt.",
+        "**Podzim (září až listopad):** znovu Sicílie, Tarifa po odjezdu davů a Dánsko na vlny.",
+        "**Zima (prosinec až únor):** Kanárské ostrovy a Tarifa. Jinde potřebuješ tlustý neopren a trpělivost."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Než sbalíš, zjisti si v našem [průvodci velikostí kitu](/article/what-size-kite-do-i-need), co budeš potřebovat. Stejný jezdec může na Sicílii chtít 12 m² a v Tarifě 7 m²."
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se v Evropě nejlépe naučíš kitesurfing?",
+          "answer": "V mělké laguně s hladkou vodou a školami přímo na místě. Klasikou jsou Lo Stagnone na Sicílii a Punta Trettu na Sardinii, ve střední Evropě pak laguna v [Jastarnii](/spot/jastarnia) v Polsku nebo Podersdorf v Rakousku."
+        },
+        {
+          "question": "Kde se dá v Evropě jezdit na kitu v zimě?",
+          "answer": "Na Kanárských ostrovech, hlavně na Fuerteventuře a Tenerife, kde má moře pořád kolem 18 až 20 °C. Celý rok funguje i Tarifa, je tam ale chladněji a vítr je hůř předvídatelný."
+        },
+        {
+          "question": "Na kterém spotu v Evropě fouká nejvíc?",
+          "answer": "Nejvíc větrných dní mívá Tarifa a pobřeží kolem Leucate. V létě je stejně spolehlivé Meltemi na Prasonisi a pasát na Fuerteventuře."
+        },
+        {
+          "question": "Kolik větru je potřeba na kitesurfing?",
+          "answer": "Většina lidí na twintipu rozjede asi od 12 uzlů. Pohodlné rozmezí je 15 až 25 uzlů. Pod 12 uzlů potřebuješ foil nebo hodně velký kite."
+        }
+      ]
+    }
+  ]
+}

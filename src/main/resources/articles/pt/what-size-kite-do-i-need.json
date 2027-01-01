@@ -1,0 +1,83 @@
+{
+  "title": "Que tamanho de kite preciso? Guia simples com calculadora",
+  "description": "Como escolher o tamanho do kite para o teu peso, o vento e o teu nível: fórmula simples, tabela em nós, calculadora interativa e os erros mais comuns.",
+  "imageAlt": "Kites estendidos na Kite Beach, na ilha do Sal, Cabo Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Um rider intermédio de 75 kg precisa, mais ou menos, de um **kite de 12 m² com 15 nós**, de um **9 m² com 20 nós** e de um **7 m² a partir dos 25 nós**. Para qualquer outro peso, multiplica o teu peso em quilos por 2,5 e divide pela velocidade do vento em nós."
+    },
+    { "type": "heading", "text": "Calcula o teu tamanho" },
+    {
+      "type": "text",
+      "text": "Mexe nos cursores. O resultado usa a mesma fórmula e é arredondado para tamanhos que existem mesmo à venda."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Tamanhos de kite por vento e peso" },
+    {
+      "type": "text",
+      "text": "Para um rider intermédio, em água lisa e com twin tip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 nós:** 12 m² com 60 kg, 15 m² com 75 kg, 17 m² com 90 kg",
+        "**15 nós:** 10 m² com 60 kg, 12 m² com 75 kg, 15 m² com 90 kg",
+        "**20 nós:** 7 m² com 60 kg, 9 m² com 75 kg, 12 m² com 90 kg",
+        "**25 nós:** 7 m² com 60 kg e 75 kg, 9 m² com 90 kg",
+        "**30 nós ou mais:** 7 m² ou menos, e só para riders experientes"
+      ]
+    },
+    { "type": "heading", "text": "O que muda a resposta" },
+    {
+      "type": "list",
+      "items": [
+        "**Rajadas.** Escolhe o tamanho pelas rajadas, não pela média. Se a previsão dá 16 nós com rajadas de 26, leva o kite mais pequeno.",
+        "**Ondas.** A onda já te dá força, por isso desce um tamanho.",
+        "**Prancha.** Uma prancha maior arranca com menos vento. Com foil podes usar um kite vários tamanhos abaixo.",
+        "**Nível.** Um principiante precisa de tração suficiente para se levantar na prancha, mas deve aprender com vento moderado, não com um kite grande em vento forte.",
+        "**Temperatura.** O ar frio é mais denso, por isso a mesma velocidade de vento puxa mais no inverno do que no verão."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na dúvida entre dois tamanhos? Leva o mais pequeno. Pouca força é aborrecido, força a mais é perigoso."
+    },
+    { "type": "heading", "text": "Quantos kites ter" },
+    {
+      "type": "text",
+      "text": "Para a maioria dos riders, dois kites chegam: 9 e 12 m² para cerca de 75 kg, um tamanho acima ou abaixo se fores mais pesado ou mais leve. Cobrem mais ou menos dos 13 aos 28 nós. Um terceiro só faz sentido quando sabes o que te falta: um 7 m² para sítios como [Tarifa](/spot/tarifa-valdevaqueros), ou um 15 a 17 m² para o vento fraco de verão, por exemplo na [península de Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Experimenta com um spot real" },
+    {
+      "type": "text",
+      "text": "Aqui tens o vento de agora e dos próximos dias em quatro spots muito diferentes. Escolhe um, vê o valor e experimenta-o na calculadora em cima."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Que tamanho de kite deve um principiante comprar primeiro?",
+          "answer": "Para um rider de cerca de 75 kg, normalmente um 12 m², ou um 10 m² para cerca de 60 kg. Acaba primeiro o curso: já vais saber com que vento velejas e a escola ajuda-te a escolher."
+        },
+        {
+          "question": "12 nós chegam para fazer kitesurf?",
+          "answer": "Sim, com um kite grande, cerca de 15 m² para um rider de 75 kg, e de preferência com uma prancha maior. Abaixo disso, a única opção sensata é um foil."
+        },
+        {
+          "question": "Que tamanho de kite para 20 nós?",
+          "answer": "Cerca de 7 m² para 60 kg, 9 m² para 75 kg e 12 m² para 90 kg, para um rider intermédio em água lisa. Com rajadas fortes, desce um tamanho."
+        },
+        {
+          "question": "Como converto nós em metros por segundo?",
+          "answer": "Divide os nós por dois. 20 nós são cerca de 10 m/s, ou 37 km/h."
+        }
+      ]
+    }
+  ]
+}

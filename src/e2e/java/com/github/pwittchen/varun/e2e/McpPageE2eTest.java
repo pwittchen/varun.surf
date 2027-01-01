@@ -68,7 +68,7 @@ class McpPageE2eTest extends BaseE2eTest {
             .setState(WaitForSelectorState.VISIBLE)
             .setTimeout(DEFAULT_TIMEOUT));
 
-        assertThat(tools.count()).isEqualTo(8);
+        assertThat(tools.count()).isEqualTo(10);
         assertThat(tools.allTextContents()).containsExactly(
             "list_spots",
             "get_spot",
@@ -77,6 +77,8 @@ class McpPageE2eTest extends BaseE2eTest {
             "find_windy_spots",
             "list_countries",
             "get_spots_by_country",
+            "list_articles",
+            "get_article",
             "get_status"
         );
     }
@@ -129,7 +131,7 @@ class McpPageE2eTest extends BaseE2eTest {
             .setTimeout(DEFAULT_TIMEOUT));
 
         assertThat(links.evaluateAll("nodes => nodes.map(n => n.getAttribute('href'))"))
-            .isEqualTo(List.of("https://play.google.com/store/apps/details?id=surf.varun.app",
+            .isEqualTo(List.of("/articles", "https://play.google.com/store/apps/details?id=surf.varun.app",
                 "/status", "/sources", "/mcp", "/cli"));
 
         Locator active = page.locator("#sideMenu [aria-current='page']");

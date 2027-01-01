@@ -1,0 +1,104 @@
+{
+  "title": "Kitesurfing på vintern: 9 spots för december till mars",
+  "description": "Kitesurfa från december till mars: Egypten, Dakhla, Kap Verde, Teneriffa, Kapstaden, Zanzibar, Vietnam och Karibien, med vind, vattentemperatur och prognoser.",
+  "imageAlt": "Kitar över stranden och palmerna i El Gouna i Egypten",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den pålitligaste vintervinden finns i **Kapstaden** och på **Sal** i Kap Verde, som båda är mitt i säsongen från december till mars. Vill du ha varmt flatvatten åker du till **Dakhla**, **Zanzibar** eller **El Gouna**, och för en kort resa från Europa väljer du **Teneriffa**."
+    },
+    {
+      "type": "text",
+      "text": "Alla nio spots nedan är värda en vinterresa, men inte för samma kitare. Börja med rankningen, som visar var det blåser i dag, och läs sedan hur det är på varje ställe."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Närmast Europa" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Det enkla valet för en vecka i solen: en grund lagun, varmt vatten och en skola i varje hörn. På vintern blåser det mindre här än resten av året, så ta med din största kite och räkna med några dagar utan vind."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Den enklaste vinterresan för européer, utan visum och med gott om flyg. Passadvinden är starkast på sommaren och kommer i perioder på vintern. Bukten har vågor och det ligger klippor nedvinds, så den passar kitare som redan kan hålla höjd."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "En enorm, platt lagun mellan öknen och Atlanten, med camper precis vid vattnet. Det blåser året runt och på havssidan finns det vågor, så även en blandad grupp har att göra. Kvällarna är svala, så packa något varmt."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "På vintern är det högsäsong här. Passadvinden är jämn från november till maj, vattnet är varmt och det finns rejäla vågor i närheten. Bättre för säkra kitare än för en första kurs."
+    },
+    { "type": "heading", "text": "Södra Afrika och Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Vinterns vindhuvudstad. Cape Doctor blåser regelbundet över 25 knop på eftermiddagen, med Taffelberget i bakgrunden. Vattnet är kallt, så ta med en ordentlig våtdräkt och dina små kitar."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "En och en halv timme norr om Kapstaden, med samma vind och mycket plattare och varmare vatten. En bra bas för att lära sig och för freestyle, så länge du har respekt för tidvattenströmmen."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "En turkos lagun innanför ett rev och vatten som är varmt som ett bad. Vintervinden kallas Kaskazi och är mild, så det här är stället för en stor kite och avslappnad körning. Allt beror på tidvattnet här: kolla tidvattentabellen innan du planerar dagen."
+    },
+    { "type": "heading", "text": "Längre bort" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Nordostmonsunen blåser här från november till april och är som starkast precis när det är mörkast i Europa. Morgnarna är lugna och vinden kommer vid lunchtid. Räkna med chop, vågor och shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Karibiens kitehuvudstad. På vintern får passadvinden hjälp av termiken på eftermiddagen, med chop inne i bukten och vågor på revet. Det finns många skolor och mycket att göra när vinden dör."
+    },
+    { "type": "heading", "text": "Jämförelse" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Så väljer du" },
+    {
+      "type": "list",
+      "items": [
+        "**Du vill lära dig:** El Gouna, Langebaan eller Dakhla. Grunt, platt vatten och många skolor.",
+        "**Du vill ha stark vind:** Kapstaden först, sedan Sal.",
+        "**Du vill ha vågor:** Sal, Kapstaden eller Cabarete.",
+        "**Du har bara en vecka:** Teneriffa, El Gouna eller Dakhla. Långa flygresor lönar sig först när du har två veckor.",
+        "**Du vill köra utan våtdräkt:** Zanzibar, Mui Ne eller Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Osäker på vilka kitar du ska packa? Kolla hur mycket det brukar blåsa på spotten och använd vår [guide till kitestorlekar med kalkylator](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Vanliga frågor" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Var är det bäst vind för kitesurfing i januari?",
+          "answer": "I Kapstaden och på Sal i Kap Verde. Båda är mitt i sin blåsiga säsong, och i Kapstaden blåser det hårdast."
+        },
+        {
+          "question": "Var kan man kitesurfa på vintern utan en lång flygresa?",
+          "answer": "På Teneriffa, i El Gouna i Egypten och i Dakhla i Marocko. Vinden är mindre säker där på vintern än på sommaren, så kolla prognosen innan du bokar en sista minuten-resa."
+        },
+        {
+          "question": "Blåser det i Egypten på vintern?",
+          "answer": "Ofta, men mindre pålitligt än från mars till oktober. Räkna med svagare vind och några vindstilla dagar vid Röda havet, och ta med en stor kite."
+        },
+        {
+          "question": "Kan man kitesurfa i Europa på vintern?",
+          "answer": "Ja, i Östersjön, i Nordsjön eller i [Tarifa](/spot/tarifa-valdevaqueros), med en våtdräkt på 5/4 eller 6/5 mm. Stormar ger stark och byig vind, så det är en säsong för erfarna kitare. Se [de bästa spotsen i Europa](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Os melhores spots de kitesurf da Espanha",
+  "description": "Onde fazer kitesurf na Espanha: Tarifa, Ilhas Canárias, delta do Ebro, Costa Brava e Mar Menor. Melhor vento, temporada, nível e perigos, com vento ao vivo.",
+  "imageAlt": "Kitesurfistas na praia de Los Lances, em Tarifa, na Espanha",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "O spot de kitesurf mais conhecido da Espanha é **Tarifa**, com vento forte o ano todo. Para alísios constantes e água quente no inverno, escolha as **Ilhas Canárias**, principalmente Fuerteventura e Tenerife. Para aprender, prefira uma lagoa rasa: o **Mar Menor**, perto de Múrcia, ou **El Trabucador**, no delta do Ebro."
+    },
+    {
+      "type": "text",
+      "text": "A Espanha tem três regiões de vento diferentes: o Estreito de Gibraltar, a costa do Mediterrâneo e as Canárias. Quando uma está parada, em outra geralmente está ventando. Veja onde tem vento agora:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa e o Estreito de Gibraltar" },
+    {
+      "type": "text",
+      "text": "Aqui quem manda são dois ventos. O **Levante** vem do leste: quente, forte e muitas vezes rajado. O **Poniente** vem do oeste: mais fresco, mais constante e mais amigável."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "A praia comprida ao lado da cidade: dá para ir a pé até o spot e depois sair para comer tapas. Fica no seu melhor com Poniente. Fora do verão, tem espaço para todo mundo."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "A baía embaixo da grande duna, a nove quilômetros de Tarifa. Funciona com os dois ventos e, nos dias de Poniente fraco, muitas vezes é a única praia com força suficiente. O preço é a lotação na alta temporada."
+    },
+    { "type": "heading", "text": "Ilhas Canárias" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Palco da Copa do Mundo, com uma lagoa que enche com a maré. Confira a tábua de marés com o mesmo cuidado que a previsão: com a lagoa vazia, os iniciantes não têm onde velejar."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Uma cidadezinha ventosa em volta de uma baía, popular tanto entre windsurfistas quanto entre kitesurfistas. Com chop e ondas pequenas, é um bom lugar para evoluir depois da água lisa. Cuidado com as pedras a sotavento."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Três quilômetros de areia embaixo de falésias de 600 metros, um dos cenários mais bonitos para velejar. É um spot de ondas, com correntes e shorebreak, então venha com experiência."
+    },
+    { "type": "heading", "text": "Costa do Mediterrâneo" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "A Costa Brava no seu lado mais prático: um vento térmico de verão que acorda por volta do meio-dia e segura até o começo da noite, ideal para aulas. Quando a Tramontana fria desce dos Pireneus, a mesma praia é só para experts."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Uma faixa de areia entre o mar e uma lagoa com água na cintura, lisa como um espelho. Na restinga não tem nada, então leve água e sombra, e não entre de carro quando o mar estiver alto."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "A grande lagoa de água salgada da Europa de que quase ninguém fala fora da Espanha. Sem ondulação, com água quente e um térmico suave à tarde. Boa para as primeiras aulas e para os primeiros metros no foil."
+    },
+    { "type": "heading", "text": "Comparativo" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quando ir para cada lugar" },
+    {
+      "type": "list",
+      "items": [
+        "**Dezembro a fevereiro:** Ilhas Canárias.",
+        "**Março a maio:** Tarifa, Mar Menor e delta do Ebro.",
+        "**Junho a agosto:** Fuerteventura para vento forte, Costa Brava para vento térmico e aulas.",
+        "**Setembro a novembro:** Tarifa, quando a água está mais quente e a multidão já foi embora."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "A maioria das praias espanholas tem zonas de kite demarcadas na temporada de banho, e as multas são para valer. Siga a sinalização local e, na dúvida, pergunte em uma escola."
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Tarifa é boa para iniciantes?",
+          "answer": "Dá para aprender lá, porque as escolas são boas, mas o vento é forte e rajado e as praias são cheias. Mar Menor, El Trabucador ou Sant Pere Pescador no verão são lugares mais fáceis para começar."
+        },
+        {
+          "question": "Qual é o melhor mês para fazer kitesurf em Tarifa?",
+          "answer": "Venta o ano todo. Maio, junho, setembro e outubro são um bom equilíbrio entre vento, temperatura e quantidade de gente na praia."
+        },
+        {
+          "question": "Qual é a diferença entre Levante e Poniente?",
+          "answer": "O Levante é o vento leste no Estreito de Gibraltar: quente, forte e rajado. O Poniente é o vento oeste: mais fresco e constante, geralmente side-on nas praias de Tarifa."
+        },
+        {
+          "question": "Qual é a melhor ilha das Canárias para kitesurf?",
+          "answer": "Fuerteventura tem a maior variedade, da lagoa de Sotavento aos recifes do norte. Tenerife oferece El Médano, Lanzarote tem as ondas de Famara e Gran Canaria, o vento mais forte, perto de [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

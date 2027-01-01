@@ -1,0 +1,104 @@
+{
+  "title": "Kus talvel lohesurfata: 9 spotti detsembrist märtsini",
+  "description": "Kus detsembrist märtsini lohesurfata: Egiptus, Dakhla, Cabo Verde, Tenerife, Kaplinn, Zanzibar, Vietnam ja Kariibi meri. Tuul, veetemperatuur ja värske prognoos.",
+  "imageAlt": "Lohed ranna ja palmide kohal El Gounas Egiptuses",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Talvel on tuul kõige kindlam **Kaplinnas** ja Cabo Verdel **Sali** saarel, mõlemas on detsembrist märtsini hooaja keskpaik. Kui tahad sooja ja siledat vett, mine **Dakhlasse**, **Zanzibarile** või **El Gounasse**, ja lühikeseks reisiks Euroopast vali **Tenerife**."
+    },
+    {
+      "type": "text",
+      "text": "Kõik üheksa allolevat spotti on talvist reisi väärt, aga sobivad erinevatele sõitjatele. Alusta edetabelist, mis näitab, kus täna puhub, ja loe siis, milline iga koht on."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Euroopale kõige lähemal" },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Lihtne valik nädalaks päikese käes: madal laguun, soe vesi ja kool igal nurgal. Talvel puhub siin vähem kui ülejäänud aastal, seega võta kaasa oma suurim lohe ja arvesta mõne tuuleta päevaga."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Eurooplase jaoks kõige lihtsam talvereis: viisat pole vaja ja lende on palju. Passaattuul on kõige tugevam suvel, talvel puhub see periooditi. Lahes on lained ja allatuult jäävad kivid, nii et koht sobib neile, kes oskavad juba kõrgust hoida."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Tohutu sile laguun kõrbe ja Atlandi ookeani vahel, laagrid otse vee ääres. Tuul puhub aasta ringi ja ookeani pool on lained, nii et eri tasemega seltskonnal igav ei hakka. Õhtud on jahedad, paki midagi sooja kaasa."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Talv on siin kõrghooaeg. Passaattuul puhub novembrist maini ühtlaselt, vesi on soe ja lähedal on tõsised lained. Sobib paremini kindlale sõitjale kui esimeseks kursuseks."
+    },
+    { "type": "heading", "text": "Aafrika lõunaosa ja Zanzibar" },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Talve tuulepealinn. Cape Doctor puhub pärastlõunati sageli üle 25 sõlme ja taustal kõrgub Lauamägi. Vesi on külm, seega võta kaasa korralik kalipso ja oma väikesed lohed."
+    },
+    {
+      "type": "spot",
+      "spot": "langebaan",
+      "text": "Poolteist tundi Kaplinnast põhja pool: sama tuul, aga palju siledam ja soojem vesi. Hea baas õppimiseks ja vabastiiliks, kui võtad tõusu ja mõõna hoovust tõsiselt."
+    },
+    {
+      "type": "spot",
+      "spot": "paje",
+      "text": "Türkiissinine laguun rifi taga ja vesi soe nagu vannis. Talvine tuul, mida kutsutakse Kaskaziks, on leebe, nii et see on suure lohe ja rahuliku sõidu koht. Kõik sõltub siin tõusust ja mõõnast: vaata tabelit, enne kui päeva plaanid."
+    },
+    { "type": "heading", "text": "Kaugemal" },
+    {
+      "type": "spot",
+      "spot": "mui-ne",
+      "text": "Kirdemussoon puhub siin novembrist aprillini ja on kõige tugevam just siis, kui Euroopas on kõige pimedam. Hommikud on tuulevaiksed, tuul tõuseb keskpäeva paiku. Arvesta lühilaine, suuremate lainete ja rannamurdlainega."
+    },
+    {
+      "type": "spot",
+      "spot": "cabarete",
+      "text": "Kariibi mere lohesurfi pealinn. Talvel tugevdab passaattuult pärastlõunane termiline tuul, lahes on lühilaine ja rifil lained. Koole on palju ja tegevust jagub ka siis, kui tuul vaibub."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kuidas valida" },
+    {
+      "type": "list",
+      "items": [
+        "**Tahad õppida:** El Gouna, Langebaan või Dakhla. Madal sile vesi ja palju koole.",
+        "**Tahad tugevat tuult:** kõigepealt Kaplinn, siis Sal.",
+        "**Tahad laineid:** Sal, Kaplinn või Cabarete.",
+        "**Sul on ainult nädal:** Tenerife, El Gouna või Dakhla. Pikk lend tasub end ära alles kahe nädala puhul.",
+        "**Tahad sõita ilma kalipsota:** Zanzibar, Mui Ne või Cabarete."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ei tea, milliseid lohesid kaasa pakkida? Vaata, milline tuul spotis tavaliselt puhub, ja kasuta [lohe suuruse juhendit ja kalkulaatorit](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus on jaanuaris lohesurfiks kõige parem tuul?",
+          "answer": "Kaplinnas ja Cabo Verdel Sali saarel. Mõlemas on käes tuulise hooaja keskpaik ja neist kahest on tuul tugevam Kaplinnas."
+        },
+        {
+          "question": "Kus saab talvel lohesurfata ilma pika lennuta Euroopast?",
+          "answer": "Tenerifel, El Gounas Egiptuses ja Dakhlas Marokos. Talvel on tuul seal vähem kindel kui suvel, nii et vaata prognoosi, enne kui viimase hetke reisi broneerid."
+        },
+        {
+          "question": "Kas Egiptuses on talvel tuult?",
+          "answer": "Sageli on, aga mitte nii kindlalt kui märtsist oktoobrini. Arvesta Punase mere ääres nõrgema tuule ja mõne tuulevaikse päevaga ning võta kaasa suur lohe."
+        },
+        {
+          "question": "Kas Euroopas saab talvel lohesurfata?",
+          "answer": "Jah, Läänemerel, Põhjamerel või [Tarifas](/spot/tarifa-valdevaqueros), 5/4 või 6/5 mm kalipsoga. Tormid toovad tugeva ja puhangulise tuule, nii et see hooaeg on kogenud sõitjatele. Vaata [Euroopa parimaid spotte](/article/best-kitesurfing-spots-in-europe)."
+        }
+      ]
+    }
+  ]
+}

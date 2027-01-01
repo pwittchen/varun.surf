@@ -1,0 +1,111 @@
+{
+  "title": "De beste kitespottene i Polen",
+  "description": "Her kan du kite i Polen: den grunne lagunen ved Helhalvøya, bølger i Østersjøen og innsjøer i sør, med beste vindretning, sesong, farer og vind live.",
+  "imageAlt": "Kiting på lagunen i Puckbukta ved Jastarnia på Helhalvøya",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det beste stedet for kiting i Polen er **Helhalvøya**, der den grunne Puckbukta gir deg flatt vann på den ene siden og den åpne Østersjøen gir deg bølger på den andre. **Jastarnia** og **Chałupy** er de viktigste spottene i vestavind, **Rewa** og **Puck** dekker de andre retningene, og i sør kjører folk på kunstige innsjøer som **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Nedenfor finner du ni spotter, hva som skiller dem, og hvilken vind de trenger. I Polen betyr retningen like mye som styrken, så start med rangeringen og sjekk deretter varselet for spoten."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Helhalvøya og Puckbukta" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Halvøyas allrounder. Lagunen er grunn langt utover, det er nok av skoler, og stranden mot havet ligger en kort spasertur unna når du får lyst på bølger. Det beste førstevalget for en nybegynner."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Hjertet i det polske kitemiljøet, med campingplasser helt nede ved vannet. Her sover, spiser og rigger folk bare noen meter fra lagunen. I juli og august blir det trangt, så gå ut tidlig eller kjør på kvelden."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "En lang sandtange som skjærer ut i bukta. Den store fordelen er hvor mange vindretninger den tåler: Der Hel trenger vestavind, fungerer Rewa også i nordlig og østlig vind."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Stedet å huske på dager med østavind, når spottene på halvøya ikke er på sitt beste. Grunt vann og enkel adkomst fra byen gjør det til en behagelig spot å lære på."
+    },
+    { "type": "heading", "text": "Åpen Østersjø" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Bred strand, sanddyner og skikkelige bølger i vestavind. Det er en annen sport enn på lagunen: Du må være trygg på å krysse opp mot vinden og vite hvordan du kommer deg ut gjennom shorebreaket."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "En landsby i skogen med en vakker strand og bølger som blir fine og rene i sterk vestavind. Pass på høfdene og den nøyaktige vindretningen, for noen vestavinder blåser litt fralands her."
+    },
+    { "type": "heading", "text": "Innsjøer i sør" },
+    {
+      "type": "text",
+      "text": "Du trenger ikke kjøre til havet fra Schlesien eller Wrocław. Vinden i innlandet er mer kastete og startplassene er mindre, så se på disse spottene som steder for deg som allerede klarer deg på egen hånd."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "En stor kunstig innsjø ved Pszczyna og den mest kjente spoten i Schlesien. Den fungerer i sørvestlig vind. Veien ut er smal, og det står trær rundt, så vinden er ujevn nær land. Den blir bedre lenger ut."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Hjemmespoten til Wrocław. Stor og åpen nok til at du kan kjøre komfortabelt i vestlig eller sørvestlig vind, men med et lite startområde der du må følge med på de andre."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "En innsjø ved Opole med to spotter for ulike vindretninger. Nordbredden fungerer i sørlig og sørvestlig vind, men strendene er små, og trærne gjør vinden kastete nær land. Når det blåser fra nord eller nordvest, drar du til [sørbredden](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Når bør du dra, og hva bør du ha med?" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai og juni:** god vind og lite folk, men vannet er fortsatt kaldt. Våtdrakt på 4/3 eller 5/4 mm.",
+        "**Juli og august:** det varmeste vannet og mest folk. Vinden er svakere, så ta med en stor kite.",
+        "**September og oktober:** sterkere vind, tommere strender og vann som fortsatt er varmt i september.",
+        "**Vinter:** bare for de ivrigste, med 6/5 mm våtdrakt, hette, hansker og sko."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Deler av Puckbukta er vernet, og noen strender stenger for kiter i badesesongen. Les skiltene på spoten og spør en lokal skole om hvor du har lov til å starte."
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor er det best å lære å kite i Polen?",
+          "answer": "På den siden av Helhalvøya som vender mot Puckbukta, i Jastarnia, Chałupy eller [Kuźnica](/spot/kuznica). Vannet er grunt, flatt og varmere enn i havet, og det er mange skoler."
+        },
+        {
+          "question": "Kan man lære å kite på en innsjø?",
+          "answer": "Å lære på en innsjø er en dårlig idé. Vinden i innlandet er kastete og skifter ofte retning, det står trær langs bredden og det er lite plass til å starte, så en nybegynner har ingen margin for feil. Ta de første timene på en skole ved Puckbukta, der vinden er jevnere og vannet grunt, og kom tilbake til innsjøene når du klarer deg på egen hånd."
+        },
+        {
+          "question": "Hvilken vind er best på Helhalvøya?",
+          "answer": "Vest og sørvest. I østavind er det bedre å dra til Puck eller Rewa på den andre siden av bukta."
+        },
+        {
+          "question": "Når er det kitesesong i Polen?",
+          "answer": "Fra mai til september, og fra april til oktober hvis du har en varm våtdrakt. Den sterkeste vinden kommer som regel om våren og høsten."
+        },
+        {
+          "question": "Kan man kite på innsjøer i Polen?",
+          "answer": "Ja, for eksempel på Goczałkowice, Mietków eller [Turawa](/spot/turawa-polnoc). Vinden er mer kastete enn ved havet, så det er ikke det beste stedet for de første timene. Hver innsjø har sine egne regler, så sjekk dem før du drar."
+        }
+      ]
+    }
+  ]
+}

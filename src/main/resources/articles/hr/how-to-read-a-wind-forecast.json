@@ -1,0 +1,123 @@
+{
+  "title": "Kako čitati prognozu vjetra za kitesurfing",
+  "description": "Kako čitati prognozu vjetra prije kitanja: čvorovi, udari, smjer vjetra, prognostički modeli i mjerenja uživo, uz popis za provjeru i stvarne prognoze za vježbu.",
+  "imageAlt": "Valovi i kiteovi na jakom vjetru u Łebi, Poljska",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Gledaj četiri stvari, ovim redom: **brzinu vjetra** (većini ridera odgovara od 12 do 25 čvorova), **udare** (što bliže prosjeku, to bolje), **smjer** (side-onshore je najbolji, offshore je opasan) i **sate**, odnosno koliko dugo vjetar traje. Zatim neposredno prije polaska usporedi prognozu s mjerenjem uživo."
+    },
+    { "type": "heading", "text": "Brzina vjetra: što znače čvorovi" },
+    {
+      "type": "text",
+      "text": "Prognoze za kitesurfing izražene su u čvorovima. Jedan čvor je oko pola metra u sekundi, odnosno 1,85 km/h. Za prosječnog ridera od 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ispod 8 čvorova:** nitko ne vozi.",
+        "**8 do 11 čvorova:** samo foil.",
+        "**12 do 14 čvorova:** velik kite, 12 do 17 m².",
+        "**15 do 18 čvorova:** srednji kite, 11 do 12 m².",
+        "**19 do 25 čvorova:** mali kite, 9 do 10 m².",
+        "**Iznad 28 čvorova:** 5 do 7 m², samo za iskusne ridere."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Točna veličina ovisi o tvojoj težini i znanju. Možeš je izračunati u našem [vodiču za veličinu kitea](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Udari: brojka koju ljudi zanemaruju" },
+    {
+      "type": "text",
+      "text": "Prognoza pokazuje prosječan vjetar i udare. Ako kaže 16 čvorova s udarima do 19, vjetar je postojan i vožnja je užitak. Ako kaže 16 s udarima do 28, kite će te trzati na sve strane. Okvirno pravilo: budi oprezan kad udari premašuju prosjek za više od pola, a kite biraj prema udarima."
+    },
+    { "type": "heading", "text": "Smjer: brojka koja te čuva" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** koso prema plaži. Najbolji i najsigurniji.",
+        "**Sideshore:** uzduž plaže. Dobar, ali moraš znati voziti uz vjetar.",
+        "**Onshore:** ravno na plažu. Teško se odmaknuti od obale i malo je prostora za pogreške.",
+        "**Offshore:** s kopna prema vodi. Ako se nešto pokvari, nosi te prema pučini. Ne vozi bez čamca za spašavanje."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Prognoza navodi smjer **iz** kojeg vjetar puše: W znači sa zapada. Isti zapadnjak na jednoj je plaži savršen, a na drugoj opasan, pa uvijek provjeri smjerove navedene za svoj spot."
+    },
+    {
+      "type": "tip",
+      "text": "Nauči napamet dobre smjerove svojeg domaćeg spota. Za većinu uzaludnih putovanja kriv je pogrešan smjer, a ne slab vjetar."
+    },
+    { "type": "heading", "text": "Prognostički modeli: zašto se dvije aplikacije ne slažu" },
+    {
+      "type": "text",
+      "text": "Prognoza dolazi iz računalnog modela. Globalni modeli kao što su **GFS** i **IFS** vide širu sliku i dobri su za nekoliko dana unaprijed. Regionalni, kao što su **ICON**, **AROME** ili **ICM**, imaju gušću mrežu i bolje vide obalu, brda i termiku, ali samo za sljedećih dva do pet dana."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Kad se modeli slažu,** prognozi možeš više vjerovati.",
+        "**Kad se ne slažu,** pričekaj sljedeće ažuriranje i nemoj još uzimati slobodan dan.",
+        "**Do 2 dana unaprijed** prognoza je obično dobra, **od 3 do 5 dana** pokazuje trend, a **dalje od tjedan dana** samo je naznaka."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Na stranici varun.surf model možeš promijeniti kod svakog spota, na primjer [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Vježbaj na stvarnim prognozama" },
+    {
+      "type": "text",
+      "text": "Evo pet spotova s vrlo različitim vjetrom. Pogledaj gdje puše sada, zatim prebaci na 24 sata i 3 dana i provjeri kako se poredak mijenja."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Sada pomakni klizač na karti i gledaj kako se vjetar mijenja iz sata u sat."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Vjetar uživo: posljednja provjera" },
+    {
+      "type": "text",
+      "text": "Prognoza je predviđanje, a meteorološka stanica pokazuje što se stvarno događa. Pogledaj je sat prije polaska i još jednom na spotu. Termički vjetar često je jači nego što kaže model, a iza šume ili brda vjetar je slabiji."
+    },
+    { "type": "heading", "text": "Popis za provjeru prije polaska" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Je li prosječan vjetar u rasponu tvojih kiteova?",
+        "Jesu li udari razumni?",
+        "Odgovara li smjer ovom spotu?",
+        "Traje li vjetar barem dva ili tri sata, po danu?",
+        "Kažu li barem dva modela isto?",
+        "Ima li u prognozi kiše ili grmljavine? Po grmljavini se ne vozi.",
+        "Potvrđuje li to stanica uživo?"
+      ]
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koja je brzina vjetra dobra za kitesurfing?",
+          "answer": "Od 12 do 25 čvorova za većinu ridera. Početnicima je najbolje po postojanih 12 do 18 čvorova."
+        },
+        {
+          "question": "Koliko dana unaprijed možeš vjerovati prognozi vjetra?",
+          "answer": "Oko dva dana za planiranje kitanja. Za tri do pet dana unaprijed gledaj je kao trend, a sve dalje od tjedan dana kao naznaku."
+        },
+        {
+          "question": "Koji je prognostički model najbolji za kitesurfing?",
+          "answer": "Nema jednog najboljeg. Za sljedeća dva dana regionalni je model uz obalu obično točniji, a za dulja razdoblja odaberi IFS ili GFS. Najbolje je usporediti dva."
+        },
+        {
+          "question": "Može li se kitati po offshore vjetru?",
+          "answer": "Ne bez čamca za spašavanje. Offshore vjetar gura te od kopna, a uz obalu je mahovit."
+        }
+      ]
+    }
+  ]
+}

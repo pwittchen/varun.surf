@@ -23,6 +23,18 @@ export function normalizeCountryForUrl(country) {
 // ============================================================================
 
 /**
+ * Build the address of the articles, or of one of them, in a language. English carries none
+ * in its address; ArticleUrls builds the same ones on the server.
+ * @param {string} language - Language code, e.g. "pt-BR"
+ * @param {string} [slug] - Article slug, the list of articles without it
+ * @returns {string} e.g. "/articles" or "/pl/article/best-kitesurfing-spots-in-poland"
+ */
+export function buildArticlesUrl(language, slug = '') {
+    const prefix = language === 'en' ? '' : `/${language.toLowerCase()}`;
+    return slug ? `${prefix}/article/${slug}` : `${prefix}/articles`;
+}
+
+/**
  * Get the current URL pathname
  * @returns {string} Current pathname
  */

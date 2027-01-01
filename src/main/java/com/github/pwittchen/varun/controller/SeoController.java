@@ -1,5 +1,6 @@
 package com.github.pwittchen.varun.controller;
 
+import com.github.pwittchen.varun.data.articles.ArticlesDataProvider;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.service.AggregatorService;
 import com.github.pwittchen.varun.service.seo.SeoService;
@@ -33,14 +34,20 @@ public class SeoController {
 
     private final AggregatorService aggregatorService;
     private final SeoService seoService;
+    private final ArticlesDataProvider articles;
 
     private volatile String spotTemplate;
     private volatile String tvTemplate;
     private volatile String indexTemplate;
 
-    public SeoController(AggregatorService aggregatorService, SeoService seoService) {
+    public SeoController(
+            AggregatorService aggregatorService,
+            SeoService seoService,
+            ArticlesDataProvider articles
+    ) {
         this.aggregatorService = aggregatorService;
         this.seoService = seoService;
+        this.articles = articles;
     }
 
     /**
@@ -110,7 +117,7 @@ public class SeoController {
 
     @GetMapping(value = "/sitemap.xml", produces = MediaType.APPLICATION_XML_VALUE)
     public Mono<String> sitemap() {
-        return Mono.just(seoService.buildSitemap(aggregatorService.getSpots()));
+        return Mono.just(seoService.buildSitemap(aggregatorService.getSpots(), articles));
     }
 
     private ResponseEntity<String> htmlResponse(String html) {

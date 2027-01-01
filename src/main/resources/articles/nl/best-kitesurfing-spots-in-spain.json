@@ -1,0 +1,102 @@
+{
+  "title": "De beste kitesurfspots in Spanje",
+  "description": "Kitesurfen in Spanje: Tarifa, de Canarische Eilanden, de Ebrodelta, de Costa Brava en de Mar Menor. Beste wind, seizoen, niveau en gevaren, met livewind per spot.",
+  "imageAlt": "Kitesurfers op het strand Los Lances in Tarifa, Spanje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De bekendste kitesurfspot van Spanje is **Tarifa**, met harde wind het hele jaar door. Voor constante passaatwind en warm water in de winter kies je de **Canarische Eilanden**, vooral Fuerteventura en Tenerife. Wil je het leren, ga dan naar een ondiepe lagune: de **Mar Menor** bij Murcia of **El Trabucador** in de Ebrodelta."
+    },
+    {
+      "type": "text",
+      "text": "Spanje heeft drie verschillende windgebieden: de Straat van Gibraltar, de Middellandse Zeekust en de Canarische Eilanden. Is het in het ene gebied windstil, dan waait het meestal wel in een ander. Kijk waar nu wind staat:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa en de Straat van Gibraltar" },
+    {
+      "type": "text",
+      "text": "Twee winden maken hier de dienst uit. De **Levante** komt uit het oosten: warm, hard en vaak vlagerig. De **Poniente** komt uit het westen: koeler, constanter en vriendelijker."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Het lange strand naast het stadje: je loopt naar de spot en gaat daarna tapas eten. Op zijn best bij Poniente. Buiten de zomer is er plek voor iedereen."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "De baai onder de grote duin, negen kilometer van Tarifa. Werkt met beide winden, en op dagen met een zwakke Poniente is het vaak het enige strand met genoeg power. De prijs die je betaalt is de drukte in het hoogseizoen."
+    },
+    { "type": "heading", "text": "Canarische Eilanden" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Een World Cup-locatie met een lagune die volloopt met het tij. Bekijk de getijdentabel net zo goed als de voorspelling: als de lagune leeg is, kunnen beginners nergens varen."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Een winderig stadje rond een baai, populair bij windsurfers én kiters. Door de chop en kleine golven is het een goede plek voor de volgende stap na vlak water. Pas op voor de rotsen benedenwinds."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Drie kilometer zand onder kliffen van 600 meter, en een van de mooiste decors waar je voor kunt varen. Het is een golfspot met stroming en shorebreak, dus kom hier met ervaring."
+    },
+    { "type": "heading", "text": "Middellandse Zeekust" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "De Costa Brava op haar praktischst: thermiek die in de zomer rond het middaguur wakker wordt en tot de avond aanhoudt, ideaal voor lessen. Als de koude Tramontane uit de Pyreneeën komt, is hetzelfde strand alleen voor experts."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Een lint van zand tussen de zee en een lagune die tot je middel komt en zo vlak is als een spiegel. Op de landtong zelf is niets, dus neem water en schaduw mee, en rijd er niet op als de zee hoog staat."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "De grote zoutwaterlagune van Europa waar buiten Spanje bijna niemand het over heeft. Geen deining, warm water en 's middags een rustige thermische wind. Goed voor je eerste lessen en voor je eerste meters op een foil."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wanneer ga je waarheen" },
+    {
+      "type": "list",
+      "items": [
+        "**December tot en met februari:** de Canarische Eilanden.",
+        "**Maart tot en met mei:** Tarifa, de Mar Menor en de Ebrodelta.",
+        "**Juni tot en met augustus:** Fuerteventura voor harde wind, de Costa Brava voor thermiek en lessen.",
+        "**September tot en met november:** Tarifa, als het water op zijn warmst is en de drukte voorbij."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "De meeste Spaanse stranden hebben in het badseizoen gemarkeerde kitezones, en de boetes zijn echt. Volg de borden ter plekke en vraag het bij twijfel aan een school."
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Is Tarifa geschikt voor beginners?",
+          "answer": "Je kunt het er leren, want de scholen zijn goed, maar de wind is hard en vlagerig en de stranden zijn druk. De Mar Menor, El Trabucador of Sant Pere Pescador in de zomer zijn makkelijkere plekken om te beginnen."
+        },
+        {
+          "question": "Wat is de beste maand om te kitesurfen in Tarifa?",
+          "answer": "Het waait er het hele jaar. Mei, juni, september en oktober zijn een goed compromis tussen wind, temperatuur en drukte op het strand."
+        },
+        {
+          "question": "Wat is het verschil tussen Levante en Poniente?",
+          "answer": "De Levante is de oostenwind in de Straat van Gibraltar: warm, hard en vlagerig. De Poniente is de westenwind: koeler en constanter, en op de stranden van Tarifa meestal side-onshore."
+        },
+        {
+          "question": "Welk Canarisch eiland is het best om te kitesurfen?",
+          "answer": "Fuerteventura heeft de meeste keuze, van de lagune van Sotavento tot de riffen in het noorden. Tenerife heeft El Médano, Lanzarote de golven van Famara en Gran Canaria de hardste wind, bij [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Parimad lohesurfi kohad Hispaanias",
+  "description": "Kus Hispaanias lohesurfata: Tarifa, Kanaari saared, Ebro delta, Costa Brava ja Mar Menor. Parim tuul, hooaeg, tase ja ohud ning iga spoti tuul reaalajas.",
+  "imageAlt": "Lohesurfarid Los Lancesi rannas Tarifas Hispaanias",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Hispaania tuntuim lohesurfi koht on **Tarifa**, kus puhub tugevalt aasta ringi. Kui tahad talvel ühtlast passaattuult ja sooja vett, vali **Kanaari saared**, eelkõige Fuerteventura ja Tenerife. Õppimiseks otsi madal laguun: **Mar Menor** Murcia lähedal või **El Trabucador** Ebro deltas."
+    },
+    {
+      "type": "text",
+      "text": "Hispaanias on kolm erinevat tuulepiirkonda: Gibraltari väin, Vahemere rannik ja Kanaari saared. Kui ühes on vaikus, siis mõnes teises tavaliselt puhub. Vaata, kus praegu tuult on:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa ja Gibraltari väin" },
+    {
+      "type": "text",
+      "text": "Siin valitsevad kaks tuult. **Levante** tuleb idast: soe, tugev ja sageli puhanguline. **Poniente** tuleb läänest: jahedam, ühtlasem ja sõbralikum."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Pikk rand otse linna kõrval, nii et spotti saad minna jala ja pärast tapaseid sööma. Kõige parem on siin Ponientega. Väljaspool suve jagub ruumi kõigile."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Laht suure luite all, üheksa kilomeetrit Tarifast. Töötab mõlema tuulega ja nõrga Poniente päevadel on see sageli ainus rand, kus jõudu piisab. Hind on rahvamass tipphooajal."
+    },
+    { "type": "heading", "text": "Kanaari saared" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Maailmakarikaetappide paik laguuniga, mis täitub tõusuga. Uuri tõusu ja mõõna tabelit sama hoolikalt kui prognoosi: kui laguun on tühi, pole algajatel kusagil sõita."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Tuuline linn ümber lahe, mida armastavad nii purjelaudurid kui ka lohesurfarid. Lühilaine ja väikesed lained teevad sellest hea koha, kus siledalt veelt edasi liikuda. Ettevaatust allatuult jäävate kividega."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Kolm kilomeetrit liiva 600 meetri kõrguste kaljude all ja üks ägedamaid vaateid, mille taustal sõita saab. See on lainespott hoovuste ja rannamurdlainega, nii et tule siia siis, kui kogemusi juba on."
+    },
+    { "type": "heading", "text": "Vahemere rannik" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Costa Brava kõige praktilisem külg: suvine termiline tuul, mis ärkab keskpäeva paiku ja püsib õhtuni, ideaalne õppimiseks. Kui Püreneedest tuleb külm Tramuntana, on sama rand ainult ekspertidele."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Liivariba mere ja vööni ulatuva veega laguuni vahel, mis on sile nagu peegel. Säärel endal pole midagi, nii et võta vesi ja vari kaasa ning ära sõida sinna, kui meri on kõrge."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Euroopa suur soolase veega laguun, millest väljaspool Hispaaniat peaaegu keegi ei räägi. Ummiklainet pole, vesi on soe ja pärastlõunal puhub leebe termiline tuul. Sobib esimesteks tundideks ja esimesteks meetriteks foilil."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Millal kuhu minna" },
+    {
+      "type": "list",
+      "items": [
+        "**Detsembrist veebruarini:** Kanaari saared.",
+        "**Märtsist maini:** Tarifa, Mar Menor ja Ebro delta.",
+        "**Juunist augustini:** Fuerteventura tugeva tuule jaoks, Costa Brava termilise tuule ja õppimise jaoks.",
+        "**Septembrist novembrini:** Tarifa, kui vesi on kõige soojem ja rahvamassid läinud."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Enamikus Hispaania randades on supelhooajal märgistatud lohealad ja trahvid on päris. Järgi kohalikke silte ja küsi koolist, kui sa pole kindel."
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kas Tarifa sobib algajatele?",
+          "answer": "Õppida seal saab, sest koolid on head, aga tuul on tugev ja puhanguline ning rannad rahvarohked. Mar Menor, El Trabucador või suvel Sant Pere Pescador on alustamiseks lihtsamad kohad."
+        },
+        {
+          "question": "Milline kuu on Tarifas lohesurfiks parim?",
+          "answer": "Seal puhub aasta ringi. Mai, juuni, september ja oktoober on hea kompromiss tuule, temperatuuri ja rannas oleva rahvahulga vahel."
+        },
+        {
+          "question": "Mis vahe on Levantel ja Ponientel?",
+          "answer": "Levante on Gibraltari väina idatuul: soe, tugev ja puhanguline. Poniente on läänetuul: jahedam ja ühtlasem, Tarifa randades puhub see tavaliselt kaldu randa."
+        },
+        {
+          "question": "Milline Kanaari saar on lohesurfiks parim?",
+          "answer": "Kõige laiem valik on Fuerteventural, Sotavento laguunist põhjaosa riffideni. Tenerifel on El Médano, Lanzarotel Famara lained ja Gran Canarial kõige tugevam tuul, [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands) lähedal."
+        }
+      ]
+    }
+  ]
+}

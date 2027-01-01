@@ -1,0 +1,83 @@
+{
+  "title": "Jaki rozmiar latawca wybrać? Prosty poradnik z kalkulatorem",
+  "description": "Jak dobrać rozmiar latawca do wagi, wiatru i umiejętności: prosty wzór, rozmiary dla różnych węzłów, interaktywny kalkulator i najczęstsze błędy.",
+  "imageAlt": "Latawce rozłożone na plaży Kite Beach na wyspie Sal, Republika Zielonego Przylądka",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Osoba średnio zaawansowana o wadze 75 kg potrzebuje mniej więcej **12 m² przy 15 węzłach**, **9 m² przy 20 węzłach** i **7 m² od 25 węzłów w górę**. Przy innej wadze pomnóż ją w kilogramach przez 2,5 i podziel przez siłę wiatru w węzłach."
+    },
+    { "type": "heading", "text": "Policz swój rozmiar" },
+    {
+      "type": "text",
+      "text": "Przesuń suwaki. Kalkulator używa tego samego wzoru i zaokrągla wynik do rozmiarów, które naprawdę są w sprzedaży."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Rozmiar latawca a wiatr i waga" },
+    {
+      "type": "text",
+      "text": "Dla osoby średnio zaawansowanej, na płaskiej wodzie i desce twin tip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 węzłów:** 12 m² przy 60 kg, 15 m² przy 75 kg, 17 m² przy 90 kg",
+        "**15 węzłów:** 10 m² przy 60 kg, 12 m² przy 75 kg, 15 m² przy 90 kg",
+        "**20 węzłów:** 7 m² przy 60 kg, 9 m² przy 75 kg, 12 m² przy 90 kg",
+        "**25 węzłów:** 7 m² przy 60 kg i 75 kg, 9 m² przy 90 kg",
+        "**30 węzłów i więcej:** 7 m² lub mniej, tylko dla doświadczonych"
+      ]
+    },
+    { "type": "heading", "text": "Co zmienia wynik" },
+    {
+      "type": "list",
+      "items": [
+        "**Porywy.** Dobieraj rozmiar do porywów, nie do średniej. Jeśli prognoza mówi o 16 węzłach w porywach do 26, weź mniejszy latawiec.",
+        "**Fale.** Część mocy daje Ci fala, więc zejdź o rozmiar.",
+        "**Deska.** Większa deska rusza przy słabszym wietrze. Na foilu możesz wziąć latawiec o kilka rozmiarów mniejszy.",
+        "**Umiejętności.** Na początku potrzebujesz mocy, żeby wstać na desce, ale ucz się w umiarkowanym wietrze, a nie na dużym latawcu w silnym.",
+        "**Temperatura.** Zimne powietrze jest gęstsze, więc ten sam wiatr ciągnie zimą mocniej niż latem."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Wahasz się między dwoma rozmiarami? Weź mniejszy. Za mało mocy jest nudne, za dużo jest niebezpieczne."
+    },
+    { "type": "heading", "text": "Ile latawców potrzebujesz" },
+    {
+      "type": "text",
+      "text": "Większości osób wystarczą dwa: 9 i 12 m² przy wadze około 75 kg, a przy większej lub mniejszej wadze o rozmiar w górę albo w dół. To pokrywa mniej więcej 13-28 węzłów. Trzeci kup dopiero wtedy, gdy wiesz, czego Ci brakuje: 7 m² w miejsca takie jak [Tarifa](/spot/tarifa-valdevaqueros) albo 15-17 m² na słaby letni wiatr, na przykład na [Półwysep Helski](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Sprawdź na prawdziwym spocie" },
+    {
+      "type": "text",
+      "text": "Poniżej masz wiatr teraz i w najbliższych dniach na czterech bardzo różnych spotach. Wybierz jeden, odczytaj liczbę i wpisz ją w kalkulator wyżej."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaki latawiec kupić na początek?",
+          "answer": "Przy wadze około 75 kg zwykle 12 m², a przy 60 kg 10 m². Najpierw skończ kurs: będziesz już wiedzieć, w jakim wietrze pływasz, a szkoła pomoże w wyborze."
+        },
+        {
+          "question": "Czy 12 węzłów wystarczy na kite'a?",
+          "answer": "Tak, z dużym latawcem, około 15 m² przy wadze 75 kg, i najlepiej na większej desce. Poniżej tej wartości rozsądnym wyborem jest tylko foil."
+        },
+        {
+          "question": "Jaki latawiec na 20 węzłów?",
+          "answer": "Około 7 m² przy 60 kg, 9 m² przy 75 kg i 12 m² przy 90 kg, dla osoby średnio zaawansowanej na płaskiej wodzie. Przy mocnych porywach zejdź o rozmiar."
+        },
+        {
+          "question": "Jak przeliczyć węzły na metry na sekundę?",
+          "answer": "Podziel węzły przez dwa. 20 węzłów to około 10 m/s, czyli 37 km/h."
+        }
+      ]
+    }
+  ]
+}

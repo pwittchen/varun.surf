@@ -1,0 +1,111 @@
+{
+  "title": "Geriausios kaitavimo vietos Lenkijoje",
+  "description": "Kur kaituoti Lenkijoje: sekli Helio pusiasalio lagūna, Baltijos bangos ir pietų ežerai. Geriausios vėjo kryptys, sezonas, pavojai ir vėjas gyvai.",
+  "imageAlt": "Kaitavimas Pucko įlankos lagūnoje Jastarnioje, Helio pusiasalyje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Geriausia vieta kaituoti Lenkijoje yra **Helio pusiasalis**: vienoje pusėje lygus seklios Pucko įlankos vanduo, kitoje atviros Baltijos bangos. Pučiant vakarų vėjui svarbiausi spotai yra **Jastarnia** ir **Chałupy**, kitas kryptis padengia **Rewa** ir **Puck**, o pietuose kaituojama tvenkiniuose, pavyzdžiui, **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "Žemiau rasi devynis spotus, kuo jie skiriasi ir kokio vėjo jiems reikia. Lenkijoje kryptis svarbi tiek pat, kiek ir stiprumas, tad pradėk nuo reitingo, o tada pasižiūrėk konkretaus spoto prognozę."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Helio pusiasalis ir Pucko įlanka" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Universaliausias pusiasalio spotas. Lagūna sekli toli nuo kranto, mokyklų daugybė, o užsimanius bangų iki jūros paplūdimio trumpas pasivaikščiojimas. Geriausias pirmas pasirinkimas pradedančiajam."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Lenkijos kaiterių bendruomenės širdis su kempingais prie pat vandens. Čia miegama, valgoma ir aitvarai ruošiami vos per kelis metrus nuo lagūnos. Liepą ir rugpjūtį būna pilna žmonių, tad ateik anksti arba plaukiok vakare."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Ilga smėlio nerija, įsirėžusi į įlanką. Didžiausias jos privalumas – tinkamų vėjo krypčių skaičius: kai Heliui reikia vakarų vėjo, Rewa tinka ir pučiant šiaurės ar rytų vėjui."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Vieta, kurią verta prisiminti pučiant rytų vėjui, kai pusiasalio spotai ne geriausios formos. Seklus vanduo ir lengvas privažiavimas iš miesto daro ją patogia vieta mokytis."
+    },
+    { "type": "heading", "text": "Atvira Baltija" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Platus paplūdimys, kopos ir tikros bangos pučiant vakarų vėjui. Tai kitas sportas nei lagūnoje: turi užtikrintai plaukti prieš vėją ir mokėti įveikti kranto mūšą."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Kaimelis miške su gražiu paplūdimiu ir bangomis, kurios pučiant stipriam vakarų vėjui gražiai susitvarko. Saugokis bunų ir stebėk tikslią vėjo kryptį, nes kai kurie vakarų vėjai čia pučia šiek tiek nuo kranto."
+    },
+    { "type": "heading", "text": "Pietų ežerai" },
+    {
+      "type": "text",
+      "text": "Iš Silezijos ar Vroclavo nebūtina važiuoti prie jūros. Toliau nuo jūros vėjas gūsingesnis, o starto vietos mažesnės, tad šiuos spotus rinkis, jei jau plaukioji savarankiškai."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Didelis tvenkinys prie Pščynos ir žinomiausias Silezijos spotas. Tinka pietvakarių vėjas. Įėjimas siauras, aplink auga medžiai, todėl prie kranto vėjas netolygus, o toliau nuo jo pagerėja."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Vroclavo kaiterių namų spotas. Pakankamai didelis ir atviras, kad būtų patogu plaukioti pučiant vakarų ar pietvakarių vėjui. Starto vieta nedidelė, tad stebėk kitus."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Ežeras prie Opolės su dviem spotais skirtingoms vėjo kryptims. Šiaurinis krantas tinka pučiant pietų ir pietvakarių vėjui, bet paplūdimiai maži, o dėl medžių vėjas prie kranto gūsingas. Kai pučia iš šiaurės ar šiaurės vakarų, važiuok į [pietinį krantą](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada atvykti ir ką pasiimti" },
+    {
+      "type": "list",
+      "items": [
+        "**Gegužė ir birželis:** geras vėjas ir mažai žmonių, bet vanduo dar šaltas. Hidrokostiumas 4/3 arba 5/4 mm.",
+        "**Liepa ir rugpjūtis:** šilčiausias vanduo ir daugiausia žmonių. Vėjas silpnesnis, tad pasiimk didelį aitvarą.",
+        "**Rugsėjis ir spalis:** stipresnis vėjas, tuštesni paplūdimiai, o rugsėjį vanduo dar šiltas.",
+        "**Žiema:** tik užkietėjusiems, su 6/5 mm hidrokostiumu, gobtuvu, pirštinėmis ir batais."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dalis Pucko įlankos saugoma, o kai kurie paplūdimiai maudymosi sezonu aitvarams uždaryti. Perskaityk ženklus spote ir vietos mokykloje paklausk, kur galima startuoti."
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Lenkijoje geriausia mokytis kaituoti?",
+          "answer": "Helio pusiasalio pusėje, kuri žiūri į Pucko įlanką: Jastarnioje, Chałupy arba [Kuźnicoje](/spot/kuznica). Vanduo seklus, lygus ir šiltesnis nei jūroje, o mokyklų daug."
+        },
+        {
+          "question": "Ar galima mokytis kaituoti ežere?",
+          "answer": "Mokytis ežere yra bloga mintis. Toliau nuo jūros vėjas gūsingas ir dažnai keičia kryptį, prie kranto auga medžiai, o vietos startui mažai, tad pradedantysis neturi jokios atsargos klaidoms. Pirmąsias pamokas imk mokykloje prie Pucko įlankos, kur vėjas tolygesnis, o vanduo seklus, ir grįžk prie ežerų, kai plaukiosi savarankiškai."
+        },
+        {
+          "question": "Koks vėjas geriausias Helio pusiasalyje?",
+          "answer": "Vakarų ir pietvakarių. Pučiant rytų vėjui geriau važiuok į Pucką arba Rewą kitoje įlankos pusėje."
+        },
+        {
+          "question": "Kada Lenkijoje kaitavimo sezonas?",
+          "answer": "Nuo gegužės iki rugsėjo, o su šiltu hidrokostiumu nuo balandžio iki spalio. Stipriausiai paprastai pučia pavasarį ir rudenį."
+        },
+        {
+          "question": "Ar galima kaituoti Lenkijos ežeruose?",
+          "answer": "Taip, pavyzdžiui, Goczałkowice, Mietków arba [Turawa](/spot/turawa-polnoc). Vėjas gūsingesnis nei prie jūros, tad pirmosioms pamokoms tai ne geriausia vieta. Kiekvienas tvenkinys turi savo taisykles, todėl pasidomėk jomis prieš važiuodamas."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Welche Kitegröße brauche ich? Tabelle, Formel und Rechner",
+  "description": "So findest du die richtige Kitegröße für dein Gewicht, den Wind und dein Können: einfache Formel, Tabelle in Knoten, interaktiver Rechner und die häufigsten Fehler.",
+  "imageAlt": "Ausgelegte Kites am Kite Beach auf Sal, Kap Verde",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Ein Kiter mit 75 kg und mittlerem Können braucht ungefähr einen **Kite mit 12 m² bei 15 Knoten**, **9 m² bei 20 Knoten** und **7 m² ab 25 Knoten**. Für jedes andere Gewicht gilt: Körpergewicht in Kilogramm mal 2,5, geteilt durch die Windgeschwindigkeit in Knoten."
+    },
+    { "type": "heading", "text": "Berechne deine Kitegröße" },
+    {
+      "type": "text",
+      "text": "Schieb die Regler. Das Ergebnis beruht auf derselben Formel und wird auf Größen gerundet, die es wirklich zu kaufen gibt."
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Kitegrößen nach Wind und Gewicht" },
+    {
+      "type": "text",
+      "text": "Für Kiter mit mittlerem Können, auf Flachwasser und mit Twintip:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**12 Knoten:** 12 m² bei 60 kg, 15 m² bei 75 kg, 17 m² bei 90 kg",
+        "**15 Knoten:** 10 m² bei 60 kg, 12 m² bei 75 kg, 15 m² bei 90 kg",
+        "**20 Knoten:** 7 m² bei 60 kg, 9 m² bei 75 kg, 12 m² bei 90 kg",
+        "**25 Knoten:** 7 m² bei 60 kg und 75 kg, 9 m² bei 90 kg",
+        "**30 Knoten und mehr:** 7 m² oder kleiner, und nur für erfahrene Kiter"
+      ]
+    },
+    { "type": "heading", "text": "Was sonst noch eine Rolle spielt" },
+    {
+      "type": "list",
+      "items": [
+        "**Böen.** Wähl die Größe nach den Böen, nicht nach dem Mittelwind. Sagt die Vorhersage 16 Knoten mit Böen bis 26, nimm den kleineren Kite.",
+        "**Wellen.** Die Welle schiebt mit, also nimm eine Größe kleiner.",
+        "**Board.** Ein größeres Board kommt schon bei weniger Wind ins Gleiten. Auf dem Foil kann der Kite gleich mehrere Größen kleiner ausfallen.",
+        "**Können.** Anfänger brauchen genug Zug, um aufs Board zu kommen, sollten aber bei moderatem Wind lernen und nicht mit großem Kite bei Starkwind.",
+        "**Temperatur.** Kalte Luft ist dichter, deshalb zieht dieselbe Windgeschwindigkeit im Winter stärker als im Sommer."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Du schwankst zwischen zwei Größen? Nimm die kleinere. Zu wenig Druck ist langweilig, zu viel ist gefährlich."
+    },
+    { "type": "heading", "text": "Wie viele Kites brauchst du?" },
+    {
+      "type": "text",
+      "text": "Den meisten reichen zwei Kites: 9 und 12 m² bei rund 75 kg, eine Größe mehr oder weniger, wenn du schwerer oder leichter bist. Damit deckst du etwa 13 bis 28 Knoten ab. Ein dritter lohnt sich erst, wenn du weißt, was dir fehlt: ein 7er für Orte wie [Tarifa](/spot/tarifa-valdevaqueros) oder 15 bis 17 m² für leichten Sommerwind, zum Beispiel auf der [Halbinsel Hel](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Probier es an einem echten Spot aus" },
+    {
+      "type": "text",
+      "text": "Hier siehst du den Wind jetzt und in den nächsten Tagen an vier sehr unterschiedlichen Spots. Such dir einen aus, lies den Wert ab und gib ihn oben in den Rechner ein."
+    },
+    {
+      "type": "spots-wind",
+      "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "podersdorf"]
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Welche Kitegröße sollten Anfänger zuerst kaufen?",
+          "answer": "Bei rund 75 kg meist 12 m², bei etwa 60 kg 10 m². Mach aber erst den Kurs fertig: Danach weißt du, bei welchem Wind du fährst, und die Schule hilft dir bei der Auswahl."
+        },
+        {
+          "question": "Reichen 12 Knoten zum Kitesurfen?",
+          "answer": "Ja, mit einem großen Kite, etwa 15 m² bei 75 kg, und am besten mit einem größeren Board. Darunter ist nur noch ein Foil sinnvoll."
+        },
+        {
+          "question": "Welche Kitegröße bei 20 Knoten?",
+          "answer": "Etwa 7 m² bei 60 kg, 9 m² bei 75 kg und 12 m² bei 90 kg, bei mittlerem Können auf Flachwasser. Bei starken Böen nimm eine Größe kleiner."
+        },
+        {
+          "question": "Wie rechne ich Knoten in Meter pro Sekunde um?",
+          "answer": "Teil die Knoten durch zwei. 20 Knoten sind etwa 10 m/s oder 37 km/h."
+        }
+      ]
+    }
+  ]
+}

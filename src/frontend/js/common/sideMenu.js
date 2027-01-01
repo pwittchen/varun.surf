@@ -35,6 +35,7 @@ const TOOLTIP_KEYS = {
     randomSpotToggle: 'randomSpotTooltip',
     listViewBtn: 'listViewTooltip',
     gridViewBtn: 'gridViewTooltip',
+    articlesLink: 'sidebarArticles',
     statusLink: 'statusLinkTooltip',
     sourcesLink: 'sourcesLinkTooltip',
     mcpLink: 'mcpLinkTooltip',
@@ -58,6 +59,7 @@ const SIDEBAR_LABEL_KEYS = {
     liveStationsToggleSidebarLabel: 'sidebarLiveStations',
     kiteSizeToggleSidebarLabel: 'sidebarCalculator',
     randomSpotToggleSidebarLabel: 'sidebarRandomSpot',
+    articlesLinkSidebarLabel: 'sidebarArticles',
     statusLinkSidebarLabel: 'sidebarStatus',
     sourcesLinkSidebarLabel: 'sidebarSources',
     mcpLinkSidebarLabel: 'sidebarMcp',
@@ -73,6 +75,7 @@ const SIDEBAR_LABEL_KEYS = {
 const LABEL_KEYS = {
     infoToggleLabel: 'infoButtonLabel',
     mapToggleLabel: 'mapButtonLabel',
+    articlesLinkLabel: 'sidebarArticles',
     androidAppLinkLabel: 'androidAppModalConfirmLabel'
 };
 

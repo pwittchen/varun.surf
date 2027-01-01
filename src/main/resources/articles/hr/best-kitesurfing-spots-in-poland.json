@@ -1,0 +1,111 @@
+{
+  "title": "Najbolji kitesurfing spotovi u Poljskoj",
+  "description": "Gdje kitati u Poljskoj: plitka laguna poluotoka Hel, valovi Baltika i jezera na jugu. Najbolji smjerovi vjetra, sezona, opasnosti i vjetar uživo.",
+  "imageAlt": "Kitesurfing u laguni Puckog zaljeva u Jastarnii na poluotoku Hel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbolje mjesto za kitesurfing u Poljskoj je **poluotok Hel**: s jedne strane plitki Pucki zaljev daje ravnu vodu, a s druge otvoreni Baltik daje valove. Za zapadni vjetar glavni su spotovi **Jastarnia** i **Chałupy**, ostale smjerove pokrivaju **Rewa** i **Puck**, a na jugu se vozi na akumulacijskim jezerima kao što je **Goczałkowice**."
+    },
+    {
+      "type": "text",
+      "text": "U nastavku je devet spotova, po čemu se razlikuju i kakav vjetar trebaju. U Poljskoj je smjer važan koliko i jačina, pa kreni od poretka i onda provjeri prognozu za spot."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Poluotok Hel i Pucki zaljev" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Spot za sve na poluotoku. Laguna je plitka daleko od obale, škola ima napretek, a kad ti dođe do valova, morska plaža je nekoliko minuta hoda dalje. Najbolji prvi izbor za početnika."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Srce poljske kite scene, s kampovima uz samu vodu. Spava se, jede i priprema oprema na nekoliko metara od lagune. U srpnju i kolovozu zna biti krcato, pa dođi rano ili vozi navečer."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Dugačak pješčani jezik koji se usijeca u zaljev. Velika mu je prednost broj smjerova na koje radi: dok Hel treba zapadnjak, Rewa radi i na sjeverni i na istočni vjetar."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Mjesto koje treba zapamtiti za dane s istočnim vjetrom, kad spotovi na poluotoku nisu u najboljem izdanju. Zbog plitke vode i lakog pristupa iz grada ovdje je ugodno učiti."
+    },
+    { "type": "heading", "text": "Otvoreni Baltik" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Široka plaža, dine i pravi valovi po zapadnjaku. Ovo je drukčiji sport nego u laguni: moraš sigurno voziti uz vjetar i znati proći kroz shorebreak."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Selo u šumi s prekrasnom plažom i valovima koji se po jakom zapadnjaku lijepo poslože. Pazi na obalna pera i točan smjer vjetra, jer neki zapadni vjetrovi ovdje pušu blago s kopna."
+    },
+    { "type": "heading", "text": "Jezera na jugu" },
+    {
+      "type": "text",
+      "text": "Iz Šlezije ili Wrocława ne moraš voziti do mora. Na kopnu je vjetar mahovitiji, a mjesta za start manja, pa ove spotove shvati kao mjesta za one koji već voze samostalno."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Veliko akumulacijsko jezero kod Pszczyne i najpoznatiji spot u Šleziji. Radi na jugozapadnjak. Ulaz je uzak i okružen drvećem, pa je vjetar uz obalu neujednačen, a dalje od nje postaje bolji."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domaći spot Wrocława. Dovoljno je velik i otvoren za ugodnu vožnju po zapadnom ili jugozapadnom vjetru, ali prostor za start je malen, pa pripazi na druge."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Jezero kod Opola s dva spota za različite smjerove. Sjeverna obala radi po južnom i jugozapadnom vjetru, ali plaže su male, a zbog drveća je vjetar uz obalu mahovit. Kad puše sa sjevera ili sjeverozapada, idi na [južnu obalu](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada doći i što ponijeti" },
+    {
+      "type": "list",
+      "items": [
+        "**Svibanj i lipanj:** dobar vjetar i malo ljudi, ali voda je još hladna. Neoprensko odijelo 4/3 ili 5/4 mm.",
+        "**Srpanj i kolovoz:** najtoplija voda i najveća gužva. Vjetar je slabiji, pa ponesi velik kite.",
+        "**Rujan i listopad:** jači vjetar, praznije plaže i voda koja je u rujnu još topla.",
+        "**Zima:** samo za zagrižene, uz odijelo 6/5 mm, kapuljaču, rukavice i čizmice."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dijelovi Puckog zaljeva su zaštićeni, a neke su plaže u sezoni kupanja zatvorene za kite. Pročitaj znakove na spotu i u lokalnoj školi pitaj gdje smiješ startati."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje je u Poljskoj najbolje učiti kitesurfing?",
+          "answer": "Na strani poluotoka Hel prema Puckom zaljevu, u mjestima Jastarnia, Chałupy ili [Kuźnica](/spot/kuznica). Voda je plitka, ravna i toplija nego u moru, a škola ima mnogo."
+        },
+        {
+          "question": "Može li se kitesurfing učiti na jezeru?",
+          "answer": "Učenje na jezeru je loša ideja. Vjetar na kopnu je mahovit i često mijenja smjer, uz obalu raste drveće, a mjesta za start je malo, pa početnik nema prostora za pogreške. Prve satove uzmi u školi na Puckom zaljevu, gdje je vjetar ravnomjerniji, a voda plitka, i vrati se na jezera kad budeš voziti samostalno."
+        },
+        {
+          "question": "Koji je vjetar najbolji za poluotok Hel?",
+          "answer": "Zapadni i jugozapadni. Po istočnom vjetru bolje je otići u Puck ili Rewu na drugoj strani zaljeva."
+        },
+        {
+          "question": "Kada je sezona kitesurfinga u Poljskoj?",
+          "answer": "Od svibnja do rujna, a uz toplo neoprensko odijelo od travnja do listopada. Najjači vjetar obično dolazi u proljeće i jesen."
+        },
+        {
+          "question": "Može li se u Poljskoj kitati na jezerima?",
+          "answer": "Može, na primjer na jezerima Goczałkowice, Mietków ili [Turawa](/spot/turawa-polnoc). Vjetar je mahovitiji nego na moru, pa to nije najbolje mjesto za prve satove. Svako jezero ima svoja pravila, zato ih provjeri prije polaska."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Die besten Kitespots in Polen: Hel, Ostsee und Seen",
+  "description": "Kitesurfen in Polen: die flache Lagune der Halbinsel Hel, Ostseewellen und Seen im Süden, mit bester Windrichtung, Saison, Gefahren und Live-Wind.",
+  "imageAlt": "Kitesurfen auf der Lagune der Putziger Bucht in Jastarnia auf der Halbinsel Hel",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Der beste Ort zum Kitesurfen in Polen ist die **Halbinsel Hel**: auf der einen Seite die flache Putziger Bucht mit Flachwasser, auf der anderen die offene Ostsee mit Wellen. **Jastarnia** und **Chałupy** sind die Hauptspots bei Westwind, **Rewa** und **Puck** decken die übrigen Richtungen ab, und im Süden wird auf Stauseen wie **Goczałkowice** gekitet."
+    },
+    {
+      "type": "text",
+      "text": "Hier findest du neun Spots, ihre Unterschiede und den Wind, den sie brauchen. In Polen zählt die Windrichtung genauso viel wie die Stärke. Fang also mit dem Ranking an und schau dir dann die Vorhersage für den Spot an."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Halbinsel Hel und Putziger Bucht" },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Der Allrounder der Halbinsel. Die Lagune ist bis weit hinaus flach, Schulen gibt es reichlich, und wenn du Lust auf Wellen hast, bist du zu Fuß schnell am Ostseestrand. Für Anfänger die beste erste Adresse."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Das Herz der polnischen Kiteszene, mit Campingplätzen direkt am Wasser. Schlafen, essen, aufbauen: alles nur ein paar Meter von der Lagune entfernt. Im Juli und August wird es voll, also geh früh raus oder fahr abends."
+    },
+    {
+      "type": "spot",
+      "spot": "rewa",
+      "text": "Eine lange Sandzunge, die in die Bucht hineinragt. Ihr großer Vorteil sind die vielen Windrichtungen, die hier gehen: Während Hel Westwind braucht, funktioniert Rewa auch bei Nord- und Ostwind."
+    },
+    {
+      "type": "spot",
+      "spot": "puck",
+      "text": "Den Spot solltest du dir für Ostwindtage merken, wenn die Spots auf der Halbinsel nicht in Bestform sind. Flaches Wasser und der einfache Zugang vom Ort aus machen ihn zu einem angenehmen Platz zum Lernen."
+    },
+    { "type": "heading", "text": "Offene Ostsee" },
+    {
+      "type": "spot",
+      "spot": "leba",
+      "text": "Breiter Strand, Dünen und bei Westwind richtige Wellen. Das ist ein anderer Sport als auf der Lagune: Du musst sicher Höhe laufen können und wissen, wie du durch den Shorebreak kommst."
+    },
+    {
+      "type": "spot",
+      "spot": "debki",
+      "text": "Ein Dorf im Wald mit wunderschönem Strand und Wellen, die bei kräftigem Westwind schön sauber laufen. Achte auf die Buhnen und auf die genaue Windrichtung, denn mancher Westwind kommt hier leicht ablandig."
+    },
+    { "type": "heading", "text": "Seen im Süden" },
+    {
+      "type": "text",
+      "text": "Aus Schlesien oder Breslau musst du nicht bis ans Meer fahren. Im Binnenland ist der Wind böiger und die Startplätze sind kleiner, diese Spots sind deshalb etwas für Kiter, die schon selbstständig unterwegs sind."
+    },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Ein großer Stausee bei Pszczyna und der bekannteste Spot in Schlesien. Er funktioniert bei Südwestwind. Der Einstieg ist schmal und ringsum stehen Bäume, in Ufernähe ist der Wind daher ungleichmäßig. Weiter draußen wird es besser."
+    },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Der Hausspot der Breslauer. Groß und offen genug, um bei West- oder Südwestwind entspannt zu fahren, aber mit kleinem Startplatz, auf dem du die anderen im Blick behalten musst."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Ein See bei Oppeln mit zwei Spots für verschiedene Windrichtungen. Das Nordufer funktioniert bei Süd- und Südwestwind, aber die Strände sind klein und die Bäume machen den Wind in Ufernähe böig. Bei Nord- oder Nordwestwind fährst du besser ans [Südufer](/spot/turawa-poludnie)."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Beste Reisezeit und was du mitbringen solltest" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai und Juni:** guter Wind und wenig Leute, aber das Wasser ist noch kalt. Neoprenanzug in 4/3 oder 5/4 mm.",
+        "**Juli und August:** das wärmste Wasser und der größte Andrang. Der Wind ist schwächer, also nimm einen großen Kite mit.",
+        "**September und Oktober:** mehr Wind, leerere Strände und im September noch warmes Wasser.",
+        "**Winter:** nur für Hartgesottene, mit 6/5-mm-Neo, Haube, Handschuhen und Schuhen."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Teile der Putziger Bucht stehen unter Schutz, und manche Strände sind in der Badesaison für Kiter gesperrt. Lies die Schilder am Spot und frag in einer Schule vor Ort, wo du starten darfst."
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo kann man in Polen am besten Kitesurfen lernen?",
+          "answer": "Auf der Buchtseite der Halbinsel Hel, in Jastarnia, Chałupy oder [Kuźnica](/spot/kuznica). Das Wasser ist flach, glatt und wärmer als das offene Meer, und es gibt viele Schulen."
+        },
+        {
+          "question": "Kann man Kitesurfen auf einem See lernen?",
+          "answer": "Auf einem See zu lernen ist eine schlechte Idee. Der Wind im Binnenland ist böig und dreht oft, am Ufer stehen Bäume und zum Starten ist wenig Platz, Anfänger haben also keinen Spielraum für Fehler. Nimm die ersten Stunden bei einer Schule an der Putziger Bucht, wo der Wind gleichmäßiger und das Wasser flach ist, und komm an die Seen zurück, wenn du selbstständig fährst."
+        },
+        {
+          "question": "Welcher Wind ist für die Halbinsel Hel am besten?",
+          "answer": "West und Südwest. Bei Ostwind fährst du besser nach Puck oder Rewa auf der anderen Seite der Bucht."
+        },
+        {
+          "question": "Wann ist in Polen Kitesaison?",
+          "answer": "Von Mai bis September, mit warmem Neo von April bis Oktober. Den stärksten Wind gibt es meist im Frühling und im Herbst."
+        },
+        {
+          "question": "Kann man in Polen auf Seen kiten?",
+          "answer": "Ja, zum Beispiel in Goczałkowice, Mietków oder [Turawa](/spot/turawa-polnoc). Der Wind ist böiger als am Meer, für die ersten Stunden ist das also nicht der beste Ort. Jeder Stausee hat eigene Regeln, informiere dich vor der Fahrt."
+        }
+      ]
+    }
+  ]
+}

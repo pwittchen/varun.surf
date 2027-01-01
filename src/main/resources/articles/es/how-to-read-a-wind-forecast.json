@@ -1,0 +1,123 @@
+{
+  "title": "Cómo leer la previsión de viento para hacer kitesurf",
+  "description": "Cómo leer la previsión de viento antes de una sesión de kite: nudos, rachas, dirección, modelos y viento en directo, con lista de control y previsiones reales.",
+  "imageAlt": "Olas y cometas con viento fuerte en Łeba, Polonia",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Mira cuatro cosas, en este orden: la **velocidad del viento** (de 12 a 25 nudos va bien para la mayoría), las **rachas** (cuanto más cerca de la media, mejor), la **dirección** (side-onshore es la mejor, offshore es peligrosa) y las **horas** que dura. Después, justo antes de salir, compara la previsión con una medición en directo."
+    },
+    { "type": "heading", "text": "Velocidad del viento: qué significan los nudos" },
+    {
+      "type": "text",
+      "text": "Las previsiones para kitesurf se dan en nudos. Un nudo es aproximadamente medio metro por segundo, o 1,85 km/h. Para un rider medio de 75 kg:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Menos de 8 nudos:** no navega nadie.",
+        "**De 8 a 11 nudos:** solo foil.",
+        "**De 12 a 14 nudos:** una cometa grande, de 12 a 17 m².",
+        "**De 15 a 18 nudos:** una cometa mediana, de 11 a 12 m².",
+        "**De 19 a 25 nudos:** una cometa pequeña, de 9 a 10 m².",
+        "**Más de 28 nudos:** de 5 a 7 m², solo para riders con experiencia."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La medida exacta depende de tu peso y de tu nivel. Puedes calcularla en la [guía de tamaños de cometa](/article/what-size-kite-do-i-need)."
+    },
+    { "type": "heading", "text": "Rachas: el número que casi nadie mira" },
+    {
+      "type": "text",
+      "text": "La previsión muestra el viento medio y las rachas. Si pone 16 nudos con rachas de 19, el viento es constante y navegar es un gusto. Si pone 16 con rachas de 28, la cometa te va a pegar tirones. Como regla general, ten cuidado cuando las rachas superen la media en más de la mitad, y elige la cometa por las rachas."
+    },
+    { "type": "heading", "text": "Dirección: el número que te mantiene a salvo" },
+    {
+      "type": "list",
+      "items": [
+        "**Side-onshore:** en diagonal hacia la playa. La mejor y la más segura.",
+        "**Sideshore:** paralelo a la playa. Buena, pero tienes que saber ceñir.",
+        "**Onshore:** directo hacia la playa. Cuesta alejarse de la orilla y hay poco margen para errores.",
+        "**Offshore:** de tierra hacia el agua. Si se rompe algo, te vas mar adentro. No navegues sin barco de rescate."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "La previsión indica **de dónde** viene el viento: W significa del oeste. El mismo viento del oeste es perfecto en una playa y peligroso en otra, así que mira siempre qué direcciones valen para tu spot."
+    },
+    {
+      "type": "tip",
+      "text": "Apréndete de memoria las direcciones buenas de tu spot habitual. La mayoría de los viajes en balde se deben a una mala dirección, no a la falta de viento."
+    },
+    { "type": "heading", "text": "Modelos de previsión: por qué dos apps no coinciden" },
+    {
+      "type": "text",
+      "text": "Una previsión sale de un modelo informático. Los modelos globales, como **GFS** e **IFS**, ven el panorama general y sirven para varios días. Los regionales, como **ICON**, **AROME** o **ICM**, tienen una malla más fina y ven mejor la costa, las colinas y los térmicos, pero solo para los próximos dos a cinco días."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Si los modelos coinciden,** puedes fiarte más de la previsión.",
+        "**Si no coinciden,** espera a la próxima actualización y no pidas todavía el día libre.",
+        "**Hasta 2 días vista** la previsión suele ser buena, **de 3 a 5 días** muestra una tendencia y **a más de una semana** es solo una pista."
+      ]
+    },
+    {
+      "type": "text",
+      "text": "En varun.surf puedes cambiar de modelo en la página de cada spot, por ejemplo en [Jastarnia](/spot/jastarnia)."
+    },
+    { "type": "heading", "text": "Practica con previsiones reales" },
+    {
+      "type": "text",
+      "text": "Aquí tienes cinco spots con vientos muy distintos. Mira dónde sopla ahora, cambia después a 24 horas y a 3 días y fíjate en cómo cambia el orden."
+    },
+    { "type": "spots-wind", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    {
+      "type": "text",
+      "text": "Ahora mueve el control del mapa y mira cómo cambia el viento hora a hora."
+    },
+    { "type": "spots-map", "spots": ["jastarnia", "tarifa-valdevaqueros", "lo-stagnone", "klitmoller", "el-gouna"] },
+    { "type": "heading", "text": "Viento en directo: la última comprobación" },
+    {
+      "type": "text",
+      "text": "La previsión es una predicción; la estación meteorológica muestra lo que pasa de verdad. Mírala una hora antes de salir y otra vez en el spot. El viento térmico suele ser más fuerte de lo que dice el modelo, y detrás de un bosque o una colina sopla menos."
+    },
+    { "type": "heading", "text": "Lista de control antes de salir" },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "¿El viento medio está dentro del rango de tus cometas?",
+        "¿Las rachas son razonables?",
+        "¿La dirección es buena para este spot?",
+        "¿El viento dura al menos dos o tres horas, con luz de día?",
+        "¿Dicen lo mismo al menos dos modelos?",
+        "¿Hay lluvia o tormenta en la previsión? Con tormenta no se navega.",
+        "¿Lo confirma la estación en directo?"
+      ]
+    },
+    { "type": "heading", "text": "Preguntas frecuentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "¿Cuántos nudos son buenos para hacer kitesurf?",
+          "answer": "De 12 a 25 nudos para la mayoría de los riders. Para los principiantes, lo mejor es un viento constante de 12 a 18 nudos."
+        },
+        {
+          "question": "¿Con cuántos días de antelación es fiable la previsión de viento?",
+          "answer": "Unos dos días para planear una sesión. De tres a cinco días vista, tómala como una tendencia, y a más de una semana, como una pista."
+        },
+        {
+          "question": "¿Cuál es el mejor modelo de viento para kitesurf?",
+          "answer": "No hay uno que sea el mejor. Para los próximos dos días, un modelo regional suele ser más preciso cerca de la costa; para plazos más largos, elige IFS o GFS. Lo mejor es comparar dos."
+        },
+        {
+          "question": "¿Se puede hacer kitesurf con viento offshore?",
+          "answer": "No sin un barco de rescate. El viento offshore te aleja de tierra, y cerca de la orilla es racheado."
+        }
+      ]
+    }
+  ]
+}

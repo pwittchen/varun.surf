@@ -1,0 +1,102 @@
+{
+  "title": "Najbolji kitesurfing spotovi u Španjolskoj",
+  "description": "Gdje kitati u Španjolskoj: Tarifa, Kanarski otoci, delta Ebra, Costa Brava i Mar Menor. Najbolji vjetar, sezona, razina i opasnosti, uz vjetar uživo za svaki spot.",
+  "imageAlt": "Kitesurferi na plaži Los Lances u Tarifi u Španjolskoj",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najpoznatiji kitesurfing spot u Španjolskoj je **Tarifa**, s jakim vjetrom cijele godine. Za postojan pasat i toplu vodu zimi biraj **Kanarske otoke**, prije svega Fuerteventuru i Tenerife. Za učenje odaberi plitku lagunu: **Mar Menor** kod Murcije ili **El Trabucador** u delti Ebra."
+    },
+    {
+      "type": "text",
+      "text": "Španjolska ima tri različita vjetrovna područja: Gibraltarski tjesnac, sredozemnu obalu i Kanare. Kad je u jednom bonaca, u drugom obično puše. Pogledaj gdje sada ima vjetra:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa i Gibraltarski tjesnac" },
+    {
+      "type": "text",
+      "text": "Ovdje vladaju dva vjetra. **Levante** dolazi s istoka: topao je, jak i često mahovit. **Poniente** dolazi sa zapada: svježiji je, postojaniji i ugodniji."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Duga plaža odmah uz grad, pa na spot možeš pješice, a poslije vožnje na tapas. Najbolja je po Ponienteu. Izvan ljeta mjesta ima za sve."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Uvala ispod velike dine, devet kilometara od Tarife. Radi na oba vjetra, a kad je Poniente slab, često je jedina plaža s dovoljno snage. Cijena je gužva u visokoj sezoni."
+    },
+    { "type": "heading", "text": "Kanarski otoci" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Domaćin Svjetskog kupa s lagunom koja se puni s plimom. Tablicu plime i oseke provjeri jednako pažljivo kao prognozu: kad je laguna prazna, početnici nemaju gdje voziti."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Vjetroviti gradić oko uvale koji vole i windsurferi i kiteri. Zbog chopa i malih valova dobro je mjesto za sljedeći korak nakon ravne vode. Pazi na stijene niz vjetar."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Tri kilometra pijeska ispod litica visokih 600 metara i jedan od najljepših krajolika pred kojima možeš voziti. To je spot s valovima, strujama i shorebreakom, pa dođi s iskustvom."
+    },
+    { "type": "heading", "text": "Sredozemna obala" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Costa Brava u najpraktičnijem izdanju: ljetna termika probudi se oko podneva i drži do večeri, idealno za satove. Kad s Pireneja stigne hladna Tramuntana, ista je plaža samo za stručnjake."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Pješčana traka između mora i lagune u kojoj je voda do struka i ravna kao ogledalo. Na samom pješčanom jeziku nema ničega, pa ponesi vodu i nešto za hlad, i ne ulazi autom kad je more visoko."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Velika europska slana laguna o kojoj izvan Španjolske gotovo nitko ne govori. Bez valova, s toplom vodom i blagom popodnevnom termikom. Dobra je za prve satove i za prve metre na foilu."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada kamo ići" },
+    {
+      "type": "list",
+      "items": [
+        "**Od prosinca do veljače:** Kanarski otoci.",
+        "**Od ožujka do svibnja:** Tarifa, Mar Menor i delta Ebra.",
+        "**Od lipnja do kolovoza:** Fuerteventura za jak vjetar, Costa Brava za termiku i satove.",
+        "**Od rujna do studenoga:** Tarifa, kad je voda najtoplija, a gužvi više nema."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Većina španjolskih plaža u sezoni kupanja ima označene kite zone, a kazne nisu prazna prijetnja. Drži se lokalnih oznaka, a ako nisi siguran, pitaj u školi."
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Je li Tarifa dobra za početnike?",
+          "answer": "Tamo se može učiti jer su škole dobre, ali vjetar je jak i mahovit, a plaže su pune. Lakše je početi na Mar Menoru, El Trabucadoru ili ljeti u mjestu Sant Pere Pescador."
+        },
+        {
+          "question": "Koji je mjesec najbolji za kitesurfing u Tarifi?",
+          "answer": "Puše cijele godine. Svibanj, lipanj, rujan i listopad dobar su kompromis između vjetra, temperature i broja ljudi na plaži."
+        },
+        {
+          "question": "Koja je razlika između Levantea i Ponientea?",
+          "answer": "Levante je istočni vjetar u Gibraltarskom tjesnacu: topao, jak i mahovit. Poniente je zapadni: svježiji i postojaniji, a na plažama Tarife obično puše koso prema obali."
+        },
+        {
+          "question": "Koji je kanarski otok najbolji za kitesurfing?",
+          "answer": "Fuerteventura nudi najveći izbor, od lagune Sotavento do grebena na sjeveru. Tenerife ima El Médano, Lanzarote valove Famare, a Gran Canaria najjači vjetar, kod mjesta [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Labākās kaitborda vietas Spānijā",
+  "description": "Kur kaitot Spānijā: Tarifa, Kanāriju salas, Ebro delta, Costa Brava un Mar Menor. Labākais vējš, sezona, līmenis, riski un katra spota vējš reāllaikā.",
+  "imageAlt": "Kaitotāji Los Lances pludmalē Tarifā, Spānijā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Pazīstamākais kaitborda spots Spānijā ir **Tarifa**, kur stiprs vējš pūš visu gadu. Ja ziemā gribi vienmērīgu pasātu un siltu ūdeni, izvēlies **Kanāriju salas**, galvenokārt Fuerteventuru un Tenerifi. Lai mācītos, izvēlies seklu lagūnu: **Mar Menor** pie Mursijas vai **El Trabucador** Ebro deltā."
+    },
+    {
+      "type": "text",
+      "text": "Spānijā ir trīs atšķirīgi vēja reģioni: Gibraltāra šaurums, Vidusjūras piekraste un Kanāriju salas. Kad vienā ir bezvējš, citā parasti pūš. Skaties, kur vējš ir tagad:"
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Tarifa un Gibraltāra šaurums" },
+    {
+      "type": "text",
+      "text": "Te valda divi vēji. **Levante** nāk no austrumiem: silts, stiprs un bieži brāzmains. **Poniente** nāk no rietumiem: vēsāks, vienmērīgāks un draudzīgāks."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-los-lances-sur",
+      "text": "Gara pludmale tieši blakus pilsētai, tāpēc uz spotu vari aiziet kājām un pēc braukšanas doties uz tapas bāru. Vislabāk te ir Poniente vējā. Ārpus vasaras vietas pietiek visiem."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Līcis zem lielās kāpas, deviņus kilometrus no Tarifas. Strādā abos vējos, un vāja Poniente dienās bieži ir vienīgā pludmale, kur vēja pietiek. Cena par to ir pūļi sezonas karstumā."
+    },
+    { "type": "heading", "text": "Kanāriju salas" },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasaules kausa norises vieta ar lagūnu, kas piepildās līdz ar paisumu. Paisuma tabulu pārbaudi tikpat rūpīgi kā prognozi: kad lagūna ir tukša, iesācējiem nav kur braukt."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Vējaina pilsētiņa ap līci, ko iecienījuši gan vindsērferi, gan kaitotāji. Īsi vilnīši un nelieli viļņi te labi der nākamajam solim pēc gluda ūdens. Uzmanies no klintīm pa vējam."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Trīs kilometri smilšu zem 600 metrus augstām klintīm un viena no skaistākajām ainavām, kādas priekšā var braukt. Tas ir viļņu spots ar straumēm un krastā lūstošiem viļņiem, tāpēc brauc šurp ar pieredzi."
+    },
+    { "type": "heading", "text": "Vidusjūras piekraste" },
+    {
+      "type": "spot",
+      "spot": "sant-pere-pescador",
+      "text": "Costa Brava praktiskākajā izpausmē: vasaras termika pamostas ap pusdienlaiku un turas līdz vakaram, ideāli nodarbībām. Kad no Pirenejiem atnāk aukstā Tramuntana, tā pati pludmale ir tikai ekspertiem."
+    },
+    {
+      "type": "spot",
+      "spot": "el-trabucador-delta-de-l-ebre",
+      "text": "Smilšu josla starp jūru un lagūnu, kurā ūdens ir līdz viduklim un gluds kā spogulis. Uz pašas strēles nekā nav, tāpēc ņem līdzi ūdeni un kaut ko ēnai, un nebrauc iekšā ar auto, kad jūras līmenis ir augsts."
+    },
+    {
+      "type": "spot",
+      "spot": "los-alcazares-mar-menor",
+      "text": "Liela Eiropas sālsūdens lagūna, par kuru ārpus Spānijas gandrīz neviens nerunā. Nekādu viļņu, silts ūdens un maiga pēcpusdienas termika. Labi der pirmajām nodarbībām un pirmajiem metriem ar foilu."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kad un kurp braukt" },
+    {
+      "type": "list",
+      "items": [
+        "**No decembra līdz februārim:** Kanāriju salas.",
+        "**No marta līdz maijam:** Tarifa, Mar Menor un Ebro delta.",
+        "**No jūnija līdz augustam:** Fuerteventura stipram vējam, Costa Brava termikai un nodarbībām.",
+        "**No septembra līdz novembrim:** Tarifa, kad ūdens ir vissiltākais un pūļi ir prom."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Lielākajā daļā Spānijas pludmaļu peldsezonā ir marķētas kaitošanas zonas, un sodus tiešām piemēro. Ievēro vietējās zīmes un, ja neesi drošs, pajautā skolā."
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Vai Tarifa ir piemērota iesācējiem?",
+          "answer": "Tur var iemācīties, jo skolas ir labas, bet vējš ir stiprs un brāzmains, un pludmales ir pilnas. Vieglāk sākt Mar Menor, El Trabucador vai vasarā Sant Pere Pescador."
+        },
+        {
+          "question": "Kurš mēnesis ir labākais kaitbordam Tarifā?",
+          "answer": "Pūš visu gadu. Maijs, jūnijs, septembris un oktobris ir labs kompromiss starp vēju, temperatūru un cilvēku skaitu pludmalē."
+        },
+        {
+          "question": "Ar ko atšķiras Levante un Poniente?",
+          "answer": "Levante ir austrumu vējš Gibraltāra šaurumā: silts, stiprs un brāzmains. Poniente ir rietumu vējš: vēsāks un vienmērīgāks, Tarifas pludmalēs parasti pūš slīpi uz krastu."
+        },
+        {
+          "question": "Kura Kanāriju sala ir labākā kaitbordam?",
+          "answer": "Visplašākā izvēle ir Fuerteventurā, no Sotavento lagūnas līdz rifiem ziemeļos. Tenerifē ir El Médano, Lansarotē ir Famara viļņi, bet Grankanārijā pūš visstiprākais vējš, pie [Pozo Izquierdo](/spot/salinas-de-pozo-gran-canaria-canary-islands)."
+        }
+      ]
+    }
+  ]
+}
