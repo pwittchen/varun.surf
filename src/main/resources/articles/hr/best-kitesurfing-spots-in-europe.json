@@ -1,15 +1,15 @@
 {
-  "title": "10 najboljih kitesurfing spotova u Europi",
-  "description": "Deset europskih kite spotova vrijednih puta, od ravnih laguna Sicilije i Sardinije do valova Cold Hawaiija: najbolji vjetar, sezona, razina, opasnosti i vjetar uživo.",
+  "title": "13 najboljih kitesurfing spotova u Europi",
+  "description": "Trinaest europskih kite spotova vrijednih puta, od ravnih laguna Sicilije i Sardinije do valova Cold Hawaiija: najbolji vjetar, sezona, razina, opasnosti i vjetar uživo.",
   "imageAlt": "Laguna Lo Stagnone na Siciliji, jedan od najboljih europskih kite spotova s ravnom vodom",
   "blocks": [
     {
       "type": "text",
-      "text": "Najbolji kitesurfing spotovi u Europi su **Tarifa** za jak vjetar cijele godine, **Lo Stagnone** i **Punta Trettu** za ravnu vodu, **Sotavento** za pasat i usred zime te **Klitmøller** i **Guincho** za valove. Početnicima je najbolje u plitkoj laguni, a spotovi s valovima mogu pričekati."
+      "text": "Najbolji kitesurfing spotovi u Europi su **Tarifa** za jak vjetar cijele godine, **Lo Stagnone**, **Punta Trettu** i **poluotok Hel** za ravnu vodu, **Sotavento** za pasat i usred zime te **Klitmøller** i **Guincho** za valove. Početnicima je najbolje u plitkoj laguni, a spotovi s valovima mogu pričekati."
     },
     {
       "type": "text",
-      "text": "Odabrali smo deset spotova koji se međusobno razlikuju: druga voda, drugi vjetrovi, drugi mjeseci. Vjetar u nastavku je uživo, pa ovdje možeš vidjeti i gdje puše danas."
+      "text": "Odabrali smo trinaest spotova koji se međusobno razlikuju: druga voda, drugi vjetrovi, drugi mjeseci. Vjetar u nastavku je uživo, pa ovdje možeš vidjeti i gdje puše danas."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "Kuronska laguna u Litvi puno je manje poznata od južnih laguna i to joj je dio šarma. Ravna voda, kamp uz spot i opuštena ekipa. Izvan srpnja i kolovoza ponesi deblje neoprensko odijelo."
+    },
+    { "type": "heading", "text": "Poluotok Hel" },
+    {
+      "type": "text",
+      "text": "Uzak pojas pijeska na sjeveru Poljske, dug oko 35 km. S jedne strane imaš plitki i ravni Pucki zaljev, a s druge otvoreni Baltik s valovima. Chałupy, Kuźnica i Jastarnia leže uz istu cestu i željezničku prugu, a sva tri mjesta najbolje rade na zapadni i jugozapadni vjetar. Zato biraj prema atmosferi, a ne prema vjetru. Više spotova u blizini naći ćeš u našem [vodiču za Poljsku](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Prvo selo na poluotoku i ono koje najviše živi za kitesurfing. Kampovi i škole nižu se uz zaljev, pa iz šatora ideš ravno na vodu. U sezoni je gužva i na obali i na vodi. Drugo popularno mjesto za start je kod kampa [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Malo ribarsko selo između mjesta Chałupy i Jastarnia, najmirnije od sva tri. Poluotok je ovdje vrlo uzak, pa od zaljeva do plaže na otvorenom moru ima samo nekoliko minuta hoda. Mjesto za start je malo, parkiralište se plaća, a u vodi treba paziti na ribarske mreže."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najveće od tri mjesta, s trgovinama, restoranima i lukom, pa odgovara i onima koji putuju s nekim tko ne vozi kite. Zaljev je plitak daleko od obale i škola ima mnogo, zato je ovo dobro mjesto za početak. Ljeti se drži podalje od kupača."
     },
     { "type": "heading", "text": "Jak i pouzdan vjetar" },
     {

@@ -1,15 +1,15 @@
 {
-  "title": "10 geriausių kaitavimo vietų Europoje",
-  "description": "Dešimt Europos kaitavimo spotų, dėl kurių verta keliauti: nuo ramių Sicilijos ir Sardinijos lagūnų iki Cold Hawaii bangų. Vėjas, sezonas, lygis, pavojai ir vėjas gyvai.",
+  "title": "13 geriausių kaitavimo vietų Europoje",
+  "description": "Trylika Europos kaitavimo spotų, dėl kurių verta keliauti: nuo ramių Sicilijos ir Sardinijos lagūnų iki Cold Hawaii bangų. Vėjas, sezonas, lygis, pavojai ir vėjas gyvai.",
   "imageAlt": "Lo Stagnone lagūna Sicilijoje, vienas geriausių lygaus vandens kaitavimo spotų Europoje",
   "blocks": [
     {
       "type": "text",
-      "text": "Geriausios kaitavimo vietos Europoje: **Tarifa**, kur stipriai pučia ištisus metus, **Lo Stagnone** ir **Punta Trettu** lygiam vandeniui, **Sotavento**, kur pasatas nenuvilia ir žiemą, bei **Klitmøller** ir **Guincho** bangoms. Pradedantiesiems geriausia sekli lagūna, o bangų spotai palauks."
+      "text": "Geriausios kaitavimo vietos Europoje: **Tarifa**, kur stipriai pučia ištisus metus, **Lo Stagnone**, **Punta Trettu** ir **Helio pusiasalis** lygiam vandeniui, **Sotavento**, kur pasatas nenuvilia ir žiemą, bei **Klitmøller** ir **Guincho** bangoms. Pradedantiesiems geriausia sekli lagūna, o bangų spotai palauks."
     },
     {
       "type": "text",
-      "text": "Išrinkome dešimt vienas į kitą nepanašių spotų: kitoks vanduo, kitokie vėjai, kiti mėnesiai. Žemiau vėją matai gyvai, tad čia gali pasižiūrėti ir kur pučia šiandien."
+      "text": "Išrinkome trylika vienas į kitą nepanašių spotų: kitoks vanduo, kitokie vėjai, kiti mėnesiai. Žemiau vėją matai gyvai, tad čia gali pasižiūrėti ir kur pučia šiandien."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "Kuršių marios Lietuvoje kur kas mažiau žinomos nei pietų lagūnos, ir tai dalis jų žavesio. Lygus vanduo, kempingas prie pat spoto ir atsipalaidavusi kompanija. Ne liepą ir ne rugpjūtį pasiimk storesnį hidrokostiumą."
+    },
+    { "type": "heading", "text": "Helio pusiasalis" },
+    {
+      "type": "text",
+      "text": "Siaura, maždaug 35 km ilgio smėlio juosta Lenkijos šiaurėje. Vienoje pusėje sekli ir lygi Pucko įlanka, kitoje atvira Baltija su bangomis. Chałupy, Kuźnica ir Jastarnia yra prie to paties kelio ir geležinkelio, o visos trys geriausiai veikia pučiant vakarų ir pietvakarių vėjui. Todėl rinkis pagal atmosferą, o ne pagal vėją. Daugiau aplinkinių spotų rasi mūsų [Lenkijos gide](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Pirmasis pusiasalio kaimas ir tas, kuris labiausiai gyvena kaitavimu. Kempingai ir mokyklos išsidėstę palei įlanką, tad iš palapinės eini tiesiai į vandenį. Sezono metu žmonių pilna ir krante, ir vandenyje. Kita populiari starto vieta yra prie kempingo [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Mažas žvejų kaimelis tarp Chałupy ir Jastarnios, ramiausias iš visų trijų. Pusiasalis čia labai siauras, tad nuo įlankos iki atviros jūros paplūdimio vos kelios minutės pėsčiomis. Starto vieta nedidelė, automobilių aikštelė mokama, o vandenyje reikia saugotis žvejų tinklų."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Didžiausia iš trijų, su parduotuvėmis, restoranais ir uostu, tad čia bus ką veikti ir tam, kas nekaituoja. Įlanka sekli toli nuo kranto, o mokyklų daug, todėl tai gera vieta pradėti. Vasarą laikykis atokiau nuo besimaudančiųjų."
     },
     { "type": "heading", "text": "Stiprus ir patikimas vėjas" },
     {

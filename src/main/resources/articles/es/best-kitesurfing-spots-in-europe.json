@@ -1,15 +1,15 @@
 {
-  "title": "Los 10 mejores spots de kitesurf de Europa",
-  "description": "Diez spots de kitesurf en Europa que merecen el viaje, de las lagunas de Sicilia a las olas de Cold Hawaii: mejor viento, temporada, nivel, peligros y viento en directo.",
+  "title": "Los 13 mejores spots de kitesurf de Europa",
+  "description": "Trece spots de kitesurf en Europa que merecen el viaje, de las lagunas de Sicilia a las olas de Cold Hawaii: mejor viento, temporada, nivel, peligros y viento en directo.",
   "imageAlt": "La laguna de Lo Stagnone, en Sicilia, uno de los mejores spots de agua plana de Europa",
   "blocks": [
     {
       "type": "text",
-      "text": "Los mejores spots de kitesurf de Europa son **Tarifa**, por su viento fuerte todo el año; **Lo Stagnone** y **Punta Trettu**, por el agua plana; **Sotavento**, para una escapada de invierno con alisios; y **Klitmøller** y **Guincho**, por las olas. Si estás empezando, lo mejor es una laguna poco profunda; los spots de olas pueden esperar."
+      "text": "Los mejores spots de kitesurf de Europa son **Tarifa**, por su viento fuerte todo el año; **Lo Stagnone**, **Punta Trettu** y la **península de Hel**, por el agua plana; **Sotavento**, para una escapada de invierno con alisios; y **Klitmøller** y **Guincho**, por las olas. Si estás empezando, lo mejor es una laguna poco profunda; los spots de olas pueden esperar."
     },
     {
       "type": "text",
-      "text": "Hemos elegido diez spots muy distintos entre sí: distinta agua, distintos regímenes de viento, distintos meses. El viento que ves abajo es en directo, así que esta página también te sirve para saber dónde sopla hoy."
+      "text": "Hemos elegido trece spots muy distintos entre sí: distinta agua, distintos regímenes de viento, distintos meses. El viento que ves abajo es en directo, así que esta página también te sirve para saber dónde sopla hoy."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "La laguna de Curlandia, en Lituania, es mucho menos conocida que las lagunas del sur, y ahí está parte de su encanto. Agua plana, un camping junto al spot y muy buen ambiente. Fuera de julio y agosto, llévate un neopreno más grueso."
+    },
+    { "type": "heading", "text": "Península de Hel" },
+    {
+      "type": "text",
+      "text": "Una franja estrecha de arena en el norte de Polonia, de unos 35 km de largo. A un lado tienes la bahía de Puck, plana y poco profunda; al otro, el Báltico abierto con olas. Chałupy, Kuźnica y Jastarnia están en la misma carretera y la misma línea de tren, y los tres funcionan mejor con viento del oeste y del suroeste, así que elige por el ambiente y no por el viento. Tienes más spots de la zona en nuestra [guía de Polonia](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "El primer pueblo de la península y el que más vive del kitesurf. Los campings y las escuelas se suceden a lo largo de la bahía, así que vas de la tienda de campaña directamente al agua. En temporada alta hay mucha gente, tanto en tierra como en el agua. La otra zona de salida popular está en el camping [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Un pequeño pueblo de pescadores entre Chałupy y Jastarnia, el más tranquilo de los tres. La península es muy estrecha aquí, así que de la bahía a la playa de mar abierto hay solo unos minutos a pie. La zona de salida es pequeña, el aparcamiento es de pago y en el agua hay que tener cuidado con las redes de pesca."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "El más grande de los tres, con tiendas, restaurantes y puerto, así que también va bien si viajas con alguien que no hace kite. La bahía cubre poco hasta muy adentro y hay muchas escuelas, por lo que es un buen sitio para empezar. En verano mantente lejos de los bañistas."
     },
     { "type": "heading", "text": "Viento fuerte y constante" },
     {

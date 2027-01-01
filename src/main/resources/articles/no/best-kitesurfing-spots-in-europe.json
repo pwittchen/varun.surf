@@ -1,15 +1,15 @@
 {
-  "title": "De 10 beste kitespottene i Europa",
-  "description": "Ti spotter for kiting i Europa som er verdt turen, fra flate laguner på Sicilia og Sardinia til bølgene i Cold Hawaii: beste vind, sesong, nivå, farer og vind live.",
+  "title": "De 13 beste kitespottene i Europa",
+  "description": "Tretten spotter for kiting i Europa som er verdt turen, fra flate laguner på Sicilia og Sardinia til bølgene i Cold Hawaii: beste vind, sesong, nivå, farer og vind live.",
   "imageAlt": "Lagunen Lo Stagnone på Sicilia, en av Europas beste kitespotter for flatt vann",
   "blocks": [
     {
       "type": "text",
-      "text": "De beste kitespottene i Europa er **Tarifa** for sterk vind hele året, **Lo Stagnone** og **Punta Trettu** for flatt vann, **Sotavento** for en tur med passatvind som holder også om vinteren, og **Klitmøller** og **Guincho** for bølger. Er du nybegynner, har du det best i en grunn lagune. Bølgespottene kan vente."
+      "text": "De beste kitespottene i Europa er **Tarifa** for sterk vind hele året, **Lo Stagnone**, **Punta Trettu** og **Helhalvøya** for flatt vann, **Sotavento** for en tur med passatvind som holder også om vinteren, og **Klitmøller** og **Guincho** for bølger. Er du nybegynner, har du det best i en grunn lagune. Bølgespottene kan vente."
     },
     {
       "type": "text",
-      "text": "Vi har valgt ti spotter som er ulike hverandre: forskjellig vann, forskjellige vindsystemer og forskjellige måneder. Vinden nedenfor vises live, så du kan også bruke siden til å se hvor det blåser i dag."
+      "text": "Vi har valgt tretten spotter som er ulike hverandre: forskjellig vann, forskjellige vindsystemer og forskjellige måneder. Vinden nedenfor vises live, så du kan også bruke siden til å se hvor det blåser i dag."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "Den kuriske lagunen i Litauen er langt mindre kjent enn lagunene i sør, og det er en del av sjarmen. Flatt vann, en campingplass ved spoten og avslappet stemning. Ta med en tykkere våtdrakt utenom juli og august."
+    },
+    { "type": "heading", "text": "Helhalvøya" },
+    {
+      "type": "text",
+      "text": "En smal stripe med sand nord i Polen, rundt 35 km lang. På den ene siden har du den grunne og flate Puckbukta, på den andre den åpne Østersjøen med bølger. Chałupy, Kuźnica og Jastarnia ligger langs samme vei og jernbane, og alle tre fungerer best i vestlig og sørvestlig vind. Velg derfor etter stemningen og ikke etter vinden. Flere spotter i nærheten finner du i [guiden vår til Polen](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Den første landsbyen på halvøya og den som lever mest for kiting. Campingplasser og skoler ligger langs bukta, så du går rett fra teltet og ut på vannet. I høysesongen er det trangt både på land og på vannet. Den andre populære startplassen er ved campingplassen [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "En liten fiskelandsby mellom Chałupy og Jastarnia, og den roligste av de tre. Halvøya er svært smal her, så det er bare noen minutter å gå fra bukta til stranden mot åpent hav. Startplassen er liten, parkeringen koster penger, og du må se opp for fiskegarn i vannet."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Den største av de tre, med butikker, restauranter og havn, så den passer også om du reiser med noen som ikke kiter. Bukta er grunn langt utover og det er mange skoler, så dette er et godt sted å begynne. Hold god avstand til badende om sommeren."
     },
     { "type": "heading", "text": "Sterk og stabil vind" },
     {

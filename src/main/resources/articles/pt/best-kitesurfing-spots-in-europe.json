@@ -1,15 +1,15 @@
 {
-  "title": "Os 10 melhores spots de kitesurf da Europa",
-  "description": "Dez spots de kitesurf na Europa que valem a viagem, das lagoas da Sicília às ondas de Cold Hawaii: melhor vento, época, nível, perigos e vento ao vivo.",
+  "title": "Os 13 melhores spots de kitesurf da Europa",
+  "description": "Treze spots de kitesurf na Europa que valem a viagem, das lagoas da Sicília às ondas de Cold Hawaii: melhor vento, época, nível, perigos e vento ao vivo.",
   "imageAlt": "A lagoa Lo Stagnone, na Sicília, um dos melhores spots de água lisa da Europa",
   "blocks": [
     {
       "type": "text",
-      "text": "Os melhores spots de kitesurf da Europa são **Tarifa**, pelo vento forte todo o ano, **Lo Stagnone** e **Punta Trettu**, pela água lisa, **Sotavento**, para uma viagem de inverno com alísios garantidos, e **Klitmøller** e **Guincho**, pelas ondas. Se estás a começar, o melhor é uma lagoa pouco profunda. Os spots de ondas podem esperar."
+      "text": "Os melhores spots de kitesurf da Europa são **Tarifa**, pelo vento forte todo o ano, **Lo Stagnone**, **Punta Trettu** e a **península de Hel**, pela água lisa, **Sotavento**, para uma viagem de inverno com alísios garantidos, e **Klitmøller** e **Guincho**, pelas ondas. Se estás a começar, o melhor é uma lagoa pouco profunda. Os spots de ondas podem esperar."
     },
     {
       "type": "text",
-      "text": "Escolhemos dez spots bem diferentes entre si: outra água, outros regimes de vento, outros meses. O vento que vês em baixo é ao vivo, por isso esta página também serve para saberes onde está a soprar hoje."
+      "text": "Escolhemos treze spots bem diferentes entre si: outra água, outros regimes de vento, outros meses. O vento que vês em baixo é ao vivo, por isso esta página também serve para saberes onde está a soprar hoje."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "A lagoa da Curlândia, na Lituânia, é muito menos conhecida do que as lagoas do sul, e isso faz parte do encanto. Água lisa, um parque de campismo junto ao spot e um ambiente descontraído. Fora de julho e agosto, traz um fato mais grosso."
+    },
+    { "type": "heading", "text": "Península de Hel" },
+    {
+      "type": "text",
+      "text": "Uma faixa estreita de areia no norte da Polónia, com cerca de 35 km de comprimento. De um lado tens a baía de Puck, lisa e pouco profunda, do outro o Báltico aberto, com ondas. Chałupy, Kuźnica e Jastarnia ficam na mesma estrada e na mesma linha de comboio, e os três funcionam melhor com vento de oeste e sudoeste. Escolhe, por isso, pelo ambiente e não pelo vento. Há mais spots da zona no nosso [guia da Polónia](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "A primeira aldeia da península e a que mais vive do kitesurf. Os parques de campismo e as escolas sucedem-se ao longo da baía, por isso vais da tenda diretamente para a água. Na época alta há muita gente, em terra e na água. A outra zona de lançamento popular fica no parque de campismo [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Uma pequena aldeia de pescadores entre Chałupy e Jastarnia, a mais calma das três. A península é muito estreita aqui, por isso da baía à praia de mar aberto são só uns minutos a pé. A zona de lançamento é pequena, o estacionamento é pago e na água é preciso ter cuidado com as redes de pesca."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "A maior das três, com lojas, restaurantes e porto, por isso também serve se viajares com alguém que não faz kite. A baía tem pé até muito longe e há muitas escolas, o que faz dela um bom sítio para começar. No verão, mantém-te longe dos banhistas."
     },
     { "type": "heading", "text": "Vento forte e fiável" },
     {

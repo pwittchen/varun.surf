@@ -1,15 +1,15 @@
 {
-  "title": "The 10 best kitesurfing spots in Europe",
-  "description": "Ten European kite spots worth the trip, from the flat lagoons of Sicily and Sardinia to the waves of Cold Hawaii: best wind, season, level and hazards, with live wind.",
+  "title": "The 13 best kitesurfing spots in Europe",
+  "description": "Thirteen European kite spots worth the trip, from the flat lagoons of Sicily and Sardinia to the waves of Cold Hawaii: best wind, season, level and hazards, with live wind.",
   "imageAlt": "Lo Stagnone lagoon in Sicily, one of the best flat-water kite spots in Europe",
   "blocks": [
     {
       "type": "text",
-      "text": "The best kitesurfing spots in Europe are **Tarifa** for strong wind all year, **Lo Stagnone** and **Punta Trettu** for flat water, **Sotavento** for a winter-proof trade wind trip, and **Klitmøller** and **Guincho** for waves. Beginners are best off in a shallow lagoon; the wave spots can wait."
+      "text": "The best kitesurfing spots in Europe are **Tarifa** for strong wind all year, **Lo Stagnone**, **Punta Trettu** and the **Hel Peninsula** for flat water, **Sotavento** for a winter-proof trade wind trip, and **Klitmøller** and **Guincho** for waves. Beginners are best off in a shallow lagoon; the wave spots can wait."
     },
     {
       "type": "text",
-      "text": "We picked ten spots that differ from one another: different water, different wind systems, different months. The wind below is live, so you can also use this page to see where it blows today."
+      "text": "We picked thirteen spots that differ from one another: different water, different wind systems, different months. The wind below is live, so you can also use this page to see where it blows today."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "The Curonian Lagoon in Lithuania is far less known than the southern lagoons, and that is part of its charm. Flat water, a campsite by the spot and a relaxed crowd. Bring a thicker wetsuit outside July and August."
+    },
+    { "type": "heading", "text": "Hel Peninsula" },
+    {
+      "type": "text",
+      "text": "A narrow strip of sand in northern Poland, some 35 km long. On one side you have the shallow, flat Puck Bay, on the other the open Baltic with waves. Chałupy, Kuźnica and Jastarnia lie along the same road and railway line, and all three work best in a westerly or south-westerly, so choose by the atmosphere rather than the wind. More spots nearby are in our [guide to Poland](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "The first village on the peninsula and the one that lives for kitesurfing. Campsites and schools line the bay, so you can walk from your tent straight onto the water. In the high season it is busy on land and on the water. The second popular launch is at the [Chałupy 3](/spot/chalupy-3) campsite."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "A small fishing village between Chałupy and Jastarnia, and the quietest of the three. The peninsula is very narrow here, so the sea beach is only a few minutes' walk from the bay. The launch is small, the car park is paid, and you need to look out for fishing nets in the water."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "The largest of the three, with shops, restaurants and a harbour, so it also suits people travelling with someone who does not kite. The bay is shallow for a long way out and there are plenty of schools, which makes it a good place to start. In summer keep well away from swimmers."
     },
     { "type": "heading", "text": "Strong, reliable wind" },
     {

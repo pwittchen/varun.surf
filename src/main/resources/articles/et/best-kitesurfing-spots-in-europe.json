@@ -1,15 +1,15 @@
 {
-  "title": "10 parimat lohesurfi kohta Euroopas",
-  "description": "Kümme lohesurfispotti Euroopas, kuhu tasub sõita: Sitsiilia ja Sardiinia siledatest laguunidest Cold Hawaii laineteni. Parim tuul, hooaeg, tase, ohud ja tuul reaalajas.",
+  "title": "13 parimat lohesurfi kohta Euroopas",
+  "description": "Kolmteist lohesurfispotti Euroopas, kuhu tasub sõita: Sitsiilia ja Sardiinia siledatest laguunidest Cold Hawaii laineteni. Parim tuul, hooaeg, tase, ohud ja tuul reaalajas.",
   "imageAlt": "Lo Stagnone laguun Sitsiilias, üks Euroopa parimaid sileda veega lohesurfispotte",
   "blocks": [
     {
       "type": "text",
-      "text": "Euroopa parimad lohesurfi kohad on **Tarifa**, kui tahad tugevat tuult aasta ringi, **Lo Stagnone** ja **Punta Trettu** sileda vee jaoks, **Sotavento**, kus passaattuul ei vea alt ka talvel, ning **Klitmøller** ja **Guincho** lainete jaoks. Algajale sobib kõige paremini madal laguun, lainespotid võivad oodata."
+      "text": "Euroopa parimad lohesurfi kohad on **Tarifa**, kui tahad tugevat tuult aasta ringi, **Lo Stagnone**, **Punta Trettu** ja **Heli poolsaar** sileda vee jaoks, **Sotavento**, kus passaattuul ei vea alt ka talvel, ning **Klitmøller** ja **Guincho** lainete jaoks. Algajale sobib kõige paremini madal laguun, lainespotid võivad oodata."
     },
     {
       "type": "text",
-      "text": "Valisime kümme spotti, mis üksteisest erinevad: erinev vesi, erinevad tuulesüsteemid, erinevad kuud. Allpool näed tuult reaalajas, nii et siit saad vaadata ka seda, kus täna puhub."
+      "text": "Valisime kolmteist spotti, mis üksteisest erinevad: erinev vesi, erinevad tuulesüsteemid, erinevad kuud. Allpool näed tuult reaalajas, nii et siit saad vaadata ka seda, kus täna puhub."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "Kura laht Leedus on lõunapoolsetest laguunidest palju vähem tuntud ja see ongi osa selle võlust. Sile vesi, kämping spoti kõrval ja mõnus rahulik seltskond. Väljaspool juulit ja augustit võta kaasa paksem kalipso."
+    },
+    { "type": "heading", "text": "Heli poolsaar" },
+    {
+      "type": "text",
+      "text": "Kitsas liivariba Põhja-Poolas, umbes 35 km pikk. Ühel pool on madal ja sile Pucki laht, teisel pool avatud Läänemeri lainetega. Chałupy, Kuźnica ja Jastarnia asuvad sama maantee ja raudtee ääres ning kõik kolm töötavad kõige paremini lääne- ja edelatuulega. Vali seega meeleolu, mitte tuule järgi. Rohkem lähedal asuvaid spotte leiad meie [Poola juhendist](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Poolsaare esimene küla ja see, mis elab lohesurfi nimel kõige rohkem. Kämpingud ja koolid on reas piki lahte, nii et telgist lähed otse vette. Kõrghooajal on rahvast palju nii kaldal kui ka vee peal. Teine populaarne stardikoht on kämpingu [Chałupy 3](/spot/chalupy-3) juures."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Väike kaluriküla Chałupy ja Jastarnia vahel, kolmest kõige rahulikum. Poolsaar on siin väga kitsas, nii et lahe äärest avamere randa jõuad jalgsi mõne minutiga. Stardikoht on väike, parkimine on tasuline ja vees tuleb hoiduda kalavõrkudest."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Kolmest suurim, poodide, restoranide ja sadamaga, nii et siin on tegevust ka kaaslasel, kes lohesurfi ei harrasta. Laht on kaugele välja madal ja koole on palju, seepärast on see hea koht alustamiseks. Suvel hoia suplejatest eemale."
     },
     { "type": "heading", "text": "Tugev ja kindel tuul" },
     {

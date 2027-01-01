@@ -1,15 +1,15 @@
 {
-  "title": "10 nejlepších kitespotů v Evropě",
-  "description": "Deset evropských kitespotů, které stojí za cestu, od klidných lagun Sicílie a Sardinie po vlny Cold Hawaii: nejlepší vítr, sezóna, úroveň, nebezpečí a vítr živě.",
+  "title": "13 nejlepších kitespotů v Evropě",
+  "description": "Třináct evropských kitespotů, které stojí za cestu, od klidných lagun Sicílie a Sardinie po vlny Cold Hawaii: nejlepší vítr, sezóna, úroveň, nebezpečí a vítr živě.",
   "imageAlt": "Laguna Lo Stagnone na Sicílii, jeden z nejlepších evropských kitespotů s hladkou vodou",
   "blocks": [
     {
       "type": "text",
-      "text": "Nejlepší kitespoty v Evropě jsou **Tarifa** se silným větrem po celý rok, **Lo Stagnone** a **Punta Trettu** s hladkou vodou, **Sotavento**, kam můžeš za pasátem i v zimě, a **Klitmøller** a **Guincho** na vlny. Začátečníkům bude nejlíp v mělké laguně, vlnové spoty počkají."
+      "text": "Nejlepší kitespoty v Evropě jsou **Tarifa** se silným větrem po celý rok, **Lo Stagnone**, **Punta Trettu** a **poloostrov Hel** s hladkou vodou, **Sotavento**, kam můžeš za pasátem i v zimě, a **Klitmøller** a **Guincho** na vlny. Začátečníkům bude nejlíp v mělké laguně, vlnové spoty počkají."
     },
     {
       "type": "text",
-      "text": "Vybrali jsme deset spotů, které se od sebe liší: jiná voda, jiné větrné systémy, jiné měsíce. Vítr níže je živý, takže tu rovnou zjistíš, kde fouká dnes."
+      "text": "Vybrali jsme třináct spotů, které se od sebe liší: jiná voda, jiné větrné systémy, jiné měsíce. Vítr níže je živý, takže tu rovnou zjistíš, kde fouká dnes."
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -28,6 +28,26 @@
       "type": "spot",
       "spot": "svencele",
       "text": "Kurský záliv v Litvě je mnohem méně známý než jižní laguny a i to k jeho kouzlu patří. Hladká voda, kemp přímo u spotu a pohodová parta lidí. Mimo červenec a srpen si vezmi tlustší neopren."
+    },
+    { "type": "heading", "text": "Poloostrov Hel" },
+    {
+      "type": "text",
+      "text": "Úzký pruh písku na severu Polska, dlouhý asi 35 km. Na jedné straně máš mělký a klidný Pucký záliv, na druhé otevřený Balt s vlnami. Chałupy, Kuźnica i Jastarnia leží na stejné silnici a železniční trati a všem třem nejvíc sedí západní a jihozápadní vítr. Vybírej proto podle atmosféry, ne podle větru. Další spoty v okolí najdeš v našem [průvodci po Polsku](/article/best-kitesurfing-spots-in-poland)."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "První vesnice na poloostrově a ta, která kitesurfingem žije nejvíc. Kempy a školy se táhnou podél zálivu, takže ze stanu jdeš rovnou na vodu. V sezóně je plno na břehu i na vodě. Druhé oblíbené místo na start je u kempu [Chałupy 3](/spot/chalupy-3)."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Malá rybářská vesnice mezi Chałupami a Jastarnií, nejklidnější z celé trojice. Poloostrov je tu velmi úzký, takže ze zálivu na pláž u otevřeného moře dojdeš za pár minut. Místa na start je málo, parkoviště je placené a ve vodě si dej pozor na rybářské sítě."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Největší z trojice, s obchody, restauracemi a přístavem, takže se tu nebude nudit ani ten, kdo nejezdí. Záliv je mělký daleko od břehu a škol je tu hodně, proto je to dobré místo na začátek. V létě se drž dál od koupajících se lidí."
     },
     { "type": "heading", "text": "Silný a spolehlivý vítr" },
     {
