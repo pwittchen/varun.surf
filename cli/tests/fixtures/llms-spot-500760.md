@@ -67,7 +67,7 @@ Popular spot on the Hel Peninsula with shallow lagoon and open sea side.
 
 ## Links
 
-- Spot page: https://varun.surf/spot/500760
+- Spot page: https://varun.surf/spot/jastarnia
 - Windguru: https://www.windguru.cz/500760
 - Windfinder: https://www.windfinder.com/forecast/jastarnia
 - ICM forecast: https://app.meteo.pl/meteogram/54.6972,18.6655

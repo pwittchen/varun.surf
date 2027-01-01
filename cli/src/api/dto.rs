@@ -18,6 +18,8 @@ pub struct Spot {
     pub wg_id: i64,
     pub name: String,
     pub country: String,
+    /// The spot's name in its address. Absent from a backend older than the slugs.
+    pub slug: Option<String>,
     pub windguru_url: Option<String>,
     pub windfinder_url: Option<String>,
     pub icm_url: Option<String>,
@@ -38,6 +40,11 @@ pub struct Spot {
 }
 
 impl Spot {
+    /// What stands for the spot in the address of its page: the slug, else the id.
+    pub fn url_key(&self) -> String {
+        self.slug.clone().filter(|slug| !slug.is_empty()).unwrap_or_else(|| self.wg_id.to_string())
+    }
+
     /// Live conditions worth showing: the backend sends `null` for a spot without a
     /// station, but an all-zero reading means the same thing.
     pub fn live(&self) -> Option<&CurrentConditions> {

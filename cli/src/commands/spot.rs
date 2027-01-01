@@ -195,7 +195,7 @@ fn details(ctx: &Ctx, spot: &Spot, model: &str, hourly_rows: usize) -> String {
     }
 
     let links: Vec<(String, String)> = [
-        ("varun.surf", Some(format!("https://varun.surf/spot/{}", spot.wg_id))),
+        ("varun.surf", Some(format!("https://varun.surf/spot/{}", spot.url_key()))),
         ("Windguru", spot.windguru_url.clone()),
         ("Windfinder", spot.windfinder_url.clone()),
         ("ICM", spot.icm_url.clone()),

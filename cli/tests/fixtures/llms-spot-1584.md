@@ -67,7 +67,7 @@ World-famous alpine lake spot in Engadin valley with reliable thermal winds.
 
 ## Links
 
-- Spot page: https://varun.surf/spot/1584
+- Spot page: https://varun.surf/spot/silvaplana
 - Windguru: https://www.windguru.cz/1584
 - Windfinder: https://www.windfinder.com/forecast/silvaplana_see
 - Webcam: https://www.kitesailing.ch/spot/webcam

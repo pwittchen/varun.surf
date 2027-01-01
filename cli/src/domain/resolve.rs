@@ -7,6 +7,8 @@ use crate::domain::text::fold;
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum SpotArg {
     Id(i64),
+    /// The readable address of a spot page.
+    Slug(String),
     Name(String),
 }
 
@@ -20,7 +22,20 @@ pub fn parse_arg(arg: &str) -> SpotArg {
     if let Some(id) = id_from_url(arg) {
         return SpotArg::Id(id);
     }
+    if let Some(slug) = slug_from_url(arg) {
+        return SpotArg::Slug(slug);
+    }
     SpotArg::Name(arg.to_string())
+}
+
+/// `https://varun.surf/spot/jastarnia`, `varun.surf/spot/jastarnia/tv`.
+fn slug_from_url(arg: &str) -> Option<String> {
+    let path = arg.split(['?', '#']).next().unwrap_or(arg).to_ascii_lowercase();
+    let (host, rest) = path.split_once("/spot/")?;
+    if !host.ends_with("varun.surf") {
+        return None;
+    }
+    rest.split('/').next().filter(|slug| !slug.is_empty()).map(str::to_string)
 }
 
 /// `https://varun.surf/spot/500760`, `https://www.windguru.cz/500760`,
@@ -84,6 +99,8 @@ mod tests {
         assert_eq!(parse_arg("500760"), SpotArg::Id(500760));
         assert_eq!(parse_arg("https://varun.surf/spot/500760"), SpotArg::Id(500760));
         assert_eq!(parse_arg("varun.surf/spot/500760/?lang=pl"), SpotArg::Id(500760));
+        assert_eq!(parse_arg("https://varun.surf/spot/mewia-rewa"), SpotArg::Slug("mewia-rewa".into()));
+        assert_eq!(parse_arg("www.varun.surf/spot/Jastarnia/tv?x=1"), SpotArg::Slug("jastarnia".into()));
         assert_eq!(parse_arg("https://www.windguru.cz/48009"), SpotArg::Id(48009));
         assert_eq!(parse_arg("windguru.cz/48009#tab"), SpotArg::Id(48009));
         assert_eq!(

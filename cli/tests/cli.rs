@@ -307,7 +307,7 @@ fn spot_table_shows_overview_live_forecast_and_links() {
     assert!(text.starts_with("Silvaplana, Switzerland\n"));
     assert!(text.contains("Live conditions"));
     assert!(text.contains("Forecast (hourly, GFS 13 km, next 3)"));
-    assert!(text.contains("https://varun.surf/spot/1584"));
+    assert!(text.contains("https://varun.surf/spot/silvaplana"));
 }
 
 #[test]
@@ -398,6 +398,8 @@ fn names_fold_diacritics_and_urls_carry_ids() {
     assert!(env.backend.paths().iter().any(|p| p == "/api/v1/forecast/1106370"));
     stdout_of(env.cmd().args(["wind", "https://varun.surf/spot/1584", "--hours", "1"]));
     assert_eq!(env.backend.hits("/api/v1/forecast/1584"), 1);
+    stdout_of(env.cmd().args(["wind", "https://varun.surf/spot/silvaplana", "--hours", "1"]));
+    env.cmd().args(["wind", "https://varun.surf/spot/nowhere"]).assert().code(3);
 }
 
 #[test]

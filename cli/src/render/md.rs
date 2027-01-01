@@ -195,7 +195,7 @@ fn links(sb: &mut String, spot: &Spot) {
         return;
     }
     sb.push_str("\n## Links\n\n");
-    let _ = writeln!(sb, "- Spot page: https://varun.surf/spot/{}", spot.wg_id);
+    let _ = writeln!(sb, "- Spot page: https://varun.surf/spot/{}", spot.url_key());
     for (label, url) in lines {
         if has_value(url) {
             let _ = writeln!(sb, "- {label}: {}", or_empty(url));

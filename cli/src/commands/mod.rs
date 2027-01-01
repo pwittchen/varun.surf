@@ -83,15 +83,24 @@ impl Ctx {
         let list = self.spot_list()?;
         match id {
             Some(id) => list.spots.iter().find(|s| s.wg_id == id).cloned().ok_or_else(|| spot_not_found(id)),
-            None => self.pick(&list.spots, arg).cloned(),
+            None => match parse_arg(arg) {
+                SpotArg::Slug(slug) => list
+                    .spots
+                    .iter()
+                    .find(|s| s.slug.as_deref() == Some(slug.as_str()))
+                    .cloned()
+                    .ok_or_else(|| name_not_found(arg)),
+                _ => self.pick(&list.spots, arg).cloned(),
+            },
         }
     }
 
     /// The wgId an argument names without looking at the list: an id, a URL or a
-    /// favourite alias. None for a name.
+    /// favourite alias. None for a name or a readable address.
     pub fn resolve_id_hint(&self, arg: &str) -> Option<i64> {
         match parse_arg(arg) {
             SpotArg::Id(id) => Some(id),
+            SpotArg::Slug(_) => None,
             SpotArg::Name(name) => self.config.favorite_by_alias(&name).map(|f| f.wg_id),
         }
     }
@@ -99,10 +108,7 @@ impl Ctx {
     fn pick<'a>(&self, spots: &'a [Spot], query: &str) -> Result<&'a Spot> {
         match match_name(spots, query) {
             NameMatch::One(spot) => Ok(spot),
-            NameMatch::None => Err(CliError::NotFound(format!(
-                "No spot found matching '{}'. Use `varun search` or `varun spots` to discover available spots.",
-                query.trim()
-            ))),
+            NameMatch::None => Err(name_not_found(query)),
             NameMatch::Many(candidates) => {
                 let labels: Vec<String> =
                     candidates.iter().map(|s| format!("{}, {} ({})", s.name, s.country, s.wg_id)).collect();
@@ -153,6 +159,13 @@ impl Ctx {
 pub fn spot_not_found(wg_id: i64) -> CliError {
     CliError::NotFound(format!(
         "No spot found for wgId={wg_id}. Use `varun spots` or `varun search` to discover available spots."
+    ))
+}
+
+fn name_not_found(query: &str) -> CliError {
+    CliError::NotFound(format!(
+        "No spot found matching '{}'. Use `varun search` or `varun spots` to discover available spots.",
+        query.trim()
     ))
 }
 
