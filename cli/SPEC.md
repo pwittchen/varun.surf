@@ -478,8 +478,9 @@ URL from them, so renaming one breaks installs.
 
 Each job:
 
-1. Verifies the tag matches `Cargo.toml`: `${GITHUB_REF_NAME#cli-v}` must equal
-   `package.version`, otherwise the job fails (no silently mislabelled binaries).
+1. Sets the version in `Cargo.toml` and `Cargo.lock` from the tag
+   (`scripts/set-version.sh`), so the binaries always carry the tagged version. A tag
+   that is not `cli-vX.Y.Z` fails the job.
 2. `cargo build --release --locked --target <target>`, with `VARUN_GIT_SHA` baked in for
    `--version`.
 3. Packages the binary with `README.md`, `LICENSE`, generated completions and man page.
@@ -490,6 +491,9 @@ Release `cli-vX.Y.Z` (`softprops/action-gh-release` or `gh release create`) titl
 `varun CLI X.Y.Z`, body taken from the matching section of `cli/RELEASES.md`, with all
 archives and a combined `SHA256SUMS`. Marked as not "latest", so the backend's `v*`
 releases keep the "Latest" badge on the repo page.
+
+A **`bump-version`** job (`needs: publish`) then commits that version to `master`, unless
+`master` already has it or a higher one. The tag itself is not moved.
 
 A last **`verify-install`** job (`needs: publish`, matrix `ubuntu-24.04`,
 `ubuntu-24.04-arm`, `macos-latest`) runs the install script from the tagged commit with
@@ -507,9 +511,10 @@ prints the tagged version - the release is proven installable the way users inst
 
 ### 9.3 Releasing (developer flow)
 
-1. Bump `version` in `cli/Cargo.toml`, add a section to `cli/RELEASES.md`.
+1. Add a section to `cli/RELEASES.md`. The version in `cli/Cargo.toml` is left alone.
 2. Commit, then `git tag cli-vX.Y.Z && git push origin cli-vX.Y.Z`.
-3. The `CLI` workflow builds, tests and publishes the release. Versions follow SemVer;
+3. The `CLI` workflow builds, tests and publishes the release, then commits the new
+   version to `master`. Versions follow SemVer;
    the JSON output schema only changes incompatibly on a major bump.
 
 ### 9.4 Install script (`https://varun.surf/cli/install.sh`)

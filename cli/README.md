@@ -176,7 +176,9 @@ shows what the CLI has to follow:
 cli/tests/fixtures/capture.sh                # or: capture.sh https://varun.surf
 ```
 
-**Releasing.** Bump `version` in `Cargo.toml`, add a `## X.Y.Z` section to
+**Releasing.** Add a `## X.Y.Z` section to
 [RELEASES.md](RELEASES.md), commit, then `git tag cli-vX.Y.Z && git push origin cli-vX.Y.Z`.
 The `CLI` workflow builds the Linux (x86_64, arm64) and macOS (arm64) archives,
-publishes the GitHub Release, and checks that the install script installs it.
+publishes the GitHub Release, and checks that the install script installs it. The version
+comes from the tag: the workflow builds with it and then commits it to `master`
+(`Cargo.toml` and `Cargo.lock`), so run `git pull` afterwards.

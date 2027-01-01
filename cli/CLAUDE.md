@@ -129,9 +129,10 @@ and the renderers in `LlmController`: same defaults, limits, ordering and not-fo
   a backend deploy and must stay POSIX `sh` and version-agnostic. It builds download URLs from
   the archive names `varun-<ver>-<target>.tar.gz`, so renaming an archive in `cli.yml` breaks
   installs
-- Releasing: bump `version` in `Cargo.toml`, add a `## X.Y.Z` section to `RELEASES.md` (the
+- Releasing: add a `## X.Y.Z` section to `RELEASES.md` (the
   release body is taken from it), commit, then `git tag cli-vX.Y.Z && git push origin cli-vX.Y.Z`.
-  The tag must equal `package.version`, or the release job fails
+  Do not bump `version` by hand: the release builds take it from the tag
+  (`scripts/set-version.sh`), and the `bump-version` job commits it to master afterwards
 - `build.rs` bakes the git commit into `varun --version` (`VARUN_GIT_SHA` in CI)
 
 ## Conventions

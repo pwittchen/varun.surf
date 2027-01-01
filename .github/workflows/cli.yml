@@ -143,17 +143,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Check the tag matches Cargo.toml
+      # the tag decides the version; the bump-version job commits it to master afterwards
+      - name: Set the version from the tag
         id: version
         shell: bash
         run: |
-          TAG_VERSION="${GITHUB_REF_NAME#cli-v}"
-          CARGO_VERSION=$(sed -n 's/^version *= *"\(.*\)"/\1/p' Cargo.toml | head -n 1)
-          if [ "$TAG_VERSION" != "$CARGO_VERSION" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME does not match cli/Cargo.toml version $CARGO_VERSION"
-            exit 1
-          fi
-          echo "version=$TAG_VERSION" >> "$GITHUB_OUTPUT"
+          VERSION="${GITHUB_REF_NAME#cli-v}"
+          sh scripts/set-version.sh "$VERSION"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Install musl tools
         if: contains(matrix.target, 'linux-musl')
@@ -254,6 +251,40 @@ jobs:
             --notes-file notes.md \
             --latest=false \
             ./*.tar.gz ./*.tar.gz.sha256 SHA256SUMS
+
+  bump-version:
+    # commits the released version to master, so Cargo.toml follows the tag. It runs after
+    # the release is out, so a failed release leaves no commit behind. A push made with
+    # GITHUB_TOKEN starts no workflow
+    if: startsWith(github.ref, 'refs/tags/cli-v')
+    needs: publish
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v5
+        with:
+          ref: master
+
+      - name: Commit the version
+        shell: bash
+        run: |
+          VERSION="${GITHUB_REF_NAME#cli-v}"
+          CURRENT=$(sed -n 's/^version *= *"\(.*\)"/\1/p' Cargo.toml | head -n 1)
+          # equal: bumped by hand before tagging; lower: a patch release of an older version
+          if [ "$(printf '%s\n' "$VERSION" "$CURRENT" | sort -V | tail -n 1)" = "$CURRENT" ]; then
+            echo "master is already at $CURRENT, nothing to commit"
+            exit 0
+          fi
+          sh scripts/set-version.sh "$VERSION"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Cargo.toml Cargo.lock
+          git commit -m "set cli version to $VERSION"
+          git pull --rebase origin master # master may have moved since the checkout
+          git push origin HEAD:master
 
   verify-install:
     # proves the release installs the way users install it
