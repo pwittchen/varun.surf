@@ -8335,8 +8335,9 @@ body.sidebar-collapsed .palette-toggle-key {
     color: var(--text-primary);
 }
 
+/* Wide enough for the language links under the list to stand in one row */
 .articles-page:has(.article-index) {
-    max-width: 1100px;
+    max-width: 1200px;
 }
 
 .articles-page a {
