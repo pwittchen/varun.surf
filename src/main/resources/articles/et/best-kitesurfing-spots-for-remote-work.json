@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Kõige lihtsam valik, kui elad Poolas: kohale saab rongiga ja võid jääda ka ainult nädalaks. Suvel on kaua valge, nii et pärast tööd jõuab teha täispika sessiooni. **Kellaaeg:** sama mis Kesk-Euroopas. **Tööks parim aeg:** juuni ja september. Juulis ja augustis on lärmakas ja rahvast täis ning mobiilivõrk jääb rahvahulga all aeglaseks, seega broneeri kaabelinternetiga koht."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Üks selle nimekirja mugavamaid kohti: kaasaegsed üürimajad jahisadama ääres ja suurepärane taristu, kõik mõeldud eluks vee ääres. Paned sülearvuti kinni ja oled peagi siledal madalal laguunil, mis sobib ka algajale. Olemas on ka kämping telkidele ja matkaautodele. **Kellaaeg:** tund aega hiljem, aga juunis on valge veel pärast kella 22, nii et pikk sessioon jõuab ikka ära teha. **Tööks parim aeg:** maist septembrini. Koht on väike ja vaikne ning lähim linn on Klaipėda."
+    },
     { "type": "heading", "text": "Talvel päikese kätte" },
     {
       "type": "spot",

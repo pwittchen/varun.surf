@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Najlakša opcija ako živiš u Poljskoj: dolaziš vlakom i možeš ostati samo tjedan dana. Ljeti je dugo svijetlo, pa poslije posla stigneš odvoziti cijeli session. **Vrijeme:** isto kao u srednjoj Europi. **Najbolje za rad:** lipanj i rujan. U srpnju i kolovozu je bučno i puno, a mobilna mreža zbog gužve uspori, pa rezerviraj smještaj s kabelskim internetom."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Jedno od najudobnijih mjesta na ovom popisu: moderne kuće za najam uz marinu i odlična infrastruktura, sve osmišljeno za život uz vodu. Zatvoriš laptop i ubrzo si na ravnoj, plitkoj laguni, dobroj i za početnike. Tu je i kamp za šatore i kampere. **Vrijeme:** sat vremena kasnije, ali u lipnju je svijetlo i nakon 22:00, pa svejedno stigneš na dugi session. **Najbolje za rad:** od svibnja do rujna. Mjesto je malo i mirno, a najbliži grad je Klaipėda."
+    },
     { "type": "heading", "text": "Zima na suncu" },
     {
       "type": "spot",

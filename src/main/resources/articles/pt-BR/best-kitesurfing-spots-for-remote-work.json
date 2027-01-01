@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "A opção mais fácil para quem mora na Polônia: você chega de trem e pode ficar só uma semana. No verão, fica claro até tarde, então dá para fazer um velejo completo depois do trabalho. **Horário:** o mesmo da Europa Central. **Melhor para trabalhar:** junho e setembro. Em julho e agosto é barulhento e lotado, e a rede de celular fica lenta com tanta gente, então reserve um lugar com internet a cabo."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Um dos lugares mais confortáveis desta lista: casas modernas para alugar ao lado da marina e uma infraestrutura excelente, tudo pensado para a vida perto da água. Você fecha o notebook e logo depois está em uma lagoa lisa e rasa, boa também para iniciantes. Há ainda um camping para barracas e motorhomes. **Horário:** uma hora a mais, mas em junho fica claro até depois das 22h, então ainda dá para um velejo longo. **Melhor para trabalhar:** de maio a setembro. É um lugar pequeno e tranquilo, e a cidade mais próxima é Klaipėda."
+    },
     { "type": "heading", "text": "Inverno no sol" },
     {
       "type": "spot",

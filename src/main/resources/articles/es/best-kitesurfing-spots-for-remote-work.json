@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "La opción más fácil si vives en Polonia: llegas en tren y puedes quedarte solo una semana. En verano hay luz hasta tarde, así que da tiempo a una sesión completa después del trabajo. **Hora:** la misma que en Europa Central. **Mejor para trabajar:** junio y septiembre. En julio y agosto hay ruido, está lleno y la red móvil se ralentiza con tanta gente, así que reserva un alojamiento con conexión por cable."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Uno de los sitios más cómodos de esta lista: casas modernas de alquiler junto al puerto deportivo y una infraestructura excelente, todo pensado para vivir junto al agua. Cierras el portátil y al momento estás en una laguna plana y poco profunda, buena también para principiantes. También hay un camping para tiendas y autocaravanas. **Hora:** una hora más, pero en junio hay luz hasta pasadas las 22:00, así que da tiempo a una sesión larga. **Mejor para trabajar:** de mayo a septiembre. Es un sitio pequeño y tranquilo, y la ciudad más cercana es Klaipėda."
+    },
     { "type": "heading", "text": "Invierno al sol" },
     {
       "type": "spot",

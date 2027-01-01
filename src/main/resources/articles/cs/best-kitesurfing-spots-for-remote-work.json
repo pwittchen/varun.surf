@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Nejjednodušší možnost, pokud žiješ v Polsku: přijedeš vlakem a můžeš zůstat třeba jen týden. V létě je světlo dlouho, takže po práci stihneš pořádnou session. **Čas:** stejný jako ve střední Evropě. **Nejlepší na práci:** červen a září. V červenci a srpnu je tu hluk a plno a mobilní síť se pod náporem lidí zpomaluje, takže si rezervuj ubytování s pevným připojením."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Jedno z nejpohodlnějších míst v tomhle seznamu: moderní domky k pronájmu u maríny a skvělá infrastruktura, všechno vymyšlené pro život u vody. Zaklapneš notebook a za chvíli jsi na ploché, mělké laguně, která je dobrá i pro začátečníky. Je tu i kemp pro stany a obytné vozy. **Čas:** o hodinu více, ale v červnu je světlo až do doby po 22:00, takže dlouhou session stejně stihneš. **Nejlepší na práci:** od května do září. Je to malé a klidné místo a nejbližší město je Klaipėda."
+    },
     { "type": "heading", "text": "Zima na slunci" },
     {
       "type": "spot",

@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Paprasčiausias pasirinkimas, jei gyveni Lenkijoje: atvažiuoji traukiniu ir gali likti vos savaitei. Vasarą šviesu iki vėlumos, tad po darbo spėji į pilną sesiją. **Laikas:** toks pat kaip Vidurio Europoje. **Geriausia dirbti:** birželį ir rugsėjį. Liepą ir rugpjūtį triukšminga ir pilna, o mobilusis ryšys nuo minios sulėtėja, todėl rezervuok būstą su laidiniu internetu."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Viena patogiausių vietų šiame sąraše: modernūs nuomojami namai prie marinos ir puiki infrastruktūra, viskas pritaikyta gyvenimui prie vandens. Užverti nešiojamąjį ir netrukus jau esi lygiame, sekliame Kuršių marių vandenyje, kuris tinka ir pradedantiesiems. Yra ir kempingas palapinėms bei kemperiams. **Laikas:** viena valanda vėliau, bet birželį šviesu ir po 22:00, tad ilgą sesiją vis tiek spėsi. **Geriausia dirbti:** nuo gegužės iki rugsėjo. Vieta maža ir rami, o artimiausias miestas yra Klaipėda."
+    },
     { "type": "heading", "text": "Žiema saulėje" },
     {
       "type": "spot",

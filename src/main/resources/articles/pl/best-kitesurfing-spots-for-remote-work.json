@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Najprostsza opcja, jeśli mieszkasz w Polsce: dojedziesz pociągiem i możesz wpaść nawet na tydzień. Latem długo jest jasno, więc po pracy zdążysz na pełną sesję. **Czas:** bez zmian. **Najlepiej na pracę:** czerwiec i wrzesień. W lipcu i sierpniu jest głośno i ciasno, a sieć komórkowa zwalnia od tłumu, więc szukaj noclegu z internetem po kablu."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Jedno z najwygodniejszych miejsc na tej liście: nowoczesne domki do wynajęcia przy marinie i świetna infrastruktura, a wszystko pomyślane pod życie nad wodą. Zamykasz laptopa i po chwili jesteś na płaskiej, płytkiej lagunie, dobrej też na początek. Jest również kemping dla namiotów i kamperów. **Czas:** godzina później, ale w czerwcu jest jasno jeszcze po 22:00, więc i tak zdążysz na długą sesję. **Najlepiej na pracę:** od maja do września. To małe i spokojne miejsce, a najbliższe miasto to Kłajpeda."
+    },
     { "type": "heading", "text": "Zima w słońcu" },
     {
       "type": "spot",

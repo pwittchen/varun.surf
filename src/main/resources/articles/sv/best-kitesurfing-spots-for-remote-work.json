@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Det enklaste alternativet om du bor i Polen: du kommer med tåg och kan stanna bara en vecka. På sommaren är det ljust till sent, så du hinner med ett helt pass efter jobbet. **Tid:** samma som i Centraleuropa. **Bäst för jobb:** juni och september. I juli och augusti är det högljutt och fullt, och mobilnätet blir långsamt i trängseln, så boka ett boende med fast uppkoppling."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Ett av de bekvämaste ställena på listan: moderna hus att hyra vid marinan och utmärkt infrastruktur, allt planerat för livet vid vattnet. Du stänger datorn och är strax ute på en platt, grund lagun som också passar nybörjare. Det finns även en camping för tält och husbilar. **Tid:** en timme senare, men i juni är det ljust till efter 22, så du hinner ändå med ett långt pass. **Bäst för jobb:** maj till september. Det är ett litet och lugnt ställe, och närmaste stad är Klaipėda."
+    },
     { "type": "heading", "text": "Vinter i solen" },
     {
       "type": "spot",

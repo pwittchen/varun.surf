@@ -50,6 +50,11 @@
       "spot": "jastarnia",
       "text": "Vienkāršākā izvēle, ja dzīvo Polijā: atbrauc ar vilcienu un vari palikt kaut vai tikai nedēļu. Vasarā ir gaišs līdz vēlam vakaram, tāpēc pēc darba pietiek laika pilnai sesijai. **Laiks:** tāds pats kā Centrāleiropā. **Darbam vislabāk:** jūnijā un septembrī. Jūlijā un augustā ir skaļi un pilns, un mobilais tīkls no pūļa kļūst lēns, tāpēc rezervē vietu ar kabeļa internetu."
     },
+    {
+      "type": "spot",
+      "spot": "svencele",
+      "text": "Viena no ērtākajām vietām šajā sarakstā: modernas īres mājas pie jahtu ostas un lieliska infrastruktūra, viss iekārtots dzīvei pie ūdens. Aizver datoru un pēc brīža jau esi līdzenā, seklā lagūnā, kas der arī iesācējiem. Ir arī kempings teltīm un kemperiem. **Laiks:** stundu vēlāk, bet jūnijā ir gaišs arī pēc 22.00, tāpēc garai sesijai laika pietiek. **Darbam vislabāk:** no maija līdz septembrim. Vieta ir maza un mierīga, un tuvākā pilsēta ir Klaipēda."
+    },
     { "type": "heading", "text": "Ziema saulē" },
     {
       "type": "spot",
