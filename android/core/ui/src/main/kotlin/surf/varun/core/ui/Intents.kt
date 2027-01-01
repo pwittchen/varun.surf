@@ -14,7 +14,8 @@ object Intents {
     const val WEB_BASE = "https://varun.surf"
     const val CONTACT_EMAIL = "hello@varun.surf"
 
-    fun spotWebUrl(wgId: Int) = "$WEB_BASE/spot/$wgId"
+    /** Readable when the spot's slug is known; the address with the id redirects to the same page. */
+    fun spotWebUrl(spot: Spot) = "$WEB_BASE/spot/${spot.slug ?: spot.wgId}"
 
     fun openUrl(context: Context, url: String) {
         val uri = runCatching { url.toUri() }.getOrNull() ?: return
@@ -70,7 +71,7 @@ object Intents {
         val text = buildString {
             append(context.getString(R.string.share_text, spot.name, conditions ?: Format.countryName(context, spot.country)))
             append("\n")
-            append(spotWebUrl(spot.wgId))
+            append(spotWebUrl(spot))
         }
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"

@@ -104,7 +104,7 @@ fun VarunApp(
 
     LaunchedEffect(pendingLink) {
         pendingLink?.let {
-            navState.handle(it)
+            navState.handle(viewModel.resolve(it))
             onLinkHandled()
         }
     }

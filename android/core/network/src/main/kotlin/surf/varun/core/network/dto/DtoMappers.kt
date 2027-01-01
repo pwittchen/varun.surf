@@ -32,6 +32,7 @@ fun SpotDto.toModel(baseUrl: String): Spot? {
         wgId = id,
         name = spotName,
         country = country.orAbsent() ?: "",
+        slug = slug.orAbsent(),
         links = SpotLinks(
             windguru = windguruUrl.orAbsent() ?: windguruFallbackUrl.orAbsent(),
             windfinder = windfinderUrl.orAbsent(),

@@ -33,6 +33,8 @@ data class SpotEntity(
     val sponsors: String?,
     val lastUpdated: String?,
     val fetchedAt: Long,
+    /** The spot's name in its web address; null until the list is fetched again after the upgrade that added it. */
+    val slug: String? = null,
 )
 
 data class SpotInfoColumns(

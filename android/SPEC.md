@@ -124,10 +124,10 @@ shape. **Drop** = not built, with the reason. **New** = mobile-only.
 3. **Nearby spots** - optional location permission: sort/filter by distance, "spots
    within 50 km" chip, distance on cards. Coordinates already exist in the API.
 4. **Navigate to spot** - one tap to Google Maps / Waze / any `geo:` handler.
-5. **Share spot** - Android share sheet with the `https://varun.surf/spot/{id}` link
+5. **Share spot** - Android share sheet with the `https://varun.surf/spot/{slug}` link
    (and a short text "Jastarnia: 18 kts SW, gusts 23 - varun.surf"). The link opens the
    app if installed (App Links) or the web otherwise.
-6. **Deep links / App Links** for `varun.surf/spot/{id}` and
+6. **Deep links / App Links** for `varun.surf/spot/{slug or id}` and
    `varun.surf/country/{name}`.
 7. **App shortcuts** (long-press launcher icon): up to 4 dynamic shortcuts to the most
    recently opened / favourite spots, plus static "Wind map" and "Search".
@@ -537,7 +537,7 @@ free, but the client cannot know). Therefore:
 ### 6.7 Deep links
 
 - Verified App Links (`autoVerify`) for:
-  - `https://varun.surf/spot/{id}` → Spot detail
+  - `https://varun.surf/spot/{slug or id}` → Spot detail (a slug is looked up in the cached list)
   - `https://varun.surf/country/{name}` → Spots tab filtered by country
   - `https://varun.surf/map` (or the web map path) → Map tab
 - Requires `/.well-known/assetlinks.json` on the server (section 12).

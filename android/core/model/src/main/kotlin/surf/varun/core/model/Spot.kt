@@ -22,6 +22,8 @@ data class Spot(
     val sponsors: List<Sponsor> = emptyList(),
     val availableModels: List<ForecastModelOption> = emptyList(),
     val lastUpdated: String? = null,
+    /** The spot's name in its web address (`varun.surf/spot/{slug}`); null in a copy cached before there was one. */
+    val slug: String? = null,
 ) {
     val hasLiveStation: Boolean get() = live != null
     val hasWaveData: Boolean get() = daily.any { it.wave != null } || hourly.any { it.wave != null }

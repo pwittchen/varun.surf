@@ -13,6 +13,7 @@ data class SpotDto(
     val wgId: Int? = null,
     val name: String? = null,
     val country: String? = null,
+    val slug: String? = null,
     val windguruUrl: String? = null,
     val windguruFallbackUrl: String? = null,
     val windfinderUrl: String? = null,

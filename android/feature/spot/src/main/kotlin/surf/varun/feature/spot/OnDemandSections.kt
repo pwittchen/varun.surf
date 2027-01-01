@@ -71,7 +71,7 @@ internal fun AiSection(state: SpotUiState, actions: SpotActions) {
     }
 }
 
-private fun spotUrl(spot: Spot) = Intents.spotWebUrl(spot.wgId)
+private fun spotUrl(spot: Spot) = Intents.spotWebUrl(spot)
 
 /**
  * Flags model output that is wrong or offensive, without leaving the app for anything but the

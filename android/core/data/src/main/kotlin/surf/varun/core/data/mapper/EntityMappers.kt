@@ -50,6 +50,7 @@ internal fun Spot.toEntity(serverOrder: Int, fetchedAt: Long) = SpotEntity(
     sponsors = sponsors.takeIf { it.isNotEmpty() }?.let(::encodeSponsors),
     lastUpdated = lastUpdated,
     fetchedAt = fetchedAt,
+    slug = slug,
 )
 
 internal fun SpotInfo.toColumns() = SpotInfoColumns(type, bestWind, waterTemp, experience, launch, hazards, season, description)
@@ -118,6 +119,7 @@ internal fun SpotWithConditions.toModel(): Spot = Spot(
     infoPl = spot.infoPl?.toModel(),
     sponsors = spot.sponsors?.let(::decodeSponsors).orEmpty(),
     lastUpdated = spot.lastUpdated,
+    slug = spot.slug,
 )
 
 internal fun SpotInfoColumns.toModel() = SpotInfo(type, bestWind, waterTemp, experience, launch, hazards, season, description)
