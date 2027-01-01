@@ -8599,6 +8599,10 @@ body.sidebar-collapsed .palette-toggle-key {
     min-height: 440px;
 }
 
+.article-widget[data-widget="season-map"] {
+    min-height: 620px;
+}
+
 .article-widget-title {
     font-weight: 600;
     margin-bottom: 12px;
@@ -8800,6 +8804,194 @@ body.sidebar-collapsed .palette-toggle-key {
     font-size: var(--text-md);
     font-weight: 600;
     font-variant-numeric: tabular-nums;
+}
+
+.article-season-map {
+    height: 420px;
+}
+
+.season-marker {
+    display: grid;
+    place-items: center;
+}
+
+/* High season is large and bright, the rest steps back; colour alone would get
+   lost on the coloured wind */
+.season-dot {
+    display: inline-block;
+    flex: none;
+    border-radius: 50%;
+    width: 11px;
+    height: 11px;
+    background: #fff;
+    border: 2px solid #0f172a;
+}
+
+.season-dot.season-peak {
+    width: 17px;
+    height: 17px;
+    background: #ec4899;
+    border-color: #fff;
+    box-shadow: 0 0 0 1px #0f172a;
+}
+
+.season-dot.season-off {
+    width: 7px;
+    height: 7px;
+    background: #64748b;
+    border-width: 1px;
+}
+
+.article-season-track {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Half a column in from each side, less half of the thumb: every stop of the
+   slider stands over the middle of its month */
+.article-season-track .article-slider {
+    display: block;
+    width: calc(100% - 100% / 12 + 16px);
+    margin: 0 calc(100% / 24 - 8px);
+}
+
+.article-season-months {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.article-season-months button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.article-season-months button::before {
+    content: "";
+    width: 1px;
+    height: 6px;
+    margin: 2px 0;
+    background: var(--text-tertiary);
+}
+
+.article-season-months button:hover {
+    color: var(--text-primary);
+}
+
+.article-season-months button.active {
+    color: var(--accent-primary);
+    font-weight: 600;
+}
+
+/* The months need the whole width of a phone */
+@media (max-width: 600px) {
+    .article-season-controls {
+        flex-wrap: wrap;
+    }
+
+    .article-season-track {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .article-season-controls .article-slider-value {
+        text-align: left;
+    }
+
+    .article-season-months button {
+        min-height: 40px;
+        font-size: 0.625rem;
+    }
+}
+
+/* Tall enough for the longest month, so the text below holds still as the month changes */
+.article-season-spots {
+    min-height: 9em;
+    margin-top: 12px;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .article-season-spots {
+        min-height: 21em;
+    }
+}
+
+.article-season-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 18px;
+    margin-top: 12px;
+    font-size: var(--text-md);
+    color: var(--text-secondary);
+}
+
+.article-season-legend .season-dot {
+    margin-right: 2px;
+    vertical-align: middle;
+}
+
+.article-season-scale b {
+    padding: 2px 7px;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.article-season-table :is(th, td):not(:first-child) {
+    padding-left: 2px;
+    padding-right: 2px;
+    text-align: center;
+    vertical-align: middle;
+    min-width: 34px;
+}
+
+.article-season-table tbody th span {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.article-season-table .season-dot {
+    vertical-align: middle;
+}
+
+.article-season-table td[data-month] {
+    position: relative;
+}
+
+.article-season-table td[data-month]:hover::after {
+    content: attr(data-month);
+    position: absolute;
+    bottom: calc(50% + 14px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    padding: 3px 8px;
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Centred, the last months would stick out of the table and make it scroll */
+.article-season-table td[data-month]:nth-last-child(-n + 2):hover::after {
+    left: auto;
+    right: 0;
+    transform: none;
 }
 
 .article-calculator-row {

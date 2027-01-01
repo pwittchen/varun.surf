@@ -25,5 +25,11 @@
   "maxWind": "Kraftigste vind dag for dag",
   "noData": "Ingen vinddata lige nu",
   "loading": "Henter vinddata…",
-  "calculator": "Beregn kitestørrelse"
+  "calculator": "Beregn kitestørrelse",
+  "seasonMap": "Vinden i verden, måned for måned",
+  "month": "Måned",
+  "peakSeason": "Højsæson",
+  "goodSeason": "God måned",
+  "offSeason": "Uden for sæsonen",
+  "averageWind": "Gennemsnitlig vind"
 }

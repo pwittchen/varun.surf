@@ -25,5 +25,11 @@
   "maxWind": "Stipriausias vėjas pagal dienas",
   "noData": "Šiuo metu vėjo duomenų nėra",
   "loading": "Įkeliami vėjo duomenys…",
-  "calculator": "Aitvaro dydžio skaičiuoklė"
+  "calculator": "Aitvaro dydžio skaičiuoklė",
+  "seasonMap": "Pasaulio vėjai mėnuo po mėnesio",
+  "month": "Mėnuo",
+  "peakSeason": "Sezono pikas",
+  "goodSeason": "Geras mėnuo",
+  "offSeason": "Ne sezonas",
+  "averageWind": "Vidutinis vėjas"
 }

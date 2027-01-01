@@ -1,0 +1,151 @@
+{
+  "title": "Hvor og når kan du kite? Vindsesonger måned for måned",
+  "description": "Hvor du bør dra for å kite i hver måned av året, med et interaktivt vindkart over verden. Vindsesongene på 58 spotter, fra Cape Town i januar til Brasil i oktober.",
+  "imageAlt": "Kiter og palmer i solnedgang på Ilha do Guajiru i Brasil",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det blåser alltid et sted. Fra desember til mars drar du til **Cape Town**, **Sal** eller **Mui Ne**, om våren til **Dakhla** eller **El Gouna**, fra juni til august til **Hellas**, **Fuerteventura** eller **Tarifa**, og fra august til november til det nordøstlige **Brasil**."
+    },
+    {
+      "type": "text",
+      "text": "Kartet viser hele året. Dra i glidebryteren eller klikk på en måned: Fargene og strekene som beveger seg, er gjennomsnittsvinden for måneden, og de store rosa prikkene er spotter som har høysesong. Klikk på en prikk for å se månedene."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Fargene er et gjennomsnitt over tretti år, dag og natt, stille dager medregnet, på et grovt rutenett. En god ettermiddag blåser det mye mer enn det, og lokal termikk vises ikke i det hele tatt. Stol på prikkene når det gjelder sesongen, og på livevarselet når det gjelder dagen."
+    },
+    {
+      "type": "heading",
+      "text": "Desember til februar: sommer på den sørlige halvkule og passatvind"
+    },
+    {
+      "type": "text",
+      "text": "Europa er kaldt og stormfullt, så dette er tiden for å fly av gårde. Sør-Afrika og Vest-Australia har sin sterkeste termikk, passatvinden er jevn på Kapp Verde, og nordøstmonsunen blåser i Vietnam og på Filippinene. La Ventana i Mexico og Cabo de la Vela i Colombia har også høysesong. Flere ideer finner du i guiden til [kiting om vinteren](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Sesongens sterkeste valg. Cape Doctor fra sørøst passerer ofte 25 knop om ettermiddagen, så ta med små kiter og en skikkelig våtdrakt til det kalde vannet."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Rundt seks timer fra Europa, med varmt vann og jevn passatvind. Høysesongen varer fra desember til mars, og det er bølger i nærheten for dem som vil ha det."
+    },
+    {
+      "type": "heading",
+      "text": "Mars til mai: månedene midt imellom"
+    },
+    {
+      "type": "text",
+      "text": "I sør løyer det, og i nord er sesongen så vidt i ferd med å våkne, så velg steder der det blåser hele året. Ved Rødehavet og på kysten av Vest-Sahara blåser det mer for hver uke. I mai kommer de første gode dagene til Tarifa, de greske øyene og Østersjøen, men vannet i nord er fortsatt kaldt."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Det tryggeste svaret for våren. Fra april blåser det nesten hver dag, lagunen er flat, og på havsiden er det bølger, så én tur passer for hele gjengen."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Fra mars blåser det mer ved Rødehavet enn om vinteren, og det er ennå ikke like varmt som i juli. Grunt vann og mange skoler gjør dette til et godt sted for det første kurset."
+    },
+    {
+      "type": "heading",
+      "text": "Juni til august: Europa på sitt beste"
+    },
+    {
+      "type": "text",
+      "text": "Du trenger ikke å fly langt. Meltemi blåser over Egeerhavet, passatvinden er på topp på Kanariøyene, Nortada kjøler ned kysten av Portugal, og termikken fungerer på innsjøer som Silvaplana. Lenger unna er det sesong på Mauritius, på Sri Lanka, i Oman, i Hood River og på Maui. Se også [de beste spottene i Europa](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passatvinden er sterkest om sommeren, og tidevannet fyller en grunn lagune bak stranden. Vinden er fralands enkelte steder, så hold deg der det finnes redningstjeneste."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "To hav møtes ved en stripe med sand: flatt vann på den ene siden, bølger på den andre. I juli og august blåser Meltemi her i dagevis."
+    },
+    {
+      "type": "heading",
+      "text": "September til november: Brasil og de siste varme ukene"
+    },
+    {
+      "type": "text",
+      "text": "September er fortsatt bra i Middelhavet, med færre folk og varmt vann. Så flytter sesongen seg til Brasil, der passatvinden blåser dag etter dag helt til årets slutt. I Nord-Europa gir høsten sterkere vind, men også stormer, regn og stadig kaldere vann."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Den klassiske høstturen: vind nesten hver dag, vann på rundt 27 °C og ingen våtdrakt. Med laguner og downwindere mellom landsbyene er det lett å fylle to uker."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Høysesongen varer fra juni til september, og oktober er ofte fortsatt bra. Lagunen er flat og turkis, mens den berømte bølgen ved One Eye bare er for eksperter."
+    },
+    {
+      "type": "heading",
+      "text": "Kalender: 58 spotter måned for måned"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Slik planlegger du turen"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sikt mot midten av sesongen.** Den første og den siste måneden er billigere, men du kan miste halve uka til stille dager.",
+        "**Bli lenger der det er mindre sikkert.** I Cape Town i januar holder det med en uke, utenfor høysesongen bør du sette av ti dager eller mer.",
+        "**Sjekk hva slags vind det er.** Termikken kommer om ettermiddagen og trenger sol, mens passatvind eller monsun kan blåse hele dagen.",
+        "**Pakk for måneden, ikke for landet.** Bruk [guiden til kitestørrelser med kalkulator](/article/what-size-kite-do-i-need).",
+        "**Se på varselet før du drar.** Tre dager fram er det ganske pålitelig. Her ser du [hvordan du leser det](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Hvor blåser det i dag?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Ofte stilte spørsmål"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hva er den beste måneden for kiting?",
+          "answer": "Det finnes ikke én beste måned, for sesongen flytter seg rundt i verden. I Europa er det juli og august, i Brasil september til november, og i Cape Town desember til februar."
+        },
+        {
+          "question": "Hvor blåser det hele året?",
+          "answer": "I [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) og [El Médano](/spot/el-medano-tenerife-canary-islands) på Tenerife. Alle har likevel en del av året med mer vind, som regel fra vår til høst."
+        },
+        {
+          "question": "Hvor bør jeg dra for å kite i oktober?",
+          "answer": "Til det nordøstlige [Brasil](/spot/cumbuco), der høysesongen er på sitt beste. Nærmere Europa velger du [Dakhla](/spot/dakhla) eller [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Når er det kitesesong i Polen?",
+          "answer": "Fra mai til oktober. Sommeren er varm, men har flere stille dager, mens det blåser mer i september og oktober. Se [de beste spottene i Polen](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Hvor kommer dataene på kartet fra?",
+          "answer": "Vinden er gjennomsnittet for 1991-2020 fra NCEP/NCAR Reanalysis, publisert av [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Sesongene for spottene er hentet fra beskrivelsene av dem på varun.surf."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Onde e quando velejar de kite: temporadas de vento mês a mês",
+  "description": "Onde velejar de kite em cada mês do ano, com um mapa interativo do vento no mundo. Temporadas de 58 spots, da Cidade do Cabo em janeiro ao Brasil em outubro.",
+  "imageAlt": "Kites e palmeiras ao pôr do sol na Ilha do Guajiru, Brasil",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Sempre está ventando em algum lugar. De dezembro a março, vá para a **Cidade do Cabo**, o **Sal** ou **Mui Ne**. Na primavera do hemisfério norte, para **Dakhla** ou **El Gouna**. De junho a agosto, para a **Grécia**, **Fuerteventura** ou **Tarifa**. E de agosto a novembro, para o Nordeste do **Brasil**."
+    },
+    {
+      "type": "text",
+      "text": "O mapa mostra o ano inteiro. Arraste o controle ou clique em um mês: as cores e os traços em movimento são o vento médio do mês, e os pontos grandes cor-de-rosa são os spots em alta temporada. Clique em um ponto para ver os meses dele."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "As cores são uma média de trinta anos, de dia e de noite, com os dias sem vento incluídos, em uma grade pouco detalhada. Uma boa tarde é bem mais forte que isso, e os ventos térmicos locais nem aparecem. Para a temporada, confie nos pontos. Para o dia, confie na previsão ao vivo."
+    },
+    {
+      "type": "heading",
+      "text": "Dezembro a fevereiro: o verão do hemisfério sul e os alísios"
+    },
+    {
+      "type": "text",
+      "text": "Na Europa está frio e com tempestades, então é hora de pegar um avião. A África do Sul e a Austrália Ocidental têm seus ventos térmicos mais fortes, o alísio é constante em Cabo Verde, e a monção de nordeste sopra no Vietnã e nas Filipinas. La Ventana, no México, e Cabo de la Vela, na Colômbia, também estão em alta temporada. Tem mais ideias no guia de [kitesurf no inverno europeu](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "A escolha mais forte da temporada. O Cape Doctor, de sudeste, passa dos 25 nós com frequência à tarde, então leve kites pequenos e uma boa roupa de neoprene para a água gelada."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "A cerca de seis horas da Europa, com água quente e alísio constante. A alta temporada vai de dezembro a março, e tem onda por perto para quem quiser."
+    },
+    {
+      "type": "heading",
+      "text": "Março a maio: os meses de transição"
+    },
+    {
+      "type": "text",
+      "text": "O sul vai perdendo força e o norte ainda está acordando, então escolha lugares onde venta o ano todo. O Mar Vermelho e a costa do Saara Ocidental ficam mais ventosos a cada semana. Em maio, os primeiros dias bons chegam a Tarifa, às ilhas gregas e ao Báltico, mas no norte a água ainda está fria."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "A resposta mais segura para a primavera do hemisfério norte. A partir de abril venta quase todo dia, a lagoa é lisa e o lado do oceano tem ondas, então uma viagem só atende a turma inteira."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A partir de março, o Mar Vermelho tem mais vento que no inverno de lá e ainda não está tão quente quanto em julho. Com água rasa e muitas escolas, é um bom lugar para o primeiro curso."
+    },
+    {
+      "type": "heading",
+      "text": "Junho a agosto: a Europa na sua melhor fase"
+    },
+    {
+      "type": "text",
+      "text": "Saindo da Europa, não precisa voar para longe. O Meltemi sopra no Egeu, o alísio chega ao auge nas Ilhas Canárias, a Nortada refresca a costa de Portugal, e os ventos térmicos funcionam em lagos como o de Silvaplana. Mais longe, é temporada nas Ilhas Maurício, no Sri Lanka, em Omã, em Hood River e em Maui. Veja também [os melhores spots da Europa](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "O alísio é mais forte no verão europeu, e a maré enche uma lagoa rasa atrás da praia. Em alguns pontos o vento é terral, então fique onde houver serviço de resgate."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Dois mares se encontram em uma faixa de areia: água lisa de um lado, ondas do outro. Em julho e agosto, o Meltemi sopra aqui por dias seguidos."
+    },
+    {
+      "type": "heading",
+      "text": "Setembro a novembro: o Brasil e as últimas semanas quentes na Europa"
+    },
+    {
+      "type": "text",
+      "text": "Setembro ainda é bom no Mediterrâneo, com menos gente e água quente. Depois a temporada passa para o Brasil, onde o alísio sopra dia após dia até o fim do ano. No norte da Europa, o outono traz vento mais forte, mas também tempestades, chuva e água cada vez mais fria."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "A viagem clássica do outono europeu: vento quase todo dia, água por volta de 27 °C e nada de neoprene. Com as lagoas e os downwinds entre as vilas, é fácil preencher duas semanas."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "A alta temporada vai de junho a setembro, e outubro muitas vezes ainda é bom. A lagoa é lisa e azul-turquesa, já a famosa onda de One Eye é só para experts."
+    },
+    {
+      "type": "heading",
+      "text": "Calendário: 58 spots mês a mês"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Como planejar a viagem"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mire no meio da temporada.** O primeiro e o último mês são mais baratos, mas você pode perder metade da semana com dias sem vento.",
+        "**Fique mais tempo onde o vento é menos garantido.** Na Cidade do Cabo em janeiro uma semana basta, fora da alta temporada planeje dez dias ou mais.",
+        "**Veja que tipo de vento é.** O térmico entra à tarde e precisa de sol, já o alísio ou a monção podem soprar o dia todo.",
+        "**Faça a mala para o mês, não para o país.** Use o [guia de tamanho de kite com calculadora](/article/what-size-kite-do-i-need).",
+        "**Olhe a previsão antes de sair.** Com três dias de antecedência ela é bem confiável. Veja [como ler a previsão](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Onde está ventando hoje?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual é o melhor mês para o kitesurf?",
+          "answer": "Não existe um só, porque a temporada vai rodando o mundo. Na Europa é julho e agosto, no Brasil de setembro a novembro, na Cidade do Cabo de dezembro a fevereiro."
+        },
+        {
+          "question": "Onde venta o ano todo?",
+          "answer": "Em [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) e [El Médano](/spot/el-medano-tenerife-canary-islands), em Tenerife. Mesmo assim, cada um tem uma parte do ano mais forte, em geral da primavera ao outono do hemisfério norte."
+        },
+        {
+          "question": "Para onde ir velejar de kite em outubro?",
+          "answer": "Para o Nordeste do [Brasil](/spot/cumbuco), onde a alta temporada está no auge. Mais perto da Europa, escolha [Dakhla](/spot/dakhla) ou [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Quando é a temporada de kitesurf na Polônia?",
+          "answer": "De maio a outubro. O verão de lá é quente, mas tem mais dias sem vento, enquanto setembro e outubro são mais ventosos. Veja [os melhores spots da Polônia](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "De onde vêm os dados do mapa?",
+          "answer": "O vento é a média de 1991-2020 da NCEP/NCAR Reanalysis, publicada pela [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). As temporadas dos spots vêm das descrições deles no varun.surf."
+        }
+      ]
+    }
+  ]
+}

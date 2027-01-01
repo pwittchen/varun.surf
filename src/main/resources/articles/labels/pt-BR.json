@@ -25,5 +25,11 @@
   "maxWind": "Vento mais forte, dia a dia",
   "noData": "Sem dados de vento no momento",
   "loading": "Carregando dados de vento…",
-  "calculator": "Calculadora de tamanho de kite"
+  "calculator": "Calculadora de tamanho de kite",
+  "seasonMap": "O vento no mundo, mês a mês",
+  "month": "Mês",
+  "peakSeason": "Alta temporada",
+  "goodSeason": "Bom mês",
+  "offSeason": "Fora de temporada",
+  "averageWind": "Vento médio"
 }

@@ -25,5 +25,11 @@
   "maxWind": "Starkaste vinden dag för dag",
   "noData": "Inga vinddata just nu",
   "loading": "Laddar vinddata…",
-  "calculator": "Räkna ut kitestorlek"
+  "calculator": "Räkna ut kitestorlek",
+  "seasonMap": "Vinden i världen, månad för månad",
+  "month": "Månad",
+  "peakSeason": "Högsäsong",
+  "goodSeason": "Bra månad",
+  "offSeason": "Lågsäsong",
+  "averageWind": "Medelvind"
 }

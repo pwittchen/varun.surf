@@ -61,6 +61,27 @@ class ArticlesE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should show the spots in season as the month changes")
+    void shouldShowTheSpotsInSeason() {
+        open("/article/when-and-where-to-kitesurf");
+
+        Locator widget = page.locator("[data-widget='season-map']");
+        widget.scrollIntoViewIfNeeded();
+        page.locator(".article-season-map.leaflet-container .season-marker").first().waitFor();
+
+        widget.locator(".article-slider").fill("0");
+        assertThat(widget.locator(".article-season-spots").textContent()).contains("Langebaan");
+        widget.locator(".article-slider").fill("9");
+        assertThat(widget.locator(".article-slider-value").textContent()).isEqualTo("October");
+        assertThat(widget.locator(".article-season-spots").textContent()).contains("Jericoacoara");
+        assertThat(widget.locator(".article-season-spots").textContent()).doesNotContain("Langebaan");
+
+        widget.locator(".article-season-months button").nth(6).click();
+        assertThat(widget.locator(".article-slider").inputValue()).isEqualTo("6");
+        assertThat(widget.locator(".article-slider-value").textContent()).isEqualTo("July");
+    }
+
+    @Test
     @DisplayName("Should count the kite size as the sliders move")
     void shouldCountTheKiteSize() {
         open("/article/what-size-kite-do-i-need");

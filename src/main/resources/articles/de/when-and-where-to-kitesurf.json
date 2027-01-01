@@ -1,0 +1,151 @@
+{
+  "title": "Wann und wo kitesurfen: die Windsaisons Monat für Monat",
+  "description": "Wohin zum Kiten in welchem Monat? Mit interaktiver Windkarte der Welt und den Windsaisons von 58 Spots, von Kapstadt im Januar bis Brasilien im Oktober.",
+  "imageAlt": "Kites und Palmen bei Sonnenuntergang auf der Ilha do Guajiru, Brasilien",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Irgendwo ist immer Wind. Von Dezember bis März geht es nach **Kapstadt**, **Sal** oder **Mui Ne**, im Frühling nach **Dakhla** oder **El Gouna**, von Juni bis August nach **Griechenland**, **Fuerteventura** oder **Tarifa** und von August bis November in den Nordosten von **Brasilien**."
+    },
+    {
+      "type": "text",
+      "text": "Die Karte zeigt das ganze Jahr. Zieh den Regler oder klick auf einen Monat: Die Farben und die wandernden Linien zeigen den Durchschnittswind des Monats, die großen pinken Punkte sind die Spots in der Hochsaison. Klick auf einen Punkt, um seine Monate zu sehen."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Die Farben sind ein Durchschnitt aus dreißig Jahren, Tag und Nacht, Flautentage inklusive, auf einem groben Raster. Ein guter Nachmittag ist deutlich stärker, und lokale Thermik ist gar nicht zu sehen. Für die Saison hältst du dich an die Punkte, für den einzelnen Tag an die Live-Vorhersage."
+    },
+    {
+      "type": "heading",
+      "text": "Dezember bis Februar: Südsommer und Passat"
+    },
+    {
+      "type": "text",
+      "text": "In Europa ist es kalt und stürmisch, also ist jetzt die Zeit zum Wegfliegen. Südafrika und Westaustralien haben ihre stärkste Thermik, auf den Kapverden weht der Passat konstant, und in Vietnam und auf den Philippinen bläst der Nordostmonsun. Auch in La Ventana in Mexiko und Cabo de la Vela in Kolumbien ist Hochsaison. Mehr Ideen findest du im Guide zum [Kitesurfen im Winter](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Die stärkste Wahl der Saison. Der Cape Doctor aus Südost bläst nachmittags oft mit über 25 Knoten, also nimm kleine Kites und für das kalte Wasser einen ordentlichen Neo mit."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Rund sechs Stunden von Europa entfernt, mit warmem Wasser und konstantem Passat. Die Hochsaison dauert von Dezember bis März, und wer Wellen will, findet sie ganz in der Nähe."
+    },
+    {
+      "type": "heading",
+      "text": "März bis Mai: die Übergangsmonate"
+    },
+    {
+      "type": "text",
+      "text": "Auf der Südhalbkugel klingt die Saison aus und im Norden geht sie gerade erst los, also such dir Orte, an denen es das ganze Jahr bläst. Am Roten Meer und an der Küste der Westsahara wird es mit jeder Woche windiger. Im Mai kommen die ersten guten Tage nach Tarifa, auf die griechischen Inseln und an die Ostsee, aber im Norden ist das Wasser noch kalt."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Die sicherste Antwort für den Frühling. Ab April bläst es fast jeden Tag, die Lagune ist glatt und auf der Ozeanseite gibt es Wellen, da passt ein Trip für die ganze Gruppe."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Ab März ist es am Roten Meer windiger als im Winter und noch nicht so heiß wie im Juli. Flaches Wasser und viele Schulen machen El Gouna zu einem guten Ort für den ersten Kurs."
+    },
+    {
+      "type": "heading",
+      "text": "Juni bis August: Europa in Bestform"
+    },
+    {
+      "type": "text",
+      "text": "Du musst nicht weit fliegen. Über der Ägäis bläst der Meltemi, auf den Kanaren erreicht der Passat seinen Höhepunkt, die Nortada kühlt die Küste Portugals und auf Seen wie dem Silvaplanersee läuft die Thermik. Weiter weg ist Saison auf Mauritius, in Sri Lanka, im Oman, in Hood River und auf Maui. Schau dir auch [die besten Kitespots in Europa](/article/best-kitesurfing-spots-in-europe) an."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Der Passat ist im Sommer am stärksten, und die Flut füllt hinter dem Strand eine flache Lagune. Stellenweise ist der Wind ablandig, also bleib dort, wo es einen Rettungsdienst gibt."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "An einem Streifen Sand treffen zwei Meere aufeinander: auf der einen Seite Flachwasser, auf der anderen Wellen. Im Juli und August bläst der Meltemi hier tagelang durch."
+    },
+    {
+      "type": "heading",
+      "text": "September bis November: Brasilien und die letzten warmen Wochen"
+    },
+    {
+      "type": "text",
+      "text": "Im September ist es am Mittelmeer noch gut, mit weniger Leuten und warmem Wasser. Dann zieht die Saison nach Brasilien weiter, wo der Passat bis zum Jahresende Tag für Tag bläst. In Nordeuropa bringt der Herbst stärkeren Wind, aber auch Stürme, Regen und immer kälteres Wasser."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Der Klassiker im Herbst: fast jeden Tag Wind, Wasser um 27 °C und kein Neo. Mit Lagunen und Downwindern von Dorf zu Dorf sind zwei Wochen schnell gefüllt."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Die Hochsaison dauert von Juni bis September, und auch der Oktober ist oft noch gut. Die Lagune ist glatt und türkis, die berühmte Welle One Eye dagegen ist nur etwas für Experten."
+    },
+    {
+      "type": "heading",
+      "text": "Kalender: 58 Spots Monat für Monat"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "So planst du den Trip"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Peil die Mitte der Saison an.** Der erste und der letzte Monat sind günstiger, aber du kannst die halbe Woche an Flautentage verlieren.",
+        "**Bleib länger, wo der Wind weniger sicher ist.** In Kapstadt reicht im Januar eine Woche, außerhalb der Hochsaison plan zehn Tage oder mehr ein.",
+        "**Schau nach, was für ein Wind es ist.** Thermik kommt am Nachmittag und braucht Sonne, Passat oder Monsun können den ganzen Tag blasen.",
+        "**Pack für den Monat, nicht für das Land.** Nutze den [Guide zur Kitegröße mit Rechner](/article/what-size-kite-do-i-need).",
+        "**Schau vor der Abreise in die Vorhersage.** Drei Tage im Voraus ist sie ziemlich zuverlässig. Hier steht, [wie du sie liest](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Wo bläst es heute?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Häufige Fragen"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Was ist der beste Monat zum Kitesurfen?",
+          "answer": "Den einen gibt es nicht, weil die Saison um die Welt wandert. In Europa sind es Juli und August, in Brasilien September bis November, in Kapstadt Dezember bis Februar."
+        },
+        {
+          "question": "Wo ist das ganze Jahr über Wind?",
+          "answer": "In [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) und [El Médano](/spot/el-medano-tenerife-canary-islands) auf Teneriffa. Trotzdem gibt es überall eine stärkere Zeit im Jahr, meist von Frühling bis Herbst."
+        },
+        {
+          "question": "Wohin zum Kitesurfen im Oktober?",
+          "answer": "In den Nordosten von [Brasilien](/spot/cumbuco), wo die Hochsaison dann am besten ist. Näher an Europa nimmst du [Dakhla](/spot/dakhla) oder [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Wann ist in Polen Kitesaison?",
+          "answer": "Von Mai bis Oktober. Der Sommer ist warm, hat aber mehr Flautentage, September und Oktober sind windiger. Schau dir [die besten Kitespots in Polen](/article/best-kitesurfing-spots-in-poland) an."
+        },
+        {
+          "question": "Woher kommen die Daten auf der Karte?",
+          "answer": "Der Wind ist der Durchschnitt der Jahre 1991-2020 aus der NCEP/NCAR Reanalysis, veröffentlicht vom [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Die Saisons der Spots stammen aus ihren Beschreibungen auf varun.surf."
+        }
+      ]
+    }
+  ]
+}

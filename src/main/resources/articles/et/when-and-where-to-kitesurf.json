@@ -1,0 +1,151 @@
+{
+  "title": "Kus ja millal lohesurfata: tuulehooajad kuude kaupa",
+  "description": "Kuhu igal kuul lohesurfama minna, koos interaktiivse maailma tuulekaardiga. 58 spoti tuulehooajad, jaanuarikuisest Kaplinnast oktoobrikuise Brasiiliani.",
+  "imageAlt": "Lohed ja palmid päikeseloojangul Ilha do Guajirus Brasiilias",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kuskil puhub alati. Detsembrist märtsini mine **Kaplinna**, **Sali** saarele või **Mui Nesse**, kevadel **Dakhlasse** või **El Gounasse**, juunist augustini **Kreekasse**, **Fuerteventurale** või **Tarifasse** ja augustist novembrini **Brasiilia** kirdeossa."
+    },
+    {
+      "type": "text",
+      "text": "Kaart näitab tervet aastat. Liiguta liugurit või klõpsa kuul: värvid ja liikuvad jooned näitavad kuu keskmist tuult ning suured roosad täpid on spotid, kus on parajasti kõrghooaeg. Klõpsa täpil, et näha selle spoti kuid."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Värvid näitavad kolmekümne aasta keskmist hõredas ruudustikus, päeval ja öösel, tuulevaiksed päevad kaasa arvatud. Heal pärastlõunal puhub palju tugevamini ja kohalikke termilisi tuuli pole kaardil üldse näha. Hooaja kohta usalda täppe, konkreetse päeva kohta värsket prognoosi."
+    },
+    {
+      "type": "heading",
+      "text": "Detsembrist veebruarini: lõunapoolkera suvi ja passaattuuled"
+    },
+    {
+      "type": "text",
+      "text": "Euroopas on külm ja tormine, seega on õige aeg lennukisse istuda. Lõuna-Aafrikas ja Lääne-Austraalias on termilised tuuled kõige tugevamad, Cabo Verdel puhub ühtlane passaattuul ning Vietnamis ja Filipiinidel kirdemussoon. Kõrghooaeg on ka La Ventanas Mehhikos ja Cabo de la Velas Colombias. Rohkem ideid leiad juhendist, [kus talvel lohesurfata](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Selle aja kõige tugevama tuulega valik. Kagust puhuv Cape Doctor ületab pärastlõunati sageli 25 sõlme, nii et võta kaasa väikesed lohed ja külma vee jaoks korralik kalipso."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Euroopast umbes kuue tunni kaugusel, vesi on soe ja passaattuul ühtlane. Kõrghooaeg kestab detsembrist märtsini ja kes tahab laineid, leiab need lähedalt."
+    },
+    {
+      "type": "heading",
+      "text": "Märtsist maini: vahepealsed kuud"
+    },
+    {
+      "type": "text",
+      "text": "Lõunas hakkab hooaeg läbi saama ja põhjas alles ärkab, seega vali kohad, kus puhub aasta ringi. Punase mere ääres ja Lääne-Sahara rannikul läheb iga nädalaga tuulisemaks. Mais jõuavad esimesed head päevad Tarifasse, Kreeka saartele ja Läänemerele, aga põhjas on vesi veel külm."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Kevade kõige kindlam valik. Aprillist alates puhub peaaegu iga päev, laguun on sile ja ookeani pool on lained, nii et üks reis sobib tervele seltskonnale."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Märtsist alates on Punase mere ääres tuulisem kui talvel ja veel mitte nii palav kui juulis. Madal vesi ja palju koole teevad sellest hea koha esimeseks kursuseks."
+    },
+    {
+      "type": "heading",
+      "text": "Juunist augustini: Euroopa parim aeg"
+    },
+    {
+      "type": "text",
+      "text": "Kaugele pole vaja lennata. Egeuse merel puhub Meltemi, Kanaari saartel on passaattuul kõige tugevam, Nortada jahutab Portugali rannikut ja termilised tuuled töötavad järvedel, näiteks Silvaplanas. Kaugemal on hooaeg Mauritiusel, Sri Lankal, Omaanis, Hood Riveris ja Mauil. Vaata ka [Euroopa parimaid spotte](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passaattuul on kõige tugevam suvel ja tõus täidab ranna taga madala laguuni. Kohati puhub tuul maalt merele, seega püsi seal, kus on päästeteenistus."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Kaks merd kohtuvad liivariba juures: ühel pool sile vesi, teisel pool lained. Juulis ja augustis puhub Meltemi siin mitu päeva järjest."
+    },
+    {
+      "type": "heading",
+      "text": "Septembrist novembrini: Brasiilia ja viimased soojad nädalad"
+    },
+    {
+      "type": "text",
+      "text": "September on Vahemere ääres veel hea: rahvast on vähem ja vesi on soe. Siis liigub hooaeg Brasiiliasse, kus passaattuul puhub päevast päeva aasta lõpuni. Põhja-Euroopasse toob sügis tugevama tuule, aga ka tormid, vihma ja üha külmema vee."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Klassikaline sügisreis: tuul peaaegu iga päev, vesi umbes 27 °C ja kalipsot pole vaja. Laguunid ja allatuulesõidud külade vahel täidavad kaks nädalat vaevata."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Kõrghooaeg kestab juunist septembrini ja oktoober on sageli veel hea. Laguun on sile ja türkiissinine, aga kuulus One Eye laine on ainult ekspertidele."
+    },
+    {
+      "type": "heading",
+      "text": "Kalender: 58 spotti kuude kaupa"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kuidas reisi plaanida"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sihi hooaja keskpaika.** Esimene ja viimane kuu on odavamad, aga pool nädalat võib kuluda tuulevaiksetele päevadele.",
+        "**Jää kauemaks sinna, kus tuul on vähem kindel.** Jaanuaris piisab Kaplinnas nädalast, väljaspool kõrghooaega arvesta kümne päeva või rohkemaga.",
+        "**Uuri, mis tüüpi tuulega on tegu.** Termiline tuul tuleb pärastlõunal ja vajab päikest, passaattuul või mussoon võib puhuda terve päeva.",
+        "**Paki kuu, mitte riigi järgi.** Kasuta [lohe suuruse juhendit ja kalkulaatorit](/article/what-size-kite-do-i-need).",
+        "**Vaata enne minekut prognoosi.** Kolm päeva ette on see üsna usaldusväärne. Siit saad teada, [kuidas seda lugeda](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kus täna puhub?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Korduma kippuvad küsimused"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Milline kuu on lohesurfiks parim?",
+          "answer": "Ühte ja ainsat pole, sest hooaeg liigub mööda maailma ringi. Euroopas on see juuli ja august, Brasiilias september kuni november, Kaplinnas detsember kuni veebruar."
+        },
+        {
+          "question": "Kus puhub aasta ringi?",
+          "answer": "[Dakhlas](/spot/dakhla), [El Gounas](/spot/el-gouna), [Tarifas](/spot/tarifa-valdevaqueros) ja Tenerifel [El Médanos](/spot/el-medano-tenerife-canary-islands). Ka neis kõigis on aasta jooksul tugevama tuulega aeg, tavaliselt kevadest sügiseni."
+        },
+        {
+          "question": "Kuhu minna oktoobris lohesurfama?",
+          "answer": "[Brasiilia](/spot/cumbuco) kirdeossa, kus kõrghooaeg on parimas hoos. Euroopale lähemal vali [Dakhla](/spot/dakhla) või [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Millal on Poolas lohesurfihooaeg?",
+          "answer": "Maist oktoobrini. Suvi on soe, aga tuulevaikseid päevi on rohkem, september ja oktoober on tuulisemad. Vaata [Poola parimaid spotte](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Kust pärinevad kaardi andmed?",
+          "answer": "Tuul on NCEP/NCAR Reanalysise 1991-2020 keskmine, mille avaldab [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Spottide hooajad pärinevad nende kirjeldustest varun.surfis."
+        }
+      ]
+    }
+  ]
+}

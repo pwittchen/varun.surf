@@ -25,5 +25,11 @@
   "maxWind": "Stiprākais vējš pa dienām",
   "noData": "Pašlaik nav vēja datu",
   "loading": "Ielādē vēja datus…",
-  "calculator": "Kaita izmēra kalkulators"
+  "calculator": "Kaita izmēra kalkulators",
+  "seasonMap": "Vējš pasaulē mēnesi pa mēnesim",
+  "month": "Mēnesis",
+  "peakSeason": "Sezonas kulminācija",
+  "goodSeason": "Labs mēnesis",
+  "offSeason": "Ārpus sezonas",
+  "averageWind": "Vidējais vējš"
 }

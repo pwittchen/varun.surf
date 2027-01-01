@@ -6,6 +6,7 @@ import com.github.pwittchen.varun.model.article.Article;
 import com.github.pwittchen.varun.model.article.ArticleBlock;
 import com.github.pwittchen.varun.model.article.ArticleBlock.Picture;
 import com.github.pwittchen.varun.model.article.ArticleBlock.Question;
+import com.github.pwittchen.varun.model.article.SpotSeason;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.model.spot.SpotInfo;
 import com.github.pwittchen.varun.service.AggregatorService;
@@ -14,8 +15,10 @@ import com.google.gson.Gson;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
+import java.time.Month;
 import java.time.format.DateTimeFormatter;
 import java.time.format.FormatStyle;
+import java.time.format.TextStyle;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
@@ -407,6 +410,9 @@ public class ArticleRenderer {
                     .map(spot -> String.valueOf(spot.wgId()))
                     .collect(Collectors.joining(",")) + "\"></div>";
             case ArticleBlock.CALCULATOR -> "<div class=\"article-widget\" data-widget=\"calculator\"></div>";
+            case ArticleBlock.SEASON_MAP -> "<div class=\"article-widget\" data-widget=\"season-map\" data-seasons=\""
+                    + escape(gson.toJson(seasons(language))) + "\"></div>";
+            case ArticleBlock.SEASON_TABLE -> seasonTable(language, labels);
             case ArticleBlock.FAQ -> block.questions().stream()
                     .map(question -> question(question, language))
                     .collect(Collectors.joining("", "<div class=\"article-faq\">", "</div>"));
@@ -472,6 +478,63 @@ public class ArticleRenderer {
         return table.append("</tbody></table></div>").toString();
     }
 
+    /** A spot of the season map, with what its popup says. */
+    private record SeasonRow(String name, String country, String slug, double lat, double lon, String months) {
+    }
+
+    private List<SeasonRow> seasons(AnalysisLanguage language) {
+        return articles.seasons().stream()
+                .flatMap(season -> spot(season.spot()).stream().map(spot -> new SeasonRow(
+                        spot.name(), country(spot, language), spot.urlKey(),
+                        season.lat(), season.lon(), season.months())))
+                .toList();
+    }
+
+    private List<String> monthNames(AnalysisLanguage language, TextStyle style) {
+        Locale locale = Locale.forLanguageTag(language.code());
+        return Arrays.stream(Month.values())
+                .map(month -> month.getDisplayName(style, locale))
+                .toList();
+    }
+
+    /** The season map as a table, for whoever reads the page without JavaScript. */
+    private String seasonTable(AnalysisLanguage language, Map<String, String> labels) {
+        StringBuilder table = new StringBuilder("<p class=\"article-season-legend\"><span>")
+                .append(seasonMark(SpotSeason.PEAK, labels)).append(" ").append(escape(labels.get("peakSeason")))
+                .append("</span><span>")
+                .append(seasonMark(SpotSeason.GOOD, labels)).append(" ").append(escape(labels.get("goodSeason")))
+                .append("</span></p><div class=\"article-table article-season-table\"><table><thead><tr><th>")
+                .append(escape(labels.get("spot"))).append("</th>");
+        monthNames(language, TextStyle.SHORT_STANDALONE).forEach(month -> table.append("<th>").append(escape(month)).append("</th>"));
+        table.append("</tr></thead><tbody>");
+        List<String> months = monthNames(language, TextStyle.FULL_STANDALONE);
+        for (SpotSeason season : articles.seasons()) {
+            spot(season.spot()).ifPresent(spot -> {
+                table.append("<tr><th><a href=\"/spot/").append(spot.urlKey()).append("\">")
+                        .append(escape(spot.name())).append("</a> <span>").append(escape(country(spot, language)))
+                        .append("</span></th>");
+                int[] levels = season.levels().toArray();
+                for (int month = 0; month < levels.length; month++) {
+                    // The header is far away from the last rows, so a dot names its month when pointed at
+                    table.append(levels[month] == 0 ? "<td>" : "<td data-month=\"" + escape(months.get(month)) + "\">")
+                            .append(seasonMark(levels[month], labels)).append("</td>");
+                }
+                table.append("</tr>");
+            });
+        }
+        return table.append("</tbody></table></div>").toString();
+    }
+
+    private String seasonMark(int level, Map<String, String> labels) {
+        return switch (level) {
+            case SpotSeason.PEAK -> "<i class=\"season-dot season-peak\" role=\"img\" aria-label=\""
+                    + escape(labels.get("peakSeason")) + "\"></i>";
+            case SpotSeason.GOOD -> "<i class=\"season-dot season-good\" role=\"img\" aria-label=\""
+                    + escape(labels.get("goodSeason")) + "\"></i>";
+            default -> "";
+        };
+    }
+
     // ------------------------------------------------------------------------
     // Markdown
     // ------------------------------------------------------------------------
@@ -524,6 +587,7 @@ public class ArticleRenderer {
             case ArticleBlock.SPOT -> spot(block.spot())
                     .map(spot -> spotMarkdown(spot, block, language, labels))
                     .orElse("");
+            case ArticleBlock.SEASON_TABLE -> seasonMarkdown(language, labels);
             case ArticleBlock.FAQ -> block.questions().stream()
                     .map(question -> "### " + question.question() + "\n\n"
                             + InlineMarkup.toMarkdown(question.answer(), language))
@@ -531,6 +595,18 @@ public class ArticleRenderer {
             // The table repeats the facts of the spot cards; pictures and widgets have no text
             default -> "";
         };
+    }
+
+    private String seasonMarkdown(AnalysisLanguage language, Map<String, String> labels) {
+        StringBuilder md = new StringBuilder("●● ").append(labels.get("peakSeason"))
+                .append(", ● ").append(labels.get("goodSeason")).append("\n\n| ").append(labels.get("spot"))
+                .append(" | ").append(String.join(" | ", monthNames(language, TextStyle.SHORT_STANDALONE))).append(" |\n|")
+                .append("---|".repeat(Month.values().length + 1));
+        for (SeasonRow row : seasons(language)) {
+            md.append("\n| ").append(row.name()).append(", ").append(row.country()).append(" |");
+            row.months().chars().forEach(level -> md.append(" ").append("●".repeat(level - '0')).append(" |"));
+        }
+        return md.toString();
     }
 
     private String spotMarkdown(Spot spot, ArticleBlock block, AnalysisLanguage language, Map<String, String> labels) {

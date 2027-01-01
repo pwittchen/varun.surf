@@ -25,5 +25,11 @@
   "maxWind": "Tugevaim tuul päevade kaupa",
   "noData": "Tuuleandmeid praegu pole",
   "loading": "Laadin tuuleandmeid…",
-  "calculator": "Lohe suuruse kalkulaator"
+  "calculator": "Lohe suuruse kalkulaator",
+  "seasonMap": "Maailma tuuled kuude kaupa",
+  "month": "Kuu",
+  "peakSeason": "Kõrghooaeg",
+  "goodSeason": "Hea kuu",
+  "offSeason": "Hooajaväline aeg",
+  "averageWind": "Keskmine tuul"
 }

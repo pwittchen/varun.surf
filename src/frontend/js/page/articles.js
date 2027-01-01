@@ -12,6 +12,7 @@ import * as state from '../common/state.js';
 import * as toolsPage from '../common/toolsPage.js';
 import * as translations from '../common/translations.js';
 import * as weather from '../common/weather.js';
+import * as windClimate from '../common/windClimate.js';
 
 const REFRESH_MS = 60 * 1000;
 
@@ -209,6 +210,16 @@ function loadLeaflet() {
     return leafletRequest;
 }
 
+// Leaflet and its tiles are only worth their weight once the map is about to be seen
+function whenNear(widget, callback) {
+    new IntersectionObserver((entries, observer) => {
+        if (entries.some(entry => entry.isIntersecting)) {
+            observer.disconnect();
+            callback();
+        }
+    }, {rootMargin: '400px'}).observe(widget);
+}
+
 function mapWidget(widget) {
     const canvas = element('div', 'article-map');
     const slider = element('input', 'article-slider');
@@ -267,12 +278,7 @@ function mapWidget(widget) {
 
     slider.addEventListener('input', draw);
 
-    // Leaflet and its tiles are only worth their weight once the map is about to be seen
-    new IntersectionObserver((entries, observer) => {
-        if (!entries.some(entry => entry.isIntersecting)) {
-            return;
-        }
-        observer.disconnect();
+    whenNear(widget, () => {
         loadLeaflet().then(() => {
             // The wheel scrolls the article rather than zooming a map in the middle of it
             leafletMap = L.map(canvas, {center: [47, 10], zoom: 4, scrollWheelZoom: false});
@@ -282,9 +288,151 @@ function mapWidget(widget) {
             console.error(error);
             widget.remove();
         });
-    }, {rootMargin: '400px'}).observe(widget);
+    });
 
     return draw;
+}
+
+const OFF_SEASON = 0;
+const GOOD_SEASON = 1;
+const PEAK_SEASON = 2;
+const SEASON_CLASSES = ['season-off', 'season-good', 'season-peak'];
+
+function seasonLegend() {
+    const legend = element('div', 'article-season-legend');
+    [[PEAK_SEASON, labels.peakSeason], [GOOD_SEASON, labels.goodSeason], [OFF_SEASON, labels.offSeason]]
+        .forEach(([level, label]) => {
+            const entry = element('span');
+            entry.append(element('i', `season-dot ${SEASON_CLASSES[level]}`), ` ${label}`);
+            legend.append(entry);
+        });
+    const scale = element('span', 'article-season-scale');
+    scale.append(`${labels.averageWind}: `, ...[3, 8, 12, 18, 25].map(wind => {
+        const step = element('b', '', wind === 3 ? '<5' : `${wind}${wind === 25 ? '+' : ''}`);
+        step.style.background = `rgb(${map.windFieldColor(wind).join(',')})`;
+        return step;
+    }), ' kts');
+    legend.append(scale);
+    return legend;
+}
+
+/** The world month by month: the average wind, and which spots are in season. */
+function seasonMapWidget(widget) {
+    const seasons = JSON.parse(widget.dataset.seasons)
+        .map(spot => ({...spot, levels: [...spot.months].map(Number)}));
+    const monthName = (month, style) => {
+        const name = new Date(2027, month, 1).toLocaleDateString(translations.locale(), {month: style});
+        // Lithuanian has numbers for short names
+        return /^\d/.test(name) ? monthName(month, 'long').slice(0, 4) : name;
+    };
+
+    const canvas = element('div', 'article-map article-season-map');
+    const slider = element('input', 'article-slider');
+    Object.assign(slider, {type: 'range', min: 0, max: 11, value: new Date().getMonth()});
+    slider.setAttribute('aria-label', labels.month);
+    const name = element('output', 'article-slider-value');
+    // A label under each stop of the slider, to click the month itself. Only for the pointer:
+    // the slider already says and does the same for a keyboard and a screen reader
+    const months = element('div', 'article-season-months');
+    months.setAttribute('aria-hidden', 'true');
+    months.append(...Array.from({length: 12}, (_, month) => {
+        const button = element('button', '', monthName(month, 'short').replace('.', ''));
+        button.type = 'button';
+        button.tabIndex = -1;
+        button.addEventListener('click', () => pick(month));
+        return button;
+    }));
+    const track = element('div', 'article-season-track');
+    track.append(slider, months);
+    const controls = element('div', 'article-slider-row article-season-controls');
+    controls.append(track, name);
+    const inSeason = element('p', 'article-season-spots');
+    widget.replaceChildren(element('p', 'article-widget-title', labels.seasonMap), canvas, controls,
+        seasonLegend(), inSeason);
+
+    let layer = null;
+    let markers = [];
+
+    function popup(spot) {
+        const content = element('div', 'article-popup');
+        const link = element('a', '', spot.name);
+        link.href = routing.buildSpotUrl(spot);
+        content.append(link, element('span', '', spot.country));
+        [[PEAK_SEASON, labels.peakSeason], [GOOD_SEASON, labels.goodSeason]].forEach(([level, label]) => {
+            const months = spot.levels.flatMap((other, month) => (other === level ? monthName(month, 'short') : []));
+            if (months.length > 0) {
+                content.append(element('span', '', `${label}: ${months.join(', ')}`));
+            }
+        });
+        return content;
+    }
+
+    function draw() {
+        const month = Number(slider.value);
+        name.textContent = monthName(month, 'long');
+        slider.setAttribute('aria-valuetext', name.textContent);
+        [...months.children].forEach((button, index) => button.classList.toggle('active', index === month));
+
+        const best = seasons.filter(spot => spot.levels[month] === PEAK_SEASON);
+        inSeason.replaceChildren(element('strong', '', `${labels.peakSeason}: `));
+        best.forEach((spot, index) => {
+            const link = element('a', '', spot.name);
+            link.href = routing.buildSpotUrl(spot);
+            link.title = spot.country;
+            inSeason.append(index > 0 ? ' · ' : '', link);
+        });
+
+        layer?.setMonth(month);
+        markers.forEach(({spot, marker}) => {
+            const level = spot.levels[month];
+            marker.getElement().firstElementChild.className = `season-dot ${SEASON_CLASSES[level]}`;
+            marker.setZIndexOffset(level * 1000);
+        });
+    }
+
+    function pick(month) {
+        slider.value = month;
+        draw();
+    }
+
+    slider.addEventListener('input', () => pick(slider.value));
+    draw();
+
+    whenNear(widget, async () => {
+        try {
+            // The grid is a file of its own, fetched only by this widget
+            const [{default: climate}] = await Promise.all([import('../data/windClimate.json'), loadLeaflet()]);
+            const world = L.map(canvas, {
+                center: [14, 5],
+                // The width of the world, or as much of it as keeps the spots apart on a phone
+                zoom: Math.max(1, Math.log2(canvas.clientWidth / 256)),
+                minZoom: 1,
+                maxZoom: 8,
+                zoomSnap: 0,
+                maxBounds: [[-72, -180], [82, 180]],
+                maxBoundsViscosity: 1,
+                scrollWheelZoom: false
+            });
+            map.createTileLayer('osm').addTo(world);
+            world.attributionControl.addAttribution(
+                '<a href="https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html">NOAA PSL</a> 1991–2020');
+            layer = windClimate.createWindClimateLayer(climate, Number(slider.value)).addTo(world);
+            markers = seasons.map(spot => ({
+                spot,
+                marker: L.marker([spot.lat, spot.lon], {
+                    title: spot.name,
+                    icon: L.divIcon({className: 'season-marker', html: '<i></i>', iconSize: [22, 22]})
+                }).bindPopup(() => popup(spot)).addTo(world)
+            }));
+            draw();
+            new IntersectionObserver(([entry]) => layer.setRunning(entry.isIntersecting)).observe(canvas);
+        } catch (error) {
+            // The calendar below says the same
+            console.error(error);
+            widget.remove();
+        }
+    });
+    return null;
 }
 
 function calculatorWidget(widget) {
@@ -371,6 +519,7 @@ const WIDGETS = {
     'spot': spotWidget,
     'spots-wind': rankingWidget,
     'spots-map': mapWidget,
+    'season-map': seasonMapWidget,
     'calculator': calculatorWidget,
     'video': videoWidget
 };

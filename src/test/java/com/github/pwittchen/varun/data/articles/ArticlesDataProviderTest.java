@@ -6,6 +6,7 @@ import com.github.pwittchen.varun.model.article.Article;
 import com.github.pwittchen.varun.model.article.ArticleBlock;
 import com.github.pwittchen.varun.model.article.ArticleBlock.Picture;
 import com.github.pwittchen.varun.model.article.ArticleBlock.Question;
+import com.github.pwittchen.varun.model.article.SpotSeason;
 import com.github.pwittchen.varun.model.spot.Spot;
 import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.google.gson.Gson;
@@ -25,6 +26,7 @@ import java.util.Set;
 import java.util.regex.MatchResult;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
+import java.util.stream.IntStream;
 
 import static com.google.common.truth.Truth.assertThat;
 import static com.google.common.truth.Truth.assertWithMessage;
@@ -39,7 +41,8 @@ class ArticlesDataProviderTest {
     private static final Set<String> TYPES = Set.of(
             ArticleBlock.TEXT, ArticleBlock.HEADING, ArticleBlock.LIST, ArticleBlock.TIP, ArticleBlock.IMAGE,
             ArticleBlock.GALLERY, ArticleBlock.VIDEO, ArticleBlock.SPOT, ArticleBlock.SPOTS_MAP,
-            ArticleBlock.SPOTS_WIND, ArticleBlock.SPOTS_TABLE, ArticleBlock.CALCULATOR, ArticleBlock.FAQ);
+            ArticleBlock.SPOTS_WIND, ArticleBlock.SPOTS_TABLE, ArticleBlock.CALCULATOR, ArticleBlock.SEASON_MAP,
+            ArticleBlock.SEASON_TABLE, ArticleBlock.FAQ);
 
     private static ArticlesDataProvider articles;
     private static Set<String> spotSlugs;
@@ -108,6 +111,21 @@ class ArticlesDataProviderTest {
                 links(block).forEach(link -> assertLink(name, link));
             }
         }
+    }
+
+    @Test
+    void shouldKnowTheSeasonOfSpotsThatExist() {
+        List<String> spots = articles.seasons().stream().map(SpotSeason::spot).toList();
+        assertThat(spots).containsNoDuplicates();
+        assertThat(spotSlugs).containsAtLeastElementsIn(spots);
+        articles.seasons().forEach(season -> {
+            assertWithMessage(season.spot()).that(season.months()).matches("[012]{12}");
+            assertWithMessage(season.spot()).that(season.months()).matches(".*[12].*");
+        });
+        // The map has something to recommend all year round
+        IntStream.range(0, 12).forEach(month -> assertWithMessage("month %s", month + 1)
+                .that(articles.seasons().stream().anyMatch(season -> season.months().charAt(month) == '2'))
+                .isTrue());
     }
 
     @ParameterizedTest

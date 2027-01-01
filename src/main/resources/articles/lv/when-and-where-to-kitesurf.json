@@ -1,0 +1,151 @@
+{
+  "title": "Kur un kad kaitot: vēja sezonas mēnesi pa mēnesim",
+  "description": "Kur braukt kaitot katrā gada mēnesī, ar interaktīvu pasaules vēja karti. 58 spotu vēja sezonas: no Keiptaunas janvārī līdz Brazīlijai oktobrī.",
+  "imageAlt": "Kaiti un palmas saulrietā Ilha do Guajiru, Brazīlijā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kaut kur pasaulē vienmēr pūš. No decembra līdz martam brauc uz **Keiptaunu**, **Sal** salu vai **Mui Ne**, pavasarī uz **Dakhla** vai **El Gouna**, no jūnija līdz augustam uz **Grieķiju**, **Fuerteventuru** vai **Tarifu**, bet no augusta līdz novembrim uz **Brazīlijas** ziemeļaustrumiem."
+    },
+    {
+      "type": "text",
+      "text": "Karte rāda visu gadu. Pabīdi slīdni vai noklikšķini uz mēneša: krāsas un kustīgās līnijas ir mēneša vidējais vējš, bet lielie rozā punkti ir spoti, kuros tobrīd ir sezonas kulminācija. Uzklikšķini uz punkta, lai redzētu tā mēnešus."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Krāsas rāda trīsdesmit gadu vidējo vēju retā režģī: dienu un nakti, ieskaitot bezvēja dienas. Labā pēcpusdienā pūš daudz stiprāk, un vietējās termikas te nav redzamas nemaz. Par sezonu uzticies punktiem, bet par konkrēto dienu – aktuālajai prognozei."
+    },
+    {
+      "type": "heading",
+      "text": "No decembra līdz februārim: dienvidu vasara un pasāti"
+    },
+    {
+      "type": "text",
+      "text": "Eiropā ir auksts un vētrains, tāpēc ir īstais laiks lidot prom. Dienvidāfrikā un Rietumaustrālijā termiskie vēji ir visstiprākie, Kaboverdē vienmērīgi pūš pasāts, bet Vjetnamā un Filipīnās – ziemeļaustrumu musons. Sezonas kulminācija ir arī La Ventana spotā Meksikā un Cabo de la Vela Kolumbijā. Vairāk ideju ir ceļvedī par [kaitošanu ziemā](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Šī gadalaika izvēle ar visstiprāko vēju. Dienvidaustrumu vējš Cape Doctor pēcpusdienās bieži pārsniedz 25 mezglus, tāpēc ņem līdzi mazus kaitus un kārtīgu hidrotērpu aukstajam ūdenim."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Apmēram sešas stundas no Eiropas, silts ūdens un vienmērīgs pasāts. Sezonas kulminācija ilgst no decembra līdz martam, un tiem, kas grib viļņus, tie ir netālu."
+    },
+    {
+      "type": "heading",
+      "text": "No marta līdz maijam: starpsezonas mēneši"
+    },
+    {
+      "type": "text",
+      "text": "Dienvidos sezona norimst, bet ziemeļi tikai mostas, tāpēc izvēlies vietas, kur pūš visu gadu. Pie Sarkanās jūras un Rietumsahāras piekrastē ar katru nedēļu kļūst vējaināks. Maijā pirmās labās dienas atnāk uz Tarifu, Grieķijas salām un Baltijas jūru, bet ziemeļos ūdens vēl ir auksts."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Drošākā atbilde pavasarim. No aprīļa vējš pūš gandrīz katru dienu, lagūna ir gluda, un okeāna pusē ir viļņi, tāpēc viens brauciens der visai kompānijai."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "No marta pie Sarkanās jūras ir vējaināks nekā ziemā un vēl nav tik karsts kā jūlijā. Sekls ūdens un daudz skolu, tāpēc tā ir laba vieta pirmajam kursam."
+    },
+    {
+      "type": "heading",
+      "text": "No jūnija līdz augustam: Eiropas labākais laiks"
+    },
+    {
+      "type": "text",
+      "text": "Tālu lidot nevajag. Egejas jūrā pūš Meltemi, Kanāriju salās pasāts ir visstiprākais, Nortada atvēsina Portugāles piekrasti, un termika strādā ezeros, piemēram, Silvaplana. Tālāk no Eiropas sezona ir Maurīcijā, Šrilankā, Omānā, Hood River un Maui salā. Apskati arī [labākos spotus Eiropā](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasāts visstiprākais ir vasarā, un paisums aiz pludmales piepilda seklu lagūnu. Vietām vējš pūš no krasta, tāpēc turies tur, kur ir glābšanas dienests."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Pie smilšu strēles satiekas divas jūras: vienā pusē gluds ūdens, otrā viļņi. Jūlijā un augustā Meltemi te pūš vairākas dienas no vietas."
+    },
+    {
+      "type": "heading",
+      "text": "No septembra līdz novembrim: Brazīlija un pēdējās siltās nedēļas"
+    },
+    {
+      "type": "text",
+      "text": "Septembris pie Vidusjūras vēl ir labs: cilvēku mazāk, un ūdens ir silts. Pēc tam sezona pārceļas uz Brazīliju, kur pasāts pūš dienu no dienas līdz pat gada beigām. Ziemeļeiropā rudens atnes stiprāku vēju, bet arī vētras, lietu un arvien aukstāku ūdeni."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Klasisks rudens ceļojums: vējš gandrīz katru dienu, ūdens ap 27 °C un nekāda hidrotērpa. Ar lagūnām un braucieniem pa vējam no ciema uz ciemu divas nedēļas ir viegli aizpildīt."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Sezonas kulminācija ilgst no jūnija līdz septembrim, un oktobris bieži vēl ir labs. Lagūna ir gluda un tirkīza krāsā, bet slavenais One Eye vilnis ir tikai ekspertiem."
+    },
+    {
+      "type": "heading",
+      "text": "Kalendārs: 58 spoti mēnesi pa mēnesim"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kā plānot ceļojumu"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mērķē uz sezonas vidu.** Pirmais un pēdējais mēnesis ir lētāki, bet bezvēja dienās vari pazaudēt pusi nedēļas.",
+        "**Paliec ilgāk tur, kur vējš ir mazāk drošs.** Keiptaunā janvārī pietiek ar nedēļu, bet ārpus sezonas kulminācijas rēķinies ar desmit dienām vai vairāk.",
+        "**Noskaidro, kas tas ir par vēju.** Termika atnāk pēcpusdienā, un tai vajag sauli, bet pasāts vai musons var pūst visu dienu.",
+        "**Kravā somu mēnesim, nevis valstij.** Izmanto [kaita izmēra ceļvedi ar kalkulatoru](/article/what-size-kite-do-i-need).",
+        "**Pirms izbraukšanas apskaties prognozi.** Trīs dienas uz priekšu tā ir diezgan uzticama. Lūk, [kā to lasīt](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kur pūš šodien?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Biežāk uzdotie jautājumi"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kurš mēnesis ir labākais kaitbordam?",
+          "answer": "Viena tāda nav, jo sezona ceļo apkārt pasaulei. Eiropā tas ir jūlijs un augusts, Brazīlijā laiks no septembra līdz novembrim, Keiptaunā no decembra līdz februārim."
+        },
+        {
+          "question": "Kur vējš pūš visu gadu?",
+          "answer": "[Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifā](/spot/tarifa-valdevaqueros) un [El Médano](/spot/el-medano-tenerife-canary-islands) Tenerifē. Tomēr katrā no šīm vietām ir gada daļa, kad pūš stiprāk, parasti no pavasara līdz rudenim."
+        },
+        {
+          "question": "Kur braukt kaitot oktobrī?",
+          "answer": "Uz [Brazīlijas](/spot/cumbuco) ziemeļaustrumiem, kur sezonas kulminācija ir pašā plaukumā. Tuvāk Eiropai izvēlies [Dakhla](/spot/dakhla) vai [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Kad Polijā ir kaitborda sezona?",
+          "answer": "No maija līdz oktobrim. Vasara ir silta, bet tajā ir vairāk bezvēja dienu, savukārt septembris un oktobris ir vējaināki. Apskati [labākos spotus Polijā](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "No kurienes ir kartes dati?",
+          "answer": "Vējš ir NCEP/NCAR Reanalysis 1991.-2020. gada vidējais rādītājs, ko publicē [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Spotu sezonas ir ņemtas no to aprakstiem vietnē varun.surf."
+        }
+      ]
+    }
+  ]
+}

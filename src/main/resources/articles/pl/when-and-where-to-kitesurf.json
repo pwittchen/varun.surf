@@ -1,0 +1,151 @@
+{
+  "title": "Gdzie i kiedy na kajta: sezony wiatrowe miesiąc po miesiącu",
+  "description": "Gdzie jechać na kitesurfing w każdym miesiącu roku, z interaktywną mapą wiatrów świata. Sezony na 58 spotach, od Kapsztadu w styczniu po Brazylię w październiku.",
+  "imageAlt": "Latawce i palmy o zachodzie słońca na Ilha do Guajiru w Brazylii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Gdzieś na świecie zawsze wieje. Od grudnia do marca leć do **Kapsztadu**, na **Sal** albo do **Mui Ne**, wiosną do **Dakhli** lub **El Gouny**, od czerwca do sierpnia do **Grecji**, na **Fuerteventurę** albo do **Tarify**, a od sierpnia do listopada do północno-wschodniej **Brazylii**."
+    },
+    {
+      "type": "text",
+      "text": "Mapa pokazuje cały rok. Przesuń suwak albo kliknij miesiąc: kolory i ruchome smugi to średni wiatr w danym miesiącu, a duże różowe kropki to spoty w szczycie sezonu. Kliknij kropkę, żeby zobaczyć jej miesiące."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Kolory to średnia z trzydziestu lat na rzadkiej siatce, liczona z dni i nocy, razem z ciszą. W dobre popołudnie wieje znacznie mocniej, a lokalnych termik nie widać tu wcale. O sezonie mówią kropki, a o konkretnym dniu prognoza na żywo."
+    },
+    {
+      "type": "heading",
+      "text": "Od grudnia do lutego: lato na południu i pasaty"
+    },
+    {
+      "type": "text",
+      "text": "W Europie jest zimno i sztormowo, więc to pora na lot. W RPA i zachodniej Australii termika jest najmocniejsza, na Wyspach Zielonego Przylądka równo wieje pasat, a w Wietnamie i na Filipinach monsun północno-wschodni. Szczyt sezonu mają też La Ventana w Meksyku i Cabo de la Vela w Kolumbii. Więcej pomysłów znajdziesz w artykule o [kitesurfingu zimą](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Najmocniejszy wybór w tym sezonie. Południowo-wschodni Cape Doctor często przekracza po południu 25 węzłów, więc weź małe latawce i porządną piankę, bo woda jest zimna."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Około sześciu godzin lotu z Europy, ciepła woda i równy pasat. Szczyt sezonu trwa od grudnia do marca, a kto chce fal, znajdzie je w okolicy."
+    },
+    {
+      "type": "heading",
+      "text": "Od marca do maja: między sezonami"
+    },
+    {
+      "type": "text",
+      "text": "Na południu sezon się kończy, a na północy dopiero zaczyna, więc wybieraj miejsca, w których wieje cały rok. Nad Morzem Czerwonym i na wybrzeżu Sahary Zachodniej z każdym tygodniem wieje lepiej. W maju pierwsze dobre dni trafiają się w Tarifie, na greckich wyspach i nad Bałtykiem, ale woda na północy jest jeszcze zimna."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Najpewniejsza odpowiedź na wiosnę. Od kwietnia wieje prawie codziennie, laguna jest płaska, a od strony oceanu są fale, więc na jednym wyjeździe każdy znajdzie coś dla siebie."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Od marca nad Morzem Czerwonym wieje lepiej niż zimą, a nie ma jeszcze lipcowego upału. Płytka woda i dużo szkół: dobre miejsce na pierwszy kurs."
+    },
+    {
+      "type": "heading",
+      "text": "Od czerwca do sierpnia: Europa w najlepszej formie"
+    },
+    {
+      "type": "text",
+      "text": "Nie trzeba lecieć daleko. Nad Morzem Egejskim wieje Meltemi, na Kanarach pasat jest najmocniejszy w roku, wybrzeże Portugalii chłodzi Nortada, a na jeziorach takich jak Silvaplana działa termika. Dalej od domu sezon trwa na Mauritiusie, Sri Lance, w Omanie, Hood River i na Maui. Zobacz też [najlepsze spoty w Europie](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Latem pasat wieje tu najmocniej, a przypływ tworzy za plażą płytką lagunę. Miejscami wieje od brzegu, więc pływaj tam, gdzie działa asekuracja."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Dwa morza spotykają się przy pasku piasku: po jednej stronie płasko, po drugiej fale. W lipcu i sierpniu Meltemi potrafi wiać tu wiele dni z rzędu."
+    },
+    {
+      "type": "heading",
+      "text": "Od września do listopada: Brazylia i ostatnie ciepłe tygodnie"
+    },
+    {
+      "type": "text",
+      "text": "We wrześniu nad Morzem Śródziemnym nadal jest dobrze: mniej ludzi i ciepła woda. Potem sezon przenosi się do Brazylii, gdzie pasat wieje dzień po dniu do końca roku. Na północy Europy jesienią wieje mocniej, ale dochodzą sztormy, deszcz i coraz zimniejsza woda."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Klasyczny jesienny wyjazd: wiatr prawie codziennie, woda około 27 °C i pływanie bez pianki. Laguny i downwindy między wioskami bez trudu wypełnią dwa tygodnie."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Szczyt sezonu trwa od czerwca do września, a październik często też jest dobry. Laguna jest płaska i turkusowa, a słynna fala One Eye jest tylko dla ekspertów."
+    },
+    {
+      "type": "heading",
+      "text": "Kalendarz: 58 spotów miesiąc po miesiącu"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Jak zaplanować wyjazd"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Celuj w środek sezonu.** W pierwszym i ostatnim miesiącu jest taniej, ale pół tygodnia może upłynąć bez wiatru.",
+        "**Im mniej pewny wiatr, tym dłuższy wyjazd.** W styczniu w Kapsztadzie wystarczy tydzień, a poza szczytem sezonu zaplanuj co najmniej dziesięć dni.",
+        "**Sprawdź, jaki to wiatr.** Termika przychodzi po południu i potrzebuje słońca, a pasat lub monsun może wiać cały dzień.",
+        "**Pakuj się pod miesiąc, nie pod kraj.** Pomoże [poradnik z kalkulatorem rozmiaru](/article/what-size-kite-do-i-need).",
+        "**Przed wyjazdem zajrzyj do prognozy.** Na trzy dni naprzód jest dość wiarygodna. Tu przeczytasz, [jak ją czytać](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Gdzie wieje dzisiaj?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Najczęstsze pytania"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Jaki miesiąc jest najlepszy na kitesurfing?",
+          "answer": "Nie ma jednego, bo sezon wędruje po świecie. W Europie to lipiec i sierpień, w Brazylii okres od września do listopada, a w Kapsztadzie od grudnia do lutego."
+        },
+        {
+          "question": "Gdzie wieje przez cały rok?",
+          "answer": "W [Dakhli](/spot/dakhla), [El Gounie](/spot/el-gouna), [Tarifie](/spot/tarifa-valdevaqueros) i [El Médano](/spot/el-medano-tenerife-canary-islands) na Teneryfie. W każdym z tych miejsc część roku jest jednak mocniejsza, zwykle od wiosny do jesieni."
+        },
+        {
+          "question": "Gdzie na kajta w październiku?",
+          "answer": "Do północno-wschodniej [Brazylii](/spot/cumbuco), gdzie trwa wtedy szczyt sezonu. Bliżej Europy wybierz [Dakhlę](/spot/dakhla) albo [El Gounę](/spot/el-gouna)."
+        },
+        {
+          "question": "Kiedy jest sezon na kitesurfing w Polsce?",
+          "answer": "Od maja do października. Latem jest ciepło, ale częściej trafia się cisza, a we wrześniu i październiku wieje lepiej. Zobacz [najlepsze spoty w Polsce](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Skąd pochodzą dane na mapie?",
+          "answer": "Wiatr to średnia z lat 1991-2020 z reanalizy NCEP/NCAR, którą publikuje [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Sezony spotów pochodzą z ich opisów na varun.surf."
+        }
+      ]
+    }
+  ]
+}

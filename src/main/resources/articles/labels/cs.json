@@ -25,5 +25,11 @@
   "maxWind": "Nejsilnější vítr den po dni",
   "noData": "Data o větru teď nejsou k dispozici",
   "loading": "Načítání dat o větru…",
-  "calculator": "Kalkulačka velikosti kitu"
+  "calculator": "Kalkulačka velikosti kitu",
+  "seasonMap": "Vítr ve světě měsíc po měsíci",
+  "month": "Měsíc",
+  "peakSeason": "Hlavní sezóna",
+  "goodSeason": "Dobrý měsíc",
+  "offSeason": "Mimo sezónu",
+  "averageWind": "Průměrný vítr"
 }

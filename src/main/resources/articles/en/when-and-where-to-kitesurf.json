@@ -1,0 +1,151 @@
+{
+  "title": "Where to kitesurf and when: wind seasons month by month",
+  "description": "Where to go kitesurfing in each month of the year, with an interactive world wind map. Wind seasons of 58 spots, from Cape Town in January to Brazil in October.",
+  "imageAlt": "Kites and palm trees at sunset on Ilha do Guajiru, Brazil",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "It is always windy somewhere. From December to March go to **Cape Town**, **Sal** or **Mui Ne**, in spring to **Dakhla** or **El Gouna**, from June to August to **Greece**, **Fuerteventura** or **Tarifa**, and from August to November to the north-east of **Brazil**."
+    },
+    {
+      "type": "text",
+      "text": "The map shows the whole year. Move the slider or click a month: the colours and the moving streaks are the average wind of the month, and the large pink dots are the spots in high season. Click a dot to see its months."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "The colours are an average of thirty years, day and night, calm days included, on a coarse grid. A good afternoon is much stronger than that, and local thermal winds do not show at all. Trust the dots for the season and the live forecast for the day."
+    },
+    {
+      "type": "heading",
+      "text": "December to February: the southern summer and the trade winds"
+    },
+    {
+      "type": "text",
+      "text": "Europe is cold and stormy, so this is the time to fly. South Africa and Western Australia have their strongest thermal winds, the trade wind is steady on Cape Verde, and the north-east monsoon blows in Vietnam and the Philippines. La Ventana in Mexico and Cabo de la Vela in Colombia are in high season too. More ideas are in the guide to [kitesurfing in winter](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "The strongest choice of the season. The south-easterly Cape Doctor often passes 25 knots in the afternoon, so bring small kites and a proper wetsuit for the cold water."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "About six hours from Europe, with warm water and a steady trade wind. High season lasts from December to March, and there are waves near by for those who want them."
+    },
+    {
+      "type": "heading",
+      "text": "March to May: the in-between months"
+    },
+    {
+      "type": "text",
+      "text": "The south winds down and the north is only waking up, so pick places that blow all year. The Red Sea and the coast of Western Sahara get windier with every week. In May the first good days come to Tarifa, the Greek islands and the Baltic, but the water in the north is still cold."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "The safest answer for spring. From April the wind blows almost every day, the lagoon is flat and the ocean side has waves, so one trip suits a whole group."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "From March the Red Sea is windier than in winter and not yet as hot as in July. Shallow water and many schools make it a good place for a first course."
+    },
+    {
+      "type": "heading",
+      "text": "June to August: Europe at its best"
+    },
+    {
+      "type": "text",
+      "text": "You do not have to fly far. The Meltemi blows over the Aegean, the trade wind peaks in the Canary Islands, the Nortada cools the coast of Portugal, and thermal winds work on lakes such as Silvaplana. Further away it is the season in Mauritius, Sri Lanka, Oman, Hood River and on Maui. See also [the best spots in Europe](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "The trade wind is strongest in summer, and the tide fills a shallow lagoon behind the beach. The wind is offshore in places, so stay where there is a rescue service."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Two seas meet at a strip of sand: flat water on one side, waves on the other. In July and August the Meltemi blows here for days on end."
+    },
+    {
+      "type": "heading",
+      "text": "September to November: Brazil and the last warm weeks"
+    },
+    {
+      "type": "text",
+      "text": "September is still good in the Mediterranean, with fewer people and warm water. Then the season moves to Brazil, where the trade wind blows day after day until the end of the year. In northern Europe autumn brings stronger wind, but also storms, rain and ever colder water."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "The classic autumn trip: wind nearly every day, water around 27 °C and no wetsuit. Lagoons and downwinders between villages make it easy to fill two weeks."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "High season runs from June to September and October is often still good. The lagoon is flat and turquoise, while the famous wave at One Eye is only for experts."
+    },
+    {
+      "type": "heading",
+      "text": "Calendar: 58 spots month by month"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "How to plan the trip"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aim for the middle of the season.** The first and last month are cheaper, but you can lose half of the week to calm days.",
+        "**Stay longer where it is less certain.** A week is enough in Cape Town in January, outside high season plan for ten days or more.",
+        "**Check what kind of wind it is.** A thermal comes in the afternoon and needs sun, a trade wind or monsoon can blow all day.",
+        "**Pack for the month, not for the country.** Use the [kite size guide and calculator](/article/what-size-kite-do-i-need).",
+        "**Look at the forecast before you leave.** Three days ahead it is quite reliable. Here is [how to read it](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Where is it blowing today?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "What is the best month for kitesurfing?",
+          "answer": "There is no single one, because the season moves around the world. In Europe it is July and August, in Brazil September to November, in Cape Town December to February."
+        },
+        {
+          "question": "Where is it windy all year round?",
+          "answer": "In [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) and [El Médano](/spot/el-medano-tenerife-canary-islands) on Tenerife. Each of them still has a stronger part of the year, usually from spring to autumn."
+        },
+        {
+          "question": "Where should I go kitesurfing in October?",
+          "answer": "To the north-east of [Brazil](/spot/cumbuco), where high season is at its best. Closer to Europe choose [Dakhla](/spot/dakhla) or [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "When is the kitesurfing season in Poland?",
+          "answer": "From May to October. Summer is warm but has more calm days, while September and October are windier. See [the best spots in Poland](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Where does the data on the map come from?",
+          "answer": "The wind is the 1991-2020 average of the NCEP/NCAR Reanalysis, published by [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). The seasons of the spots come from their descriptions on varun.surf."
+        }
+      ]
+    }
+  ]
+}

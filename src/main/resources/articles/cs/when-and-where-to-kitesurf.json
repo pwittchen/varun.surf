@@ -1,0 +1,151 @@
+{
+  "title": "Kam a kdy na kitesurfing: větrné sezóny měsíc po měsíci",
+  "description": "Kam jet na kite v každém měsíci roku, s interaktivní větrnou mapou světa. Větrné sezóny 58 spotů, od Kapského Města v lednu po Brazílii v říjnu.",
+  "imageAlt": "Kity a palmy při západu slunce na Ilha do Guajiru v Brazílii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Někde fouká vždycky. Od prosince do března jeď do **Kapského Města**, na **Sal** nebo do **Mui Ne**, na jaře do **Dakhly** nebo **El Gouny**, od června do srpna do **Řecka**, na **Fuerteventuru** nebo do **Tarify** a od srpna do listopadu na severovýchod **Brazílie**."
+    },
+    {
+      "type": "text",
+      "text": "Mapa ukazuje celý rok. Posuň jezdcem nebo klikni na měsíc: barvy a pohybující se čárky znázorňují průměrný vítr v daném měsíci a velké růžové tečky jsou spoty, které mají hlavní sezónu. Klikni na tečku a uvidíš její měsíce."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Barvy jsou průměr za třicet let, ve dne i v noci, včetně dnů bez větru, na hrubé síti. Když se odpoledne vydaří, fouká mnohem víc a místní termika na mapě není vidět vůbec. Sezónu posuzuj podle teček a konkrétní den podle živé předpovědi."
+    },
+    {
+      "type": "heading",
+      "text": "Prosinec až únor: léto na jihu a pasáty"
+    },
+    {
+      "type": "text",
+      "text": "V Evropě je zima a bouřlivo, takže je čas někam letět. Jihoafrická republika a Západní Austrálie mají nejsilnější termiku, na Kapverdách stabilně fouká pasát a ve Vietnamu a na Filipínách severovýchodní monzun. Hlavní sezónu má i La Ventana v Mexiku a Cabo de la Vela v Kolumbii. Další tipy najdeš v průvodci [kitesurfingem v zimě](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Nejsilnější volba sezóny. Jihovýchodní Cape Doctor odpoledne často překročí 25 uzlů, takže si vezmi malé kity a do studené vody pořádný neopren."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Asi šest hodin z Evropy, teplá voda a stabilní pasát. Hlavní sezóna trvá od prosince do března a kdo chce vlny, najde je kousek vedle."
+    },
+    {
+      "type": "heading",
+      "text": "Březen až květen: měsíce na přechodu"
+    },
+    {
+      "type": "text",
+      "text": "Na jihu vítr slábne a sever se teprve probouzí, takže vybírej místa, kde fouká celý rok. U Rudého moře a na pobřeží Západní Sahary fouká každý týden víc. V květnu přicházejí první dobré dny do Tarify, na řecké ostrovy a na Balt, ale voda na severu je pořád studená."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Nejjistější odpověď na jaro. Od dubna fouká skoro každý den, laguna je hladká a na straně oceánu jsou vlny, takže jeden výlet sedne celé partě."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Od března fouká u Rudého moře víc než v zimě a ještě není takové horko jako v červenci. Díky mělké vodě a spoustě škol je to dobré místo na první kurz."
+    },
+    {
+      "type": "heading",
+      "text": "Červen až srpen: Evropa v nejlepší formě"
+    },
+    {
+      "type": "text",
+      "text": "Nemusíš letět daleko. Nad Egejským mořem fouká Meltemi, na Kanárských ostrovech vrcholí pasát, pobřeží Portugalska ochlazuje Nortada a na jezerech, jako je Silvaplana, funguje termika. Dál od Evropy je sezóna na Mauriciu, na Srí Lance, v Ománu, v Hood River a na Maui. Podívej se také na [nejlepší spoty v Evropě](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasát je nejsilnější v létě a příliv plní mělkou lagunu za pláží. Vítr místy fouká od břehu, takže se drž tam, kde je záchranná služba."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Dvě moře se potkávají u pruhu písku: na jedné straně hladká voda, na druhé vlny. V červenci a srpnu tu Meltemi fouká celé dny v kuse."
+    },
+    {
+      "type": "heading",
+      "text": "Září až listopad: Brazílie a poslední teplé týdny"
+    },
+    {
+      "type": "text",
+      "text": "Září je ve Středomoří pořád dobré, s méně lidmi a teplou vodou. Pak se sezóna přesune do Brazílie, kde pasát fouká den za dnem až do konce roku. Na severu Evropy přináší podzim silnější vítr, ale taky bouře, déšť a čím dál studenější vodu."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Podzimní klasika: vítr skoro každý den, voda kolem 27 °C a žádný neopren. S lagunami a downwindery mezi vesnicemi snadno zaplníš dva týdny."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Hlavní sezóna trvá od června do září a říjen bývá často ještě dobrý. Laguna je hladká a tyrkysová, zato slavná vlna na One Eye je jen pro experty."
+    },
+    {
+      "type": "heading",
+      "text": "Kalendář: 58 spotů měsíc po měsíci"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Jak výlet naplánovat"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Miř doprostřed sezóny.** První a poslední měsíc jsou levnější, ale můžeš přijít o půlku týdne kvůli bezvětří.",
+        "**Tam, kde je vítr méně jistý, zůstaň déle.** V Kapském Městě v lednu stačí týden, mimo hlavní sezónu počítej s deseti dny nebo víc.",
+        "**Zjisti si, co je to za vítr.** Termika přichází odpoledne a potřebuje slunce, pasát nebo monzun může foukat celý den.",
+        "**Bal podle měsíce, ne podle země.** Použij [průvodce velikostí kitu s kalkulačkou](/article/what-size-kite-do-i-need).",
+        "**Před odjezdem se podívej na předpověď.** Na tři dny dopředu je docela spolehlivá. Tady zjistíš, [jak ji číst](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kde fouká dnes?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Časté dotazy"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Který měsíc je na kitesurfing nejlepší?",
+          "answer": "Jeden takový není, protože se sezóna stěhuje po světě. V Evropě je to červenec a srpen, v Brazílii září až listopad, v Kapském Městě prosinec až únor."
+        },
+        {
+          "question": "Kde fouká celý rok?",
+          "answer": "V [Dakhle](/spot/dakhla), v [El Gouně](/spot/el-gouna), v [Tarifě](/spot/tarifa-valdevaqueros) a v [El Médanu](/spot/el-medano-tenerife-canary-islands) na Tenerife. I tak má každé z těch míst větrnější část roku, obvykle od jara do podzimu."
+        },
+        {
+          "question": "Kam jet na kitesurfing v říjnu?",
+          "answer": "Na severovýchod [Brazílie](/spot/cumbuco), kde je hlavní sezóna v nejlepším. Blíž k Evropě vyber [Dakhlu](/spot/dakhla) nebo [El Gounu](/spot/el-gouna)."
+        },
+        {
+          "question": "Kdy je kitesurfingová sezóna v Polsku?",
+          "answer": "Od května do října. Léto je teplé, ale má víc dnů bez větru, v září a říjnu fouká víc. Podívej se na [nejlepší spoty v Polsku](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Odkud jsou data na mapě?",
+          "answer": "Vítr je průměr za roky 1991-2020 z NCEP/NCAR Reanalysis, kterou zveřejňuje [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Sezóny spotů pocházejí z jejich popisů na varun.surf."
+        }
+      ]
+    }
+  ]
+}

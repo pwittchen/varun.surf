@@ -9,7 +9,8 @@ src/main/resources/articles/
 ├── en/<slug>.json           # the text, a file per language, the same name in each
 ├── pl/<slug>.json
 ├── ...
-└── labels/<language>.json   # the copy around the articles (buttons, headings)
+├── labels/<language>.json   # the copy around the articles (buttons, headings)
+└── seasons.json             # the windy months of the spots on the season map
 src/frontend/images/articles/  # pictures that are not spot photos
 ```
 
@@ -63,9 +64,17 @@ a language (`/article/<slug>`) and leads to the reader's one. HTML is shown as t
 | `spots-map` | `spots` (optional) | Map with the wind and a slider 72 hours ahead |
 | `spots-table` | `spots` (optional) | Comparison table |
 | `calculator` | | Kite size calculator |
+| `season-map` | | World map of the average wind with a month slider and the spots of `seasons.json` |
+| `season-table` | | The same spots as a calendar, readable without JavaScript |
 | `faq` | `questions`: a list of `question`, `answer` | Questions, also published as structured data |
 
 `spots` is a list of slugs. Without it a widget shows every spot that has a `spot` block in the article.
+
+`seasons.json` has an entry per spot: its slug, rounded coordinates and `months`, a digit per month from January
+(0 off season, 1 good, 2 high season). Keep it in line with the season in `spot-info`. The wind under the map is
+`src/frontend/js/data/windClimate.json`: wind in knots averaged over 1991-2020, per month on a 2.5° grid
+(`u` eastward, `v` northward, `speed`; rows from north to south), from the NCEP/NCAR Reanalysis long term means
+published by [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html).
 
 Pictures are paths under `src/frontend/images`: `spots/500760.jpg` is a photo of a spot,
 `articles/wind-window.jpg` a file you add to `src/frontend/images/articles/` (png, jpg, webp or svg).

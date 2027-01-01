@@ -25,5 +25,11 @@
   "maxWind": "Stärkster Wind, Tag für Tag",
   "noData": "Derzeit keine Winddaten",
   "loading": "Winddaten werden geladen…",
-  "calculator": "Kitegrößen-Rechner"
+  "calculator": "Kitegrößen-Rechner",
+  "seasonMap": "Wind weltweit, Monat für Monat",
+  "month": "Monat",
+  "peakSeason": "Hochsaison",
+  "goodSeason": "Guter Monat",
+  "offSeason": "Nebensaison",
+  "averageWind": "Mittlerer Wind"
 }

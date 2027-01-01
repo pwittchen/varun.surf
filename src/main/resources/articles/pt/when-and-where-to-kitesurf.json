@@ -1,0 +1,151 @@
+{
+  "title": "Onde e quando fazer kitesurf: épocas de vento mês a mês",
+  "description": "Onde fazer kitesurf em cada mês do ano, com um mapa interativo do vento no mundo. Épocas de vento de 58 spots, da Cidade do Cabo em janeiro ao Brasil em outubro.",
+  "imageAlt": "Kites e palmeiras ao pôr do sol na Ilha do Guajiru, Brasil",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Há sempre vento em algum lado. De dezembro a março vai à **Cidade do Cabo**, ao **Sal** ou a **Mui Ne**, na primavera a **Dakhla** ou **El Gouna**, de junho a agosto à **Grécia**, a **Fuerteventura** ou a **Tarifa**, e de agosto a novembro ao nordeste do **Brasil**."
+    },
+    {
+      "type": "text",
+      "text": "O mapa mostra o ano inteiro. Move o cursor ou clica num mês: as cores e os traços em movimento são o vento médio do mês, e os pontos grandes cor-de-rosa são os spots em época alta. Clica num ponto para veres os meses desse spot."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "As cores são uma média de trinta anos, de dia e de noite, incluindo os dias sem vento, numa grelha pouco detalhada. Uma boa tarde é muito mais forte do que isso, e as térmicas locais nem sequer aparecem. Para a época, confia nos pontos. Para o dia, confia na previsão ao vivo."
+    },
+    {
+      "type": "heading",
+      "text": "Dezembro a fevereiro: o verão do sul e os alísios"
+    },
+    {
+      "type": "text",
+      "text": "Na Europa está frio e há tempestades, por isso é a altura de apanhar um avião. A África do Sul e a Austrália Ocidental têm as térmicas mais fortes do ano, os alísios são constantes em Cabo Verde e a monção de nordeste sopra no Vietname e nas Filipinas. La Ventana, no México, e Cabo de la Vela, na Colômbia, também estão em época alta. Há mais ideias no guia de [kitesurf no inverno](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "A escolha mais forte da época. O Cape Doctor, de sudeste, passa muitas vezes dos 25 nós à tarde, por isso leva kites pequenos e um fato a sério para a água fria."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "A cerca de seis horas da Europa, com água quente e alísios constantes. A época alta vai de dezembro a março, e há ondas ali perto para quem as quiser."
+    },
+    {
+      "type": "heading",
+      "text": "Março a maio: os meses de transição"
+    },
+    {
+      "type": "text",
+      "text": "O sul vai abrandando e o norte ainda está a acordar, por isso escolhe sítios com vento todo o ano. O mar Vermelho e a costa do Saara Ocidental ficam mais ventosos de semana para semana. Em maio chegam os primeiros dias bons a Tarifa, às ilhas gregas e ao Báltico, mas no norte a água ainda está fria."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "A resposta mais segura para a primavera. A partir de abril há vento quase todos os dias, a lagoa é lisa e o lado do oceano tem ondas, por isso uma só viagem serve a um grupo inteiro."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A partir de março, o mar Vermelho tem mais vento do que no inverno e ainda não faz tanto calor como em julho. A água pouco profunda e as muitas escolas fazem deste um bom sítio para um primeiro curso."
+    },
+    {
+      "type": "heading",
+      "text": "Junho a agosto: a Europa no seu melhor"
+    },
+    {
+      "type": "text",
+      "text": "Não precisas de voar para longe. O Meltemi sopra no Egeu, os alísios atingem o pico nas Canárias, a Nortada refresca a costa portuguesa e as térmicas funcionam em lagos como o de Silvaplana. Mais longe, é época na Maurícia, no Sri Lanka, em Omã, em Hood River e em Maui. Vê também [os melhores spots da Europa](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Os alísios são mais fortes no verão, e a maré enche uma lagoa pouco profunda atrás da praia. Em alguns pontos o vento é offshore, por isso fica onde houver serviço de resgate."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Dois mares encontram-se numa língua de areia: água lisa de um lado, ondas do outro. Em julho e agosto o Meltemi sopra aqui dias a fio."
+    },
+    {
+      "type": "heading",
+      "text": "Setembro a novembro: o Brasil e as últimas semanas quentes"
+    },
+    {
+      "type": "text",
+      "text": "Setembro ainda é bom no Mediterrâneo, com menos gente e água quente. Depois a época passa para o Brasil, onde os alísios sopram dia após dia até ao fim do ano. No norte da Europa, o outono traz vento mais forte, mas também tempestades, chuva e água cada vez mais fria."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "A viagem clássica de outono: vento quase todos os dias, água a cerca de 27 °C e nada de fato. Com as lagoas e os downwinds entre aldeias é fácil encher duas semanas."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "A época alta vai de junho a setembro, e outubro muitas vezes ainda é bom. A lagoa é lisa e turquesa, mas a famosa onda de One Eye é só para especialistas."
+    },
+    {
+      "type": "heading",
+      "text": "Calendário: 58 spots mês a mês"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Como planear a viagem"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aponta para o meio da época.** O primeiro e o último mês são mais baratos, mas podes perder metade da semana com dias sem vento.",
+        "**Fica mais tempo onde o vento é menos certo.** Na Cidade do Cabo em janeiro basta uma semana, fora da época alta conta com dez dias ou mais.",
+        "**Vê que tipo de vento é.** Uma térmica entra à tarde e precisa de sol, os alísios ou uma monção podem soprar o dia todo.",
+        "**Faz a mala para o mês, não para o país.** Usa o [guia de tamanhos de kite com calculadora](/article/what-size-kite-do-i-need).",
+        "**Vê a previsão antes de partires.** A três dias já é bastante fiável. Aqui tens [como a ler](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Onde está a soprar hoje?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Qual é o melhor mês para fazer kitesurf?",
+          "answer": "Não há um só, porque a época vai dando a volta ao mundo. Na Europa é julho e agosto, no Brasil de setembro a novembro, na Cidade do Cabo de dezembro a fevereiro."
+        },
+        {
+          "question": "Onde há vento todo o ano?",
+          "answer": "Em [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) e [El Médano](/spot/el-medano-tenerife-canary-islands), em Tenerife. Mesmo assim, todos têm uma parte do ano mais forte, normalmente da primavera ao outono."
+        },
+        {
+          "question": "Onde fazer kitesurf em outubro?",
+          "answer": "No nordeste do [Brasil](/spot/cumbuco), onde a época alta está no seu melhor. Mais perto da Europa, escolhe [Dakhla](/spot/dakhla) ou [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Quando é a época de kitesurf na Polónia?",
+          "answer": "De maio a outubro. O verão é quente mas tem mais dias sem vento, enquanto setembro e outubro são mais ventosos. Vê [os melhores spots da Polónia](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "De onde vêm os dados do mapa?",
+          "answer": "O vento é a média de 1991-2020 da NCEP/NCAR Reanalysis, publicada pela [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). As épocas dos spots vêm das suas descrições no varun.surf."
+        }
+      ]
+    }
+  ]
+}

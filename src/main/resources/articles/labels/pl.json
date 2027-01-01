@@ -25,5 +25,11 @@
   "maxWind": "Najsilniejszy wiatr dzień po dniu",
   "noData": "Brak danych o wietrze",
   "loading": "Ładowanie danych o wietrze…",
-  "calculator": "Kalkulator rozmiaru latawca"
+  "calculator": "Kalkulator rozmiaru latawca",
+  "seasonMap": "Wiatr na świecie miesiąc po miesiącu",
+  "month": "Miesiąc",
+  "peakSeason": "Szczyt sezonu",
+  "goodSeason": "Dobry miesiąc",
+  "offSeason": "Poza sezonem",
+  "averageWind": "Średni wiatr"
 }

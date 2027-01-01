@@ -42,6 +42,8 @@ public record ArticleBlock(
     public static final String SPOTS_WIND = "spots-wind";
     public static final String SPOTS_TABLE = "spots-table";
     public static final String CALCULATOR = "calculator";
+    public static final String SEASON_MAP = "season-map";
+    public static final String SEASON_TABLE = "season-table";
     public static final String FAQ = "faq";
 
     public record Picture(String image, String alt, String caption) {

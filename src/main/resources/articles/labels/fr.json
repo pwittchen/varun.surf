@@ -25,5 +25,11 @@
   "maxWind": "Vent le plus fort, jour par jour",
   "noData": "Pas de données de vent pour le moment",
   "loading": "Chargement des données de vent…",
-  "calculator": "Calculateur de taille d'aile"
+  "calculator": "Calculateur de taille d'aile",
+  "seasonMap": "Le vent dans le monde, mois par mois",
+  "month": "Mois",
+  "peakSeason": "Haute saison",
+  "goodSeason": "Bon mois",
+  "offSeason": "Hors saison",
+  "averageWind": "Vent moyen"
 }

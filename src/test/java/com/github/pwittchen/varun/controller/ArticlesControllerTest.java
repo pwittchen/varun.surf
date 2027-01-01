@@ -38,6 +38,7 @@ class ArticlesControllerTest {
     private static final String TEMPLATE =
             "<!doctype html><html lang=en><head><title>Articles</title></head><body>{{content}}</body></html>";
     private static final String POLAND = "best-kitesurfing-spots-in-poland";
+    private static final String SEASONS = "when-and-where-to-kitesurf";
 
     private static WebTestClient client;
 
@@ -136,6 +137,19 @@ class ArticlesControllerTest {
         assertThat(polish).contains("https://varun.surf/llms/spots/500760/wind.md");
 
         client.get().uri("/llms/articles/nope.md").exchange().expectStatus().isNotFound();
+    }
+
+    @Test
+    void shouldServeTheSeasonsWithoutJavaScript() {
+        String html = body("/pl/article/" + SEASONS);
+        assertThat(html).contains("data-widget=\"season-map\" data-seasons=\"");
+        assertThat(html).contains("<a href=\"/spot/jericoacoara\">Jericoacoara</a> <span>Brazylia</span>");
+        assertThat(html).contains("aria-label=\"Szczyt sezonu\"");
+        assertThat(html).contains("<td data-month=\"listopad\">");
+
+        // January to December, the high season from August to November
+        assertThat(body("/llms/articles/" + SEASONS + ".md"))
+                .contains("| Jericoacoara, Brazil | ● |  |  |  |  |  | ● | ●● | ●● | ●● | ●● | ● |");
     }
 
     @Test

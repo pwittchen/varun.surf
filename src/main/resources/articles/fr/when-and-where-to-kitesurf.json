@@ -1,0 +1,151 @@
+{
+  "title": "Où et quand faire du kitesurf : les saisons de vent mois par mois",
+  "description": "Où partir en kite à chaque mois de l'année, avec une carte interactive du vent dans le monde et les saisons de 58 spots, du Cap en janvier au Brésil en octobre.",
+  "imageAlt": "Ailes de kite et palmiers au coucher du soleil à Ilha do Guajiru, au Brésil",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Il y a toujours du vent quelque part. De décembre à mars, pars au **Cap**, à **Sal** ou à **Mui Ne**, au printemps à **Dakhla** ou à **El Gouna**, de juin à août en **Grèce**, à **Fuerteventura** ou à **Tarifa**, et d'août à novembre dans le nord-est du **Brésil**."
+    },
+    {
+      "type": "text",
+      "text": "La carte montre toute l'année. Déplace le curseur ou clique sur un mois : les couleurs et les traînées en mouvement sont le vent moyen du mois, et les gros points roses sont les spots en haute saison. Clique sur un point pour voir ses mois."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Les couleurs sont une moyenne sur trente ans, jour et nuit, jours calmes compris, sur une grille grossière. Un bon après-midi est bien plus fort que ça, et les thermiques locaux n'apparaissent pas du tout. Fie-toi aux points pour la saison et aux prévisions en direct pour la journée."
+    },
+    {
+      "type": "heading",
+      "text": "De décembre à février : l'été austral et les alizés"
+    },
+    {
+      "type": "text",
+      "text": "L'Europe est froide et prise dans les tempêtes, c'est donc le moment de prendre l'avion. L'Afrique du Sud et l'Australie-Occidentale ont leurs thermiques les plus forts, les alizés sont réguliers au Cap-Vert et la mousson de nord-est souffle au Vietnam et aux Philippines. La Ventana au Mexique et Cabo de la Vela en Colombie sont aussi en haute saison. Tu trouveras d'autres idées dans le guide du [kitesurf en hiver](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Le choix le plus venté de la saison. Le Cape Doctor, de sud-est, dépasse souvent les 25 nœuds l'après-midi : prends de petites ailes et une vraie combinaison pour l'eau froide."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "À environ six heures de l'Europe, avec de l'eau chaude et des alizés réguliers. La haute saison dure de décembre à mars, et il y a des vagues tout près pour ceux qui en veulent."
+    },
+    {
+      "type": "heading",
+      "text": "De mars à mai : les mois de transition"
+    },
+    {
+      "type": "text",
+      "text": "Au sud, la saison s'essouffle, et au nord, elle se réveille à peine : choisis donc des endroits où ça souffle toute l'année. La mer Rouge et la côte du Sahara occidental sont plus ventées de semaine en semaine. En mai, les premières bonnes journées arrivent à Tarifa, dans les îles grecques et sur la Baltique, mais l'eau est encore froide dans le nord."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "La réponse la plus sûre pour le printemps. À partir d'avril, le vent souffle presque tous les jours, la lagune est plate et il y a des vagues côté océan : un seul trip convient à tout un groupe."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "À partir de mars, la mer Rouge est plus ventée qu'en hiver et il n'y fait pas encore aussi chaud qu'en juillet. L'eau peu profonde et les nombreuses écoles en font un bon endroit pour un premier stage."
+    },
+    {
+      "type": "heading",
+      "text": "De juin à août : l'Europe au meilleur de sa forme"
+    },
+    {
+      "type": "text",
+      "text": "Pas besoin de voler loin. Le Meltemi souffle sur la mer Égée, les alizés sont à leur maximum aux Canaries, la Nortada rafraîchit la côte du Portugal et les thermiques fonctionnent sur des lacs comme celui de Silvaplana. Plus loin, c'est la saison à l'île Maurice, au Sri Lanka, à Oman, à Hood River et à Maui. Vois aussi [les meilleurs spots d'Europe](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Les alizés sont les plus forts en été, et la marée remplit une lagune peu profonde derrière la plage. Le vent est offshore par endroits, alors reste là où il y a un service de secours."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Deux mers se rejoignent sur une bande de sable : eau plate d'un côté, vagues de l'autre. En juillet et en août, le Meltemi y souffle pendant des jours d'affilée."
+    },
+    {
+      "type": "heading",
+      "text": "De septembre à novembre : le Brésil et les dernières semaines de chaleur"
+    },
+    {
+      "type": "text",
+      "text": "Septembre est encore bon en Méditerranée, avec moins de monde et de l'eau chaude. Ensuite, la saison passe au Brésil, où les alizés soufflent jour après jour jusqu'à la fin de l'année. Dans le nord de l'Europe, l'automne apporte un vent plus fort, mais aussi des tempêtes, de la pluie et une eau de plus en plus froide."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Le grand classique de l'automne : du vent presque tous les jours, une eau à environ 27 °C et pas de combinaison. Entre les lagunes et les downwinds de village en village, deux semaines se remplissent facilement."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "La haute saison va de juin à septembre, et octobre est souvent encore bon. La lagune est plate et turquoise, alors que la célèbre vague de One Eye est réservée aux experts."
+    },
+    {
+      "type": "heading",
+      "text": "Calendrier : 58 spots mois par mois"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Comment préparer ton trip"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Vise le milieu de la saison.** Le premier et le dernier mois sont moins chers, mais tu peux perdre la moitié de la semaine en jours calmes.",
+        "**Reste plus longtemps là où le vent est moins sûr.** Une semaine suffit au Cap en janvier ; hors haute saison, prévois dix jours ou plus.",
+        "**Regarde de quel type de vent il s'agit.** Un thermique arrive l'après-midi et a besoin de soleil, les alizés ou la mousson peuvent souffler toute la journée.",
+        "**Fais ton sac pour le mois, pas pour le pays.** Utilise le [guide des tailles d'aile avec calculateur](/article/what-size-kite-do-i-need).",
+        "**Regarde les prévisions avant de partir.** À trois jours, elles sont assez fiables. Voici [comment les lire](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Où est-ce que ça souffle aujourd'hui ?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Questions fréquentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Quel est le meilleur mois pour le kitesurf ?",
+          "answer": "Il n'y en a pas qu'un, car la saison se déplace autour du monde. En Europe, c'est juillet et août, au Brésil de septembre à novembre, au Cap de décembre à février."
+        },
+        {
+          "question": "Où y a-t-il du vent toute l'année ?",
+          "answer": "À [Dakhla](/spot/dakhla), à [El Gouna](/spot/el-gouna), à [Tarifa](/spot/tarifa-valdevaqueros) et à [El Médano](/spot/el-medano-tenerife-canary-islands), à Tenerife. Chacun a quand même une période de l'année plus ventée, en général du printemps à l'automne."
+        },
+        {
+          "question": "Où faire du kitesurf en octobre ?",
+          "answer": "Dans le nord-est du [Brésil](/spot/cumbuco), où la haute saison est à son meilleur. Plus près de l'Europe, choisis [Dakhla](/spot/dakhla) ou [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Quelle est la saison du kitesurf en Pologne ?",
+          "answer": "De mai à octobre. L'été est chaud mais compte plus de jours calmes, alors que septembre et octobre sont plus ventés. Vois aussi [les meilleurs spots de Pologne](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "D'où viennent les données de la carte ?",
+          "answer": "Le vent est la moyenne 1991-2020 de la NCEP/NCAR Reanalysis, publiée par le [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Les saisons des spots viennent de leurs descriptions sur varun.surf."
+        }
+      ]
+    }
+  ]
+}

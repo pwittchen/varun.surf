@@ -25,5 +25,11 @@
   "maxWind": "Hardste wind per dag",
   "noData": "Op dit moment geen winddata",
   "loading": "Winddata laden…",
-  "calculator": "Calculator voor kitematen"
+  "calculator": "Calculator voor kitematen",
+  "seasonMap": "Wind over de wereld, maand voor maand",
+  "month": "Maand",
+  "peakSeason": "Hoogseizoen",
+  "goodSeason": "Goede maand",
+  "offSeason": "Buiten het seizoen",
+  "averageWind": "Gemiddelde wind"
 }

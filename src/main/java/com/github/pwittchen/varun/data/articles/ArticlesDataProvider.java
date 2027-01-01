@@ -3,6 +3,7 @@ package com.github.pwittchen.varun.data.articles;
 import com.github.pwittchen.varun.model.article.Article;
 import com.github.pwittchen.varun.model.article.ArticleEntry;
 import com.github.pwittchen.varun.model.article.ArticleText;
+import com.github.pwittchen.varun.model.article.SpotSeason;
 import com.github.pwittchen.varun.service.ai.AnalysisLanguage;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
@@ -27,6 +28,7 @@ import java.util.Optional;
  *   <li>{@code index.json} - what does not depend on the language, an entry per article</li>
  *   <li>{@code <language>/<slug>.json} - the text, a file per article and language</li>
  *   <li>{@code labels/<language>.json} - the copy around the articles</li>
+ *   <li>{@code seasons.json} - the windy months of the spots on the season map</li>
  * </ul>
  */
 @Component
@@ -37,7 +39,11 @@ public class ArticlesDataProvider {
     private final Map<AnalysisLanguage, Map<String, Article>> articles = new EnumMap<>(AnalysisLanguage.class);
     private final Map<AnalysisLanguage, Map<String, String>> labels = new EnumMap<>(AnalysisLanguage.class);
 
+    private final List<SpotSeason> seasons;
+
     public ArticlesDataProvider(Gson gson) throws IOException {
+        seasons = read(gson, "seasons.json", new TypeToken<List<SpotSeason>>() {
+        }.getType());
         List<ArticleEntry> entries = read(gson, "index.json", new TypeToken<List<ArticleEntry>>() {
         }.getType());
         List<ArticleEntry> newestFirst = entries.stream()
@@ -78,6 +84,11 @@ public class ArticlesDataProvider {
 
     public Map<String, String> labels(AnalysisLanguage language) {
         return labels.get(language);
+    }
+
+    /** The spots of the season map and the season table. */
+    public List<SpotSeason> seasons() {
+        return seasons;
     }
 
     private static <T> T read(Gson gson, String file, Type type) throws IOException {

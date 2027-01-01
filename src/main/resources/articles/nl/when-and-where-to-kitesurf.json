@@ -1,0 +1,151 @@
+{
+  "title": "Waar en wanneer kitesurfen: windseizoenen maand voor maand",
+  "description": "Waar je elke maand van het jaar kunt kitesurfen, met interactieve windkaart van de wereld. Seizoenen van 58 spots, van Kaapstad in januari tot Brazilië in oktober.",
+  "imageAlt": "Kites en palmbomen bij zonsondergang op Ilha do Guajiru, Brazilië",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Het waait altijd wel ergens. Van december tot en met maart ga je naar **Kaapstad**, **Sal** of **Mui Ne**, in het voorjaar naar **Dakhla** of **El Gouna**, van juni tot en met augustus naar **Griekenland**, **Fuerteventura** of **Tarifa**, en van augustus tot en met november naar het noordoosten van **Brazilië**."
+    },
+    {
+      "type": "text",
+      "text": "De kaart laat het hele jaar zien. Versleep de schuifregelaar of klik op een maand: de kleuren en de bewegende strepen zijn de gemiddelde wind van de maand, en de grote roze stippen zijn de spots waar het hoogseizoen is. Klik op een stip om de maanden van die spot te zien."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "De kleuren zijn een gemiddelde over dertig jaar, dag en nacht, windstille dagen meegerekend, op een grof raster. Op een goede middag waait het veel harder, en lokale thermiek zie je helemaal niet terug. Ga voor het seizoen af op de stippen en voor de dag zelf op de live voorspelling."
+    },
+    {
+      "type": "heading",
+      "text": "December tot en met februari: de zuidelijke zomer en de passaat"
+    },
+    {
+      "type": "text",
+      "text": "In Europa is het koud en stormachtig, dus dit is het moment om te vliegen. Zuid-Afrika en West-Australië hebben dan hun sterkste thermische wind, op Kaapverdië staat een constante passaat en in Vietnam en de Filipijnen waait de noordoostmoesson. Ook in La Ventana in Mexico en Cabo de la Vela in Colombia is het hoogseizoen. Meer ideeën vind je in de gids over [kitesurfen in de winter](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "De hardste wind van het seizoen. De Cape Doctor uit het zuidoosten komt 's middags vaak boven de 25 knopen, dus neem kleine kites mee en een goed wetsuit voor het koude water."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Ongeveer zes uur van Europa, met warm water en een constante passaat. Het hoogseizoen loopt van december tot en met maart, en wie golven wil, vindt ze vlakbij."
+    },
+    {
+      "type": "heading",
+      "text": "Maart tot en met mei: de tussenmaanden"
+    },
+    {
+      "type": "text",
+      "text": "In het zuiden loopt het seizoen af en het noorden wordt net wakker, dus kies plekken waar het het hele jaar waait. Aan de Rode Zee en de kust van de Westelijke Sahara gaat het elke week meer waaien. In mei komen de eerste goede dagen in Tarifa, op de Griekse eilanden en aan de Oostzee, maar in het noorden is het water nog koud."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Het veiligste antwoord voor het voorjaar. Vanaf april waait het bijna elke dag, de lagune is vlak en aan de oceaankant zijn golven, dus met één trip zit je goed met de hele groep."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Vanaf maart waait het aan de Rode Zee meer dan in de winter en is het nog niet zo heet als in juli. Door het ondiepe water en de vele scholen is het een goede plek voor een eerste cursus."
+    },
+    {
+      "type": "heading",
+      "text": "Juni tot en met augustus: Europa op zijn best"
+    },
+    {
+      "type": "text",
+      "text": "Je hoeft niet ver te vliegen. De Meltemi waait over de Egeïsche Zee, de passaat piekt op de Canarische Eilanden, de Nortada koelt de kust van Portugal en op meren als dat van Silvaplana werkt de thermiek. Verder weg is het seizoen op Mauritius, in Sri Lanka, in Oman, in Hood River en op Maui. Bekijk ook [de beste spots van Europa](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "De passaat is het sterkst in de zomer, en het tij vult een ondiepe lagune achter het strand. Op sommige plekken is de wind aflandig, dus blijf waar een reddingsdienst is."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Twee zeeën komen samen bij een strook zand: vlak water aan de ene kant, golven aan de andere. In juli en augustus waait de Meltemi hier dagenlang achter elkaar."
+    },
+    {
+      "type": "heading",
+      "text": "September tot en met november: Brazilië en de laatste warme weken"
+    },
+    {
+      "type": "text",
+      "text": "September is nog goed aan de Middellandse Zee, met minder mensen en warm water. Daarna verhuist het seizoen naar Brazilië, waar de passaat tot het einde van het jaar dag na dag waait. In Noord-Europa brengt de herfst hardere wind, maar ook storm, regen en steeds kouder water."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "De klassieke najaarstrip: bijna elke dag wind, water van rond de 27 °C en geen wetsuit. Met de lagunes en downwinders tussen de dorpen vul je makkelijk twee weken."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Het hoogseizoen loopt van juni tot en met september, en oktober is vaak nog goed. De lagune is vlak en turquoise, maar de beroemde golf bij One Eye is alleen voor experts."
+    },
+    {
+      "type": "heading",
+      "text": "Kalender: 58 spots maand voor maand"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Zo plan je de reis"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mik op het midden van het seizoen.** De eerste en laatste maand zijn goedkoper, maar je kunt de helft van de week kwijt zijn aan windstille dagen.",
+        "**Blijf langer waar de wind minder zeker is.** In Kaapstad is een week in januari genoeg, buiten het hoogseizoen reken je op tien dagen of meer.",
+        "**Check wat voor wind het is.** Thermiek komt 's middags en heeft zon nodig, een passaat of moesson kan de hele dag waaien.",
+        "**Pak in voor de maand, niet voor het land.** Gebruik de [gids voor kitematen met calculator](/article/what-size-kite-do-i-need).",
+        "**Bekijk de voorspelling voordat je vertrekt.** Drie dagen vooruit is die behoorlijk betrouwbaar. Hier lees je [hoe je een voorspelling leest](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Waar waait het vandaag?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Veelgestelde vragen"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wat is de beste maand om te kitesurfen?",
+          "answer": "Er is niet één beste maand, want het seizoen trekt de wereld rond. In Europa is het juli en augustus, in Brazilië september tot en met november, in Kaapstad december tot en met februari."
+        },
+        {
+          "question": "Waar waait het het hele jaar?",
+          "answer": "In [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) en [El Médano](/spot/el-medano-tenerife-canary-islands) op Tenerife. Ook daar waait het een deel van het jaar harder, meestal van het voorjaar tot de herfst."
+        },
+        {
+          "question": "Waar kun je in oktober het best kitesurfen?",
+          "answer": "In het noordoosten van [Brazilië](/spot/cumbuco), waar het hoogseizoen dan op zijn best is. Dichter bij Europa kies je [Dakhla](/spot/dakhla) of [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "Wanneer is het kitesurfseizoen in Polen?",
+          "answer": "Van mei tot en met oktober. De zomer is warm maar heeft meer windstille dagen, in september en oktober waait het meer. Bekijk [de beste spots van Polen](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Waar komen de gegevens op de kaart vandaan?",
+          "answer": "De wind is het gemiddelde over 1991-2020 uit de NCEP/NCAR Reanalysis, gepubliceerd door [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). De seizoenen van de spots komen uit hun beschrijvingen op varun.surf."
+        }
+      ]
+    }
+  ]
+}

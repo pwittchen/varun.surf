@@ -25,5 +25,11 @@
   "maxWind": "Najjači vjetar, dan po dan",
   "noData": "Trenutačno nema podataka o vjetru",
   "loading": "Učitavanje podataka o vjetru…",
-  "calculator": "Kalkulator veličine kitea"
+  "calculator": "Kalkulator veličine kitea",
+  "seasonMap": "Vjetar u svijetu, mjesec po mjesec",
+  "month": "Mjesec",
+  "peakSeason": "Vrhunac sezone",
+  "goodSeason": "Dobar mjesec",
+  "offSeason": "Izvan sezone",
+  "averageWind": "Prosječan vjetar"
 }

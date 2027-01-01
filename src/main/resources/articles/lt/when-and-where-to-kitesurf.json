@@ -1,0 +1,151 @@
+{
+  "title": "Kur ir kada kaituoti: vėjo sezonai mėnuo po mėnesio",
+  "description": "Kur važiuoti kaituoti kiekvieną metų mėnesį, su interaktyviu pasaulio vėjo žemėlapiu. 58 spotų vėjo sezonai: nuo Keiptauno sausį iki Brazilijos spalį.",
+  "imageAlt": "Kaitai ir palmės saulėlydžio metu Ilha do Guajiru, Brazilijoje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kažkur pasaulyje visada pučia. Nuo gruodžio iki kovo keliauk į **Keiptauną**, **Salo** salą arba **Mui Ne**, pavasarį į **Dakhlą** arba **El Gouną**, nuo birželio iki rugpjūčio į **Graikiją**, **Fuerteventūrą** arba **Tarifą**, o nuo rugpjūčio iki lapkričio į **Brazilijos** šiaurės rytus."
+    },
+    {
+      "type": "text",
+      "text": "Žemėlapis rodo visus metus. Stumk slankiklį arba spustelėk mėnesį: spalvos ir judančios linijos rodo vidutinį mėnesio vėją, o dideli rožiniai taškai žymi spotus, kuriuose tuo metu sezono pikas. Spustelėk tašką ir pamatysi jo mėnesius."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Spalvos rodo trisdešimties metų vidurkį retame tinklelyje: dieną ir naktį, įskaitant dienas be vėjo. Gerą popietę pučia daug stipriau, o vietinių terminių vėjų čia visai nesimato. Dėl sezono pasikliauk taškais, o dėl konkrečios dienos – naujausia prognoze."
+    },
+    {
+      "type": "heading",
+      "text": "Gruodis, sausis ir vasaris: pietų vasara ir pasatai"
+    },
+    {
+      "type": "text",
+      "text": "Europoje šalta ir audringa, tad pats laikas skristi. Pietų Afrikoje ir Vakarų Australijoje terminiai vėjai stipriausi, Žaliajame Kyšulyje pastoviai pučia pasatas, o Vietname ir Filipinuose – šiaurės rytų musonas. Sezono pikas ir La Ventanoje Meksikoje bei Cabo de la Veloje Kolumbijoje. Daugiau idėjų rasi gide apie [kaitavimą žiemą](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Stipriausio vėjo pasirinkimas šiuo metų laiku. Popiet pietryčių vėjas Cape Doctor dažnai viršija 25 mazgus, tad pasiimk mažus aitvarus ir gerą hidrokostiumą šaltam vandeniui."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Apie šešias valandas nuo Europos, šiltas vanduo ir pastovus pasatas. Sezono pikas trunka nuo gruodžio iki kovo, o norintiems bangų jų yra netoliese."
+    },
+    {
+      "type": "heading",
+      "text": "Kovas, balandis ir gegužė: tarpiniai mėnesiai"
+    },
+    {
+      "type": "text",
+      "text": "Pietuose sezonas slopsta, o šiaurė dar tik bunda, tad rinkis vietas, kur pučia ištisus metus. Prie Raudonosios jūros ir Vakarų Sacharos pakrantėje su kiekviena savaite vis vėjuočiau. Gegužę pirmos geros dienos ateina į Tarifą, Graikijos salas ir prie Baltijos, bet šiaurėje vanduo dar šaltas."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Patikimiausias atsakymas pavasariui. Nuo balandžio vėjas pučia beveik kasdien, lagūna lygi, o vandenyno pusėje yra bangų, tad viena kelionė tiks visai kompanijai."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Nuo kovo prie Raudonosios jūros vėjuočiau nei žiemą ir dar ne taip karšta kaip liepą. Seklus vanduo ir daugybė mokyklų, tad tai gera vieta pirmiesiems kursams."
+    },
+    {
+      "type": "heading",
+      "text": "Birželis, liepa ir rugpjūtis: geriausias metas Europoje"
+    },
+    {
+      "type": "text",
+      "text": "Toli skristi nereikia. Egėjo jūroje pučia Meltemi, Kanarų salose pasatas stipriausias, Nortada vėsina Portugalijos pakrantę, o terminiai vėjai veikia ežeruose, pavyzdžiui, Silvaplanoje. Toliau nuo Europos sezonas vyksta Mauricijuje, Šri Lankoje, Omane, Hood River ir Maui saloje. Pasižiūrėk ir [geriausius Europos spotus](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasatas stipriausias vasarą, o potvynis už paplūdimio užpildo seklią lagūną. Vietomis vėjas pučia nuo kranto, tad laikykis ten, kur yra gelbėjimo tarnyba."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Prie smėlio juostos susitinka dvi jūros: vienoje pusėje lygus vanduo, kitoje bangos. Liepą ir rugpjūtį Meltemi čia pučia ištisas dienas iš eilės."
+    },
+    {
+      "type": "heading",
+      "text": "Rugsėjis, spalis ir lapkritis: Brazilija ir paskutinės šiltos savaitės"
+    },
+    {
+      "type": "text",
+      "text": "Rugsėjis prie Viduržemio jūros dar geras: žmonių mažiau, o vanduo šiltas. Paskui sezonas persikelia į Braziliją, kur pasatas pučia diena iš dienos iki pat metų pabaigos. Šiaurės Europoje ruduo atneša stipresnį vėją, bet ir audras, lietų bei vis šaltesnį vandenį."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Klasikinė rudens kelionė: vėjas beveik kasdien, vanduo apie 27 °C ir jokio hidrokostiumo. Su lagūnomis ir plaukimais pavėjui nuo kaimo iki kaimo dvi savaitės prabėga nejučia."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Sezono pikas trunka nuo birželio iki rugsėjo, o spalis dažnai irgi dar geras. Lagūna lygi ir turkio spalvos, o garsioji One Eye banga skirta tik ekspertams."
+    },
+    {
+      "type": "heading",
+      "text": "Kalendorius: 58 spotai mėnuo po mėnesio"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kaip suplanuoti kelionę"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Taikyk į sezono vidurį.** Pirmas ir paskutinis mėnuo pigesni, bet dėl dienų be vėjo gali prarasti pusę savaitės.",
+        "**Ten, kur vėjas ne toks patikimas, būk ilgiau.** Keiptaune sausį užtenka savaitės, o ne sezono piko metu planuok dešimt dienų ar daugiau.",
+        "**Pasidomėk, koks ten vėjas.** Terminis ateina popiet ir jam reikia saulės, pasatas arba musonas gali pūsti visą dieną.",
+        "**Daiktus kraukis pagal mėnesį, ne pagal šalį.** Pasinaudok [aitvaro dydžio gidu su skaičiuokle](/article/what-size-kite-do-i-need).",
+        "**Prieš išvykdamas pasižiūrėk prognozę.** Likus trims dienoms ji gana patikima. Štai [kaip ją skaityti](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kur pučia šiandien?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Dažniausi klausimai"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koks mėnuo geriausias kaitavimui?",
+          "answer": "Vieno tokio nėra, nes sezonas keliauja po pasaulį. Europoje tai liepa ir rugpjūtis, Brazilijoje – nuo rugsėjo iki lapkričio, Keiptaune – nuo gruodžio iki vasario."
+        },
+        {
+          "question": "Kur vėjas pučia ištisus metus?",
+          "answer": "[Dakhloje](/spot/dakhla), [El Gounoje](/spot/el-gouna), [Tarifoje](/spot/tarifa-valdevaqueros) ir [El Médano](/spot/el-medano-tenerife-canary-islands) Tenerifėje. Vis dėlto kiekvienoje iš šių vietų yra metas, kai pučia stipriau, dažniausiai nuo pavasario iki rudens."
+        },
+        {
+          "question": "Kur važiuoti kaituoti spalį?",
+          "answer": "Į [Brazilijos](/spot/cumbuco) šiaurės rytus, kur sezono pikas pačiame gražume. Arčiau Europos rinkis [Dakhlą](/spot/dakhla) arba [El Gouną](/spot/el-gouna)."
+        },
+        {
+          "question": "Kada Lenkijoje kaitavimo sezonas?",
+          "answer": "Nuo gegužės iki spalio. Vasara šilta, bet dienų be vėjo daugiau, o rugsėjį ir spalį vėjuočiau. Pasižiūrėk [geriausius Lenkijos spotus](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Iš kur žemėlapio duomenys?",
+          "answer": "Vėjas yra 1991-2020 m. NCEP/NCAR Reanalysis vidurkis, kurį skelbia [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Spotų sezonai paimti iš jų aprašymų varun.surf svetainėje."
+        }
+      ]
+    }
+  ]
+}

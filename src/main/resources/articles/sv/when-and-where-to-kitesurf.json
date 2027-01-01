@@ -1,0 +1,151 @@
+{
+  "title": "Vart ska du åka för att kitesurfa och när: vindsäsonger månad för månad",
+  "description": "Vart du ska åka för att kitesurfa varje månad på året, med en interaktiv vindkarta över världen. Vindsäsonger för 58 spots, från Kapstaden i januari till Brasilien i oktober.",
+  "imageAlt": "Kitar och palmer i solnedgången på Ilha do Guajiru i Brasilien",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det blåser alltid någonstans. Från december till mars åker du till **Kapstaden**, **Sal** eller **Mui Ne**, på våren till **Dakhla** eller **El Gouna**, från juni till augusti till **Grekland**, **Fuerteventura** eller **Tarifa** och från augusti till november till nordöstra **Brasilien**."
+    },
+    {
+      "type": "text",
+      "text": "Kartan visar hela året. Dra i reglaget eller klicka på en månad: färgerna och de rörliga strecken är månadens medelvind, och de stora rosa prickarna är spots som har högsäsong. Klicka på en prick för att se dess månader."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Färgerna är ett medelvärde över trettio år, dag och natt, vindstilla dagar inräknade, på ett grovt rutnät. En bra eftermiddag blåser det mycket mer än så, och lokala termiska vindar syns inte alls. Lita på prickarna när det gäller säsongen och på liveprognosen när det gäller dagen."
+    },
+    {
+      "type": "heading",
+      "text": "December till februari: sommar på södra halvklotet och passadvindar"
+    },
+    {
+      "type": "text",
+      "text": "I Europa är det kallt och stormigt, så det är nu du ska flyga i väg. Sydafrika och Västaustralien har sina starkaste termiska vindar, passadvinden är jämn på Kap Verde och nordostmonsunen blåser i Vietnam och Filippinerna. La Ventana i Mexiko och Cabo de la Vela i Colombia har också högsäsong. Fler idéer hittar du i guiden till [kitesurfing på vintern](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Säsongens blåsigaste val. Den sydostliga Cape Doctor går ofta över 25 knop på eftermiddagen, så ta med små kitar och en ordentlig våtdräkt för det kalla vattnet."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Ungefär sex timmar från Europa, med varmt vatten och jämn passadvind. Högsäsongen varar från december till mars, och det finns vågor i närheten för den som vill ha det."
+    },
+    {
+      "type": "heading",
+      "text": "Mars till maj: månaderna mitt emellan"
+    },
+    {
+      "type": "text",
+      "text": "I söder mojnar det och i norr har säsongen knappt vaknat, så välj ställen där det blåser året runt. Vid Röda havet och Västsaharas kust blåser det mer för varje vecka. I maj kommer de första bra dagarna till Tarifa, de grekiska öarna och Östersjön, men vattnet i norr är fortfarande kallt."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Det säkraste svaret för våren. Från april blåser det nästan varje dag, lagunen är platt och på havssidan finns det vågor, så en och samma resa passar hela gruppen."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Från mars blåser det mer vid Röda havet än på vintern, och det är ännu inte lika hett som i juli. Grunt vatten och många skolor gör det till ett bra ställe för en första kurs."
+    },
+    {
+      "type": "heading",
+      "text": "Juni till augusti: Europa när det är som bäst"
+    },
+    {
+      "type": "text",
+      "text": "Du behöver inte flyga långt. Meltemi blåser över Egeiska havet, passadvinden är som starkast på Kanarieöarna, Nortada svalkar Portugals kust och termiken drar i gång på sjöar som Silvaplana. Längre bort är det säsong på Mauritius, på Sri Lanka, i Oman, i Hood River och på Maui. Se också [de bästa spotsen i Europa](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Passadvinden är starkast på sommaren, och tidvattnet fyller en grund lagun bakom stranden. På sina ställen är vinden frånlands, så håll dig där det finns räddningstjänst."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Två hav möts vid en remsa sand: flatvatten på ena sidan, vågor på den andra. I juli och augusti blåser Meltemi här i flera dagar i sträck."
+    },
+    {
+      "type": "heading",
+      "text": "September till november: Brasilien och de sista varma veckorna"
+    },
+    {
+      "type": "text",
+      "text": "September är fortfarande bra i Medelhavet, med mindre folk och varmt vatten. Sedan flyttar säsongen till Brasilien, där passadvinden blåser dag efter dag till årets slut. I norra Europa ger hösten starkare vind, men också stormar, regn och allt kallare vatten."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Den klassiska höstresan: vind nästan varje dag, vatten på runt 27 °C och ingen våtdräkt. Med laguner och downwinders mellan byarna är det lätt att fylla två veckor."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Högsäsongen går från juni till september, och oktober är ofta fortfarande bra. Lagunen är platt och turkos, medan den berömda vågen vid One Eye bara är för experter."
+    },
+    {
+      "type": "heading",
+      "text": "Kalender: 58 spots månad för månad"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Så planerar du resan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sikta på mitten av säsongen.** Den första och den sista månaden är billigare, men du kan förlora halva veckan på vindstilla dagar.",
+        "**Stanna längre där det är mer osäkert.** I Kapstaden i januari räcker det med en vecka, utanför högsäsong bör du räkna med tio dagar eller mer.",
+        "**Ta reda på vilken sorts vind det är.** Termiken kommer på eftermiddagen och behöver sol, en passadvind eller monsun kan blåsa hela dagen.",
+        "**Packa för månaden, inte för landet.** Använd [guiden till kitestorlekar med kalkylator](/article/what-size-kite-do-i-need).",
+        "**Kolla prognosen innan du åker.** Tre dagar i förväg är den ganska pålitlig. Här ser du [hur du läser den](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Var blåser det i dag?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Vanliga frågor"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Vilken månad är bäst för kitesurfing?",
+          "answer": "Det finns ingen enskild bästa månad, för säsongen flyttar runt i världen. I Europa är det juli och augusti, i Brasilien september till november och i Kapstaden december till februari."
+        },
+        {
+          "question": "Var blåser det året runt?",
+          "answer": "I [Dakhla](/spot/dakhla), [El Gouna](/spot/el-gouna), [Tarifa](/spot/tarifa-valdevaqueros) och [El Médano](/spot/el-medano-tenerife-canary-islands) på Teneriffa. Alla har ändå en blåsigare del av året, oftast från vår till höst."
+        },
+        {
+          "question": "Vart ska jag åka för att kitesurfa i oktober?",
+          "answer": "Till nordöstra [Brasilien](/spot/cumbuco), där högsäsongen är som bäst. Närmare Europa väljer du [Dakhla](/spot/dakhla) eller [El Gouna](/spot/el-gouna)."
+        },
+        {
+          "question": "När är det kitesäsong i Polen?",
+          "answer": "Från maj till oktober. Sommaren är varm men har fler vindstilla dagar, medan det blåser mer i september och oktober. Se [de bästa spotsen i Polen](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Var kommer datan på kartan ifrån?",
+          "answer": "Vinden är medelvärdet för 1991-2020 ur NCEP/NCAR Reanalysis, som publiceras av [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Säsongerna för spotsen kommer från deras beskrivningar på varun.surf."
+        }
+      ]
+    }
+  ]
+}

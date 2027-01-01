@@ -25,5 +25,11 @@
   "maxWind": "Viento máximo, día a día",
   "noData": "Ahora mismo no hay datos de viento",
   "loading": "Cargando datos de viento…",
-  "calculator": "Calculadora de tamaño de cometa"
+  "calculator": "Calculadora de tamaño de cometa",
+  "seasonMap": "El viento en el mundo, mes a mes",
+  "month": "Mes",
+  "peakSeason": "Temporada alta",
+  "goodSeason": "Buen mes",
+  "offSeason": "Fuera de temporada",
+  "averageWind": "Viento medio"
 }

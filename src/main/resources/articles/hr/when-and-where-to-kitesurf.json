@@ -1,0 +1,151 @@
+{
+  "title": "Kamo i kada na kitesurfing: sezone vjetra mjesec po mjesec",
+  "description": "Kamo na kitesurfing u svakom mjesecu u godini, uz interaktivnu kartu vjetra u svijetu. Sezone vjetra za 58 spotova, od Cape Towna u siječnju do Brazila u listopadu.",
+  "imageAlt": "Kajtovi i palme u zalasku sunca na Ilha do Guajiru u Brazilu",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Negdje uvijek puše. Od prosinca do ožujka idi u **Cape Town**, na **Sal** ili u **Mui Ne**, u proljeće u **Dakhlu** ili **El Gounu**, od lipnja do kolovoza u **Grčku**, na **Fuerteventuru** ili u **Tarifu**, a od kolovoza do studenoga na sjeveroistok **Brazila**."
+    },
+    {
+      "type": "text",
+      "text": "Karta prikazuje cijelu godinu. Pomakni klizač ili klikni na mjesec: boje i crtice u pokretu prosječan su vjetar u tom mjesecu, a velike ružičaste točke spotovi su na vrhuncu sezone. Klikni na točku da vidiš njezine mjesece."
+    },
+    {
+      "type": "season-map"
+    },
+    {
+      "type": "tip",
+      "text": "Boje su prosjek trideset godina, danju i noću, uključujući dane bez vjetra, na gruboj mreži. Dobro poslijepodne puno je jače od toga, a lokalni termički vjetrovi uopće se ne vide. Za sezonu vjeruj točkama, a za pojedini dan prognozi uživo."
+    },
+    {
+      "type": "heading",
+      "text": "Od prosinca do veljače: ljeto na jugu i pasati"
+    },
+    {
+      "type": "text",
+      "text": "U Europi je hladno i olujno, pa je ovo vrijeme za let. Južnoafrička Republika i Zapadna Australija imaju najjače termičke vjetrove, pasat je postojan u Zelenortskoj Republici, a u Vijetnamu i na Filipinima puše sjeveroistočni monsun. Vrhunac sezone imaju i La Ventana u Meksiku i Cabo de la Vela u Kolumbiji. Više ideja naći ćeš u vodiču za [kitesurfing zimi](/article/where-to-kitesurf-in-winter)."
+    },
+    {
+      "type": "spot",
+      "spot": "bloubergstrand-big-bay",
+      "text": "Najjači izbor sezone. Jugoistočni Cape Doctor poslijepodne često prijeđe 25 čvorova, pa ponesi male kiteove i pravo neoprensko odijelo za hladnu vodu."
+    },
+    {
+      "type": "spot",
+      "spot": "sal-kite-beach",
+      "text": "Oko šest sati od Europe, s toplom vodom i postojanim pasatom. Vrhunac sezone traje od prosinca do ožujka, a tko želi valove, ima ih u blizini."
+    },
+    {
+      "type": "heading",
+      "text": "Od ožujka do svibnja: prijelazni mjeseci"
+    },
+    {
+      "type": "text",
+      "text": "Na jugu vjetar jenjava, a sjever se tek budi, pa biraj mjesta na kojima puše cijele godine. Na Crvenom moru i na obali Zapadne Sahare svakog tjedna puše sve više. U svibnju prvi dobri dani stižu u Tarifu, na grčke otoke i na Baltik, ali je voda na sjeveru još hladna."
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Najsigurniji odgovor za proljeće. Od travnja puše gotovo svaki dan, laguna je ravna, a na oceanskoj strani ima valova, pa jedno putovanje odgovara cijeloj ekipi."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Od ožujka na Crvenom moru puše više nego zimi, a još nije vruće kao u srpnju. Zbog plitke vode i puno škola ovo je dobro mjesto za prvi tečaj."
+    },
+    {
+      "type": "heading",
+      "text": "Od lipnja do kolovoza: Europa u najboljem izdanju"
+    },
+    {
+      "type": "text",
+      "text": "Ne moraš letjeti daleko. Nad Egejskim morem puše Meltemi, na Kanarskim otocima pasat je na vrhuncu, Nortada hladi obalu Portugala, a na jezerima kao što je Silvaplana radi termika. Dalje od Europe sezona je na Mauricijusu, na Šri Lanki, u Omanu, u Hood Riveru i na Mauiju. Pogledaj i [najbolje spotove u Europi](/article/best-kitesurfing-spots-in-europe)."
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Pasat je najjači ljeti, a plima puni plitku lagunu iza plaže. Vjetar mjestimice puše s kopna, pa ostani ondje gdje postoji služba spašavanja."
+    },
+    {
+      "type": "spot",
+      "spot": "prasonisi",
+      "text": "Dva se mora susreću na pojasu pijeska: ravna voda na jednoj strani, valovi na drugoj. U srpnju i kolovozu Meltemi ovdje puše danima."
+    },
+    {
+      "type": "heading",
+      "text": "Od rujna do studenoga: Brazil i posljednji topli tjedni"
+    },
+    {
+      "type": "text",
+      "text": "Rujan je na Mediteranu još dobar, s manje ljudi i toplom vodom. Zatim se sezona seli u Brazil, gdje pasat puše dan za danom do kraja godine. Na sjeveru Europe jesen donosi jači vjetar, ali i oluje, kišu i sve hladniju vodu."
+    },
+    {
+      "type": "spot",
+      "spot": "jericoacoara",
+      "text": "Klasično jesensko putovanje: vjetar gotovo svaki dan, voda oko 27 °C i bez neoprena. Uz lagune i downwindere između sela lako je ispuniti dva tjedna."
+    },
+    {
+      "type": "spot",
+      "spot": "le-morne",
+      "text": "Vrhunac sezone traje od lipnja do rujna, a listopad je često još dobar. Laguna je ravna i tirkizna, a slavni val na One Eyeu samo je za stručnjake."
+    },
+    {
+      "type": "heading",
+      "text": "Kalendar: 58 spotova mjesec po mjesec"
+    },
+    {
+      "type": "season-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kako isplanirati put"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ciljaj na sredinu sezone.** Prvi i posljednji mjesec jeftiniji su, ali pola tjedna možeš izgubiti na dane bez vjetra.",
+        "**Ostani dulje ondje gdje je vjetar manje siguran.** U Cape Townu je u siječnju dovoljan tjedan dana, a izvan vrhunca sezone planiraj deset dana ili više.",
+        "**Provjeri o kakvom je vjetru riječ.** Termika dolazi poslijepodne i treba sunce, a pasat ili monsun mogu puhati cijeli dan.",
+        "**Pakiraj se prema mjesecu, a ne prema zemlji.** Posluži se [vodičem za veličinu kitea s kalkulatorom](/article/what-size-kite-do-i-need).",
+        "**Pogledaj prognozu prije polaska.** Tri dana unaprijed prilično je pouzdana. Ovdje piše [kako je čitati](/article/how-to-read-a-wind-forecast)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Gdje puše danas?"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "heading",
+      "text": "Česta pitanja"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Koji je mjesec najbolji za kitesurfing?",
+          "answer": "Nema samo jednog, jer se sezona seli po svijetu. U Europi su to srpanj i kolovoz, u Brazilu razdoblje od rujna do studenoga, a u Cape Townu od prosinca do veljače."
+        },
+        {
+          "question": "Gdje puše cijele godine?",
+          "answer": "U [Dakhli](/spot/dakhla), [El Gouni](/spot/el-gouna), [Tarifi](/spot/tarifa-valdevaqueros) i [El Médanu](/spot/el-medano-tenerife-canary-islands) na Tenerifeu. Svako od tih mjesta ipak ima vjetrovitiji dio godine, obično od proljeća do jeseni."
+        },
+        {
+          "question": "Kamo na kitesurfing u listopadu?",
+          "answer": "Na sjeveroistok [Brazila](/spot/cumbuco), gdje je vrhunac sezone u najboljem izdanju. Bliže Europi odaberi [Dakhlu](/spot/dakhla) ili [El Gounu](/spot/el-gouna)."
+        },
+        {
+          "question": "Kada je sezona kitesurfinga u Poljskoj?",
+          "answer": "Od svibnja do listopada. Ljeto je toplo, ali ima više dana bez vjetra, dok u rujnu i listopadu puše više. Pogledaj [najbolje spotove u Poljskoj](/article/best-kitesurfing-spots-in-poland)."
+        },
+        {
+          "question": "Odakle dolaze podaci na karti?",
+          "answer": "Vjetar je prosjek za razdoblje 1991-2020 iz NCEP/NCAR Reanalysis, koji objavljuje [NOAA PSL](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). Sezone spotova potječu iz njihovih opisa na varun.surf."
+        }
+      ]
+    }
+  ]
+}
