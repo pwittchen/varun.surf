@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfing na Sardinii: nejlepší spoty",
+  "description": "Kde na Sardinii jezdit na kitu: Punta Trettu, Porto Pollo, Chia, Capo Mannu a další. Které pobřeží funguje při jakém větru, sezóna, pravidla a vítr živě.",
+  "imageAlt": "Kity a jezdci na písčině v mělké laguně Punta Trettu na Sardinii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejznámější kitesurfingové spoty na Sardinii jsou **Punta Trettu**, mělká laguna na jihozápadě, kde se snadno učí, a **Porto Pollo**, větrná zátoka na severu. Za vlnami jeď na **Capo Mannu** nebo do **Chie**, a když fouká od východu, na **La Cintu** nebo **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinie je velká a má pobřeží do všech stran. To je její největší výhoda: když na jedné straně nefouká nebo jde vítr od břehu, na jiné se často jezdit dá. Níže najdeš deset spotů a pár dalších, o kterých je dobré vědět."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Vyber pobřeží podle větru"
+    },
+    {
+      "type": "text",
+      "text": "Na Sardinii mají větry jména a místní podle nich plánují den. Nejdřív se podívej na směr a teprve pak vybírej pláž."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (severozápadní):** nejdůležitější vítr na ostrově, často silný. Hodí se pro Punta Trettu, Sa Barru, Porto Botte, Porto Pollo, Putzu Idu a Capo Mannu.",
+        "**Ponente a Libeccio (západní a jihozápadní):** při západním funguje Porto Pollo, při jihozápadním jsou vlny v Chie a na Capo Mannu.",
+        "**Scirocco (jihovýchodní):** jeď na jižní nebo východní pobřeží: Poetto, Porto Giunco, Costa Rei nebo La Cinta.",
+        "**Levante a Grecale (východní a severovýchodní):** východní pobřeží, hlavně La Cinta, Porto Giunco a Costa Rei. Při Maestrale tam fouká od břehu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na jihozápadě a v Porto Pollu často fouká víc, než říká předpověď, protože terén vítr zrychluje. Než vybereš kite, podívej se na lidi na vodě a přečti si, [jak číst předpověď větru](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Jihozápad: laguny s plochou vodou"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Nejslavnější plochá voda na Sardinii a první volba pro kurz. Na dno dosáhneš hodně daleko od břehu a školy jsou přímo na místě. Žáci a samostatní jezdci mají oddělené zóny, takže se zeptej, která je tvoje, a nevjížděj do plavebního kanálu."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Stejná laguna ze strany ostrova Sant'Antioco. Voda je plochá a stovky metrů sahá zhruba do pasu, dobrá pro první starty na prkně i pro freestyle. Dno je místy bahnité a poblíž žijí plameňáci, takže zůstaň tam, kde se jezdí."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Široká mělká zátoka, kde fouká víc než u sousedů: při Maestrale klidně o 10 uzlů nad předpověď. Vítr jde tehdy zčásti od břehu, takže spadlý kite odnese na otevřenou vodu. Při slabším větru se tu dá učit, při silném je to místo pro jisté jezdce."
+    },
+    {
+      "type": "heading",
+      "text": "Jih a jihovýchod: vlny a bílé pláže"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Zátoky s dunami a tyrkysovou vodou na jižním cípu. Je to místo na vlny, nejlepší při větru z jihu nebo jihozápadu. Blízko břehu je vítr kvůli dunám nárazový a mezi zátokami jsou skály. Přes duny choď jen po vyznačených cestách."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Dlouhá městská pláž v Cagliari, dobrá, když máš pár hodin před odletem. Jezdí se tu jen od října do dubna. V létě patří koupajícím se a zóna pro kity je na La Maddalena Spiaggia směrem na Pulu. Při Maestrale fouká od břehu."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Bílá pláž u Villasimius, za kterou leží laguna s plameňáky. Funguje při východních větrech. V létě je přeplněná, takže přijeď mezi říjnem a květnem. Leží v chráněné mořské oblasti, proto si před startem ověř zóny."
+    },
+    {
+      "type": "text",
+      "text": "Kousek dál na sever je [Costa Rei](/spot/costa-rei), deset kilometrů otevřené pláže. Funguje při stejných větrech, ale vlny jsou větší a lámou se přímo u břehu."
+    },
+    {
+      "type": "heading",
+      "text": "Sever: Porto Pollo a San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Zátoka u Palau, kde západní vítr zrychluje mezi kopci a v průlivu mezi Sardinií a Korsikou. Vodu dělí úzký pruh písku: v sezóně jezdí kity na západní straně a windsurfing na východní. V červenci a srpnu je tu plno, mnohem příjemnější je květen, červen a září."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Pět kilometrů světlého písku u San Teodora, mělká voda a výhled na ostrov Tavolara. Funguje při východních větrech, tedy když Porto Pollo nejede. Vyber si klidnější severní konec a v létě si ověř, které úseky jsou pro kity zavřené."
+    },
+    {
+      "type": "text",
+      "text": "Na severním pobřeží je ještě [Platamona](/spot/platamona), patnáctikilometrová pláž u Sassari. Každý severní vítr na ni jde přímo, takže počítej s chopem a vlnami."
+    },
+    {
+      "type": "heading",
+      "text": "Západ: poloostrov Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Široká zátoka s bílým pískem, chopem a malými vlnami. Fouká tu stejné Maestrale jako na Capo Mannu, ale nad pískem. Drž se dál od skal na severním konci a od proudů u mysu."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Jeden z nejlepších spotů na vlny ve Středomoří, a jen pro pokročilé. Vlny se lámou na mělkém skalnatém útesu, proud je silný a záchranáři nablízku nejsou. Pokud si nejsi jistý, zůstaň na Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Učíš se, nebo hledáš něco klidnějšího? Půl hodiny na jih leží [Torre Grande](/spot/torre-grande-oristano) u Oristana, pláž v mělkém zálivu, kam vlny nedojdou."
+    },
+    {
+      "type": "heading",
+      "text": "Srovnání"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kdy jet a co si vzít"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Od dubna do června:** dobrý vítr a dost místa na plážích, ale voda je zpočátku ještě chladná. Neopren 4/3 mm.",
+        "**Červenec a srpen:** teplá voda, odpolední bríza a nejvíc lidí. Tehdy jsou také pravidla na plážích nejpřísnější.",
+        "**Září a říjen:** voda je pořád teplá a davy jsou pryč. Pro mnohé nejlepší doba.",
+        "**Od listopadu do března:** silný vítr, velké vlny a prázdné pláže, pro zkušené. Voda má kolem 14 °C, takže si vezmi silný neopren. Většina škol má zavřeno.",
+        "**Kity:** pro váhu kolem 75 kg je dobrý základ 9 a 12 m², na silné Maestrale ještě 7. Spočítej si to v našem průvodci, [jakou velikost kitu potřebuješ](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Cesta a ubytování"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Jih:** leť do Cagliari. Punta Trettu, Porto Botte a Chia jsou odtud autem zhruba hodinu až hodinu a půl. Kvůli lagunám bydli v okolí Sant'Antioca nebo San Giovanni Suergiu.",
+        "**Sever:** leť do Olbie. Do San Teodora i do Porto Polla je to méně než hodina. U Porto Polla je kemp přímo u vody.",
+        "**Západ:** Oristano leží zhruba v půli cesty mezi letišti v Cagliari a Algheru.",
+        "**Auto:** potřebuješ ho, abys mohl jezdit za větrem. Z Cagliari do Porto Polla to trvá asi čtyři hodiny, takže na týden vyber jednu část ostrova."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Pravidla a bezpečnost"
+    },
+    {
+      "type": "text",
+      "text": "V koupací sezóně se na mnoha plážích smí startovat jen z vyznačených koridorů a zón. Pravidla určuje místní pobřežní stráž a obce a mění se, takže se před vstupem na vodu zeptej ve škole."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Drž se dál od koupajících se, a kde je koridor, používej ho tam i zpět.",
+        "Nejezdi do lagun za plážemi: jsou chráněné a žijí tam ptáci.",
+        "Neodvážej si domů písek, mušle ani kameny. Na Sardinii je to zakázané a pokuty jsou vysoké.",
+        "V mělké vodě neskákej blízko břehu a dej pozor na ploutvičky.",
+        "Ulož si číslo italské pobřežní stráže, **1530**, a tísňovou linku **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Časté otázky"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se na Sardinii naučit kitesurfing?",
+          "answer": "Na [Punta Trettu](/spot/punta-trettu) nebo na [Sa Barře](/spot/sa-barra-sant-antioco), kde je voda mělká a plochá. Na severu jsou školy v [Porto Pollu](/spot/porto-pollo), ale fouká tam víc a je tam plněji."
+        },
+        {
+          "question": "Kdy je na Sardinii sezóna na kitesurfing?",
+          "answer": "Od dubna do října. V květnu, červnu a září dobře fouká a lidí je méně. V zimě fouká silně, ale to je čas pro zkušené."
+        },
+        {
+          "question": "Punta Trettu, nebo Porto Pollo?",
+          "answer": "Punta Trettu, pokud se učíš nebo chceš plochou vodu. Porto Pollo, pokud už jezdíš jistě, máš rád silnější vítr a chceš mít bary a kemp hned u spotu."
+        },
+        {
+          "question": "Je na Sardinii potřeba auto?",
+          "answer": "Ne, pokud bydlíš u jednoho spotu, třeba v Porto Pollu. Když chceš vybírat pláž podle větru, tak ano: autobusy jezdí zřídka a k mnoha spotům se nedostanou."
+        },
+        {
+          "question": "Sardinie, nebo Sicílie?",
+          "answer": "Sicílie má [Lo Stagnone](/spot/lo-stagnone), obrovskou plochou lagunu, kde můžeš strávit celý týden bez přejíždění. Sardinie je rozmanitější: laguny, vlny a zátoky pro různé větry, ale víc se najezdíš."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hledáš jiná místa? Podívej se na [nejlepší kitesurfingové spoty v Evropě](/article/best-kitesurfing-spots-in-europe) nebo na to, [kdy a kde jezdit](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

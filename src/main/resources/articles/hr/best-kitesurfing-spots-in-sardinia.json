@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfing na Sardiniji: najbolji spotovi",
+  "description": "Gdje na kitesurfing na Sardiniji: Punta Trettu, Porto Pollo, Chia, Capo Mannu i drugi. Koja obala radi na kojem vjetru, sezona, pravila i vjetar uživo.",
+  "imageAlt": "Kiteovi i kitesurferi na pješčanom sprudu u plitkoj laguni Punta Trettu na Sardiniji",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najpoznatiji spotovi za kitesurfing na Sardiniji su **Punta Trettu**, plitka laguna na jugozapadu u kojoj je lako učiti, i **Porto Pollo**, vjetrovit zaljev na sjeveru. Za valove idi na **Capo Mannu** ili u **Chiju**, a kad puše s istoka, na **La Cintu** ili **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinija je velika i ima obale okrenute na sve strane. To joj je najveća prednost: kad na jednoj strani nema vjetra ili puše s kopna, na drugoj se često može voziti. U nastavku je deset spotova i još nekoliko za koje je dobro znati."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Odaberi obalu prema vjetru"
+    },
+    {
+      "type": "text",
+      "text": "Na Sardiniji vjetrovi imaju imena i mještani po njima planiraju dan. Prvo provjeri smjer, a tek onda biraj plažu."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (sjeverozapadni):** najvažniji vjetar na otoku, često jak. Odgovara za Punta Trettu, Sa Barru, Porto Botte, Porto Pollo, Putzu Idu i Capo Mannu.",
+        "**Ponente i Libeccio (zapadni i jugozapadni):** na zapadnom radi Porto Pollo, a na jugozapadnom ima valova u Chiji i na Capo Mannuu.",
+        "**Scirocco (jugoistočni):** idi na južnu ili istočnu obalu: Poetto, Porto Giunco, Costa Rei ili La Cinta.",
+        "**Levante i Grecale (istočni i sjeveroistočni):** istočna obala, prije svega La Cinta, Porto Giunco i Costa Rei. Uz Maestrale na tim istim plažama puše s kopna."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na jugozapadu i u Porto Pollu često puše jače nego što kaže prognoza jer teren ubrzava vjetar. Prije nego što odabereš kite, pogledaj ljude na vodi i pročitaj [kako čitati prognozu vjetra](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Jugozapad: lagune s ravnom vodom"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Najpoznatija ravna voda na Sardiniji i prvi izbor za tečaj. Dno možeš dotaknuti jako daleko od obale, a škole su na samom spotu. Polaznici i samostalni vozači imaju odvojene zone, pa pitaj koja je tvoja i ne ulazi u plovni kanal."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Ista laguna sa strane otoka Sant'Antioco. Voda je ravna i stotinama metara seže otprilike do struka, dobra za prve startove na dasci i za freestyle. Dno je mjestimice muljevito, a u blizini žive plamenci, pa ostani tamo gdje se vozi."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Širok i plitak zaljev u kojem puše jače nego kod susjeda: uz Maestrale zna biti 10 čvorova iznad prognoze. Vjetar tada dijelom puše s kopna, pa pali kite odnosi prema pučini. Po slabijem vjetru ovdje se može učiti, a po jakom je mjesto za sigurne vozače."
+    },
+    {
+      "type": "heading",
+      "text": "Jug i jugoistok: valovi i bijele plaže"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Uvale s dinama i tirkiznom vodom na južnom kraju otoka. Ovo je mjesto za valove, najbolje na južnom ili jugozapadnom vjetru. Blizu obale vjetar je zbog dina na mahove, a između uvala ima stijena. Preko dina hodaj samo označenim stazama."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Duga gradska plaža u Cagliariju, dobra kad imaš nekoliko sati prije leta. Ovdje se vozi samo od listopada do travnja. Ljeti pripada kupačima, a zona za kite je na La Maddalena Spiaggia, prema gradiću Pula. Uz Maestrale puše s kopna."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Bijela plaža kod Villasimiusa, a iza nje laguna s plamencima. Radi na istočnim vjetrovima. Ljeti je krcata, pa dođi između listopada i svibnja. Nalazi se u zaštićenom morskom području, zato prije starta provjeri zone."
+    },
+    {
+      "type": "text",
+      "text": "Malo sjevernije je [Costa Rei](/spot/costa-rei), deset kilometara otvorene plaže. Radi na istim vjetrovima, ali valovi su veći i lome se uz samu obalu."
+    },
+    {
+      "type": "heading",
+      "text": "Sjever: Porto Pollo i San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Zaljev kod Palaua u kojem brda i tjesnac između Sardinije i Korzike ubrzavaju zapadni vjetar. Uski pojas pijeska dijeli vodu: u sezoni su kiteri na zapadnoj strani, a windsurferi na istočnoj. U srpnju i kolovozu je gužva, a puno je ugodnije u svibnju, lipnju i rujnu."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Pet kilometara svijetlog pijeska kod San Teodora, plitka voda i pogled na otok Tavolaru. Radi na istočnim vjetrovima, kad Porto Pollo otpada. Odaberi mirniji sjeverni kraj, a ljeti provjeri koji su dijelovi zatvoreni za kite."
+    },
+    {
+      "type": "text",
+      "text": "Na sjevernoj je obali i [Platamona](/spot/platamona), petnaest kilometara duga plaža kod Sassarija. Svaki sjeverni vjetar udara ravno u nju, pa računaj na chop i valove."
+    },
+    {
+      "type": "heading",
+      "text": "Zapad: poluotok Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Širok zaljev s bijelim pijeskom, chopom i malim valovima. Puše isti Maestrale kao na Capo Mannuu, ali iznad pijeska. Drži se podalje od stijena na sjevernom kraju i od struja kod rta."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Jedan od najboljih spotova za valove na Mediteranu, i to samo za napredne. Valovi se lome na plitkom kamenom grebenu, struja je jaka, a spasilaca u blizini nema. Ako nisi siguran da je to za tebe, ostani na Putzu Iduu."
+    },
+    {
+      "type": "text",
+      "text": "Učiš ili tražiš nešto mirnije? Pola sata južnije je [Torre Grande](/spot/torre-grande-oristano) kod Oristana, plaža u plitkom zaljevu do koje valovi ne dolaze."
+    },
+    {
+      "type": "heading",
+      "text": "Usporedba"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kada ići i što ponijeti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Od travnja do lipnja:** dobar vjetar i mjesta na plažama, ali voda je u početku još hladna. Odijelo 4/3 mm.",
+        "**Srpanj i kolovoz:** toplo more, popodnevni povjetarac i najveća gužva. Tada su i pravila na plažama najstroža.",
+        "**Rujan i listopad:** more je još toplo, a gužve više nema. Za mnoge najbolje vrijeme.",
+        "**Od studenoga do ožujka:** jak vjetar, veliki valovi i prazne plaže, za iskusne. More ima oko 14 °C, pa ponesi debelo odijelo. Većina škola je zatvorena.",
+        "**Kiteovi:** za oko 75 kg dobar su početak 9 i 12 m², a za jak Maestrale i 7. Izračunaj u našem vodiču [koja ti veličina kitea treba](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kako doći i gdje odsjesti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Jug:** leti u Cagliari. Punta Trettu, Porto Botte i Chia udaljeni su otprilike sat do sat i pol vožnje. Za lagune odsjedni oko Sant'Antioca ili San Giovannija Suergiua.",
+        "**Sjever:** leti u Olbiju. Do San Teodora i Porto Polla ima manje od sat vremena. Kod Porto Polla je kamp uz samu vodu.",
+        "**Zapad:** Oristano je otprilike na pola puta između zračnih luka u Cagliariju i Algheru.",
+        "**Automobil:** treba ti da pratiš vjetar. Od Cagliarija do Porto Polla vozi se oko četiri sata, pa za tjedan dana odaberi jedan dio otoka."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Pravila i sigurnost"
+    },
+    {
+      "type": "text",
+      "text": "U sezoni kupanja na mnogim se plažama smije startati samo iz označenih koridora i zona. Pravila određuju lokalna obalna straža i općine, a mijenjaju se, pa prije izlaska na vodu pitaj u školi."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Drži se podalje od kupača, a gdje postoji koridor, koristi ga u oba smjera.",
+        "Ne ulazi u lagune iza plaža: zaštićene su i u njima žive ptice.",
+        "Ne nosi kući pijesak, školjke ni kamenje. Na Sardiniji je to zabranjeno, a kazne su visoke.",
+        "U plitkoj vodi ne skači blizu obale i pazi na peraje.",
+        "Spremi broj talijanske obalne straže, **1530**, i broj za hitne slučajeve, **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Česta pitanja"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje se na Sardiniji može naučiti kitesurfing?",
+          "answer": "Na [Punta Trettuu](/spot/punta-trettu) ili na [Sa Barri](/spot/sa-barra-sant-antioco), gdje je voda plitka i ravna. Na sjeveru ima škola u [Porto Pollu](/spot/porto-pollo), ali ondje puše jače i veća je gužva."
+        },
+        {
+          "question": "Kada je sezona kitesurfinga na Sardiniji?",
+          "answer": "Od travnja do listopada. U svibnju, lipnju i rujnu dobro puše, a ljudi je manje. Zimi puše jako, ali to je vrijeme za iskusne."
+        },
+        {
+          "question": "Punta Trettu ili Porto Pollo?",
+          "answer": "Punta Trettu ako učiš ili želiš ravnu vodu. Porto Pollo ako već voziš sigurno, voliš jači vjetar i želiš barove i kamp pokraj spota."
+        },
+        {
+          "question": "Treba li na Sardiniji automobil?",
+          "answer": "Ne ako odsjedneš uz jedan spot, na primjer u Porto Pollu. Ako želiš birati plažu prema vjetru, da: autobusi voze rijetko i do mnogih spotova ne dolaze."
+        },
+        {
+          "question": "Sardinija ili Sicilija?",
+          "answer": "Sicilija ima [Lo Stagnone](/spot/lo-stagnone), golemu ravnu lagunu u kojoj možeš provesti cijeli tjedan bez seljenja. Sardinija je raznolikija: lagune, valovi i zaljevi za različite vjetrove, ali više se vozi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tražiš druga mjesta? Pogledaj [najbolje spotove za kitesurfing u Europi](/article/best-kitesurfing-spots-in-europe) ili [kada i gdje na kitesurfing](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurf en Sardaigne : les meilleurs spots",
+  "description": "Où faire du kitesurf en Sardaigne : Punta Trettu, Porto Pollo, Chia, Capo Mannu et d'autres. Quelle côte marche par quel vent, saison, règles et vent en direct.",
+  "imageAlt": "Ailes et kitesurfeurs sur un banc de sable dans la lagune peu profonde de Punta Trettu, en Sardaigne",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Les spots de kitesurf les plus connus de Sardaigne sont **Punta Trettu**, une lagune peu profonde au sud-ouest où il est facile d'apprendre, et **Porto Pollo**, une baie ventée au nord. Pour les vagues, va à **Capo Mannu** ou à **Chia**, et par vent d'est à **La Cinta** ou à **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "La Sardaigne est grande et ses côtes regardent dans toutes les directions. C'est son plus grand atout : quand il n'y a pas de vent d'un côté, ou qu'il souffle de terre, un autre côté marche souvent. Tu trouveras ci-dessous dix spots, et quelques autres bons à connaître."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Choisir la côte selon le vent"
+    },
+    {
+      "type": "text",
+      "text": "En Sardaigne, les vents portent des noms et les gens du coin organisent leur journée en fonction d'eux. Regarde d'abord la direction, puis choisis la plage."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (nord-ouest) :** le vent le plus important de l'île, souvent fort. Il convient à Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu et Capo Mannu.",
+        "**Ponente et Libeccio (ouest et sud-ouest) :** Porto Pollo marche par vent d'ouest, et par sud-ouest il y a des vagues à Chia et à Capo Mannu.",
+        "**Scirocco (sud-est) :** va sur la côte sud ou la côte est : Poetto, Porto Giunco, Costa Rei ou La Cinta.",
+        "**Levante et Grecale (est et nord-est) :** la côte est, surtout La Cinta, Porto Giunco et Costa Rei. Par Maestrale, le vent y souffle de terre."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Au sud-ouest et à Porto Pollo, il y a souvent plus de vent que prévu, car le relief l'accélère. Regarde les riders sur l'eau avant de choisir ton aile, et lis [comment lire une prévision de vent](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Le sud-ouest : des lagunes d'eau plate"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Le plan d'eau plate le plus célèbre de Sardaigne et le premier choix pour un stage. On a pied très loin et les écoles sont sur place. Les élèves et les riders autonomes ont des zones séparées : demande laquelle est la tienne et reste hors du chenal des bateaux."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "La même lagune, côté île de Sant'Antioco. L'eau est plate et arrive à peu près à la taille sur des centaines de mètres, parfait pour les premiers départs sur la planche et pour le freestyle. Le fond est vaseux par endroits et des flamants vivent tout près : reste dans la zone utilisée par les kites."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Une large baie peu profonde, plus ventée que ses voisines : par Maestrale, il peut y avoir 10 nœuds de plus que prévu. Le vent vient alors en partie de terre, et une aile tombée dérive vers le large. Par vent léger on peut y apprendre, par vent fort c'est pour les riders à l'aise."
+    },
+    {
+      "type": "heading",
+      "text": "Le sud et le sud-est : vagues et plages blanches"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Des baies bordées de dunes, à l'eau turquoise, à la pointe sud. C'est un endroit pour les vagues, au mieux par vent de sud ou de sud-ouest. Près du bord, les dunes rendent le vent rafaleux, et il y a des rochers entre les baies. Traverse les dunes uniquement par les sentiers balisés."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "La longue plage urbaine de Cagliari, pratique quand il te reste quelques heures avant l'avion. On n'y navigue que d'octobre à avril. En été, elle est aux baigneurs, et la zone de kite se trouve à La Maddalena Spiaggia, vers Pula. Par Maestrale, le vent souffle de terre."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Une plage blanche près de Villasimius, avec une lagune à flamants derrière. Elle marche par vents d'est. En été elle est bondée, alors viens entre octobre et mai. Elle se trouve dans une aire marine protégée : vérifie les zones avant de décoller."
+    },
+    {
+      "type": "text",
+      "text": "Un peu plus au nord, il y a [Costa Rei](/spot/costa-rei), dix kilomètres de sable ouvert. Elle marche par les mêmes vents, mais les vagues sont plus grosses et cassent au bord."
+    },
+    {
+      "type": "heading",
+      "text": "Le nord : Porto Pollo et San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Une baie près de Palau, où les collines et le détroit entre la Sardaigne et la Corse accélèrent le vent d'ouest. Une étroite bande de sable partage l'eau : en saison, les kites sont côté ouest et les windsurfs côté est. C'est plein en juillet et août, bien plus agréable en mai, juin et septembre."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Cinq kilomètres de sable clair près de San Teodoro, avec une eau peu profonde et vue sur l'île de Tavolara. Elle marche par vents d'est, quand Porto Pollo ne va pas. Choisis le bout nord, plus calme, et vérifie en été quels secteurs sont fermés aux kites."
+    },
+    {
+      "type": "text",
+      "text": "Sur la côte nord, il y a aussi [Platamona](/spot/platamona), une plage de quinze kilomètres près de Sassari. Elle prend tous les vents de nord de face : attends-toi à du clapot et à des vagues."
+    },
+    {
+      "type": "heading",
+      "text": "L'ouest : la péninsule du Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Une large baie de sable blanc, avec du clapot et de petites vagues. Elle reçoit le même Maestrale que Capo Mannu, mais sur fond de sable. Tiens-toi loin des rochers au bout nord et des courants près du cap."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "L'un des meilleurs spots de vagues de Méditerranée, réservé aux riders confirmés. Les vagues cassent sur un récif rocheux peu profond, le courant est fort et il n'y a pas de secours à proximité. Si tu hésites, reste à Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Tu apprends, ou tu cherches plus calme ? À une demi-heure au sud se trouve [Torre Grande](/spot/torre-grande-oristano), près d'Oristano, une plage dans un golfe peu profond que les vagues n'atteignent pas."
+    },
+    {
+      "type": "heading",
+      "text": "Comparatif"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Quand partir et quoi emporter"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**D'avril à juin :** bon vent et de la place sur les plages, mais l'eau est encore fraîche au début. Combinaison 4/3 mm.",
+        "**Juillet et août :** eau chaude, brise l'après-midi et la plus forte affluence. C'est aussi là que les règles de plage sont les plus strictes.",
+        "**Septembre et octobre :** l'eau est encore chaude et la foule est partie. Pour beaucoup, la meilleure période.",
+        "**De novembre à mars :** vent fort, grosses vagues et plages vides, pour les riders expérimentés. L'eau est à environ 14 °C, prends une combinaison épaisse. La plupart des écoles sont fermées.",
+        "**Ailes :** pour environ 75 kg, une 9 et une 12 m² sont un bon début, plus une 7 pour un Maestrale fort. Fais le calcul dans notre guide sur [la taille d'aile qu'il te faut](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Comment venir et où dormir"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sud :** vole jusqu'à Cagliari. Punta Trettu, Porto Botte et Chia sont à environ une heure ou une heure et demie de voiture. Pour les lagunes, loge du côté de Sant'Antioco ou de San Giovanni Suergiu.",
+        "**Nord :** vole jusqu'à Olbia. San Teodoro et Porto Pollo sont tous deux à moins d'une heure. À côté de Porto Pollo, il y a un camping au bord de l'eau.",
+        "**Ouest :** Oristano se trouve à peu près à mi-chemin entre les aéroports de Cagliari et d'Alghero.",
+        "**Voiture :** il t'en faut une pour suivre le vent. De Cagliari à Porto Pollo, compte environ quatre heures : pour une semaine, choisis une seule partie de l'île."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Règles et sécurité"
+    },
+    {
+      "type": "text",
+      "text": "Pendant la saison balnéaire, sur de nombreuses plages, on ne peut partir que depuis les couloirs et zones balisés. Les règles sont fixées par les garde-côtes locaux et les communes, et elles changent : renseigne-toi dans une école avant d'aller sur l'eau."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Reste loin des baigneurs et, s'il y a un couloir, utilise-le à l'aller comme au retour.",
+        "N'entre pas dans les lagunes derrière les plages : elles sont protégées et des oiseaux y vivent.",
+        "Ne rapporte ni sable, ni coquillages, ni cailloux. C'est interdit en Sardaigne et les amendes sont élevées.",
+        "En eau peu profonde, ne saute pas près du bord et fais attention à tes ailerons.",
+        "Enregistre le numéro des garde-côtes italiens, le **1530**, et le numéro d'urgence, le **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Questions fréquentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Où apprendre le kitesurf en Sardaigne ?",
+          "answer": "À [Punta Trettu](/spot/punta-trettu) ou à [Sa Barra](/spot/sa-barra-sant-antioco), où l'eau est plate et peu profonde. Au nord, il y a des écoles à [Porto Pollo](/spot/porto-pollo), mais il y a plus de vent et plus de monde."
+        },
+        {
+          "question": "Quelle est la saison du kitesurf en Sardaigne ?",
+          "answer": "D'avril à octobre. Mai, juin et septembre allient bon vent et moins de monde. En hiver, ça souffle fort, mais c'est une période pour les riders expérimentés."
+        },
+        {
+          "question": "Punta Trettu ou Porto Pollo ?",
+          "answer": "Punta Trettu si tu apprends ou si tu veux de l'eau plate. Porto Pollo si tu navigues déjà avec assurance, que tu aimes le vent plus fort et que tu veux des bars et un camping à côté du spot."
+        },
+        {
+          "question": "Faut-il une voiture en Sardaigne ?",
+          "answer": "Non, si tu loges près d'un spot, par exemple à Porto Pollo. Pour choisir la plage selon le vent, oui : les bus sont rares et ne desservent pas beaucoup de spots."
+        },
+        {
+          "question": "Sardaigne ou Sicile ?",
+          "answer": "La Sicile a [Lo Stagnone](/spot/lo-stagnone), une immense lagune plate où tu peux passer toute une semaine sans bouger. La Sardaigne est plus variée : des lagunes, des vagues et des baies pour différents vents, mais on roule plus."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tu cherches d'autres endroits ? Regarde [les meilleurs spots de kitesurf d'Europe](/article/best-kitesurfing-spots-in-europe) ou [quand et où faire du kitesurf](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

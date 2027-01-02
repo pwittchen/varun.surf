@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfing na Sardynii: najlepsze spoty",
+  "description": "Gdzie na kitesurfing na Sardynii: Punta Trettu, Porto Pollo, Chia, Capo Mannu i inne. Które wybrzeże działa przy jakim wietrze, sezon, zasady i wiatr na żywo.",
+  "imageAlt": "Latawce i kitesurferzy na piaszczystej łasze w płytkiej lagunie Punta Trettu na Sardynii",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbardziej znane spoty kitesurfingowe na Sardynii to **Punta Trettu**, płytka laguna na południowym zachodzie, na której łatwo się uczyć, i **Porto Pollo**, wietrzna zatoka na północy. Na fale jedź na **Capo Mannu** albo do **Chii**, a gdy wieje ze wschodu, na **La Cintę** lub **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardynia jest duża i ma wybrzeża zwrócone we wszystkie strony. To jej największa zaleta: gdy po jednej stronie nie wieje albo wieje od brzegu, po innej często da się pływać. Poniżej znajdziesz dziesięć spotów i kilka dodatkowych, o których warto wiedzieć."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Wybierz wybrzeże do wiatru"
+    },
+    {
+      "type": "text",
+      "text": "Na Sardynii wiatry mają imiona i miejscowi planują według nich dzień. Najpierw sprawdź kierunek, a dopiero potem wybierz plażę."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (północno-zachodni):** najważniejszy wiatr na wyspie, często silny. Pasuje na Punta Trettu, Sa Barrę, Porto Botte, Porto Pollo, Putzu Idu i Capo Mannu.",
+        "**Ponente i Libeccio (zachodni i południowo-zachodni):** przy zachodnim działa Porto Pollo, a przy południowo-zachodnim fale są w Chii i na Capo Mannu.",
+        "**Scirocco (południowo-wschodni):** jedź na południowe i wschodnie wybrzeże: Poetto, Porto Giunco, Costa Rei albo La Cinta.",
+        "**Levante i Grecale (wschodni i północno-wschodni):** wschodnie wybrzeże, przede wszystkim La Cinta, Porto Giunco i Costa Rei. Przy Maestrale na tych samych plażach wieje od brzegu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na południowym zachodzie i w Porto Pollo często wieje mocniej, niż mówi prognoza, bo ukształtowanie terenu przyspiesza wiatr. Zanim wybierzesz latawiec, popatrz na ludzi na wodzie i przeczytaj, [jak czytać prognozę wiatru](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Południowy zachód: płaskie laguny"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Najsłynniejsza płaska woda na Sardynii i pierwszy wybór na kurs. Dno masz pod stopami przez długi odcinek, a szkoły są na miejscu. Kursanci i pływający samodzielnie mają osobne strefy, więc zapytaj, która jest twoja, i nie wpływaj na tor wodny dla łodzi."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Ta sama laguna od strony wyspy Sant'Antioco. Woda jest płaska i przez setki metrów sięga mniej więcej do pasa, więc to dobre miejsce na pierwsze starty na desce i na freestyle. Dno bywa muliste, a w pobliżu żyją flamingi, więc trzymaj się miejsca, w którym pływają kitesurferzy."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Szeroka, płytka zatoka, w której wieje mocniej niż u sąsiadów: przy Maestrale nawet o 10 węzłów więcej, niż pokazuje prognoza. Wiatr wieje wtedy częściowo od brzegu, więc latawiec, który spadnie, zniesie na otwartą wodę. Przy słabszym wietrze można się tu uczyć, przy mocnym to miejsce dla pewnie pływających."
+    },
+    {
+      "type": "heading",
+      "text": "Południe i południowy wschód: fale i białe plaże"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Zatoki z wydmami i turkusową wodą na południowym krańcu wyspy. To miejsce na fale, najlepsze przy wietrze z południa i południowego zachodu. Blisko brzegu wydmy szarpią wiatr, a między zatokami są skały. Przez wydmy przechodź tylko wyznaczonymi ścieżkami."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Długa miejska plaża w Cagliari, dobra, gdy masz kilka godzin przed lotem. Pływa się tu tylko od października do kwietnia. Latem plaża należy do kąpiących się, a strefa dla latawców jest na La Maddalena Spiaggia, w stronę Puli. Przy Maestrale wieje od brzegu."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Biała plaża koło Villasimius, za którą leży laguna z flamingami. Działa przy wiatrach ze wschodu. Latem jest tu tłum, więc przyjedź między październikiem a majem. To morski obszar chroniony, dlatego przed startem sprawdź, gdzie wolno pływać."
+    },
+    {
+      "type": "text",
+      "text": "Trochę dalej na północ leży [Costa Rei](/spot/costa-rei), dziesięć kilometrów otwartej plaży. Działa przy tych samych wiatrach, ale fale są większe i łamią się przy samym brzegu."
+    },
+    {
+      "type": "heading",
+      "text": "Północ: Porto Pollo i San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Zatoka koło Palau, w której zachodni wiatr przyspiesza między wzgórzami i w cieśninie między Sardynią a Korsyką. Wodę dzieli wąski pas piasku: w sezonie latawce pływają po zachodniej stronie, a windsurfing po wschodniej. W lipcu i sierpniu jest ciasno, dużo przyjemniej bywa w maju, czerwcu i wrześniu."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Pięć kilometrów jasnego piasku koło San Teodoro, płytka woda i widok na wyspę Tavolara. Działa przy wiatrach ze wschodu, czyli wtedy, gdy Porto Pollo odpada. Wybierz spokojniejszy północny koniec, a latem sprawdź, które odcinki są zamknięte dla latawców."
+    },
+    {
+      "type": "text",
+      "text": "Na północnym wybrzeżu jest jeszcze [Platamona](/spot/platamona), piętnastokilometrowa plaża koło Sassari. Każdy wiatr z północy uderza w nią wprost, więc licz się z czopem i falami."
+    },
+    {
+      "type": "heading",
+      "text": "Zachód: półwysep Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Szeroka zatoka z białym piaskiem, czopem i małymi falami. Wieje tu to samo Maestrale co na Capo Mannu, ale pod tobą jest piasek. Trzymaj się z dala od skał na północnym końcu i od prądów przy cyplu."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Jeden z najlepszych spotów na fale na Morzu Śródziemnym, wyłącznie dla zaawansowanych. Fale łamią się na płytkiej, skalistej rafie, prąd jest silny, a w pobliżu nie ma ratowników. Jeśli nie masz pewności, czy to miejsce dla ciebie, zostań w Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Uczysz się albo szukasz czegoś spokojniejszego? Pół godziny na południe leży [Torre Grande](/spot/torre-grande-oristano) koło Oristano, plaża w płytkiej zatoce, do której fale nie dochodzą."
+    },
+    {
+      "type": "heading",
+      "text": "Porównanie spotów"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kiedy jechać i co zabrać"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Od kwietnia do czerwca:** dobry wiatr i dużo miejsca na plażach, ale na początku woda jest jeszcze chłodna. Pianka 4/3 mm.",
+        "**Lipiec i sierpień:** ciepła woda, popołudniowa bryza i największy tłok. Wtedy też zasady na plażach są najostrzejsze.",
+        "**Wrzesień i październik:** woda jest nadal ciepła, a tłumów już nie ma. Dla wielu to najlepszy termin.",
+        "**Od listopada do marca:** mocny wiatr, duże fale i puste plaże, czyli czas dla doświadczonych. Woda ma około 14 °C, więc weź grubą piankę. Większość szkół jest zamknięta.",
+        "**Latawce:** przy wadze około 75 kg dobry początek to 9 i 12 m², a na silne Maestrale także 7. Policz to w poradniku [jaki rozmiar latawca wybrać](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Dojazd i noclegi"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Południe:** leć do Cagliari. Do Punta Trettu, Porto Botte i Chii jest stamtąd mniej więcej godzina lub półtorej jazdy. Jeśli chcesz pływać na lagunach, szukaj noclegu w okolicy Sant'Antioco albo San Giovanni Suergiu.",
+        "**Północ:** leć do Olbii. Do San Teodoro i do Porto Pollo dojedziesz w niecałą godzinę. Przy Porto Pollo jest kemping nad samą wodą.",
+        "**Zachód:** Oristano leży mniej więcej w połowie drogi między lotniskami w Cagliari i Alghero.",
+        "**Samochód:** potrzebujesz go, żeby jeździć za wiatrem. Z Cagliari do Porto Pollo jedzie się około czterech godzin, więc na tydzień wybierz jedną część wyspy."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Zasady i bezpieczeństwo"
+    },
+    {
+      "type": "text",
+      "text": "W sezonie kąpielowym na wielu plażach wolno startować tylko z wyznaczonych korytarzy i stref. Zasady ustalają miejscowa straż przybrzeżna i gminy, a przepisy się zmieniają, więc zanim wejdziesz na wodę, zapytaj w szkole."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Trzymaj się z dala od kąpiących się, a jeśli jest korytarz, korzystaj z niego w obie strony.",
+        "Nie wpływaj do lagun za plażami: są chronione i żyją tam ptaki.",
+        "Nie zabieraj do domu piasku, muszli ani kamieni. Na Sardynii jest to zakazane, a kary są wysokie.",
+        "Na płytkiej wodzie nie skacz blisko brzegu i uważaj na finy.",
+        "Zapisz numer włoskiej straży przybrzeżnej, **1530**, i numer alarmowy **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Najczęstsze pytania"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie nauczyć się kitesurfingu na Sardynii?",
+          "answer": "Na [Punta Trettu](/spot/punta-trettu) albo na [Sa Barrze](/spot/sa-barra-sant-antioco), gdzie woda jest płytka i płaska. Na północy szkoły są w [Porto Pollo](/spot/porto-pollo), ale wieje tam mocniej i jest ciaśniej."
+        },
+        {
+          "question": "Kiedy jest sezon na kitesurfing na Sardynii?",
+          "answer": "Od kwietnia do października. W maju, czerwcu i wrześniu dobrze wieje, a ludzi jest mniej. Zimą wieje mocno, ale to czas dla doświadczonych."
+        },
+        {
+          "question": "Punta Trettu czy Porto Pollo?",
+          "answer": "Punta Trettu, jeśli się uczysz albo chcesz płaskiej wody. Porto Pollo, jeśli pływasz już pewnie, lubisz mocniejszy wiatr i chcesz mieć bary i kemping obok spotu."
+        },
+        {
+          "question": "Czy na Sardynii potrzebny jest samochód?",
+          "answer": "Nie, jeśli mieszkasz przy jednym spocie, na przykład w Porto Pollo. Jeśli chcesz wybierać plażę do wiatru, to tak: autobusy jeżdżą rzadko i do wielu spotów nie docierają."
+        },
+        {
+          "question": "Sardynia czy Sycylia?",
+          "answer": "Sycylia ma [Lo Stagnone](/spot/lo-stagnone), ogromną płaską lagunę, na której spędzisz cały tydzień bez przenoszenia się. Sardynia jest bardziej różnorodna: ma laguny, fale i zatoki na różne wiatry, ale więcej się tu jeździ."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Szukasz innych miejsc? Zobacz [najlepsze spoty kitesurfingowe w Europie](/article/best-kitesurfing-spots-in-europe) albo sprawdź, [kiedy i gdzie pływać](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

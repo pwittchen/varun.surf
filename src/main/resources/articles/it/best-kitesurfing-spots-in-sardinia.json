@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurf in Sardegna: i migliori spot",
+  "description": "Dove fare kitesurf in Sardegna: Punta Trettu, Porto Pollo, Chia, Capo Mannu e altri. Quale costa funziona con quale vento, stagione, regole e vento in diretta.",
+  "imageAlt": "Kite e rider su una lingua di sabbia nella laguna bassa di Punta Trettu, in Sardegna",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Gli spot di kitesurf più conosciuti della Sardegna sono **Punta Trettu**, una laguna bassa nel sud-ovest dove è facile imparare, e **Porto Pollo**, una baia ventosa nel nord. Per le onde vai a **Capo Mannu** o a **Chia**, e quando soffia da est a **La Cinta** o a **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "La Sardegna è grande e ha coste rivolte in tutte le direzioni. È il suo punto di forza: quando da una parte non c'è vento o soffia da terra, spesso si esce da un'altra. Qui sotto trovi dieci spot, più qualcun altro che vale la pena conoscere."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Scegli la costa in base al vento"
+    },
+    {
+      "type": "text",
+      "text": "In Sardegna i venti hanno un nome e chi ci vive organizza la giornata di conseguenza. Guarda prima la direzione e solo dopo scegli la spiaggia."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (nord-ovest):** il vento più importante dell'isola, spesso forte. Va bene per Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu e Capo Mannu.",
+        "**Ponente e Libeccio (ovest e sud-ovest):** con il vento da ovest funziona Porto Pollo, con quello da sud-ovest ci sono onde a Chia e a Capo Mannu.",
+        "**Scirocco (sud-est):** vai sulla costa sud o su quella est: Poetto, Porto Giunco, Costa Rei o La Cinta.",
+        "**Levante e Grecale (est e nord-est):** la costa est, soprattutto La Cinta, Porto Giunco e Costa Rei. Con il Maestrale, sulle stesse spiagge il vento è da terra."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nel sud-ovest e a Porto Pollo spesso soffia più di quanto dica la previsione, perché il territorio accelera il vento. Prima di scegliere l'ala guarda chi è già in acqua, e leggi [come si legge una previsione del vento](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Il sud-ovest: lagune di acqua piatta"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "L'acqua piatta più famosa della Sardegna e la prima scelta per un corso. Si tocca per un lungo tratto e le scuole sono sul posto. Allievi e rider autonomi hanno zone separate: chiedi qual è la tua e resta fuori dal canale delle barche."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "La stessa laguna vista dall'isola di Sant'Antioco. L'acqua è piatta e arriva più o meno alla vita per centinaia di metri, ottima per le prime partenze con la tavola e per il freestyle. Il fondo a tratti è fangoso e vicino vivono i fenicotteri, quindi resta nell'area usata dai kite."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Una baia ampia e bassa, più ventosa delle vicine: con il Maestrale può soffiare 10 nodi sopra la previsione. In quel caso il vento è in parte da terra e un'ala caduta va alla deriva verso il largo. Con vento leggero va bene per imparare, con vento forte è per chi è sicuro di sé."
+    },
+    {
+      "type": "heading",
+      "text": "Il sud e il sud-est: onde e spiagge bianche"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Baie con dune e acqua turchese sulla punta meridionale. È un posto da onde, al meglio con vento da sud o sud-ovest. Vicino a riva le dune rendono il vento rafficato, e tra una baia e l'altra ci sono rocce. Attraversa le dune solo sui sentieri segnati."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "La lunga spiaggia cittadina di Cagliari, comoda se hai qualche ora prima del volo. Qui si esce solo da ottobre ad aprile. D'estate è dei bagnanti, e la zona kite è a La Maddalena Spiaggia, verso Pula. Con il Maestrale il vento è da terra."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Una spiaggia bianca vicino a Villasimius, con una laguna di fenicotteri alle spalle. Funziona con i venti da est. D'estate è affollatissima, quindi vieni tra ottobre e maggio. Si trova in un'area marina protetta: controlla le zone prima di uscire."
+    },
+    {
+      "type": "text",
+      "text": "Un po' più a nord c'è [Costa Rei](/spot/costa-rei), dieci chilometri di sabbia aperta. Funziona con gli stessi venti, ma le onde sono più grandi e frangono proprio a riva."
+    },
+    {
+      "type": "heading",
+      "text": "Il nord: Porto Pollo e San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Una baia vicino a Palau dove le colline e lo stretto tra Sardegna e Corsica accelerano il vento da ovest. Una sottile lingua di sabbia divide l'acqua: in stagione i kite stanno sul lato ovest e i windsurf su quello est. A luglio e agosto è affollata, molto più piacevole a maggio, giugno e settembre."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Cinque chilometri di sabbia chiara vicino a San Teodoro, con acqua bassa e vista sull'isola di Tavolara. Funziona con i venti da est, quando Porto Pollo non va. Scegli l'estremità nord, più tranquilla, e d'estate controlla quali tratti sono chiusi ai kite."
+    },
+    {
+      "type": "text",
+      "text": "Sulla costa nord c'è anche [Platamona](/spot/platamona), una spiaggia di quindici chilometri vicino a Sassari. Prende in pieno ogni vento da nord, quindi aspettati chop e onde."
+    },
+    {
+      "type": "heading",
+      "text": "L'ovest: la penisola del Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Un'ampia baia di sabbia bianca con chop e onde piccole. Arriva lo stesso Maestrale di Capo Mannu, ma sul fondo c'è sabbia. Stai lontano dalle rocce all'estremità nord e dalle correnti vicino al capo."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Uno dei migliori spot da onde del Mediterraneo, solo per esperti. Le onde frangono su un reef roccioso poco profondo, la corrente è forte e non ci sono soccorsi vicini. Se non sei sicuro che faccia per te, resta a Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Stai imparando o cerchi qualcosa di più calmo? Mezz'ora più a sud c'è [Torre Grande](/spot/torre-grande-oristano), vicino a Oristano, una spiaggia in un golfo basso dove le onde non arrivano."
+    },
+    {
+      "type": "heading",
+      "text": "Confronto"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Quando andare e cosa portare"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Da aprile a giugno:** buon vento e spazio sulle spiagge, ma all'inizio l'acqua è ancora fresca. Muta da 4/3 mm.",
+        "**Luglio e agosto:** acqua calda, brezza nel pomeriggio e il massimo affollamento. È anche il periodo in cui le regole in spiaggia sono più severe.",
+        "**Settembre e ottobre:** l'acqua è ancora calda e la folla se n'è andata. Per molti il periodo migliore.",
+        "**Da novembre a marzo:** vento forte, onde grandi e spiagge vuote, per chi ha esperienza. L'acqua è intorno ai 14 °C, quindi porta una muta pesante. La maggior parte delle scuole è chiusa.",
+        "**Ali:** per circa 75 kg, una 9 e una 12 m² sono un buon inizio, più una 7 per il Maestrale forte. Fai il calcolo nella nostra guida su [che misura di kite ti serve](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Come arrivare e dove dormire"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sud:** vola a Cagliari. Punta Trettu, Porto Botte e Chia sono a circa un'ora o un'ora e mezza di auto. Per le lagune, dormi dalle parti di Sant'Antioco o San Giovanni Suergiu.",
+        "**Nord:** vola a Olbia. San Teodoro e Porto Pollo sono entrambi a meno di un'ora. Accanto a Porto Pollo c'è un campeggio proprio sull'acqua.",
+        "**Ovest:** Oristano si trova più o meno a metà strada tra gli aeroporti di Cagliari e Alghero.",
+        "**Auto:** ti serve per seguire il vento. Da Cagliari a Porto Pollo ci vogliono circa quattro ore, quindi per una settimana scegli una sola parte dell'isola."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Regole e sicurezza"
+    },
+    {
+      "type": "text",
+      "text": "Durante la stagione balneare, su molte spiagge si può partire solo dai corridoi e dalle zone segnalate. Le regole le stabiliscono la guardia costiera locale e i comuni, e cambiano: chiedi a una scuola prima di uscire."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Stai lontano dai bagnanti e, dove c'è un corridoio, usalo sia in uscita sia al rientro.",
+        "Non entrare nelle lagune dietro le spiagge: sono protette e ci vivono gli uccelli.",
+        "Non portare a casa sabbia, conchiglie o pietre. In Sardegna è vietato e le multe sono alte.",
+        "Dove l'acqua è bassa non saltare vicino a riva e fai attenzione alle pinne.",
+        "Salva il numero della guardia costiera italiana, **1530**, e quello di emergenza, **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Domande frequenti"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Dove si può imparare il kitesurf in Sardegna?",
+          "answer": "A [Punta Trettu](/spot/punta-trettu) o a [Sa Barra](/spot/sa-barra-sant-antioco), dove l'acqua è bassa e piatta. Nel nord ci sono scuole a [Porto Pollo](/spot/porto-pollo), ma lì c'è più vento e più gente."
+        },
+        {
+          "question": "Qual è la stagione del kitesurf in Sardegna?",
+          "answer": "Da aprile a ottobre. Maggio, giugno e settembre uniscono buon vento e meno gente. D'inverno soffia forte, ma è un periodo per chi ha esperienza."
+        },
+        {
+          "question": "Punta Trettu o Porto Pollo?",
+          "answer": "Punta Trettu se stai imparando o vuoi acqua piatta. Porto Pollo se sei già sicuro, ti piace il vento più forte e vuoi bar e campeggio accanto allo spot."
+        },
+        {
+          "question": "Serve l'auto in Sardegna?",
+          "answer": "No, se alloggi vicino a uno spot, per esempio a Porto Pollo. Per scegliere la spiaggia in base al vento sì: gli autobus sono pochi e non arrivano a molti degli spot."
+        },
+        {
+          "question": "Sardegna o Sicilia?",
+          "answer": "La Sicilia ha [Lo Stagnone](/spot/lo-stagnone), un'enorme laguna piatta dove puoi passare una settimana intera senza spostarti. La Sardegna è più varia: lagune, onde e baie per venti diversi, ma si guida di più."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Cerchi altri posti? Guarda [i migliori spot di kitesurf in Europa](/article/best-kitesurfing-spots-in-europe) oppure [quando e dove fare kitesurf](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

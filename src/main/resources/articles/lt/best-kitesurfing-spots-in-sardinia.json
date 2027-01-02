@@ -1,0 +1,209 @@
+{
+  "title": "Kaitavimas Sardinijoje: geriausios vietos",
+  "description": "Kur kaituoti Sardinijoje: Punta Trettu, Porto Pollo, Chia, Capo Mannu ir kitos vietos. Kuri pakrantė tinka kokiam vėjui, sezonas, taisyklės ir vėjas gyvai.",
+  "imageAlt": "Jėgos aitvarai ir kaituotojai ant smėlio seklumos seklioje Punta Trettu lagūnoje Sardinijoje",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Žinomiausios kaitavimo vietos Sardinijoje yra **Punta Trettu**, sekli lagūna pietvakariuose, kur lengva mokytis, ir **Porto Pollo**, vėjuota įlanka šiaurėje. Bangų važiuok į **Capo Mannu** arba **Chia**, o kai pučia iš rytų, į **La Cinta** arba **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinija didelė, o jos pakrantės atgręžtos į visas puses. Tai didžiausias jos privalumas: kai vienoje pusėje nepučia arba vėjas pučia nuo kranto, kitoje dažnai galima plaukioti. Toliau rasi dešimt vietų ir dar kelias, kurias verta žinoti."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Rinkis pakrantę pagal vėją"
+    },
+    {
+      "type": "text",
+      "text": "Sardinijoje vėjai turi vardus, ir vietiniai pagal juos planuoja dieną. Pirmiausia pažiūrėk kryptį, o tik tada rinkis paplūdimį."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (šiaurės vakarų):** svarbiausias salos vėjas, dažnai stiprus. Tinka Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu ir Capo Mannu.",
+        "**Ponente ir Libeccio (vakarų ir pietvakarių):** pučiant vakarų vėjui tinka Porto Pollo, o pietvakarių vėjas atneša bangų į Chia ir Capo Mannu.",
+        "**Scirocco (pietryčių):** važiuok į pietinę arba rytinę pakrantę: Poetto, Porto Giunco, Costa Rei arba La Cinta.",
+        "**Levante ir Grecale (rytų ir šiaurės rytų):** rytinė pakrantė, ypač La Cinta, Porto Giunco ir Costa Rei. Pučiant Maestrale, tuose pačiuose paplūdimiuose vėjas pučia nuo kranto."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pietvakariuose ir Porto Pollo dažnai pučia stipriau, nei rodo prognozė, nes vėją greitina reljefas. Prieš rinkdamasis aitvarą pažiūrėk į plaukiojančius ir paskaityk, [kaip skaityti vėjo prognozę](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Pietvakariai: lygaus vandens lagūnos"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Garsiausias lygus vanduo Sardinijoje ir pirmas pasirinkimas kursams. Dugną sieksi labai toli nuo kranto, o mokyklos įsikūrusios vietoje. Mokiniams ir savarankiškai plaukiojantiems skirtos atskiros zonos, todėl paklausk, kuri tavo, ir neplauk į laivų kanalą."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Ta pati lagūna nuo Sant'Antioco salos pusės. Vanduo lygus ir šimtus metrų siekia maždaug iki juosmens, todėl tinka pirmiesiems startams su lenta ir laisvajam stiliui. Dugnas vietomis dumblinas, o netoliese gyvena flamingai, tad laikykis ten, kur plaukioja kaituotojai."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Plati, sekli įlanka, kurioje pučia stipriau nei kaimynystėje: esant Maestrale gali pūsti 10 mazgų daugiau nei prognozėje. Tada vėjas iš dalies pučia nuo kranto, todėl nukritusį aitvarą neša į atvirą vandenį. Pučiant silpniau čia galima mokytis, o stiprus vėjas tinka užtikrintai plaukiojantiems."
+    },
+    {
+      "type": "heading",
+      "text": "Pietūs ir pietryčiai: bangos ir balti paplūdimiai"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Įlankos su kopomis ir turkio spalvos vandeniu pietiniame salos gale. Tai vieta bangoms, geriausia pučiant pietų arba pietvakarių vėjui. Prie kranto dėl kopų vėjas gūsingas, o tarp įlankų yra uolų. Per kopas eik tik pažymėtais takais."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Ilgas Kaljario miesto paplūdimys, patogus, kai iki skrydžio lieka kelios valandos. Čia plaukiojama tik nuo spalio iki balandžio. Vasarą jis skirtas besimaudantiems, o kaitavimo zona yra La Maddalena Spiaggia, Pulos link. Pučiant Maestrale vėjas pučia nuo kranto."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Baltas paplūdimys prie Villasimius, už kurio plyti lagūna su flamingais. Tinka rytiniams vėjams. Vasarą čia pilna žmonių, todėl atvyk nuo spalio iki gegužės. Jis yra saugomoje jūros teritorijoje, tad prieš startą pasitikrink zonas."
+    },
+    {
+      "type": "text",
+      "text": "Kiek toliau į šiaurę yra [Costa Rei](/spot/costa-rei), dešimt kilometrų atviro smėlio. Tinka tie patys vėjai, bet bangos didesnės ir lūžta prie pat kranto."
+    },
+    {
+      "type": "heading",
+      "text": "Šiaurė: Porto Pollo ir San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Įlanka prie Palau, kur kalvos ir sąsiauris tarp Sardinijos ir Korsikos greitina vakarų vėją. Siaura smėlio juosta dalija vandenį: sezono metu kaituotojai plaukioja vakarinėje pusėje, o burlentininkai rytinėje. Liepą ir rugpjūtį čia ankšta, daug maloniau gegužę, birželį ir rugsėjį."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Penki kilometrai šviesaus smėlio prie San Teodoro, seklus vanduo ir vaizdas į Tavolaros salą. Tinka rytiniams vėjams, kai Porto Pollo netinka. Rinkis ramesnį šiaurinį galą, o vasarą pasitikrink, kurios atkarpos aitvarams uždarytos."
+    },
+    {
+      "type": "text",
+      "text": "Šiaurinėje pakrantėje dar yra [Platamona](/spot/platamona), penkiolikos kilometrų paplūdimys prie Sasario. Kiekvienas šiaurės vėjas pučia tiesiai į jį, todėl tikėkis trumpos bangos ir didesnių bangų."
+    },
+    {
+      "type": "heading",
+      "text": "Vakarai: Sinio pusiasalis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Plati balto smėlio įlanka su trumpa banga ir nedidelėmis bangomis. Čia pučia tas pats Maestrale kaip ir Capo Mannu, bet dugnas smėlėtas. Laikykis atokiau nuo uolų šiauriniame gale ir nuo srovių prie iškyšulio."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Viena geriausių vietų bangoms Viduržemio jūroje, ir tik pažengusiems. Bangos lūžta ant seklaus uolėto rifo, srovė stipri, o gelbėtojų netoliese nėra. Jei abejoji, ar tai tau, lik Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Mokaisi arba ieškai ko nors ramesnio? Už pusvalandžio į pietus yra [Torre Grande](/spot/torre-grande-oristano) prie Oristano, paplūdimys seklioje įlankoje, kurios bangos nepasiekia."
+    },
+    {
+      "type": "heading",
+      "text": "Palyginimas"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kada važiuoti ir ką pasiimti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Nuo balandžio iki birželio:** geras vėjas ir daug vietos paplūdimiuose, bet iš pradžių vanduo dar vėsus. 4/3 mm hidrokostiumas.",
+        "**Liepa ir rugpjūtis:** šiltas vanduo, popietinis jūros brizas ir daugiausia žmonių. Tada ir paplūdimių taisyklės griežčiausios.",
+        "**Rugsėjis ir spalis:** vanduo dar šiltas, o minios išvažiavusios. Daugeliui tai geriausias metas.",
+        "**Nuo lapkričio iki kovo:** stiprus vėjas, didelės bangos ir tušti paplūdimiai, patyrusiems. Vanduo apie 14 °C, todėl pasiimk storą hidrokostiumą. Dauguma mokyklų uždarytos.",
+        "**Aitvarai:** sveriant apie 75 kg, gera pradžia yra 9 ir 12 m², o stipriam Maestrale dar ir 7. Apskaičiuok mūsų vadove, [kokio dydžio aitvaro tau reikia](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kaip atvykti ir kur apsistoti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Pietūs:** skrisk į Kaljarį. Iki Punta Trettu, Porto Botte ir Chia automobiliu maždaug valanda ar pusantros. Jei nori lagūnų, apsistok Sant'Antioco arba San Giovanni Suergiu apylinkėse.",
+        "**Šiaurė:** skrisk į Olbiją. Iki San Teodoro ir Porto Pollo nuvažiuosi greičiau nei per valandą. Prie Porto Pollo yra kempingas prie pat vandens.",
+        "**Vakarai:** Oristanas yra maždaug pusiaukelėje tarp Kaljario ir Algero oro uostų.",
+        "**Automobilis:** jo reikia, kad galėtum važiuoti paskui vėją. Iš Kaljario į Porto Pollo kelionė trunka apie keturias valandas, todėl savaitei rinkis vieną salos dalį."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Taisyklės ir saugumas"
+    },
+    {
+      "type": "text",
+      "text": "Maudymosi sezonu daugelyje paplūdimių startuoti galima tik iš pažymėtų koridorių ir zonų. Taisykles nustato vietos pakrančių apsauga ir savivaldybės, ir jos keičiasi, todėl prieš lipdamas į vandenį pasiteirauk mokykloje."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Laikykis atokiau nuo besimaudančiųjų, o kur yra koridorius, naudokis juo ir išplaukdamas, ir grįždamas.",
+        "Neplauk į lagūnas už paplūdimių: jos saugomos ir ten gyvena paukščiai.",
+        "Nesivežk namo smėlio, kriauklių ar akmenų. Sardinijoje tai draudžiama, o baudos didelės.",
+        "Sekliame vandenyje nešokinėk prie kranto ir saugok lentos pelekus.",
+        "Išsisaugok Italijos pakrančių apsaugos numerį **1530** ir pagalbos numerį **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Dažniausi klausimai"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Sardinijoje išmokti kaituoti?",
+          "answer": "[Punta Trettu](/spot/punta-trettu) arba [Sa Barra](/spot/sa-barra-sant-antioco), kur vanduo seklus ir lygus. Šiaurėje mokyklų yra [Porto Pollo](/spot/porto-pollo), bet ten pučia stipriau ir daugiau žmonių."
+        },
+        {
+          "question": "Kada Sardinijoje kaitavimo sezonas?",
+          "answer": "Nuo balandžio iki spalio. Gegužę, birželį ir rugsėjį gerai pučia, o žmonių mažiau. Žiemą pučia stipriai, bet tai metas patyrusiems."
+        },
+        {
+          "question": "Punta Trettu ar Porto Pollo?",
+          "answer": "Punta Trettu, jei mokaisi arba nori lygaus vandens. Porto Pollo, jei jau plaukioji užtikrintai, mėgsti stipresnį vėją ir nori barų bei kempingo šalia."
+        },
+        {
+          "question": "Ar Sardinijoje reikia automobilio?",
+          "answer": "Ne, jei apsistoji prie vienos vietos, pavyzdžiui, Porto Pollo. Jei nori rinktis paplūdimį pagal vėją, taip: autobusai važiuoja retai ir daugelio vietų nepasiekia."
+        },
+        {
+          "question": "Sardinija ar Sicilija?",
+          "answer": "Sicilija turi [Lo Stagnone](/spot/lo-stagnone), didžiulę lygią lagūną, kurioje gali praleisti visą savaitę. Sardinija įvairesnė: lagūnos, bangos ir įlankos skirtingiems vėjams, bet tenka daugiau važinėti."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ieškai kitų vietų? Pažiūrėk [geriausias kaitavimo vietas Europoje](/article/best-kitesurfing-spots-in-europe) arba [kada ir kur kaituoti](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

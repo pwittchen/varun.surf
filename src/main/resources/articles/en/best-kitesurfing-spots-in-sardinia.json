@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfing in Sardinia: the best spots",
+  "description": "Where to kitesurf in Sardinia: Punta Trettu, Porto Pollo, Chia, Capo Mannu and more. Which coast works in which wind, season, rules and live wind.",
+  "imageAlt": "Kites and riders on a sandbar in the shallow lagoon at Punta Trettu in Sardinia",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best-known kitesurfing spots in Sardinia are **Punta Trettu**, a shallow lagoon in the south-west where it is easy to learn, and **Porto Pollo**, a windy bay in the north. For waves go to **Capo Mannu** or **Chia**, and when the wind comes from the east, to **La Cinta** or **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinia is big and has coasts facing every direction. That is its greatest strength: when one side is calm or the wind is offshore, another side often works. Below you will find ten spots, and a few more worth knowing about."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Choose the coast by the wind"
+    },
+    {
+      "type": "text",
+      "text": "In Sardinia the winds have names, and locals plan their day by them. Check the direction first, and only then pick the beach."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (north-west):** the most important wind on the island, often strong. It suits Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu and Capo Mannu.",
+        "**Ponente and Libeccio (west and south-west):** Porto Pollo works in a westerly, and in a south-westerly Chia and Capo Mannu get waves.",
+        "**Scirocco (south-east):** go to the south and east coasts: Poetto, Porto Giunco, Costa Rei or La Cinta.",
+        "**Levante and Grecale (east and north-east):** the east coast, above all La Cinta, Porto Giunco and Costa Rei. The same beaches have offshore wind in a Maestrale."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "In the south-west and at Porto Pollo the wind is often stronger than the forecast says, because the terrain squeezes it. Look at the riders on the water before you choose a kite, and read [how to read a wind forecast](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "The south-west: flat lagoons"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "The most famous flat water in Sardinia and the first choice for a course. You can stand on the bottom for a long way, and there are schools on site. Lessons and independent riders have separate zones, so ask which one is yours, and keep out of the boat channel."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "The same lagoon seen from the island of Sant'Antioco. The water is flat and about waist-deep for hundreds of metres, good for a first board or for freestyle. The bottom is muddy in places and flamingos live nearby, so stay within the area used by kites."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "A wide, shallow bay that gets more wind than its neighbours: in a Maestrale it can blow 10 knots above the forecast. The wind is partly offshore then, so a dropped kite drifts out. In light wind it is fine for learning, in strong wind it is for confident riders."
+    },
+    {
+      "type": "heading",
+      "text": "The south and south-east: waves and white beaches"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Bays with dunes and turquoise water on the southern tip. This is a place for waves, best in a southerly or south-westerly. Close to the shore the wind is gusty because of the dunes, and there are rocks between the bays. Cross the dunes only on the marked paths."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "The long city beach of Cagliari, good when you have a few hours before a flight. You ride here only from October to April; in summer it belongs to swimmers, and the kite area is at La Maddalena Spiaggia, towards Pula. In a Maestrale the wind is offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "A white beach near Villasimius, with a flamingo lagoon behind it. It works in easterly winds. In summer it is packed, so come between October and May. It lies in a marine protected area, so check the zones before you launch."
+    },
+    {
+      "type": "text",
+      "text": "A little further north is [Costa Rei](/spot/costa-rei), ten kilometres of open sand. It works in the same winds, but the waves are bigger and there is a shorebreak."
+    },
+    {
+      "type": "heading",
+      "text": "The north: Porto Pollo and San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "A bay near Palau where hills and the strait between Sardinia and Corsica speed up the westerly wind. A narrow strip of sand divides the water: in season kites use the western side and windsurfers the eastern one. It is crowded in July and August, and much more pleasant in May, June and September."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Five kilometres of pale sand near San Teodoro, with shallow water and a view of the island of Tavolara. It works in easterly winds, when Porto Pollo is no good. Use the quieter northern end, and in summer check which stretches are closed to kites."
+    },
+    {
+      "type": "text",
+      "text": "On the north coast there is also [Platamona](/spot/platamona), a fifteen-kilometre beach near Sassari. It takes every northerly wind head-on, so expect chop and waves."
+    },
+    {
+      "type": "heading",
+      "text": "The west: the Sinis peninsula"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "A wide bay of white sand with chop and small waves. It gets the same Maestrale as Capo Mannu, but over sand. Keep away from the rocks at the northern end and from the currents by the headland."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "One of the best wave spots in the Mediterranean, and only for advanced riders. The waves break over a shallow rocky reef, the current is strong and there is no rescue nearby. If you are not sure it is for you, stay at Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Learning, or looking for something calmer? Half an hour to the south is [Torre Grande](/spot/torre-grande-oristano) near Oristano, a beach in a shallow gulf where the waves do not reach."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "When to go and what to bring"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**April to June:** good wind and space on the beaches, but the water is still cool at first. A 4/3 mm wetsuit.",
+        "**July and August:** warm water, sea breezes in the afternoon and the biggest crowds. This is also when the beach rules are strictest.",
+        "**September and October:** the water is still warm and the crowds are gone. For many riders the best time.",
+        "**November to March:** strong wind, big waves and empty beaches, for experienced riders. The water is around 14 °C, so bring a thick wetsuit. Most schools are closed.",
+        "**Kites:** for a rider of about 75 kg, a 9 and a 12 m² are a good start, plus a 7 for a strong Maestrale. Work it out in our guide on [what size kite you need](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Getting there and where to stay"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**South:** fly to Cagliari. Punta Trettu, Porto Botte and Chia are roughly an hour or an hour and a half away by car. For the lagoons, stay around Sant'Antioco or San Giovanni Suergiu.",
+        "**North:** fly to Olbia. San Teodoro and Porto Pollo are both less than an hour away. By Porto Pollo there is a campsite right on the water.",
+        "**West:** Oristano lies roughly halfway between the airports in Cagliari and Alghero.",
+        "**Car:** you need one to follow the wind. From Cagliari to Porto Pollo it takes around four hours, so for a week choose one part of the island."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Rules and safety"
+    },
+    {
+      "type": "text",
+      "text": "In the bathing season kites may launch only from marked corridors and zones on many beaches. The rules are set by the local coast guard and municipalities and they change, so ask at a school before you go out."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Keep away from swimmers, and where there is a corridor, use it both ways.",
+        "Do not ride into the lagoons behind the beaches: they are protected and birds live there.",
+        "Do not take sand, shells or stones home. In Sardinia this is banned and the fines are high.",
+        "In shallow water do not jump close to the shore, and watch your fins.",
+        "Save the Italian coast guard number, **1530**, and the emergency number, **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where can you learn kitesurfing in Sardinia?",
+          "answer": "At [Punta Trettu](/spot/punta-trettu) or [Sa Barra](/spot/sa-barra-sant-antioco), where the water is shallow and flat. In the north there are schools at [Porto Pollo](/spot/porto-pollo), but it is windier and more crowded there."
+        },
+        {
+          "question": "When is the kitesurfing season in Sardinia?",
+          "answer": "From April to October. May, June and September combine good wind with fewer people. In winter it blows hard, but that is a time for experienced riders."
+        },
+        {
+          "question": "Punta Trettu or Porto Pollo?",
+          "answer": "Punta Trettu if you are learning or want flat water. Porto Pollo if you already ride with confidence and like stronger wind, and want bars and a campsite next to the spot."
+        },
+        {
+          "question": "Do you need a car in Sardinia?",
+          "answer": "Not if you stay by one spot, for example at Porto Pollo. To choose a beach by the wind, you do: buses are rare and do not reach many of the spots."
+        },
+        {
+          "question": "Sardinia or Sicily?",
+          "answer": "Sicily has [Lo Stagnone](/spot/lo-stagnone), a huge flat lagoon where you can spend a whole week without moving. Sardinia has more variety: lagoons, waves and bays for different winds, but you drive more."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Looking for other places? See [the best kitesurfing spots in Europe](/article/best-kitesurfing-spots-in-europe) or [when and where to kitesurf](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

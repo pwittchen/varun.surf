@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfing på Sardinien: de bästa spotsen",
+  "description": "Var kan man kitesurfa på Sardinien: Punta Trettu, Porto Pollo, Chia, Capo Mannu med flera. Vilken kust fungerar i vilken vind, säsong, regler och livevind.",
+  "imageAlt": "Kites och kitesurfare på en sandbank i den grunda lagunen vid Punta Trettu på Sardinien",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De mest kända kitespotsen på Sardinien är **Punta Trettu**, en grund lagun i sydväst där det är lätt att lära sig, och **Porto Pollo**, en blåsig bukt i norr. Vill du ha vågor åker du till **Capo Mannu** eller **Chia**, och när det blåser från öster till **La Cinta** eller **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinien är stort och har kuster åt alla håll. Det är öns största fördel: när det är vindstilla på ena sidan, eller vinden är frånlands, går det ofta att köra på en annan. Här nedanför hittar du tio spots och några till som är bra att känna till."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Välj kust efter vinden"
+    },
+    {
+      "type": "text",
+      "text": "På Sardinien har vindarna namn, och de som bor där planerar dagen efter dem. Kolla riktningen först och välj stranden sedan."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (nordväst):** öns viktigaste vind, ofta hård. Den passar Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu och Capo Mannu.",
+        "**Ponente och Libeccio (väst och sydväst):** i västvind fungerar Porto Pollo, och i sydväst blir det vågor i Chia och vid Capo Mannu.",
+        "**Scirocco (sydost):** åk till syd- eller östkusten: Poetto, Porto Giunco, Costa Rei eller La Cinta.",
+        "**Levante och Grecale (ost och nordost):** östkusten, framför allt La Cinta, Porto Giunco och Costa Rei. I Maestrale är vinden frånlands på samma stränder."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "I sydväst och i Porto Pollo blåser det ofta mer än prognosen säger, eftersom terrängen får vinden att öka. Titta på dem som är ute på vattnet innan du väljer kite, och läs [hur man läser en vindprognos](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Sydväst: laguner med plattvatten"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardiniens mest kända plattvatten och förstahandsvalet för en kurs. Du bottnar väldigt långt ut och det finns skolor på plats. Kursdeltagare och självständiga åkare har skilda zoner, så fråga vilken som är din och håll dig borta från båtarnas farled."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Samma lagun från ön Sant'Antioco. Vattnet är platt och når ungefär till midjan i hundratals meter, bra för de första starterna på brädan och för freestyle. Botten är lerig på sina ställen och det lever flamingor i närheten, så håll dig inom området där man kitar."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "En bred, grund bukt med mer vind än grannarna: i Maestrale kan det blåsa 10 knop över prognosen. Vinden är då delvis frånlands, så en kite som ramlat driver utåt. I svag vind går det att lära sig här, i hård vind är det för säkra åkare."
+    },
+    {
+      "type": "heading",
+      "text": "Söder och sydost: vågor och vita stränder"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Bukter med sanddyner och turkost vatten på sydspetsen. Det här är ett ställe för vågor, bäst i vind från syd eller sydväst. Nära land gör dynerna vinden byig, och mellan bukterna finns klippor. Gå bara på de markerade stigarna genom dynerna."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Cagliaris långa stadsstrand, bra när du har några timmar före flyget. Här kitar man bara från oktober till april. På sommaren tillhör den badgästerna, och kitezonen ligger vid La Maddalena Spiaggia, mot Pula. I Maestrale är vinden frånlands."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "En vit strand nära Villasimius med en flamingolagun bakom. Den fungerar i ostliga vindar. På sommaren är den fullpackad, så kom mellan oktober och maj. Den ligger i ett marint skyddsområde, så kolla zonerna innan du startar."
+    },
+    {
+      "type": "text",
+      "text": "Lite längre norrut ligger [Costa Rei](/spot/costa-rei), en mil öppen sandstrand. Den fungerar i samma vindar, men vågorna är större och bryter precis vid stranden."
+    },
+    {
+      "type": "heading",
+      "text": "Norr: Porto Pollo och San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "En bukt vid Palau där kullar och sundet mellan Sardinien och Korsika får västvinden att öka. En smal sandremsa delar vattnet: under säsongen är kitarna på västra sidan och vindsurfarna på östra. I juli och augusti är det trångt, mycket skönare i maj, juni och september."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Fem kilometer ljus sand vid San Teodoro, med grunt vatten och utsikt mot ön Tavolara. Den fungerar i ostliga vindar, när Porto Pollo inte går. Välj den lugnare norra änden, och kolla på sommaren vilka sträckor som är stängda för kites."
+    },
+    {
+      "type": "text",
+      "text": "På nordkusten finns också [Platamona](/spot/platamona), en femton kilometer lång strand nära Sassari. All nordlig vind träffar den rakt på, så räkna med chop och vågor."
+    },
+    {
+      "type": "heading",
+      "text": "Väster: Sinishalvön"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "En bred bukt med vit sand, chop och små vågor. Här blåser samma Maestrale som vid Capo Mannu, men över sandbotten. Håll dig borta från klipporna i norra änden och från strömmarna vid udden."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "En av Medelhavets bästa vågspots, och bara för avancerade. Vågorna bryter över ett grunt klipprev, strömmen är stark och det finns ingen räddning i närheten. Är du osäker, stanna vid Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Håller du på att lära dig, eller söker du något lugnare? En halvtimme söderut ligger [Torre Grande](/spot/torre-grande-oristano) vid Oristano, en strand i en grund bukt dit vågorna inte når."
+    },
+    {
+      "type": "heading",
+      "text": "Jämförelse"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "När ska du åka och vad ska du ta med"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**April till juni:** bra vind och gott om plats på stränderna, men vattnet är svalt i början. En våtdräkt på 4/3 mm.",
+        "**Juli och augusti:** varmt vatten, sjöbris på eftermiddagarna och mest folk. Det är också då strandreglerna är som strängast.",
+        "**September och oktober:** vattnet är fortfarande varmt och folkmassorna borta. För många den bästa tiden.",
+        "**November till mars:** hård vind, stora vågor och tomma stränder, för erfarna. Vattnet håller omkring 14 °C, så ta med en tjock våtdräkt. De flesta skolor har stängt.",
+        "**Kites:** för någon på runt 75 kg är en 9:a och en 12 m² en bra början, plus en 7:a för hård Maestrale. Räkna ut det i vår guide till [vilken kitestorlek du behöver](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Resan dit och boende"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Söder:** flyg till Cagliari. Punta Trettu, Porto Botte och Chia ligger ungefär en till en och en halv timme bort med bil. För lagunerna kan du bo kring Sant'Antioco eller San Giovanni Suergiu.",
+        "**Norr:** flyg till Olbia. San Teodoro och Porto Pollo ligger båda mindre än en timme bort. Vid Porto Pollo finns en camping precis vid vattnet.",
+        "**Väster:** Oristano ligger ungefär mitt emellan flygplatserna i Cagliari och Alghero.",
+        "**Bil:** den behöver du för att följa vinden. Från Cagliari till Porto Pollo tar det omkring fyra timmar, så välj en del av ön om du har en vecka."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Regler och säkerhet"
+    },
+    {
+      "type": "text",
+      "text": "Under badsäsongen får man på många stränder bara starta från markerade korridorer och zoner. Reglerna bestäms av den lokala kustbevakningen och kommunerna, och de ändras, så fråga på en skola innan du går ut."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Håll avstånd till badande, och använd korridoren både ut och in om det finns en.",
+        "Kör inte in i lagunerna bakom stränderna: de är skyddade och där lever fåglar.",
+        "Ta inte med dig sand, snäckor eller stenar hem. På Sardinien är det förbjudet och böterna är höga.",
+        "Hoppa inte nära land på grunt vatten, och var rädd om fenorna.",
+        "Spara numret till den italienska kustbevakningen, **1530**, och nödnumret **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Vanliga frågor"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Var kan man lära sig kitesurfa på Sardinien?",
+          "answer": "Vid [Punta Trettu](/spot/punta-trettu) eller [Sa Barra](/spot/sa-barra-sant-antioco), där vattnet är grunt och platt. I norr finns skolor i [Porto Pollo](/spot/porto-pollo), men där blåser det mer och är trängre."
+        },
+        {
+          "question": "När är det kitesäsong på Sardinien?",
+          "answer": "Från april till oktober. Maj, juni och september ger bra vind och mindre folk. På vintern blåser det hårt, men det är en tid för erfarna."
+        },
+        {
+          "question": "Punta Trettu eller Porto Pollo?",
+          "answer": "Punta Trettu om du håller på att lära dig eller vill ha plattvatten. Porto Pollo om du redan kör säkert, gillar hårdare vind och vill ha barer och camping intill spotten."
+        },
+        {
+          "question": "Behöver man bil på Sardinien?",
+          "answer": "Inte om du bor vid en enda spot, till exempel i Porto Pollo. Vill du välja strand efter vinden behövs det: bussarna går sällan och når inte många av ställena."
+        },
+        {
+          "question": "Sardinien eller Sicilien?",
+          "answer": "Sicilien har [Lo Stagnone](/spot/lo-stagnone), en enorm platt lagun där du kan stanna en hel vecka. Sardinien är mer varierat: laguner, vågor och bukter för olika vindar, men du kör mer bil."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Letar du efter andra ställen? Se [de bästa kitespotsen i Europa](/article/best-kitesurfing-spots-in-europe) eller [när och var man kan kitesurfa](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

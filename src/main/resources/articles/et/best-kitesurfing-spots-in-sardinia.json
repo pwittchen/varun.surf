@@ -1,0 +1,209 @@
+{
+  "title": "Lohesurf Sardiinias: parimad kohad",
+  "description": "Kus Sardiinias lohesurfi sõita: Punta Trettu, Porto Pollo, Chia, Capo Mannu ja teised. Milline rannik töötab millise tuulega, hooaeg, reeglid ja tuul otse.",
+  "imageAlt": "Lohed ja lohesurfarid liivaseljakul Punta Trettu madalas laguunis Sardiinias",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Sardiinia tuntuimad lohesurfikohad on **Punta Trettu**, madal laguun edelas, kus on lihtne õppida, ja **Porto Pollo**, tuuline laht põhjas. Lainete pärast mine **Capo Mannusse** või **Chiasse**, ja kui puhub idast, siis **La Cintasse** või **Porto Giuncosse**."
+    },
+    {
+      "type": "text",
+      "text": "Sardiinia on suur ja selle rannikud on avatud igasse ilmakaarde. See on saare suurim pluss: kui ühel pool on vaikne või puhub tuul maalt, saab sageli sõita mujal. Allpool on kümme kohta ja veel mõned, mida tasub teada."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Vali rannik tuule järgi"
+    },
+    {
+      "type": "text",
+      "text": "Sardiinias on tuultel nimed ja kohalikud plaanivad päeva nende järgi. Vaata kõigepealt suunda ja alles siis vali rand."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (loodetuul):** saare tähtsaim tuul, sageli tugev. Sobib Punta Trettusse, Sa Barrasse, Porto Bottesse, Porto Pollosse, Putzu Idusse ja Capo Mannusse.",
+        "**Ponente ja Libeccio (lääne- ja edelatuul):** läänetuulega töötab Porto Pollo, edelatuulega on lained Chias ja Capo Mannus.",
+        "**Scirocco (kagutuul):** mine lõuna- või idarannikule: Poetto, Porto Giunco, Costa Rei või La Cinta.",
+        "**Levante ja Grecale (ida- ja kirdetuul):** idarannik, eelkõige La Cinta, Porto Giunco ja Costa Rei. Maestrale puhul puhub neis randades tuul maalt."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Edelas ja Porto Pollos puhub sageli tugevamalt, kui prognoos lubab, sest maastik kiirendab tuult. Enne lohe valimist vaata veel olijaid ja loe, [kuidas lugeda tuuleprognoosi](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Edel: sileda veega laguunid"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Sardiinia kuulsaim sile vesi ja esimene valik kursuse jaoks. Jalad ulatuvad põhja väga kaugel ja koolid on kohapeal. Õppijatel ja iseseisvatel sõitjatel on eraldi alad, seega küsi, milline on sinu oma, ja hoia paatide kanalist eemale."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Sama laguun Sant'Antioco saare poolt. Vesi on sile ja ulatub sadade meetrite jooksul umbes vööni, hea esimesteks startideks laual ja freestyle'iks. Põhi on kohati mudane ja läheduses elavad flamingod, nii et püsi seal, kus lohedega sõidetakse."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Lai madal laht, kus puhub tugevamalt kui naabruses: Maestrale puhul võib tuul olla 10 sõlme üle prognoosi. Siis puhub see osaliselt maalt, nii et allakukkunud lohe triivib avamerele. Nõrgema tuulega saab siin õppida, tugevaga on see koht kindlatele sõitjatele."
+    },
+    {
+      "type": "heading",
+      "text": "Lõuna ja kagu: lained ja valged rannad"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Luidete ja türkiissinise veega lahed saare lõunatipus. See on lainekoht, parim lõuna- või edelatuulega. Kalda lähedal teevad luited tuule puhanguliseks ja lahtede vahel on kaljud. Ületa luiteid ainult märgitud radu mööda."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Cagliari pikk linnarand, hea siis, kui sul on enne lendu paar tundi aega. Siin sõidetakse ainult oktoobrist aprillini. Suvel on rand suplejate päralt ja lohede ala on La Maddalena Spiaggia rannas Pula pool. Maestrale puhul puhub tuul maalt."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Valge rand Villasimiuse lähedal, mille taga on flamingodega laguun. Töötab idakaarte tuultega. Suvel on see rahvast täis, nii et tule oktoobrist maini. Rand asub merekaitsealal, seega uuri enne starti, kus tohib sõita."
+    },
+    {
+      "type": "text",
+      "text": "Veidi põhja pool on [Costa Rei](/spot/costa-rei), kümme kilomeetrit avatud liivaranda. See töötab samade tuultega, kuid lained on suuremad ja murduvad otse kalda ääres."
+    },
+    {
+      "type": "heading",
+      "text": "Põhi: Porto Pollo ja San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Laht Palau lähedal, kus künkad ning Sardiinia ja Korsika vaheline väin kiirendavad läänetuult. Kitsas liivariba jagab vee kaheks: hooajal on lohed lääne- ja purjelauad idapoolel. Juulis ja augustis on kitsas, palju mõnusam on mais, juunis ja septembris."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Viis kilomeetrit heledat liiva San Teodoro lähedal, madal vesi ja vaade Tavolara saarele. Töötab idakaarte tuultega, just siis, kui Porto Pollo ei sobi. Eelista vaiksemat põhjaotsa ja uuri suvel, millised lõigud on lohedele suletud."
+    },
+    {
+      "type": "text",
+      "text": "Põhjarannikul on ka [Platamona](/spot/platamona), viieteistkümne kilomeetri pikkune rand Sassari lähedal. Iga põhjatuul puhub sinna otse peale, nii et arvesta lühikese lainetuse ja suuremate lainetega."
+    },
+    {
+      "type": "heading",
+      "text": "Lääs: Sinise poolsaar"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Lai valge liivaga laht, kus on lühike lainetus ja väikesed lained. Siin puhub sama Maestrale mis Capo Mannus, kuid põhi on liivane. Hoia eemale põhjaotsa kaljudest ja neeme juures olevatest hoovustest."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Üks Vahemere parimaid lainekohti ja ainult edasijõudnutele. Lained murduvad madalal kivisel rifil, hoovus on tugev ja päästjaid läheduses pole. Kui sa pole kindel, kas see on sinu jaoks, jää Putzu Idusse."
+    },
+    {
+      "type": "text",
+      "text": "Kas õpid alles või otsid midagi rahulikumat? Poole tunni kaugusel lõunas on [Torre Grande](/spot/torre-grande-oristano) Oristano lähedal, rand madalas lahes, kuhu lained ei jõua."
+    },
+    {
+      "type": "heading",
+      "text": "Võrdlus"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Millal minna ja mida kaasa võtta"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aprillist juunini:** hea tuul ja randades on ruumi, kuid vesi on alguses veel jahe. 4/3 mm kalipso.",
+        "**Juuli ja august:** soe vesi, pärastlõunane meretuul ja kõige rohkem rahvast. Siis on ka rannareeglid kõige rangemad.",
+        "**September ja oktoober:** vesi on veel soe ja rahvahulgad on läinud. Paljude jaoks parim aeg.",
+        "**Novembrist märtsini:** tugev tuul, suured lained ja tühjad rannad, kogenutele. Vesi on umbes 14 °C, seega võta paks kalipso. Enamik koole on suletud.",
+        "**Lohed:** umbes 75 kg kaaluva sõitja jaoks on 9 ja 12 m² hea algus, tugeva Maestrale jaoks ka 7. Arvuta see välja meie juhendis, [mis suuruses lohet vajad](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kohalejõudmine ja ööbimine"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Lõuna:** lenda Cagliarisse. Punta Trettu, Porto Botte ja Chia on autoga umbes tunni kuni pooleteise kaugusel. Laguunide jaoks ööbi Sant'Antioco või San Giovanni Suergiu kandis.",
+        "**Põhi:** lenda Olbiasse. San Teodorosse ja Porto Pollosse jõuad mõlemasse vähem kui tunniga. Porto Pollo juures on kämping otse vee ääres.",
+        "**Lääs:** Oristano asub umbes poolel teel Cagliari ja Alghero lennujaama vahel.",
+        "**Auto:** seda on vaja, et tuulele järele sõita. Cagliarist Porto Pollosse kulub umbes neli tundi, seega vali nädalaks üks saare osa."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Reeglid ja ohutus"
+    },
+    {
+      "type": "text",
+      "text": "Suplushooajal tohib paljudes randades startida ainult märgitud koridoridest ja aladelt. Reeglid kehtestavad kohalik rannavalve ja omavalitsused ning need muutuvad, seega küsi enne vette minekut koolist."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Hoia suplejatest eemale ja kui koridor on olemas, kasuta seda nii minnes kui tulles.",
+        "Ära sõida randade taga olevatesse laguunidesse: need on kaitse all ja seal elavad linnud.",
+        "Ära võta koju kaasa liiva, merekarpe ega kive. Sardiinias on see keelatud ja trahvid on suured.",
+        "Madalas vees ära hüppa kalda lähedal ja hoia uimi.",
+        "Salvesta Itaalia rannavalve number **1530** ja hädaabinumber **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Korduma kippuvad küsimused"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus saab Sardiinias lohesurfi õppida?",
+          "answer": "[Punta Trettus](/spot/punta-trettu) või [Sa Barras](/spot/sa-barra-sant-antioco), kus vesi on madal ja sile. Põhjas on koolid [Porto Pollos](/spot/porto-pollo), kuid seal puhub tugevamalt ja rahvast on rohkem."
+        },
+        {
+          "question": "Millal on Sardiinias lohesurfihooaeg?",
+          "answer": "Aprillist oktoobrini. Mais, juunis ja septembris on hea tuul ja vähem rahvast. Talvel puhub kõvasti, kuid see on aeg kogenutele."
+        },
+        {
+          "question": "Punta Trettu või Porto Pollo?",
+          "answer": "Punta Trettu, kui õpid või tahad siledat vett. Porto Pollo, kui sõidad juba kindlalt, sulle meeldib tugevam tuul ja tahad baare ja kämpingut kohe koha kõrval."
+        },
+        {
+          "question": "Kas Sardiinias on autot vaja?",
+          "answer": "Ei, kui ööbid ühe koha juures, näiteks Porto Pollos. Kui tahad randa tuule järgi valida, siis jah: bussid käivad harva ja paljudesse kohtadesse ei jõua."
+        },
+        {
+          "question": "Sardiinia või Sitsiilia?",
+          "answer": "Sitsiilias on [Lo Stagnone](/spot/lo-stagnone), tohutu sile laguun, kus võid veeta terve nädala. Sardiinia on mitmekesisem: laguunid, lained ja lahed eri tuulte jaoks, kuid sõita tuleb rohkem."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Otsid teisi kohti? Vaata [Euroopa parimaid lohesurfikohti](/article/best-kitesurfing-spots-in-europe) või loe, [millal ja kus lohesurfi sõita](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

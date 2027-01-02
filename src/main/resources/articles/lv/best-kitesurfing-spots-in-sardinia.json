@@ -1,0 +1,209 @@
+{
+  "title": "Kaitsērfings Sardīnijā: labākās vietas",
+  "description": "Kur kaitot Sardīnijā: Punta Trettu, Porto Pollo, Chia, Capo Mannu un citas vietas. Kurš krasts der kuram vējam, sezona, noteikumi un vējš tiešraidē.",
+  "imageAlt": "Kaiti un kaitotāji uz smilšu sēkļa seklajā Punta Trettu lagūnā Sardīnijā",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Zināmākās kaitsērfinga vietas Sardīnijā ir **Punta Trettu**, sekla lagūna dienvidrietumos, kur ir viegli mācīties, un **Porto Pollo**, vējains līcis ziemeļos. Pēc viļņiem brauc uz **Capo Mannu** vai **Chia**, bet, kad pūš no austrumiem, uz **La Cinta** vai **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardīnija ir liela, un tās krasti ir vērsti uz visām pusēm. Tā ir salas lielākā priekšrocība: ja vienā pusē nav vēja vai tas pūš no krasta, citā bieži var braukt. Tālāk atradīsi desmit vietas un vēl dažas, par kurām ir vērts zināt."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Izvēlies krastu pēc vēja"
+    },
+    {
+      "type": "text",
+      "text": "Sardīnijā vējiem ir vārdi, un vietējie pēc tiem plāno dienu. Vispirms paskaties virzienu un tikai tad izvēlies pludmali."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (ziemeļrietumu):** salas svarīgākais vējš, bieži stiprs. Der Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu un Capo Mannu.",
+        "**Ponente un Libeccio (rietumu un dienvidrietumu):** rietumu vējā der Porto Pollo, bet dienvidrietumu vējā viļņi ir Chia un Capo Mannu.",
+        "**Scirocco (dienvidaustrumu):** brauc uz dienvidu vai austrumu krastu: Poetto, Porto Giunco, Costa Rei vai La Cinta.",
+        "**Levante un Grecale (austrumu un ziemeļaustrumu):** austrumu krasts, īpaši La Cinta, Porto Giunco un Costa Rei. Kad pūš Maestrale, šajās pašās pludmalēs vējš ir no krasta."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dienvidrietumos un Porto Pollo bieži pūš stiprāk, nekā sola prognoze, jo reljefs vēju paātrina. Pirms izvēlies kaitu, paskaties uz tiem, kas jau ir ūdenī, un izlasi, [kā lasīt vēja prognozi](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Dienvidrietumi: lagūnas ar gludu ūdeni"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Slavenākais gludais ūdens Sardīnijā un pirmā izvēle kursiem. Pamatu zem kājām jutīsi ļoti tālu no krasta, un skolas ir turpat. Skolēniem un patstāvīgiem braucējiem ir atsevišķas zonas, tāpēc pajautā, kura ir tavējā, un nebrauc laivu kanālā."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Tā pati lagūna no Sant'Antioco salas puses. Ūdens ir gluds un simtiem metru sniedzas apmēram līdz viduklim, tāpēc der pirmajiem startiem ar dēli un frīstailam. Grunts vietām ir dubļaina, un tuvumā dzīvo flamingi, tāpēc turies tur, kur brauc kaitotāji."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Plašs, sekls līcis, kurā pūš stiprāk nekā kaimiņos: Maestrale laikā var būt par 10 mezgliem vairāk, nekā rāda prognoze. Tad vējš daļēji pūš no krasta, un nokritušu kaitu nes atklātā ūdenī. Vājākā vējā te var mācīties, bet stiprā tā ir vieta drošiem braucējiem."
+    },
+    {
+      "type": "heading",
+      "text": "Dienvidi un dienvidaustrumi: viļņi un baltas pludmales"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Līči ar kāpām un tirkīzzilu ūdeni salas dienvidu galā. Šī ir viļņu vieta, vislabākā dienvidu vai dienvidrietumu vējā. Krasta tuvumā kāpu dēļ vējš ir brāzmains, un starp līčiem ir klintis. Kāpas šķērso tikai pa iezīmētajām takām."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Garā Kaljāri pilsētas pludmale, noderīga, ja līdz lidojumam ir dažas stundas. Te brauc tikai no oktobra līdz aprīlim. Vasarā tā pieder peldētājiem, un kaitošanas zona ir La Maddalena Spiaggia, Pulas virzienā. Maestrale laikā vējš pūš no krasta."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Balta pludmale pie Villasimius, aiz kuras ir lagūna ar flamingiem. Der austrumu vējiem. Vasarā tā ir pārpildīta, tāpēc brauc no oktobra līdz maijam. Tā atrodas aizsargājamā jūras teritorijā, tāpēc pirms starta pārbaudi zonas."
+    },
+    {
+      "type": "text",
+      "text": "Mazliet tālāk uz ziemeļiem ir [Costa Rei](/spot/costa-rei), desmit kilometri atklātas smilšu pludmales. Der tie paši vēji, bet viļņi ir lielāki un lūst pie paša krasta."
+    },
+    {
+      "type": "heading",
+      "text": "Ziemeļi: Porto Pollo un San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Līcis pie Palau, kur pakalni un šaurums starp Sardīniju un Korsiku paātrina rietumu vēju. Šaura smilšu josla sadala ūdeni: sezonā kaitotāji ir rietumu pusē, bet vindsērferi austrumu pusē. Jūlijā un augustā te ir šauri, daudz patīkamāk ir maijā, jūnijā un septembrī."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Pieci kilometri gaišu smilšu pie San Teodoro, sekls ūdens un skats uz Tavolaras salu. Der austrumu vējiem, kad Porto Pollo neder. Izvēlies mierīgāko ziemeļu galu un vasarā pārbaudi, kuri posmi kaitiem ir slēgti."
+    },
+    {
+      "type": "text",
+      "text": "Ziemeļu krastā ir arī [Platamona](/spot/platamona), piecpadsmit kilometrus gara pludmale pie Sasāri. Katrs ziemeļu vējš pūš tieši virsū, tāpēc rēķinies ar īsu vilni un lielākiem viļņiem."
+    },
+    {
+      "type": "heading",
+      "text": "Rietumi: Sinisas pussala"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Plašs līcis ar baltām smiltīm, īsu vilni un nelieliem viļņiem. Te pūš tas pats Maestrale, kas Capo Mannu, bet virs smiltīm. Turies tālāk no klintīm ziemeļu galā un no straumēm pie zemesraga."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Viena no labākajām viļņu vietām Vidusjūrā, un tikai pieredzējušiem. Viļņi lūst uz sekla klinšaina rifa, straume ir stipra, un glābēju tuvumā nav. Ja neesi drošs, vai tas ir tev, paliec Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Mācies vai meklē ko mierīgāku? Pusstundas attālumā uz dienvidiem ir [Torre Grande](/spot/torre-grande-oristano) pie Oristano, pludmale seklā līcī, kuru viļņi nesasniedz."
+    },
+    {
+      "type": "heading",
+      "text": "Salīdzinājums"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kad braukt un ko ņemt līdzi"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**No aprīļa līdz jūnijam:** labs vējš un daudz vietas pludmalēs, bet sākumā ūdens vēl ir vēss. 4/3 mm hidrotērps.",
+        "**Jūlijs un augusts:** silts ūdens, pēcpusdienas jūras brīze un visvairāk cilvēku. Tad arī pludmaļu noteikumi ir visstingrākie.",
+        "**Septembris un oktobris:** ūdens vēl ir silts, un pūļi ir prom. Daudziem tas ir labākais laiks.",
+        "**No novembra līdz martam:** stiprs vējš, lieli viļņi un tukšas pludmales, pieredzējušiem. Ūdens ir ap 14 °C, tāpēc ņem biezu hidrotērpu. Lielākā daļa skolu ir slēgtas.",
+        "**Kaiti:** ja sver apmēram 75 kg, labs sākums ir 9 un 12 m², bet stipram Maestrale arī 7. Aprēķini to mūsu ceļvedī, [kāda izmēra kaits tev vajadzīgs](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Kā nokļūt un kur palikt"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Dienvidi:** lido uz Kaljāri. Līdz Punta Trettu, Porto Botte un Chia ar auto ir apmēram stunda vai pusotra. Lagūnu dēļ paliec Sant'Antioco vai San Giovanni Suergiu apkārtnē.",
+        "**Ziemeļi:** lido uz Olbiju. San Teodoro un Porto Pollo sasniegsi ātrāk nekā stundā. Pie Porto Pollo ir kempings pašā ūdens malā.",
+        "**Rietumi:** Oristano atrodas apmēram pusceļā starp Kaljāri un Algēro lidostām.",
+        "**Auto:** tas vajadzīgs, lai sekotu vējam. No Kaljāri līdz Porto Pollo jābrauc ap četrām stundām, tāpēc nedēļai izvēlies vienu salas daļu."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Noteikumi un drošība"
+    },
+    {
+      "type": "text",
+      "text": "Peldsezonā daudzās pludmalēs startēt drīkst tikai no iezīmētiem koridoriem un zonām. Noteikumus nosaka vietējā krasta apsardze un pašvaldības, un tie mainās, tāpēc pirms došanās ūdenī pajautā skolā."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Turies tālāk no peldētājiem, un, ja ir koridors, izmanto to gan izbraucot, gan atgriežoties.",
+        "Nebrauc lagūnās aiz pludmalēm: tās ir aizsargātas, un tur dzīvo putni.",
+        "Neved mājās smiltis, gliemežvākus vai akmeņus. Sardīnijā tas ir aizliegts, un sodi ir lieli.",
+        "Seklā ūdenī nelec krasta tuvumā un sargā dēļa spuras.",
+        "Saglabā Itālijas krasta apsardzes numuru **1530** un ārkārtas numuru **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Biežāk uzdotie jautājumi"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Sardīnijā var iemācīties kaitot?",
+          "answer": "[Punta Trettu](/spot/punta-trettu) vai [Sa Barra](/spot/sa-barra-sant-antioco), kur ūdens ir sekls un gluds. Ziemeļos skolas ir [Porto Pollo](/spot/porto-pollo), bet tur pūš stiprāk un ir vairāk cilvēku."
+        },
+        {
+          "question": "Kad Sardīnijā ir kaitsērfinga sezona?",
+          "answer": "No aprīļa līdz oktobrim. Maijā, jūnijā un septembrī ir labs vējš un mazāk cilvēku. Ziemā pūš stipri, bet tas ir laiks pieredzējušiem."
+        },
+        {
+          "question": "Punta Trettu vai Porto Pollo?",
+          "answer": "Punta Trettu, ja mācies vai gribi gludu ūdeni. Porto Pollo, ja jau brauc droši, tev patīk stiprāks vējš un gribi bārus un kempingu turpat blakus."
+        },
+        {
+          "question": "Vai Sardīnijā vajag auto?",
+          "answer": "Nē, ja paliec pie vienas vietas, piemēram, Porto Pollo. Ja gribi izvēlēties pludmali pēc vēja, tad jā: autobusi kursē reti un daudzas vietas nesasniedz."
+        },
+        {
+          "question": "Sardīnija vai Sicīlija?",
+          "answer": "Sicīlijā ir [Lo Stagnone](/spot/lo-stagnone), milzīga gluda lagūna, kurā vari pavadīt visu nedēļu. Sardīnija ir daudzveidīgāka: lagūnas, viļņi un līči dažādiem vējiem, bet vairāk jābrauc ar auto."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Meklē citas vietas? Apskati [labākās kaitsērfinga vietas Eiropā](/article/best-kitesurfing-spots-in-europe) vai to, [kad un kur kaitot](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

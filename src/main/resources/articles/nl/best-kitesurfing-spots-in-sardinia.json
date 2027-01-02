@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurfen op Sardinië: de beste spots",
+  "description": "Waar kun je kitesurfen op Sardinië: Punta Trettu, Porto Pollo, Chia, Capo Mannu en meer. Welke kust werkt bij welke wind, seizoen, regels en live wind.",
+  "imageAlt": "Kites en kitesurfers op een zandbank in de ondiepe lagune van Punta Trettu op Sardinië",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De bekendste kitespots op Sardinië zijn **Punta Trettu**, een ondiepe lagune in het zuidwesten waar je makkelijk leert, en **Porto Pollo**, een winderige baai in het noorden. Voor golven ga je naar **Capo Mannu** of **Chia**, en bij oostenwind naar **La Cinta** of **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Sardinië is groot en heeft kusten in alle richtingen. Dat is het grote voordeel: als het aan de ene kant windstil is of de wind aflandig staat, kun je vaak aan een andere kant het water op. Hieronder vind je tien spots, en nog een paar die je moet kennen."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Kies de kust op de wind"
+    },
+    {
+      "type": "text",
+      "text": "Op Sardinië hebben de winden namen, en de locals plannen hun dag ernaar. Kijk eerst naar de richting en kies dan pas het strand."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (noordwest):** de belangrijkste wind van het eiland, vaak hard. Goed voor Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu en Capo Mannu.",
+        "**Ponente en Libeccio (west en zuidwest):** bij westenwind werkt Porto Pollo, en bij zuidwest staan er golven in Chia en bij Capo Mannu.",
+        "**Scirocco (zuidoost):** ga naar de zuid- of oostkust: Poetto, Porto Giunco, Costa Rei of La Cinta.",
+        "**Levante en Grecale (oost en noordoost):** de oostkust, vooral La Cinta, Porto Giunco en Costa Rei. Bij Maestrale is de wind op diezelfde stranden aflandig."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "In het zuidwesten en in Porto Pollo waait het vaak harder dan voorspeld, doordat het landschap de wind versnelt. Kijk naar de mensen op het water voordat je een kite kiest, en lees [hoe je een windverwachting leest](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "Het zuidwesten: lagunes met vlak water"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "Het beroemdste vlakke water van Sardinië en de eerste keus voor een cursus. Je kunt heel ver staan en er zijn scholen op de spot. Cursisten en zelfstandige kiters hebben aparte zones, dus vraag welke de jouwe is en blijf uit de vaargeul."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "Dezelfde lagune, maar dan vanaf het eiland Sant'Antioco. Het water is vlak en honderden meters lang ongeveer tot je middel, fijn voor je eerste starts op het board en voor freestyle. De bodem is hier en daar modderig en er leven flamingo's in de buurt, dus blijf in het gebied waar gekitet wordt."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Een brede, ondiepe baai met meer wind dan de buren: bij Maestrale kan het 10 knopen harder waaien dan voorspeld. De wind is dan deels aflandig, dus een gevallen kite drijft naar buiten. Bij weinig wind kun je hier leren, bij harde wind is het voor wie stevig op het board staat."
+    },
+    {
+      "type": "heading",
+      "text": "Het zuiden en zuidoosten: golven en witte stranden"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Baaien met duinen en turquoise water op de zuidpunt. Dit is een plek voor golven, op z'n best bij wind uit het zuiden of zuidwesten. Dicht bij de kant maken de duinen de wind vlagerig en tussen de baaien liggen rotsen. Steek de duinen alleen over via de gemarkeerde paden."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "Het lange stadsstrand van Cagliari, handig als je nog een paar uur hebt voor je vlucht. Je kitet hier alleen van oktober tot en met april. In de zomer is het strand voor badgasten en ligt de kitezone bij La Maddalena Spiaggia, richting Pula. Bij Maestrale is de wind aflandig."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Een wit strand bij Villasimius met een flamingolagune erachter. Het werkt bij oostelijke wind. In de zomer is het stampvol, dus kom tussen oktober en mei. Het ligt in een beschermd zeegebied: bekijk de zones voordat je oplaat."
+    },
+    {
+      "type": "text",
+      "text": "Iets noordelijker ligt [Costa Rei](/spot/costa-rei), tien kilometer open zandstrand. Het werkt bij dezelfde wind, maar de golven zijn hoger en breken vlak bij de kant."
+    },
+    {
+      "type": "heading",
+      "text": "Het noorden: Porto Pollo en San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Een baai bij Palau waar heuvels en de zeestraat tussen Sardinië en Corsica de westenwind versnellen. Een smalle strook zand verdeelt het water: in het seizoen zitten de kiters aan de westkant en de windsurfers aan de oostkant. In juli en augustus is het druk, in mei, juni en september veel prettiger."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Vijf kilometer licht zand bij San Teodoro, met ondiep water en uitzicht op het eiland Tavolara. Het werkt bij oostelijke wind, juist als Porto Pollo afvalt. Ga naar het rustigere noordelijke uiteinde en kijk in de zomer welke stukken gesloten zijn voor kites."
+    },
+    {
+      "type": "text",
+      "text": "Aan de noordkust ligt ook [Platamona](/spot/platamona), een strand van vijftien kilometer bij Sassari. Elke noordenwind staat er recht op, dus reken op chop en golven."
+    },
+    {
+      "type": "heading",
+      "text": "Het westen: het schiereiland Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Een brede baai met wit zand, chop en kleine golven. Hier waait dezelfde Maestrale als bij Capo Mannu, maar dan boven zand. Blijf weg van de rotsen aan het noordelijke uiteinde en van de stroming bij de kaap."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Een van de beste golfspots van de Middellandse Zee, en alleen voor gevorderden. De golven breken op een ondiep rotsrif, de stroming is sterk en er is geen redding in de buurt. Twijfel je of het iets voor je is, blijf dan in Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "Ben je aan het leren of zoek je iets rustigers? Een half uur naar het zuiden ligt [Torre Grande](/spot/torre-grande-oristano) bij Oristano, een strand in een ondiepe golf waar de golven niet komen."
+    },
+    {
+      "type": "heading",
+      "text": "Vergelijking"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Wanneer ga je en wat neem je mee"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**April tot en met juni:** goede wind en ruimte op de stranden, maar het water is eerst nog fris. Een wetsuit van 4/3 mm.",
+        "**Juli en augustus:** warm water, 's middags zeewind en de grootste drukte. Dan zijn ook de strandregels het strengst.",
+        "**September en oktober:** het water is nog warm en de drukte is voorbij. Voor velen de beste tijd.",
+        "**November tot en met maart:** harde wind, hoge golven en lege stranden, voor ervaren kiters. Het water is rond de 14 °C, dus neem een dik wetsuit mee. De meeste scholen zijn dicht.",
+        "**Kites:** voor iemand van zo'n 75 kg zijn een 9 en een 12 m² een goed begin, plus een 7 voor harde Maestrale. Reken het uit in onze gids over [welke maat kite je nodig hebt](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Hoe kom je er en waar slaap je"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Zuiden:** vlieg naar Cagliari. Punta Trettu, Porto Botte en Chia liggen op ongeveer een uur tot anderhalf uur rijden. Voor de lagunes verblijf je rond Sant'Antioco of San Giovanni Suergiu.",
+        "**Noorden:** vlieg naar Olbia. San Teodoro en Porto Pollo liggen allebei op minder dan een uur. Bij Porto Pollo is een camping direct aan het water.",
+        "**Westen:** Oristano ligt ongeveer halverwege de luchthavens van Cagliari en Alghero.",
+        "**Auto:** die heb je nodig om de wind te volgen. Van Cagliari naar Porto Pollo is het ongeveer vier uur rijden, dus kies voor een week één deel van het eiland."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Regels en veiligheid"
+    },
+    {
+      "type": "text",
+      "text": "In het badseizoen mag je op veel stranden alleen starten vanuit gemarkeerde corridors en zones. De lokale kustwacht en de gemeenten bepalen de regels en die veranderen, dus vraag het na bij een school voordat je het water op gaat."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Blijf uit de buurt van zwemmers en gebruik de corridor, als die er is, zowel heen als terug.",
+        "Vaar niet de lagunes achter de stranden in: die zijn beschermd en er leven vogels.",
+        "Neem geen zand, schelpen of stenen mee naar huis. Op Sardinië is dat verboden en de boetes zijn hoog.",
+        "Spring in ondiep water niet dicht bij de kant en let op je vinnen.",
+        "Sla het nummer van de Italiaanse kustwacht op, **1530**, en het alarmnummer **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Veelgestelde vragen"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Waar kun je leren kitesurfen op Sardinië?",
+          "answer": "In [Punta Trettu](/spot/punta-trettu) of [Sa Barra](/spot/sa-barra-sant-antioco), waar het water ondiep en vlak is. In het noorden zijn er scholen in [Porto Pollo](/spot/porto-pollo), maar daar waait het harder en is het drukker."
+        },
+        {
+          "question": "Wanneer is het kiteseizoen op Sardinië?",
+          "answer": "Van april tot en met oktober. In mei, juni en september heb je goede wind en minder mensen. In de winter waait het hard, maar dat is een tijd voor ervaren kiters."
+        },
+        {
+          "question": "Punta Trettu of Porto Pollo?",
+          "answer": "Punta Trettu als je leert of vlak water wilt. Porto Pollo als je al goed kunt kiten, van hardere wind houdt en bars en een camping naast de spot wilt."
+        },
+        {
+          "question": "Heb je een auto nodig op Sardinië?",
+          "answer": "Niet als je bij één spot verblijft, bijvoorbeeld in Porto Pollo. Wil je het strand op de wind kiezen, dan wel: bussen rijden weinig en komen bij veel spots niet."
+        },
+        {
+          "question": "Sardinië of Sicilië?",
+          "answer": "Sicilië heeft [Lo Stagnone](/spot/lo-stagnone), een enorme vlakke lagune waar je een hele week kunt blijven. Sardinië is gevarieerder: lagunes, golven en baaien voor verschillende winden, maar je rijdt er meer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Zoek je andere plekken? Bekijk [de beste kitespots van Europa](/article/best-kitesurfing-spots-in-europe) of [wanneer en waar je kunt kitesurfen](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}

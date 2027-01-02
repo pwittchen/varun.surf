@@ -1,0 +1,209 @@
+{
+  "title": "Kitesurf en Cerdeña: los mejores spots",
+  "description": "Dónde hacer kitesurf en Cerdeña: Punta Trettu, Porto Pollo, Chia, Capo Mannu y más. Qué costa funciona con cada viento, temporada, normas y viento en directo.",
+  "imageAlt": "Cometas y kitesurfistas en un banco de arena de la laguna poco profunda de Punta Trettu, en Cerdeña",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Los spots de kitesurf más conocidos de Cerdeña son **Punta Trettu**, una laguna poco profunda en el suroeste donde es fácil aprender, y **Porto Pollo**, una bahía ventosa en el norte. Si buscas olas, ve a **Capo Mannu** o a **Chia**, y cuando sopla del este, a **La Cinta** o **Porto Giunco**."
+    },
+    {
+      "type": "text",
+      "text": "Cerdeña es grande y tiene costas orientadas a todos los lados. Esa es su mayor ventaja: cuando en una no sopla o el viento viene de tierra, a menudo se puede navegar en otra. Abajo tienes diez spots y algunos más que conviene conocer."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Elige la costa según el viento"
+    },
+    {
+      "type": "text",
+      "text": "En Cerdeña los vientos tienen nombre y la gente de allí organiza el día según ellos. Mira primero la dirección y solo después elige la playa."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maestrale (noroeste):** el viento más importante de la isla, a menudo fuerte. Va bien en Punta Trettu, Sa Barra, Porto Botte, Porto Pollo, Putzu Idu y Capo Mannu.",
+        "**Ponente y Libeccio (oeste y suroeste):** con viento del oeste funciona Porto Pollo, y con suroeste hay olas en Chia y Capo Mannu.",
+        "**Scirocco (sureste):** ve a la costa sur o a la este: Poetto, Porto Giunco, Costa Rei o La Cinta.",
+        "**Levante y Grecale (este y noreste):** la costa este, sobre todo La Cinta, Porto Giunco y Costa Rei. Con Maestrale, en esas mismas playas el viento sopla de tierra."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "En el suroeste y en Porto Pollo suele soplar más de lo que dice la previsión, porque el relieve acelera el viento. Fíjate en la gente que está en el agua antes de elegir cometa y lee [cómo leer una previsión de viento](/article/how-to-read-a-wind-forecast)."
+    },
+    {
+      "type": "heading",
+      "text": "El suroeste: lagunas de agua plana"
+    },
+    {
+      "type": "spot",
+      "spot": "punta-trettu",
+      "text": "El agua plana más famosa de Cerdeña y la primera opción para un curso. Haces pie durante un buen trecho y hay escuelas en el propio spot. Los alumnos y quienes navegan por su cuenta tienen zonas separadas, así que pregunta cuál es la tuya y no entres en el canal de los barcos."
+    },
+    {
+      "type": "spot",
+      "spot": "sa-barra-sant-antioco",
+      "text": "La misma laguna desde la isla de Sant'Antioco. El agua es plana y llega más o menos a la cintura durante cientos de metros, ideal para los primeros intentos con la tabla y para el freestyle. El fondo tiene zonas de fango y cerca viven flamencos, así que quédate en la zona donde se navega."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-botte",
+      "text": "Una bahía ancha y poco profunda con más viento que sus vecinas: con Maestrale puede soplar 10 nudos por encima de la previsión. Entonces el viento viene en parte de tierra, y una cometa caída se va mar adentro. Con viento flojo sirve para aprender; con viento fuerte es para quien navega con soltura."
+    },
+    {
+      "type": "heading",
+      "text": "El sur y el sureste: olas y playas blancas"
+    },
+    {
+      "type": "spot",
+      "spot": "chia",
+      "text": "Calas con dunas y agua turquesa en el extremo sur. Es un sitio de olas, mejor con viento del sur o del suroeste. Cerca de la orilla las dunas vuelven el viento racheado, y entre las calas hay rocas. Cruza las dunas solo por los senderos señalizados."
+    },
+    {
+      "type": "spot",
+      "spot": "poetto-cagliari",
+      "text": "La larga playa urbana de Cagliari, perfecta si tienes unas horas antes del vuelo. Aquí solo se navega de octubre a abril. En verano es de los bañistas, y la zona de kite está en La Maddalena Spiaggia, en dirección a Pula. Con Maestrale el viento sopla de tierra."
+    },
+    {
+      "type": "spot",
+      "spot": "porto-giunco-villasimius",
+      "text": "Una playa blanca cerca de Villasimius, con una laguna de flamencos detrás. Funciona con vientos del este. En verano está abarrotada, así que ven entre octubre y mayo. Está en un área marina protegida: consulta las zonas antes de salir."
+    },
+    {
+      "type": "text",
+      "text": "Un poco más al norte está [Costa Rei](/spot/costa-rei), diez kilómetros de arena abierta. Funciona con los mismos vientos, pero las olas son más grandes y rompen en la misma orilla."
+    },
+    {
+      "type": "heading",
+      "text": "El norte: Porto Pollo y San Teodoro"
+    },
+    {
+      "type": "spot",
+      "spot": "porto-pollo",
+      "text": "Una bahía cerca de Palau donde las colinas y el estrecho entre Cerdeña y Córcega aceleran el viento del oeste. Una lengua de arena divide el agua: en temporada, el kite va al lado oeste y el windsurf al este. En julio y agosto está lleno; en mayo, junio y septiembre se está mucho mejor."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "porto-pollo"
+    },
+    {
+      "type": "spot",
+      "spot": "la-cinta-san-teodoro",
+      "text": "Cinco kilómetros de arena clara cerca de San Teodoro, con agua poco profunda y vistas a la isla de Tavolara. Funciona con vientos del este, justo cuando Porto Pollo no vale. Ve al extremo norte, más tranquilo, y en verano comprueba qué tramos están cerrados al kite."
+    },
+    {
+      "type": "text",
+      "text": "En la costa norte está también [Platamona](/spot/platamona), una playa de quince kilómetros cerca de Sassari. Recibe de frente cualquier viento del norte, así que cuenta con chop y olas."
+    },
+    {
+      "type": "heading",
+      "text": "El oeste: la península de Sinis"
+    },
+    {
+      "type": "spot",
+      "spot": "putzu-idu",
+      "text": "Una bahía ancha de arena blanca con chop y olas pequeñas. Recibe el mismo Maestrale que Capo Mannu, pero sobre arena. Aléjate de las rocas del extremo norte y de las corrientes junto al cabo."
+    },
+    {
+      "type": "spot",
+      "spot": "capo-mannu",
+      "text": "Uno de los mejores spots de olas del Mediterráneo, y solo para avanzados. Las olas rompen sobre un arrecife rocoso poco profundo, la corriente es fuerte y no hay rescate cerca. Si dudas de si es para ti, quédate en Putzu Idu."
+    },
+    {
+      "type": "text",
+      "text": "¿Estás aprendiendo o buscas algo más tranquilo? A media hora hacia el sur está [Torre Grande](/spot/torre-grande-oristano), cerca de Oristano, una playa en un golfo poco profundo al que no llegan las olas."
+    },
+    {
+      "type": "heading",
+      "text": "Comparativa"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Cuándo ir y qué llevar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**De abril a junio:** buen viento y espacio en las playas, aunque al principio el agua sigue fresca. Neopreno de 4/3 mm.",
+        "**Julio y agosto:** agua cálida, brisa por las tardes y la mayor afluencia. También es cuando las normas de playa son más estrictas.",
+        "**Septiembre y octubre:** el agua sigue cálida y ya no hay multitudes. Para muchos, la mejor época.",
+        "**De noviembre a marzo:** viento fuerte, olas grandes y playas vacías, para gente con experiencia. El agua está a unos 14 °C, así que lleva un neopreno grueso. La mayoría de las escuelas cierran.",
+        "**Cometas:** para unos 75 kg, una de 9 y otra de 12 m² son un buen comienzo, más una de 7 para el Maestrale fuerte. Calcúlalo en nuestra guía sobre [qué tamaño de cometa necesitas](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Cómo llegar y dónde alojarse"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sur:** vuela a Cagliari. Punta Trettu, Porto Botte y Chia están a entre una hora y hora y media en coche, más o menos. Para las lagunas, alójate cerca de Sant'Antioco o San Giovanni Suergiu.",
+        "**Norte:** vuela a Olbia. San Teodoro y Porto Pollo están a menos de una hora. Junto a Porto Pollo hay un camping a pie de agua.",
+        "**Oeste:** Oristano queda más o menos a medio camino entre los aeropuertos de Cagliari y Alghero.",
+        "**Coche:** lo necesitas para seguir el viento. De Cagliari a Porto Pollo se tarda unas cuatro horas, así que para una semana elige una parte de la isla."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Normas y seguridad"
+    },
+    {
+      "type": "text",
+      "text": "En temporada de baño, en muchas playas solo se puede salir desde los pasillos y zonas señalizados. Las normas las fijan la guardia costera local y los municipios, y cambian, así que pregunta en una escuela antes de entrar al agua."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Mantente lejos de los bañistas y, si hay pasillo, úsalo tanto al salir como al volver.",
+        "No entres en las lagunas que hay detrás de las playas: están protegidas y allí viven aves.",
+        "No te lleves arena, conchas ni piedras. En Cerdeña está prohibido y las multas son altas.",
+        "Con poca profundidad no saltes cerca de la orilla y cuidado con las quillas.",
+        "Guarda el número de la guardia costera italiana, **1530**, y el de emergencias, **112**."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "¿Dónde se puede aprender kitesurf en Cerdeña?",
+          "answer": "En [Punta Trettu](/spot/punta-trettu) o en [Sa Barra](/spot/sa-barra-sant-antioco), donde el agua es plana y poco profunda. En el norte hay escuelas en [Porto Pollo](/spot/porto-pollo), pero allí hay más viento y más gente."
+        },
+        {
+          "question": "¿Cuándo es la temporada de kitesurf en Cerdeña?",
+          "answer": "De abril a octubre. Mayo, junio y septiembre combinan buen viento y menos gente. En invierno sopla fuerte, pero es época para gente con experiencia."
+        },
+        {
+          "question": "¿Punta Trettu o Porto Pollo?",
+          "answer": "Punta Trettu si estás aprendiendo o quieres agua plana. Porto Pollo si ya navegas con soltura, te gusta el viento más fuerte y quieres bares y camping junto al spot."
+        },
+        {
+          "question": "¿Hace falta coche en Cerdeña?",
+          "answer": "No, si te alojas junto a un spot, por ejemplo en Porto Pollo. Para elegir playa según el viento, sí: hay pocos autobuses y no llegan a muchos de los spots."
+        },
+        {
+          "question": "¿Cerdeña o Sicilia?",
+          "answer": "Sicilia tiene [Lo Stagnone](/spot/lo-stagnone), una laguna plana enorme donde puedes pasar toda la semana sin moverte. Cerdeña es más variada: lagunas, olas y bahías para distintos vientos, aunque se conduce más."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "¿Buscas otros sitios? Mira [los mejores spots de kitesurf de Europa](/article/best-kitesurfing-spots-in-europe) o [cuándo y dónde hacer kitesurf](/article/when-and-where-to-kitesurf)."
+    }
+  ]
+}
