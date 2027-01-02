@@ -60,6 +60,7 @@ Both are rendered from the same hourly wind grid the map uses, aligned to whole 
 ## Guides
 - [The 10 best kitesurfing spots in Europe](https://varun.surf/llms/articles/best-kitesurfing-spots-in-europe.md)
 - [The best kitesurfing spots in Poland](https://varun.surf/llms/articles/best-kitesurfing-spots-in-poland.md)
+- [Kitesurfing inland: lakes in Poland](https://varun.surf/llms/articles/kitesurfing-on-lakes-in-poland.md)
 - [The best kitesurfing spots in Spain](https://varun.surf/llms/articles/best-kitesurfing-spots-in-spain.md)
 - [The best kitesurfing spots in Denmark](https://varun.surf/llms/articles/best-kitesurfing-spots-in-denmark.md)
 - [Kitesurfing on Alpine lakes: a road trip from Poland](https://varun.surf/llms/articles/kitesurfing-on-alpine-lakes.md)

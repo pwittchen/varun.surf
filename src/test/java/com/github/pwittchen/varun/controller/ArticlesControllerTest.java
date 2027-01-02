@@ -140,6 +140,12 @@ class ArticlesControllerTest {
     }
 
     @Test
+    void shouldPlaceTheSceneOfASpot() {
+        assertThat(body("/article/kitesurfing-on-lakes-in-poland"))
+                .contains("data-widget=\"spot-3d\" data-spots=\"1068590\"");
+    }
+
+    @Test
     void shouldServeTheSeasonsWithoutJavaScript() {
         String html = body("/pl/article/" + SEASONS);
         assertThat(html).contains("data-widget=\"season-map\" data-seasons=\"");

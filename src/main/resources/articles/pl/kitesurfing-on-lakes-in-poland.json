@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfing na śródlądziu: jeziora w Polsce",
+  "description": "Gdzie pływać na kajcie z dala od morza: Mietków, Turawa, Jezioro Nyskie, Jeziorsko, Zegrze, Tarnobrzeg i Mazury. Kierunki wiatru, zagrożenia, zasady i wiatr na żywo.",
+  "imageAlt": "Kitesurferzy na brzegu zbiornika w Mietkowie pod Wrocławiem, z latawcami nad wodą",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Spoty kitesurfingowe na śródlądziu w Polsce, które warto znać, to **Mietków** pod Wrocławiem, **Turawa** pod Opolem i **Jezioro Nyskie** na południu, **Jeziorsko** i **Zalew Zegrzyński** w centrum, **Jezioro Tarnobrzeskie** na południowym wschodzie oraz **Niegocin** i **Śniardwy** na Mazurach. Prawie wszystkie działają na wiatr z zachodu, a najlepiej wieje na nich wiosną i jesienią."
+    },
+    {
+      "type": "text",
+      "text": "To spoty dla osób, które pływają już samodzielnie. Wiatr jest szarpany, woda często głęboka, a miejsca do startu mało. W zamian możesz wyskoczyć na wodę po pracy, zamiast jechać pół dnia nad morze. Poniżej znajdziesz piętnaście miejsc podzielonych na regiony."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Czym jezioro różni się od morza" },
+    {
+      "type": "list",
+      "items": [
+        "**Szarpany wiatr:** drzewa, zabudowania i wzgórza robią podmuchy i dziury. Im dalej od brzegu, z którego wieje, tym równiejszy wiatr.",
+        "**Kierunek decyduje o wszystkim:** ten sam zbiornik może być świetny przy zachodzie i bezużyteczny przy wschodzie.",
+        "**Mało miejsca:** start bywa wąską łąką między drzewami. Rozłóż sprzęt, wystartuj i zwolnij miejsce innym.",
+        "**Zmienny poziom wody:** na zbiornikach zaporowych plaża potrafi zniknąć pod wodą albo zamienić się w szeroki pas mułu.",
+        "**Mało pomocy:** na wielu jeziorach nie ma ani szkoły, ani ratownika. Musisz umieć sam wrócić do brzegu."
+      ]
+    },
+    { "type": "heading", "text": "Dolny Śląsk i Opolszczyzna" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domowy spot Wrocławia. Zbiornik jest duży i otwarty, więc na wiatr z zachodu i południowego zachodu ma dobry rozbieg. Startuje się z trawy, ale strefa startu jest mała, a blisko brzegu rosną drzewa. W wietrzny weekend przyjedź wcześnie."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Północny brzeg Jeziora Turawskiego, czyli strona na wiatr z południa i południowego zachodu. Plaże są małe, a przez drzewa przy brzegu szarpie. Uważaj też na cień wiatru za molo."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "To samo jezioro, ale na wiatr z północy, północnego zachodu i zachodu. Brzeg jest tu otwarty i bez drzew, więc wieje równiej niż po drugiej stronie. Przed wyjazdem sprawdź poziom wody: przy pełnym zbiorniku plaża jest zalana i nie ma skąd wystartować."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Szeroko otwarte na zachód, z miejscem na rozłożenie latawca na trawie i piasku w okolicach Skorochowa. Po zrzucie wody linia brzegowa mocno się cofa i odsłania miękki muł. Kilka kilometrów dalej na zachód leży [Jezioro Otmuchowskie](/spot/jezioro-otmuchowskie), które działa na te same kierunki, więc w jeden dzień sprawdzisz oba."
+    },
+    { "type": "heading", "text": "Górny Śląsk i Beskidy" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Najbardziej znany spot na Śląsku, z dużą łąką i Beskidami w tle. Działa na południowy zachód. Zejście do wody jest wąskie, a na lewo od niego dno jest kamieniste. To zbiornik wody pitnej, na którym sporty wodne są ograniczone, dlatego przed wejściem na wodę zapoznaj się z zasadami obowiązującymi na spocie."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże ma jeden duży atut: leży tuż obok Gliwic, więc łatwo tu wyskoczyć na sesję po pracy. Najlepszy jest wiatr z północnego zachodu. Bywa porywisty, a przy brzegu rosną drzewa. Przed wejściem sprawdź komunikaty o jakości wody, bo w 2024 roku złota alga zabiła tu mnóstwo ryb."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Zalana kopalnia piasku w Dąbrowie Górniczej, długa na jakieś 5 km z północy na południe. Działa na północny zachód i północ. Są tu mocne szkwały, a wiatr czasami nagle siada, więc nie dobieraj latawca na styk. Uważaj też na płycizny, zwłaszcza na foilu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Mniejsze z dwóch opisanych tu jezior w Dąbrowie Górniczej, z ładną piaszczystą plażą. Wieje tu bardzo rzadko, a pływać można tylko przy wietrze z północy. Przy innych kierunkach nie ma po co przyjeżdżać. Latem uważaj na kąpiących się."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Spot między górami, który działa tylko przy czystym wietrze z południa. Dolina go zwęża i tworzy się efekt Venturiego, więc potrafi wiać o 8-10 węzłów mocniej, niż pokazuje prognoza. Weź mniejszy latawiec i licz się ze szkwałami. Gdy wieje z północnego zachodu lub południowego wschodu, sprawdź [Mucharz](/spot/mucharz) koło Wadowic."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Centrum i wschód" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Duży zbiornik na Warcie, między Łodzią a Poznaniem. Możesz wybierać między dwoma brzegami, Popowem i Zaspami, zależnie od kierunku. Południowa część to rezerwat ptaków, w którym sporty wodne są zakazane. Jego granicę wyznaczają żółte boje, nie wpływaj za nie."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Długi zalew na Pilicy, niedaleko Piotrkowa i Tomaszowa Mazowieckiego. Działa na zachód, północny zachód i północ, a najwięcej miejsc do startu jest koło Bronisławowa i Smardzewic. Brzegi są zalesione, więc wybierz taki, na który wiatr wieje od wody."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Domowy akwen Warszawy, pół godziny jazdy od miasta. Woda jest głęboka, a w letnie weekendy pełno tu żaglówek i motorówek. Przyjedź w dzień powszedni albo poza sezonem i trzymaj się z dala od kąpielisk i wejść do portów."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Zalana kopalnia siarki z długą, piaszczystą plażą i jedno z niewielu jezior, których regulamin wprost dopuszcza kitesurfing. Przy wietrze z zachodu i północnego zachodu startuje się zwykle z brzegu naprzeciwko plaży. Woda szybko robi się głęboka, a latem plaża należy do kąpiących się."
+    },
+    { "type": "heading", "text": "Mazury" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Duże, głębokie jezioro koło Giżycka z wygodnym wejściem w Wilkasach. Przy zachodnim wietrze robi się tu porządne zafalowanie. W lipcu i sierpniu jest pełno jachtów, więc lepiej przyjechać w maju, czerwcu albo we wrześniu."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Największe jezioro w Polsce, które przy mocnym zachodnim wietrze zachowuje się jak małe morze, z krótką i stromą falą. Startuje się zwykle w Nowych Gutach na wschodnim brzegu. Jest tu pusto i daleko do pomocy, więc nie pływaj sam i nie oddalaj się bardziej, niż jesteś w stanie dopłynąć bez latawca."
+    },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Gdzie jechać przy jakim wietrze" },
+    {
+      "type": "list",
+      "items": [
+        "**Zachód i południowy zachód:** Mietków, Jezioro Nyskie, Zalew Zegrzyński, Niegocin i Śniardwy.",
+        "**Północny zachód i północ:** Turawa Południe, Pogoria IV, Zalew Sulejowski, a przy północnym zachodzie także Dzierżno, Jeziorsko i Tarnobrzeg. Przy czystej północy także Pogoria III.",
+        "**Południe:** Międzybrodzie Bialskie i Turawa Północ.",
+        "**Południowy wschód:** Tarnobrzeg i [Mucharz](/spot/mucharz).",
+        "**Wschód:** najtrudniejszy kierunek na śródlądziu. Zwykle lepiej wtedy pojechać nad Zatokę Pucką, do [Pucka](/spot/puck) albo [Rewy](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na polskich jeziorach porównaj prognozę GFS z modelem ICM, który ma gęstszą siatkę i na Turawie jest przez miejscowych uważany za dokładniejszy. Na stronie spotu wybierzesz go z listy modeli. Patrz też na porywy: duża różnica między nimi a średnim wiatrem oznacza męczącą sesję. Więcej w poradniku [jak czytać prognozę wiatru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Kiedy jechać i co zabrać" },
+    {
+      "type": "list",
+      "items": [
+        "**Kwiecień i maj:** często wieje i jest pusto, ale woda jest zimna. Pianka 5/4 mm, buty, a w kwietniu także kaptur i rękawice.",
+        "**Od czerwca do sierpnia:** ciepła woda, słabszy wiatr i tłok na plażach. Przydaje się duży latawiec albo foil. Uważaj na burze i sinice.",
+        "**Wrzesień i październik:** znowu więcej wiatru, a kąpiących się już nie ma. To najlepszy czas na jeziora.",
+        "**Latawce:** 12 i 9 m² wystarczą na większość dni przy wadze około 75 kg. Przy szarpanym wietrze dobieraj rozmiar do porywów, nie do średniej.",
+        "**Bezpieczeństwo:** kask, kamizelka i nóż do linek. Zapisz numer ratunkowy nad wodą: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Zasady i bezpieczeństwo" },
+    {
+      "type": "text",
+      "text": "Nie ma jednego przepisu dla wszystkich jezior. O zasadach decydują gmina, administrator zbiornika albo rezerwat, a mogą się one zmieniać z sezonu na sezon. Przeczytaj tablice nad wodą i zapytaj miejscowych, którędy się wchodzi."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nie startuj na kąpielisku ani obok niego i nie pływaj przy wejściach do portów.",
+        "Omijaj trzciny i strefy ochrony ptaków, zwłaszcza wiosną, gdy trwają lęgi.",
+        "Sprawdź, czy w pobliżu startu nie ma linii energetycznych.",
+        "Przy burzowej prognozie zejdź z wody, zanim zobaczysz chmurę nad sobą. Szkwał przed burzą przychodzi w kilka minut.",
+        "Na Mazurach obserwuj maszty ostrzegawcze: wolne żółte błyski oznaczają, że masz uważać, a szybkie, że trzeba natychmiast zejść na brzeg."
+      ]
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie pływać na kajcie w Polsce poza morzem?",
+          "answer": "Na dużych, otwartych zbiornikach: w Mietkowie, na Turawie, Jeziorze Nyskim, Jeziorsku, Zalewie Zegrzyńskim i Jeziorze Tarnobrzeskim, a na Mazurach na Niegocinie i Śniardwach."
+        },
+        {
+          "question": "Czy można nauczyć się kitesurfingu na jeziorze?",
+          "answer": "To zły pomysł. Wiatr jest szarpany, woda często głęboka, a miejsca do startu mało, więc początkujący nie ma marginesu na błędy. Pierwsze lekcje weź nad Zatoką Pucką, na przykład w [Jastarni](/spot/jastarnia), i wróć na jeziora, gdy będziesz pływać samodzielnie."
+        },
+        {
+          "question": "Gdzie na kite'a najbliżej Warszawy?",
+          "answer": "Na [Zalew Zegrzyński](/spot/zalew-zegrzynski), około pół godziny jazdy na północ od miasta. Najlepiej działa przy wietrze z sektora zachodniego. Latem jest tam duży ruch łodzi, a woda jest głęboka, więc trzeba pływać pewnie."
+        },
+        {
+          "question": "Gdzie na kite'a koło Wrocławia?",
+          "answer": "Najbliżej jest [Mietków](/spot/mietkow), dobry na wiatr z zachodu i południowego zachodu. Gdy wieje z północy, lepsza będzie [Turawa Południe](/spot/turawa-poludnie) pod Opolem."
+        },
+        {
+          "question": "Czy kitesurfing na jeziorach w Polsce jest legalny?",
+          "answer": "Na wielu tak, ale zasady są osobne dla każdego jeziora. Regulamin Jeziora Tarnobrzeskiego wprost go dopuszcza, a w rezerwacie na południu Jeziorska sporty wodne są zakazane. Ograniczenia mają też zbiorniki wody pitnej, takie jak Goczałkowice. Przed wyjazdem sprawdź regulamin u administratora."
+        },
+        {
+          "question": "Kiedy najlepiej wieje na śródlądziu?",
+          "answer": "Wiosną i jesienią, gdy przez Polskę przechodzą fronty: w kwietniu, maju, wrześniu i październiku. Latem wieje słabiej, a silny wiatr przynoszą często burze, na których się nie pływa."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Masz wolny weekend i dobrą prognozę na północy? Zobacz też [najlepsze spoty kitesurfingowe w Polsce](/article/best-kitesurfing-spots-in-poland), z Półwyspem Helskim i otwartym Bałtykiem."
+    }
+  ]
+}

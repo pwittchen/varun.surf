@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfing ve vnitrozemí: jezera v Polsku",
+  "description": "Kam na kite v Polsku mimo moře: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg a Mazury. Směry větru, nebezpečí, pravidla a vítr živě.",
+  "imageAlt": "Kiteři na břehu přehrady Mietków u Vratislavi, nad vodou létají kity",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Vnitrozemské kitespoty v Polsku, které stojí za to znát, jsou **Mietków** u Vratislavi, **Turawa** u Opolí a **Nyské jezero** na jihu, **Jeziorsko** a **Zegrzyňská přehrada** ve středu země, **Tarnobrzežské jezero** na jihovýchodě a **Niegocin** a **Śniardwy** na Mazurách. Skoro všechny fungují na západní vítr a nejlépe tu fouká na jaře a na podzim."
+    },
+    {
+      "type": "text",
+      "text": "Jsou to spoty pro ty, kdo už jezdí samostatně. Vítr je nárazový, voda často hluboká a na start je málo místa. Zato se dostaneš na vodu po práci a nemusíš jet půl dne k moři. Níže najdeš patnáct míst rozdělených podle regionů."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Čím se jezero liší od moře" },
+    {
+      "type": "list",
+      "items": [
+        "**Nárazový vítr:** stromy, budovy a kopce dělají poryvy a díry. Čím dál jsi od návětrného břehu, tím je vítr stabilnější.",
+        "**O všem rozhoduje směr:** stejná přehrada může být na západní vítr skvělá a na východní k ničemu.",
+        "**Málo místa:** startuje se třeba z úzké louky mezi stromy. Nachystej se, odstartuj a uvolni místo ostatním.",
+        "**Kolísající hladina:** na přehradách může pláž zmizet pod vodou, nebo se změnit v široký pás bahna.",
+        "**Málo pomoci:** na mnoha jezerech není škola ani plavčík. Musíš se umět dostat na břeh sám."
+      ]
+    },
+    { "type": "heading", "text": "Dolní Slezsko a Opolsko" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domácí spot Vratislavi. Přehrada je velká a otevřená, takže západní nebo jihozápadní vítr má nad vodou dost místa na rozběh. Startuje se z trávy, prostor je ale malý a kousek od břehu rostou stromy. O větrném víkendu přijeď brzy."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Severní břeh jezera Turawa, tedy strana na jižní a jihozápadní vítr. Pláže jsou malé a kvůli stromům je vítr u břehu nárazový. Pozor i na závětří za molem."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Stejné jezero, ale na vítr ze severu, severozápadu a západu. Břeh je tu otevřený a bez stromů, takže fouká stabilněji než na druhé straně. Před cestou zkontroluj hladinu: když je přehrada plná, pláž je zatopená a není kde startovat."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Je široce otevřené na západ a kolem Skorochówa je dost místa, kde rozložit kite na trávě i písku. Když přehrada upustí vodu, břeh se posune daleko a odkryje měkké bahno. O pár kilometrů dál na západ leží [Otmuchovské jezero](/spot/jezioro-otmuchowskie), které funguje na stejné směry, takže můžeš za den zkusit obě."
+    },
+    { "type": "heading", "text": "Horní Slezsko a Beskydy" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Nejznámější spot ve Slezsku s velkou loukou a Beskydami v pozadí. Funguje na jihozápadní vítr. Vstup do vody je úzký a vlevo od něj je kamenité dno. Je to vodárenská nádrž, kde jsou vodní sporty omezené, takže se předem seznam s pravidly, která na spotu platí."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże má jednu velkou výhodu: leží hned vedle Gliwic, takže je snadné vyrazit sem na vodu po práci. Nejlepší je severozápadní vítr. Bývá nárazový a u břehu rostou stromy. Než půjdeš do vody, zkontroluj hlášení o její kvalitě, protože v roce 2024 tu zlatá řasa zabila spoustu ryb."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Zatopená pískovna v Dąbrowě Górniczej, od severu k jihu dlouhá asi 5 km. Funguje na severozápadní a severní vítr. Jsou tu silné poryvy a vítr občas náhle padne, takže nevybírej kite na doraz. Pozor také na mělčiny, hlavně na foilu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Menší ze dvou zde popsaných jezer v Dąbrowě Górniczej, s pěknou písečnou pláží. Fouká tu velmi zřídka a jezdit se dá jen na severní vítr. Při jiných směrech nemá cenu sem jezdit. V létě pozor na koupající se."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Spot mezi horami, který funguje jen na čistě jižní vítr. Údolí vítr zužuje a vzniká Venturiho efekt, takže může foukat o 8 až 10 uzlů víc, než ukazuje předpověď. Vezmi si menší kite a počítej s prudkými poryvy. Když fouká ze severozápadu nebo jihovýchodu, podívej se na [Mucharz](/spot/mucharz) u Wadowic."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Střední a východní Polsko" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Velká přehrada na řece Wartě mezi Lodží a Poznaní. Podle směru větru si můžeš vybrat ze dvou břehů, Popów a Zaspy. Jižní část je ptačí rezervace, kde jsou vodní sporty zakázané. Hranici označují žluté bóje, tak za ně nejezdi."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Dlouhá přehrada na řece Pilici, nedaleko měst Piotrków a Tomaszów Mazowiecki. Funguje na západní, severozápadní a severní vítr a většina míst na start je kolem obcí Bronisławów a Smardzewice. Břehy jsou zalesněné, takže si vyber takový, kde fouká od vody."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Domácí voda Varšavy, půl hodiny jízdy od města. Je hluboká a o letních víkendech plná plachetnic a motorových člunů. Přijeď ve všední den nebo mimo sezónu a drž se dál od koupališť a vjezdů do přístavů."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Zatopený sirný důl s dlouhou písečnou pláží a jedno z mála jezer, jejichž řád kitesurfing výslovně povoluje. Na západní nebo severozápadní vítr se obvykle startuje z břehu naproti pláži. Voda je rychle hluboká a v létě pláž patří plavcům."
+    },
+    { "type": "heading", "text": "Mazury" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Velké hluboké jezero u Giżycka se snadným vstupem do vody ve Wilkasech. Západní vítr tu udělá pořádný chop. V červenci a srpnu je plné jachet, takže je lepší přijet v květnu, červnu nebo září."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Největší jezero v Polsku, které se při silném západním větru chová jako malé moře s krátkými strmými vlnami. Obvykle se startuje v Nowych Gutech na východním břehu. Je tu prázdno a pomoc je daleko, takže nejezdi sám a nikdy ne dál, než odkud bys doplaval zpátky bez kitu."
+    },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kam jet na jaký vítr" },
+    {
+      "type": "list",
+      "items": [
+        "**Západ a jihozápad:** Mietków, Nyské jezero, Zegrzyňská přehrada, Niegocin a Śniardwy.",
+        "**Severozápad a sever:** Turawa Południe, Pogoria IV, Sulejovská přehrada a na severozápadní vítr i Dzierżno, Jeziorsko a Tarnobrzeg. Na čistě severní vítr také Pogoria III.",
+        "**Jih:** Międzybrodzie Bialskie a Turawa Północ.",
+        "**Jihovýchod:** Tarnobrzeg a [Mucharz](/spot/mucharz).",
+        "**Východ:** ve vnitrozemí nejtěžší směr. Většinou je lepší vyrazit k Puckému zálivu, do [Pucku](/spot/puck) nebo do [Rewy](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na polských jezerech porovnej předpověď GFS s modelem ICM, který má jemnější síť a místní na Turawě ho považují za přesnější. Vybereš ho v seznamu modelů na stránce spotu. Sleduj i nárazy: když se hodně liší od průměrného větru, čeká tě únavné ježdění. Víc najdeš v našem návodu, [jak číst předpověď větru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Kdy přijet a co si vzít" },
+    {
+      "type": "list",
+      "items": [
+        "**Duben a květen:** často fouká a je prázdno, voda je ale studená. Neopren 5/4 mm a boty, v dubnu i kukla a rukavice.",
+        "**Červen až srpen:** teplá voda, slabší vítr a plné pláže. Hodí se velký kite nebo foil. Pozor na bouřky a sinice.",
+        "**Září a říjen:** zase víc fouká a plavci jsou pryč. Pro jezera je to nejlepší období.",
+        "**Kity:** na většinu dní stačí 12 a 9 m², pokud vážíš kolem 75 kg. V nárazovém větru vybírej velikost podle nárazů, ne podle průměru.",
+        "**Bezpečnost:** helma, nárazová vesta a nůž na šňůry. Ulož si číslo polské vodní záchranné služby: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Pravidla a bezpečnost" },
+    {
+      "type": "text",
+      "text": "Jedno pravidlo pro všechna jezera neexistuje. Rozhoduje obec, provozovatel přehrady nebo přírodní rezervace a pravidla se můžou každou sezónu změnit. Přečti si cedule u vody a zeptej se místních, kudy jít do vody."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nestartuj na koupališti ani hned vedle něj a nejezdi u vjezdů do přístavů.",
+        "Drž se dál od rákosí a ptačích ochranných pásem, hlavně na jaře, kdy ptáci hnízdí.",
+        "Zkontroluj, že poblíž místa startu nevede elektrické vedení.",
+        "Když hlásí bouřky, jdi z vody dřív, než budeš mít mrak nad hlavou. Prudký vítr před bouřkou dorazí během pár minut.",
+        "Na Mazurách sleduj výstražné stožáry: pomalé žluté blikání znamená pozor, rychlé znamená okamžitě na břeh."
+      ]
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se dá v Polsku jezdit na kitu mimo moře?",
+          "answer": "Na velkých otevřených přehradách a jezerech: Mietków, Turawa, Nyské jezero, Jeziorsko, Zegrzyňská přehrada a Tarnobrzežské jezero, na Mazurách pak Niegocin a Śniardwy."
+        },
+        {
+          "question": "Dá se kitesurfing učit na jezeře?",
+          "answer": "Je to špatný nápad. Vítr je nárazový, voda často hluboká a na start je málo místa, takže začátečník nemá žádný prostor pro chyby. První lekce si vezmi u Puckého zálivu, třeba v [Jastarnii](/spot/jastarnia), a na jezera se vrať, až budeš jezdit samostatně."
+        },
+        {
+          "question": "Kde je nejbližší kitespot od Varšavy?",
+          "answer": "Je to [Zegrzyňská přehrada](/spot/zalew-zegrzynski), asi půl hodiny jízdy na sever od města. Nejlépe funguje na vítr ze západního sektoru. V létě je tu hodně lodí a voda je hluboká, takže musíš jezdit s jistotou."
+        },
+        {
+          "question": "Kde se dá jezdit na kitu u Vratislavi?",
+          "answer": "Nejblíž je [Mietków](/spot/mietkow), dobrý na západní nebo jihozápadní vítr. Když fouká ze severu, je lepší volba [Turawa Południe](/spot/turawa-poludnie) u Opolí."
+        },
+        {
+          "question": "Je kitesurfing na jezerech v Polsku povolený?",
+          "answer": "Na mnoha ano, každé jezero má ale vlastní pravidla. Řád Tarnobrzežského jezera ho výslovně povoluje, zatímco v rezervaci na jihu Jeziorska jsou vodní sporty zakázané. Omezení platí i na vodárenských nádržích, jako jsou Goczałkowice. Před cestou si pravidla ověř u provozovatele."
+        },
+        {
+          "question": "Kdy v polském vnitrozemí nejvíc fouká?",
+          "answer": "Na jaře a na podzim, kdy přes zemi přecházejí fronty: v dubnu, květnu, září a říjnu. V létě je vítr slabší a silný často přichází s bouřkami, a to není čas na ježdění."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Máš volný víkend a na severu dobrou předpověď? Podívej se i na [nejlepší kitespoty v Polsku](/article/best-kitesurfing-spots-in-poland), kde najdeš poloostrov Hel a otevřený Balt."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfing na kopnu: jezera u Poljskoj",
+  "description": "Gdje kitati u Poljskoj daleko od mora: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg i Mazurija. Smjerovi vjetra, opasnosti, pravila i vjetar uživo.",
+  "imageAlt": "Kiteri na obali jezera Mietków kod Wrocława, s kiteovima iznad vode",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kitesurfing spotovi u unutrašnjosti Poljske koje vrijedi znati su **Mietków** kod Wrocława, **Turawa** kod Opola i **jezero Nysa** na jugu, **Jeziorsko** i **jezero Zegrze** u središnjem dijelu, **jezero Tarnobrzeg** na jugoistoku te **Niegocin** i **Śniardwy** u Mazuriji. Gotovo svi rade na zapadnjak, a najbolji vjetar dolazi u proljeće i jesen."
+    },
+    {
+      "type": "text",
+      "text": "Ovo su spotovi za one koji već voze samostalno. Vjetar je mahovit, voda često duboka, a mjesta za start malo. Zauzvrat možeš na vodu poslije posla, umjesto da pola dana voziš do mora. U nastavku je petnaest mjesta, poredanih po regijama."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Po čemu se jezero razlikuje od mora" },
+    {
+      "type": "list",
+      "items": [
+        "**Mahovit vjetar:** drveće, zgrade i brda stvaraju udare i rupe. Što si dalje od obale s koje puše, vjetar je ravnomjerniji.",
+        "**Smjer odlučuje o svemu:** isto jezero može biti odlično po zapadnjaku, a beskorisno po istočnom vjetru.",
+        "**Malo mjesta:** start je ponekad uska livada između drveća. Pripremi opremu, startaj i oslobodi mjesto drugima.",
+        "**Promjenjiv vodostaj:** na akumulacijskim jezerima plaža može nestati pod vodom ili se pretvoriti u širok pojas blata.",
+        "**Malo pomoći:** na mnogim jezerima nema ni škole ni spasioca. Moraš se znati sam vratiti na obalu."
+      ]
+    },
+    { "type": "heading", "text": "Donja Šlezija i okolica Opola" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Domaći spot Wrocława. Jezero je veliko i otvoreno, pa zapadni ili jugozapadni vjetar ima dovoljno prostora da se razvije nad vodom. Starta se s trave, ali prostor je malen, a drveće je blizu obale. Za vjetrovitog vikenda dođi rano."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Sjeverna obala jezera Turawa, strana za južni ili jugozapadni vjetar. Plaže su male, a zbog drveća je vjetar uz obalu mahovit. Pripazi i na zavjetrinu iza mola."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Isto jezero, ali za vjetar sa sjevera, sjeverozapada i zapada. Obala je ovdje otvorena i bez drveća, pa je vjetar ravnomjerniji nego na drugoj strani. Prije polaska provjeri vodostaj: kad je jezero puno, plaža je poplavljena i nema se gdje startati."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Širom otvoreno prema zapadu, s mjestom za slaganje kitea na travi i pijesku oko mjesta Skorochów. Kad se s brane ispusti voda, obala se povuče daleko i otkrije mekano blato. Nekoliko kilometara zapadnije je [jezero Otmuchów](/spot/jezioro-otmuchowskie), koje radi na iste smjerove, pa u jednom danu možeš provjeriti oba."
+    },
+    { "type": "heading", "text": "Gornja Šlezija i Beskidi" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Najpoznatiji spot u Šleziji, s velikom livadom i Beskidima u pozadini. Radi na jugozapadnjak. Ulaz u vodu je uzak, a dno lijevo od njega kamenito. Ovo je akumulacija pitke vode na kojoj su vodeni sportovi ograničeni, pa se prije izlaska na vodu upoznaj s pravilima koja vrijede na spotu."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże ima jednu veliku prednost: nalazi se odmah uz grad Gliwice, pa je lako doći na vodu nakon posla. Najbolji je sjeverozapadni vjetar. Zna biti mahovit, a uz obalu raste drveće. Prije ulaska provjeri obavijesti o kvaliteti vode, jer je 2024. zlatna alga ovdje ubila jako puno ribe."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Potopljeni kop pijeska u gradu Dąbrowa Górnicza, dug oko 5 km od sjevera do juga. Radi po sjeverozapadnom i sjevernom vjetru. Ima jakih udara, a vjetar ponekad naglo padne, pa ne biraj kite na granici. Pazi i na plićake, pogotovo na foilu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Manje od dva ovdje opisana jezera u gradu Dąbrowa Górnicza, s lijepom pješčanom plažom. Ovdje puše vrlo rijetko, a voziti se može samo po sjevernom vjetru. Po drugim smjerovima nema smisla dolaziti. Ljeti pazi na kupače."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Spot među planinama koji radi samo po čistom južnom vjetru. Dolina sužava vjetar i stvara Venturijev efekt, pa može puhati 8 do 10 čvorova jače nego što pokazuje prognoza. Uzmi manji kite i računaj na jake udare. Kad puše sa sjeverozapada ili jugoistoka, provjeri [Mucharz](/spot/mucharz) kod Wadowica."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Središnja i istočna Poljska" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Veliko akumulacijsko jezero na rijeci Warti, između Łódźa i Poznańa. Ovisno o smjeru, možeš birati između dvije obale, Popów i Zaspy. Južni dio je rezervat za ptice u kojem su vodeni sportovi zabranjeni. Granicu označavaju žute plutače, pa ne vozi iza njih."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Dugačko akumulacijsko jezero na rijeci Pilici, nedaleko od gradova Piotrków i Tomaszów Mazowiecki. Radi na zapadni, sjeverozapadni i sjeverni vjetar, a većina mjesta za start je oko mjesta Bronisławów i Smardzewice. Obale su šumovite, pa odaberi onu na koju vjetar dolazi s vode."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Domaća voda Varšave, pola sata vožnje od grada. Jezero je duboko, a ljetnim vikendima puno jedrilica i motornih čamaca. Dođi radnim danom ili izvan sezone i drži se podalje od kupališta i ulaza u luke."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Potopljeni rudnik sumpora s dugom pješčanom plažom i jedno od rijetkih jezera čija pravila izričito dopuštaju kitesurfing. Po zapadnom ili sjeverozapadnom vjetru obično se starta s obale nasuprot plaži. Voda brzo postaje duboka, a ljeti plaža pripada kupačima."
+    },
+    { "type": "heading", "text": "Mazurija" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Veliko, duboko jezero kod grada Giżycko, s lakim ulazom u mjestu Wilkasy. Zapadnjak ovdje digne pravi chop. U srpnju i kolovozu puno je jahti, pa je bolje doći u svibnju, lipnju ili rujnu."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Najveće jezero u Poljskoj, koje se po jakom zapadnjaku ponaša kao malo more, s kratkim, strmim valovima. Obično se starta u mjestu Nowe Guty na istočnoj obali. Ovdje je pusto i pomoć je daleko, pa ne vozi sam i ne idi dalje nego što bi mogao doplivati natrag bez kitea."
+    },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kamo po kojem vjetru" },
+    {
+      "type": "list",
+      "items": [
+        "**Zapad i jugozapad:** Mietków, jezero Nysa, jezero Zegrze, Niegocin i Śniardwy.",
+        "**Sjeverozapad i sjever:** Turawa Południe, Pogoria IV, jezero Sulejów, a po sjeverozapadnom vjetru i Dzierżno, Jeziorsko i Tarnobrzeg. Po čistom sjevernom vjetru i Pogoria III.",
+        "**Jug:** Międzybrodzie Bialskie i Turawa Północ.",
+        "**Jugoistok:** Tarnobrzeg i [Mucharz](/spot/mucharz).",
+        "**Istok:** najteži smjer na kopnu. Tada je obično bolje otići na Pucki zaljev, u [Puck](/spot/puck) ili [Rewu](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Na poljskim jezerima usporedi prognozu GFS s modelom ICM, koji ima gušću mrežu i koji lokalci na Turawi smatraju točnijim. Možeš ga odabrati na popisu modela na stranici spota. Gledaj i udare: velika razlika između njih i prosječnog vjetra znači naporan izlazak na vodu. Više piše u našem vodiču [kako čitati prognozu vjetra](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Kada doći i što ponijeti" },
+    {
+      "type": "list",
+      "items": [
+        "**Travanj i svibanj:** često vjetrovito i prazno, ali voda je hladna. Odijelo 5/4 mm i čizmice, a u travnju i kapuljača i rukavice.",
+        "**Od lipnja do kolovoza:** topla voda, slabiji vjetar i pune plaže. Dobro dođe velik kite ili foil. Pazi na grmljavinska nevremena i modrozelene alge.",
+        "**Rujan i listopad:** vjetra je opet više, a kupača više nema. Ovo je najbolje doba za jezera.",
+        "**Kiteovi:** 12 i 9 m² dovoljni su za većinu dana ako imaš oko 75 kg. Po mahovitom vjetru biraj veličinu prema udarima, a ne prema prosjeku.",
+        "**Sigurnost:** kaciga, zaštitni prsluk i nož za konopce. Spremi broj poljske službe spašavanja na vodi: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Pravila i sigurnost" },
+    {
+      "type": "text",
+      "text": "Ne postoji jedno pravilo za sva jezera. Odlučuje općina, upravitelj jezera ili prirodni rezervat, a pravila se mogu mijenjati od sezone do sezone. Pročitaj znakove uz vodu i pitaj lokalce gdje se ulazi."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ne startaj na kupalištu ni odmah pokraj njega i ne vozi blizu ulaza u luke.",
+        "Drži se podalje od trske i zona zaštite ptica, pogotovo u proljeće, kad se ptice gnijezde.",
+        "Provjeri da blizu mjesta za start nema dalekovoda.",
+        "Kad je u prognozi grmljavinsko nevrijeme, izađi iz vode prije nego što oblak dođe iznad tebe. Jaki udari ispred nevremena stižu za nekoliko minuta.",
+        "U Mazuriji prati stupove za upozorenje: sporo žuto bljeskanje znači oprez, a brzo znači da odmah ideš na obalu."
+      ]
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje se u Poljskoj može kitati daleko od mora?",
+          "answer": "Na velikim, otvorenim jezerima: Mietków, Turawa, jezero Nysa, Jeziorsko, jezero Zegrze i jezero Tarnobrzeg, a u Mazuriji na jezerima Niegocin i Śniardwy."
+        },
+        {
+          "question": "Može li se kitesurfing učiti na jezeru?",
+          "answer": "To je loša ideja. Vjetar je mahovit, voda često duboka, a mjesta za start malo, pa početnik nema prostora za pogreške. Prve satove uzmi na Puckom zaljevu, na primjer u [Jastarnii](/spot/jastarnia), i vrati se na jezera kad budeš voziti samostalno."
+        },
+        {
+          "question": "Koji je kitesurfing spot najbliži Varšavi?",
+          "answer": "To je [jezero Zegrze](/spot/zalew-zegrzynski), oko pola sata vožnje sjeverno od grada. Najbolje radi na vjetar iz zapadnog sektora. Ljeti je puno brodova, a voda je duboka, pa moraš voziti sigurno."
+        },
+        {
+          "question": "Gdje se može kitati blizu Wrocława?",
+          "answer": "Najbliži je spot [Mietków](/spot/mietkow), dobar po zapadnom ili jugozapadnom vjetru. Kad puše sa sjevera, bolji je izbor [Turawa Południe](/spot/turawa-poludnie) kod Opola."
+        },
+        {
+          "question": "Je li kitesurfing na jezerima u Poljskoj dopušten?",
+          "answer": "Na mnogima jest, ali svako jezero ima svoja pravila. Pravila jezera Tarnobrzeg izričito ga dopuštaju, dok su u rezervatu na jugu jezera Jeziorsko vodeni sportovi zabranjeni. Ograničenja postoje i na akumulacijama pitke vode kao što je Goczałkowice. Prije polaska provjeri pravila kod upravitelja."
+        },
+        {
+          "question": "Kada u unutrašnjosti Poljske najviše puše?",
+          "answer": "U proljeće i jesen, kad preko zemlje prolaze fronte: u travnju, svibnju, rujnu i listopadu. Ljetni vjetar je slabiji, a jak često dolazi s grmljavinskim nevremenom, kad nije vrijeme za vožnju."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Imaš slobodan vikend i dobru prognozu na sjeveru? Pogledaj i [najbolje kitesurfing spotove u Poljskoj](/article/best-kitesurfing-spots-in-poland), s poluotokom Hel i otvorenim Baltikom."
+    }
+  ]
+}

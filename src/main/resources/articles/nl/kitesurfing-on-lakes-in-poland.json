@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfen in het binnenland: meren in Polen",
+  "description": "Waar kun je kitesurfen in Polen, ver van zee? Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg en Mazurië, met windrichtingen, gevaren, regels en livewind.",
+  "imageAlt": "Kitesurfers op de oever van het stuwmeer van Mietków bij Wrocław, met kites boven het water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kitesurfspots in het Poolse binnenland die je moet kennen zijn **Mietków** bij Wrocław, **Turawa** bij Opole en het **Nysameer** in het zuiden, **Jeziorsko** en het **stuwmeer van Zegrze** in het midden, het **meer van Tarnobrzeg** in het zuidoosten, en **Niegocin** en **Śniardwy** in Mazurië. Ze werken bijna allemaal met westenwind, en de beste wind komt in de lente en de herfst."
+    },
+    {
+      "type": "text",
+      "text": "Dit zijn spots voor kiters die al zelfstandig varen. De wind is vlagerig, het water is vaak diep en er is weinig ruimte om te launchen. Daar staat tegenover dat je na je werk het water op kunt, in plaats van een halve dag naar zee te rijden. Hieronder vind je vijftien plekken, ingedeeld per regio."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Waarin een meer verschilt van de zee" },
+    {
+      "type": "list",
+      "items": [
+        "**Vlagerige wind:** bomen, gebouwen en heuvels zorgen voor vlagen en windgaten. Hoe verder je van de loefoever bent, hoe constanter het wordt.",
+        "**De richting bepaalt alles:** hetzelfde stuwmeer kan geweldig zijn bij westenwind en onbruikbaar bij oostenwind.",
+        "**Weinig ruimte:** de launchplek is soms niet meer dan een smal weitje tussen de bomen. Tuig op, launch en maak plaats voor anderen.",
+        "**Wisselende waterstand:** op stuwmeren kan het strand onder water verdwijnen of veranderen in een brede strook modder.",
+        "**Weinig hulp:** bij veel meren is er geen school en geen strandwacht. Je moet zelf terug naar de kant kunnen komen."
+      ]
+    },
+    { "type": "heading", "text": "Neder-Silezië en de regio Opole" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "De thuisspot van Wrocław. Het stuwmeer is groot en open, dus westen- en zuidwestenwind hebben een flinke aanloop over het water. Je launcht vanaf het gras, maar de launchplek is klein en er staan bomen dicht bij de kant. Kom op een winderig weekend vroeg."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "De noordoever van het meer van Turawa, de kant voor zuiden- en zuidwestenwind. De strandjes zijn klein en door de bomen is de wind dicht bij de kant vlagerig. Let ook op de windschaduw achter de pier."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Hetzelfde meer, maar dan voor wind uit het noorden, noordwesten en westen. De oever is hier open en zonder bomen, dus de wind is constanter dan aan de overkant. Check de waterstand voordat je gaat: als het stuwmeer vol is, staat het strand onder water en kun je nergens launchen."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Helemaal open naar het westen, met ruimte om je kite uit te leggen op gras en zand rond Skorochów. Als er water uit het stuwmeer wordt afgelaten, trekt de waterlijn zich ver terug en komt er zachte modder bloot te liggen. Een paar kilometer verder naar het westen ligt het [meer van Otmuchów](/spot/jezioro-otmuchowskie), dat bij dezelfde richtingen werkt, dus je kunt ze allebei op één dag bekijken."
+    },
+    { "type": "heading", "text": "Opper-Silezië en de Beskiden" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "De bekendste spot van Silezië, met een grote weide en de Beskiden op de achtergrond. Werkt met zuidwestenwind. De instap is smal en links ervan is de bodem rotsig. Dit is een drinkwaterreservoir waar watersport beperkt is toegestaan, dus lees je in over de regels op de spot voordat je het water op gaat."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże heeft één groot voordeel: het ligt vlak bij Gliwice, dus je bent er zo voor een sessie na het werk. Noordwestenwind is het best. Die kan vlagerig zijn en er staan bomen langs de oever. Bekijk vooraf de berichten over de waterkwaliteit, want in 2024 doodde de goudalg hier heel veel vissen."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Een ondergelopen zandgroeve in Dąbrowa Górnicza, van noord naar zuid ongeveer 5 km lang. Werkt bij noordwesten- en noordenwind. Er zijn harde windvlagen en soms valt de wind plotseling weg, dus kies je kite niet te krap. Pas ook op voor ondieptes, zeker op een foil."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Het kleinste van de twee meren in Dąbrowa Górnicza die we hier beschrijven, met een mooi zandstrand. Het waait hier heel zelden en je kunt alleen varen bij noordenwind. Bij andere richtingen heeft komen geen zin. Let in de zomer op zwemmers."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Een spot tussen de bergen die alleen werkt bij zuivere zuidenwind. Het dal perst de wind samen en zorgt voor een venturi-effect, dus het kan 8 tot 10 knopen harder waaien dan de voorspelling aangeeft. Neem een kleinere kite en reken op harde windstoten. Waait het uit het noordwesten of zuidoosten, kijk dan bij [Mucharz](/spot/mucharz) in de buurt van Wadowice."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Midden- en Oost-Polen" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Een groot stuwmeer in de rivier de Warta, tussen Łódź en Poznań. Afhankelijk van de windrichting kies je uit twee oevers, Popów en Zaspy. Het zuidelijke deel is een vogelreservaat waar watersport verboden is. Gele boeien geven de grens aan, dus vaar daar niet voorbij."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Een langgerekt stuwmeer in de rivier de Pilica, niet ver van Piotrków en Tomaszów Mazowiecki. Het werkt met westen-, noordwesten- en noordenwind, en de meeste launchplekken liggen rond Bronisławów en Smardzewice. De oevers zijn bebost, dus kies er een waar de wind vanaf het water komt."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Het thuiswater van Warschau, een half uur rijden van de stad. Het is diep en in zomerse weekenden ligt het vol zeilboten en motorboten. Kom doordeweeks of buiten het seizoen, en blijf uit de buurt van zwemplekken en haveningangen."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Een ondergelopen zwavelmijn met een lang zandstrand, en een van de weinige meren waar de regels kitesurfen uitdrukkelijk toestaan. Bij westen- of noordwestenwind wordt er meestal gelauncht vanaf de oever tegenover het strand. Het water wordt snel diep, en in de zomer is het strand voor de zwemmers."
+    },
+    { "type": "heading", "text": "Mazurië" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Een groot, diep meer bij Giżycko met een makkelijke instap in Wilkasy. Westenwind bouwt hier stevige chop op. In juli en augustus ligt het vol zeiljachten, dus je kunt beter in mei, juni of september komen."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Het grootste meer van Polen, dat zich bij harde westenwind gedraagt als een kleine zee, met korte, steile golven. De gebruikelijke launchplek is Nowe Guty op de oostoever. Het is hier verlaten en hulp is ver weg, dus vaar niet alleen en ga niet verder uit de kant dan je zonder kite terug kunt zwemmen."
+    },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Waarheen bij welke wind" },
+    {
+      "type": "list",
+      "items": [
+        "**West en zuidwest:** Mietków, het Nysameer, het stuwmeer van Zegrze, Niegocin en Śniardwy.",
+        "**Noordwest en noord:** Turawa Południe, Pogoria IV, het stuwmeer van Sulejów, en bij noordwest ook Dzierżno, Jeziorsko en Tarnobrzeg. Bij zuivere noordenwind ook Pogoria III.",
+        "**Zuid:** Międzybrodzie Bialskie en Turawa Północ.",
+        "**Zuidoost:** Tarnobrzeg en [Mucharz](/spot/mucharz).",
+        "**Oost:** de lastigste richting in het binnenland. Meestal kun je dan beter naar de Baai van Puck rijden, naar [Puck](/spot/puck) of [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Vergelijk op Poolse meren de GFS-voorspelling met het ICM-model. Dat heeft een fijner raster en is volgens de locals in Turawa nauwkeuriger. Je kiest het in de lijst met modellen op de pagina van een spot. Kijk ook naar de vlagen: een groot verschil met de gemiddelde wind betekent een vermoeiende sessie. Lees meer in onze gids over [hoe je een windvoorspelling leest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Wanneer ga je en wat neem je mee" },
+    {
+      "type": "list",
+      "items": [
+        "**April en mei:** vaak winderig en rustig, maar het water is koud. Een 5/4 mm wetsuit en schoentjes, in april ook een cap en handschoenen.",
+        "**Juni tot en met augustus:** warm water, lichtere wind en drukke stranden. Een grote kite of een foil helpt. Pas op voor onweer en blauwalg.",
+        "**September en oktober:** weer meer wind, en de zwemmers zijn weg. Dit is de beste tijd voor de meren.",
+        "**Kites:** met 12 en 9 m² kom je de meeste dagen uit als je rond de 75 kg weegt. Kies bij vlagerige wind de maat op de vlagen, niet op het gemiddelde.",
+        "**Veiligheid:** een helm, een impactvest en een lijnenmes. Zet het nummer van de Poolse waterredding in je telefoon: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Regels en veiligheid" },
+    {
+      "type": "text",
+      "text": "Er is niet één regel voor alle meren. De gemeente, de beheerder van het stuwmeer of het natuurreservaat beslist, en de regels kunnen per seizoen veranderen. Lees de borden bij het water en vraag de locals waar je het water op kunt."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Launch niet bij of naast een zwemplek en vaar niet in de buurt van haveningangen.",
+        "Blijf uit de buurt van het riet en van beschermde vogelgebieden, vooral in de lente, als de vogels broeden.",
+        "Controleer of er geen hoogspanningslijnen in de buurt van de launchplek zijn.",
+        "Ga bij voorspeld onweer van het water voordat de wolk boven je hangt. De windstoten voor een bui uit zijn er binnen een paar minuten.",
+        "Let in Mazurië op de waarschuwingsmasten: langzaam geel knipperlicht betekent opletten, snel knipperlicht betekent meteen naar de kant."
+      ]
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Waar kun je in Polen kitesurfen als je niet naar zee wilt?",
+          "answer": "Op grote, open meren: Mietków, Turawa, het Nysameer, Jeziorsko, het stuwmeer van Zegrze en het meer van Tarnobrzeg, en in Mazurië op Niegocin en Śniardwy."
+        },
+        {
+          "question": "Kun je leren kitesurfen op een meer?",
+          "answer": "Dat is een slecht idee. De wind is vlagerig, het water is vaak diep en er is weinig ruimte om te launchen, dus een beginner kan zich geen fouten veroorloven. Neem je eerste lessen aan de Baai van Puck, bijvoorbeeld in [Jastarnia](/spot/jastarnia), en kom terug naar de meren als je zelfstandig vaart."
+        },
+        {
+          "question": "Wat is de dichtstbijzijnde kitesurfspot bij Warschau?",
+          "answer": "Het [stuwmeer van Zegrze](/spot/zalew-zegrzynski), ongeveer een half uur rijden ten noorden van de stad. Het werkt het best met wind uit westelijke richtingen. In de zomer varen er veel boten en het water is diep, dus je moet zeker van jezelf zijn op het water."
+        },
+        {
+          "question": "Waar kun je kitesurfen bij Wrocław?",
+          "answer": "De dichtstbijzijnde spot is [Mietków](/spot/mietkow), goed bij westen- of zuidwestenwind. Bij noordenwind is [Turawa Południe](/spot/turawa-poludnie) bij Opole de betere keuze."
+        },
+        {
+          "question": "Is kitesurfen op meren in Polen toegestaan?",
+          "answer": "Op veel meren wel, maar elk meer heeft eigen regels. Het reglement van het meer van Tarnobrzeg staat het uitdrukkelijk toe, terwijl watersport verboden is in het reservaat in het zuiden van Jeziorsko. Ook op drinkwaterreservoirs zoals Goczałkowice gelden beperkingen. Check de regels bij de beheerder voordat je gaat."
+        },
+        {
+          "question": "Wanneer waait het het meest in het Poolse binnenland?",
+          "answer": "In de lente en de herfst, als er weerfronten over het land trekken: in april, mei, september en oktober. In de zomer is de wind lichter, en harde wind komt dan vaak met onweer, en dan moet je niet op het water zijn."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Heb je een vrij weekend en ziet de voorspelling er in het noorden goed uit? Bekijk dan ook [de beste kitesurfspots in Polen](/article/best-kitesurfing-spots-in-poland), met het schiereiland Hel en de open Oostzee."
+    }
+  ]
+}

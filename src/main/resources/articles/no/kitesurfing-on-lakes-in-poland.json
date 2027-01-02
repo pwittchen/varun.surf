@@ -1,0 +1,186 @@
+{
+  "title": "Kiting i innlandet: innsjøer i Polen",
+  "description": "Her kan du kite i Polen langt fra havet: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg og Masuria. Vindretninger, farer, regler og vind live.",
+  "imageAlt": "Kitere på bredden av innsjøen Mietków ved Wrocław, med kiter over vannet",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kitespotter i innlandet i Polen som er verdt å kjenne til, er **Mietków** ved Wrocław, **Turawa** ved Opole og **Nysasjøen** i sør, **Jeziorsko** og **Zegrzesjøen** midt i landet, **Tarnobrzegsjøen** i sørøst, og **Niegocin** og **Śniardwy** i Masuria. Nesten alle fungerer i vestavind, og den beste vinden kommer om våren og høsten."
+    },
+    {
+      "type": "text",
+      "text": "Dette er spotter for deg som allerede klarer deg på egen hånd. Vinden er kastete, vannet er ofte dypt, og det er lite plass til å starte. Til gjengjeld kommer du deg på vannet etter jobb i stedet for å kjøre en halv dag til havet. Nedenfor finner du femten steder, sortert etter region."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Hva som skiller en innsjø fra havet" },
+    {
+      "type": "list",
+      "items": [
+        "**Kastete vind:** trær, bygninger og åser lager kast og hull i vinden. Jo lenger du er fra bredden vinden kommer fra, desto jevnere blir den.",
+        "**Retningen avgjør alt:** den samme innsjøen kan være strålende i vestavind og ubrukelig i østavind.",
+        "**Lite plass:** startplassen kan være en smal eng mellom trærne. Rigg, start og gi plass til andre.",
+        "**Vannstanden varierer:** på oppdemmede innsjøer kan stranden forsvinne under vann eller bli til et bredt belte av gjørme.",
+        "**Lite hjelp:** mange innsjøer har verken skole eller badevakt. Du må kunne komme deg i land på egen hånd."
+      ]
+    },
+    { "type": "heading", "text": "Nedre Schlesien og Opole-regionen" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Hjemmespoten til Wrocław. Innsjøen er stor og åpen, så vestlig eller sørvestlig vind får god plass til å bygge seg opp over vannet. Du starter fra gress, men startområdet er lite, og det står trær nær bredden. Kom tidlig når det er vind i helgen."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Nordbredden av Turawasjøen, siden for sørlig eller sørvestlig vind. Strendene er små, og trærne gjør vinden kastete nær land. Pass også på vindskyggen bak moloen."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Den samme innsjøen, men for vind fra nord, nordvest og vest. Her er bredden åpen og uten trær, så vinden er jevnere enn på den andre siden. Sjekk vannstanden før du drar: Når innsjøen er full, står stranden under vann, og det finnes ikke noe sted å starte."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Vidåpen mot vest, med plass til å legge ut kiten på gress og sand rundt Skorochów. Når det slippes vann fra demningen, trekker vannkanten seg langt tilbake og avdekker myk gjørme. Noen kilometer lenger vest ligger [Otmuchówsjøen](/spot/jezioro-otmuchowskie), som fungerer i de samme retningene, så du kan sjekke begge på én dag."
+    },
+    { "type": "heading", "text": "Øvre Schlesien og Beskidene" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Den mest kjente spoten i Schlesien, med en stor eng og Beskidene i bakgrunnen. Den fungerer i sørvestlig vind. Veien ut i vannet er smal, og til venstre for den er bunnen steinete. Dette er en drikkevannskilde der vannsport er begrenset, så sett deg inn i reglene på spotten før du går på vannet."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże har én stor fordel: innsjøen ligger rett ved Gliwice, så det er lett å ta en økt etter jobb. Nordvestlig vind er best. Den kan være kastete, og det står trær ved bredden. Sjekk meldinger om vannkvaliteten før du går uti, for i 2024 drepte gullalger svært mange fisk her."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Et oversvømt sandtak i Dąbrowa Górnicza, rundt 5 km langt fra nord til sør. Det fungerer i nordvestlig og nordlig vind. Her er det kraftige vindkast, og noen ganger dør vinden plutselig, så ikke velg en kite som bare så vidt passer. Pass også på grunnene, særlig på foil."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Den minste av de to innsjøene i Dąbrowa Górnicza som er beskrevet her, med en fin sandstrand. Det blåser svært sjelden her, og du kan bare kite i nordavind. I andre retninger er det ingen vits i å komme. Pass på badende om sommeren."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "En spot mellom fjellene som bare fungerer i ren sønnavind. Dalen presser vinden sammen og gir venturieffekt, så det kan blåse 8 til 10 knop mer enn varselet viser. Ta en mindre kite og regn med kraftige kast. Når vinden er nordvestlig eller sørøstlig, kan du sjekke [Mucharz](/spot/mucharz) ved Wadowice."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Sentrale og østlige Polen" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "En stor kunstig innsjø på elva Warta, mellom Łódź og Poznań. Du kan velge mellom to bredder, Popów og Zaspy, etter vindretningen. Den sørlige delen er et fuglereservat der vannsport er forbudt. Gule bøyer markerer grensen, så ikke kjør forbi dem."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "En lang kunstig innsjø på elva Pilica, ikke langt fra Piotrków og Tomaszów Mazowiecki. Den fungerer i vestlig, nordvestlig og nordlig vind, og de fleste startplassene ligger rundt Bronisławów og Smardzewice. Det er skog langs breddene, så velg et sted der vinden kommer fra vannet."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Hjemmevannet til Warszawa, en halvtimes kjøring fra byen. Det er dypt, og i sommerhelgene er det fullt av seilbåter og motorbåter. Kom på en hverdag eller utenom sesongen, og hold avstand til badeplasser og havneinnløp."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "En oversvømt svovelgruve med en lang sandstrand, og en av få innsjøer der reglene uttrykkelig tillater kiting. I vestlig eller nordvestlig vind starter folk som regel fra bredden på motsatt side av stranden. Det blir fort dypt, og om sommeren tilhører stranden de badende."
+    },
+    { "type": "heading", "text": "Masuria" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "En stor, dyp innsjø ved Giżycko der det er lett å komme seg ut ved Wilkasy. Vestavinden bygger opp skikkelig chop her. I juli og august er det fullt av seilbåter, så det er bedre å komme i mai, juni eller september."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Den største innsjøen i Polen. I sterk vestavind oppfører den seg som et lite hav, med korte, bratte bølger. Den vanlige startplassen er Nowe Guty på østbredden. Her er det folketomt og langt til hjelp, så ikke kjør alene, og ikke gå lenger ut enn du kan svømme tilbake uten kite."
+    },
+    { "type": "heading", "text": "Sammenligning" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Hvor du bør dra i hvilken vind" },
+    {
+      "type": "list",
+      "items": [
+        "**Vest og sørvest:** Mietków, Nysasjøen, Zegrzesjøen, Niegocin og Śniardwy.",
+        "**Nordvest og nord:** Turawa Południe, Pogoria IV, Sulejówsjøen, og i nordvestlig vind også Dzierżno, Jeziorsko og Tarnobrzeg. I ren nordavind også Pogoria III.",
+        "**Sør:** Międzybrodzie Bialskie og Turawa Północ.",
+        "**Sørøst:** Tarnobrzeg og [Mucharz](/spot/mucharz).",
+        "**Øst:** den vanskeligste retningen i innlandet. Da er det som regel bedre å kjøre til Puckbukta, til [Puck](/spot/puck) eller [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "På polske innsjøer bør du sammenligne GFS-varselet med ICM-modellen, som har et finere rutenett og regnes som mer treffsikker av de lokale på Turawa. Du velger den i listen over modeller på siden til en spot. Se på kastene også: Stor forskjell mellom dem og middelvinden betyr en slitsom økt. Les mer i guiden vår om [hvordan du leser et vindvarsel](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Når bør du dra, og hva bør du ha med?" },
+    {
+      "type": "list",
+      "items": [
+        "**April og mai:** ofte vind og lite folk, men vannet er kaldt. Våtdrakt på 5/4 mm og sko, pluss hette og hansker i april.",
+        "**Juni til august:** varmt vann, svakere vind og fulle strender. En stor kite eller foil hjelper. Pass på tordenvær og blågrønnalger.",
+        "**September og oktober:** mer vind igjen, og de badende er borte. Dette er den beste tiden for innsjøene.",
+        "**Kiter:** 12 og 9 m² holder de fleste dager hvis du veier rundt 75 kg. I kastete vind velger du størrelse etter kastene, ikke etter middelvinden.",
+        "**Sikkerhet:** hjelm, støtvest og linekniv. Lagre nummeret til den polske vannredningen: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Regler og sikkerhet" },
+    {
+      "type": "text",
+      "text": "Det finnes ingen felles regel for alle innsjøene. Det er kommunen, operatøren av innsjøen eller naturreservatet som bestemmer, og reglene kan endre seg fra sesong til sesong. Les skiltene ved vannet og spør de lokale om hvor du bør gå ut."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ikke start på eller rett ved en badeplass, og ikke kjør nær havneinnløp.",
+        "Hold deg unna siv og verneområder for fugl, særlig om våren når fuglene hekker.",
+        "Sjekk at det ikke går kraftledninger nær startplassen.",
+        "Når det er meldt tordenvær, går du i land før skyen er over deg. Vindkastene foran et uvær kommer i løpet av minutter.",
+        "I Masuria må du følge med på varselmastene: Langsomme gule blink betyr vær forsiktig, raske betyr kom deg i land med en gang."
+      ]
+    },
+    { "type": "heading", "text": "Ofte stilte spørsmål" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvor kan man kite i Polen langt fra havet?",
+          "answer": "På store, åpne innsjøer: Mietków, Turawa, Nysasjøen, Jeziorsko, Zegrzesjøen og Tarnobrzegsjøen, og i Masuria på Niegocin og Śniardwy."
+        },
+        {
+          "question": "Kan man lære å kite på en innsjø?",
+          "answer": "Det er en dårlig idé. Vinden er kastete, vannet er ofte dypt og det er lite plass til å starte, så en nybegynner har ingen margin for feil. Ta de første timene ved Puckbukta, for eksempel i [Jastarnia](/spot/jastarnia), og kom tilbake til innsjøene når du klarer deg på egen hånd."
+        },
+        {
+          "question": "Hvor er den nærmeste kitespoten til Warszawa?",
+          "answer": "Det er [Zegrzesjøen](/spot/zalew-zegrzynski), omtrent en halvtimes kjøring nord for byen. Den fungerer best i vind fra vestlig sektor. Om sommeren er det mye båttrafikk, og vannet er dypt, så du må være trygg på brettet."
+        },
+        {
+          "question": "Hvor kan man kite i nærheten av Wrocław?",
+          "answer": "Den nærmeste spoten er [Mietków](/spot/mietkow), som er god i vestlig eller sørvestlig vind. Når vinden er nordlig, er [Turawa Południe](/spot/turawa-poludnie) ved Opole et bedre valg."
+        },
+        {
+          "question": "Er det lov å kite på innsjøer i Polen?",
+          "answer": "På mange av dem, ja, men hver innsjø har sine egne regler. Reglene for Tarnobrzegsjøen tillater det uttrykkelig, mens vannsport er forbudt i reservatet sør i Jeziorsko. Drikkevannskilder som Goczałkowice har også restriksjoner. Sjekk reglene med operatøren før du drar."
+        },
+        {
+          "question": "Når blåser det mest i innlandet i Polen?",
+          "answer": "Om våren og høsten, når værfrontene går over landet: i april, mai, september og oktober. Sommervinden er svakere, og sterk vind kommer ofte med tordenvær, og da skal du ikke være på vannet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Har du en ledig helg og et godt varsel i nord? Se også [de beste kitespottene i Polen](/article/best-kitesurfing-spots-in-poland), med Helhalvøya og den åpne Østersjøen."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfen im Binnenland: Seen in Polen",
+  "description": "Kitesurfen in Polen abseits der Ostsee: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg und Masuren. Mit Windrichtungen, Gefahren, Regeln und Live-Wind.",
+  "imageAlt": "Kitesurfer am Ufer des Stausees Mietków bei Breslau, mit Kites über dem Wasser",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kitespots im polnischen Binnenland, die du kennen solltest, sind **Mietków** bei Breslau, **Turawa** bei Oppeln und der **Nysa-Stausee** im Süden, **Jeziorsko** und der **Zegrze-Stausee** in der Mitte, der **Tarnobrzeg-See** im Südosten sowie **Niegocin** und **Śniardwy** in Masuren. Fast alle funktionieren bei Westwind, und den besten Wind gibt es im Frühling und im Herbst."
+    },
+    {
+      "type": "text",
+      "text": "Diese Spots sind etwas für Kiter, die schon selbstständig unterwegs sind. Der Wind ist böig, das Wasser oft tief und zum Starten ist wenig Platz. Dafür kommst du nach Feierabend aufs Wasser, statt einen halben Tag ans Meer zu fahren. Hier findest du fünfzehn Spots, nach Regionen sortiert."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Was am See anders ist als am Meer" },
+    {
+      "type": "list",
+      "items": [
+        "**Böiger Wind:** Bäume, Gebäude und Hügel sorgen für Böen und Windlöcher. Je weiter du vom Ufer in Luv weg bist, desto gleichmäßiger wird es.",
+        "**Die Richtung entscheidet alles:** Derselbe Stausee kann bei Westwind super und bei Ostwind unbrauchbar sein.",
+        "**Wenig Platz:** Der Startplatz ist manchmal nur eine schmale Wiese zwischen Bäumen. Bau auf, starte und mach Platz für die anderen.",
+        "**Wechselnder Wasserstand:** An Stauseen kann der Strand unter Wasser verschwinden oder zu einem breiten Schlammstreifen werden.",
+        "**Wenig Hilfe:** An vielen Seen gibt es weder eine Schule noch Rettungsschwimmer. Du musst allein zurück ans Ufer kommen."
+      ]
+    },
+    { "type": "heading", "text": "Niederschlesien und die Region Oppeln" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Der Hausspot der Breslauer. Der Stausee ist groß und offen, West- und Südwestwind haben also eine gute Anlaufstrecke über das Wasser. Gestartet wird auf Gras, aber der Startplatz ist klein und die Bäume stehen nah am Ufer. An einem windigen Wochenende solltest du früh da sein."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Das Nordufer des Turawa-Sees, die richtige Seite bei Süd- und Südwestwind. Die Strände sind klein und die Bäume machen den Wind in Ufernähe böig. Achte auch auf die Windabdeckung hinter dem Steg."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Derselbe See, aber für Wind aus Nord, Nordwest und West. Das Ufer ist hier offen und frei von Bäumen, der Wind ist deshalb gleichmäßiger als auf der anderen Seite. Schau vor der Fahrt nach dem Wasserstand: Ist der Stausee voll, steht der Strand unter Wasser und du kannst nirgends starten."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Nach Westen weit offen, und rund um Skorochów ist auf Gras und Sand genug Platz, um den Kite auszulegen. Wird Wasser aus dem Stausee abgelassen, zieht sich die Uferlinie weit zurück und weicher Schlamm kommt zum Vorschein. Ein paar Kilometer weiter westlich liegt der [Otmuchów-See](/spot/jezioro-otmuchowskie), der bei denselben Richtungen funktioniert. Du kannst dir also beide an einem Tag ansehen."
+    },
+    { "type": "heading", "text": "Oberschlesien und die Beskiden" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Der bekannteste Spot in Schlesien, mit großer Wiese und den Beskiden im Hintergrund. Er funktioniert bei Südwestwind. Der Einstieg ist schmal und links davon ist der Grund steinig. Der See ist ein Trinkwasserspeicher, auf dem Wassersport nur eingeschränkt erlaubt ist. Mach dich deshalb vorher mit den Regeln am Spot vertraut."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże hat einen großen Vorteil: Der See liegt direkt bei Gliwice, ideal für eine Session nach der Arbeit. Am besten ist Nordwestwind. Er kann böig sein, und am Ufer stehen Bäume. Prüfe vorher die Hinweise zur Wasserqualität, denn 2024 hat die Goldalge hier sehr viele Fische getötet."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Eine geflutete Sandgrube in Dąbrowa Górnicza, von Nord nach Süd rund 5 km lang. Sie funktioniert bei Nordwest- und Nordwind. Es gibt kräftige Böen, und manchmal bricht der Wind plötzlich ein, also wähle den Kite nicht zu knapp. Achte auch auf Untiefen, vor allem mit dem Foil."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Der kleinere der beiden hier beschriebenen Seen in Dąbrowa Górnicza, mit schönem Sandstrand. Wind gibt es hier sehr selten, und fahren kannst du nur bei Nordwind. Bei anderen Richtungen lohnt sich die Anfahrt nicht. Achte im Sommer auf Badende."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Ein Spot zwischen Bergen, der nur bei reinem Südwind funktioniert. Das Tal wirkt wie eine Düse und erzeugt einen Venturi-Effekt, daher kann es 8 bis 10 Knoten stärker wehen als vorhergesagt. Nimm einen kleineren Kite und rechne mit heftigen Böen. Bei Nordwest- oder Südostwind schau dir [Mucharz](/spot/mucharz) bei Wadowice an."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Zentral- und Ostpolen" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Ein großer Stausee an der Warthe, zwischen Łódź und Posen. Je nach Windrichtung hast du die Wahl zwischen zwei Ufern, Popów und Zaspy. Der südliche Teil ist ein Vogelschutzgebiet, in dem Wassersport verboten ist. Gelbe Bojen markieren die Grenze, fahr also nicht darüber hinaus."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Ein langer Stausee an der Pilica, nicht weit von Piotrków und Tomaszów Mazowiecki. Er funktioniert bei West-, Nordwest- und Nordwind, und die meisten Startplätze liegen rund um Bronisławów und Smardzewice. Die Ufer sind bewaldet, such dir also eins aus, an dem der Wind vom Wasser kommt."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Das Hausrevier der Warschauer, eine halbe Autostunde von der Stadt entfernt. Der See ist tief und an Sommerwochenenden voller Segel- und Motorboote. Komm unter der Woche oder außerhalb der Saison und halte Abstand zu Badestellen und Hafeneinfahrten."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Ein gefluteter Schwefeltagebau mit langem Sandstrand und einer der wenigen Seen, deren Ordnung Kitesurfen ausdrücklich erlaubt. Bei West- oder Nordwestwind wird meist am Ufer gegenüber dem Strand gestartet. Das Wasser wird schnell tief, und im Sommer gehört der Strand den Badegästen."
+    },
+    { "type": "heading", "text": "Masuren" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Ein großer, tiefer See bei Giżycko mit einfachem Einstieg in Wilkasy. Westwind baut hier ordentlichen Chop auf. Im Juli und August ist der See voller Segelboote, komm also lieber im Mai, Juni oder September."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Der größte See Polens, der sich bei starkem Westwind wie ein kleines Meer verhält, mit kurzen, steilen Wellen. Gestartet wird meist in Nowe Guty am Ostufer. Hier ist niemand und Hilfe ist weit weg. Fahr also nicht allein und nicht weiter raus, als du ohne Kite zurückschwimmen könntest."
+    },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Welcher Spot bei welchem Wind" },
+    {
+      "type": "list",
+      "items": [
+        "**West und Südwest:** Mietków, der Nysa-Stausee, der Zegrze-Stausee, Niegocin und Śniardwy.",
+        "**Nordwest und Nord:** Turawa Południe, Pogoria IV, der Sulejów-Stausee und bei Nordwest auch Dzierżno, Jeziorsko und Tarnobrzeg. Bei reinem Nordwind auch Pogoria III.",
+        "**Süd:** Międzybrodzie Bialskie und Turawa Północ.",
+        "**Südost:** Tarnobrzeg und [Mucharz](/spot/mucharz).",
+        "**Ost:** die schwierigste Richtung im Binnenland. Dann fährst du meist besser an die Putziger Bucht, nach [Puck](/spot/puck) oder [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Vergleiche auf polnischen Seen die GFS-Vorhersage mit dem ICM-Modell. Es hat ein feineres Gitter und gilt bei den Locals in Turawa als genauer. Du findest es in der Modellliste auf der Seite des Spots. Schau auch auf die Böen: Liegen sie weit über dem Mittelwind, wird die Session anstrengend. Mehr dazu in unserem Ratgeber, [wie du eine Windvorhersage liest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Beste Reisezeit und was du mitbringen solltest" },
+    {
+      "type": "list",
+      "items": [
+        "**April und Mai:** oft windig und leer, aber das Wasser ist kalt. Neoprenanzug in 5/4 mm und Schuhe, im April dazu Haube und Handschuhe.",
+        "**Juni bis August:** warmes Wasser, schwächerer Wind und volle Strände. Ein großer Kite oder ein Foil hilft. Achte auf Gewitter und Blaualgen.",
+        "**September und Oktober:** wieder mehr Wind, und die Badegäste sind weg. Das ist die beste Zeit für die Seen.",
+        "**Kites:** Mit 12 und 9 m² kommst du bei rund 75 kg durch die meisten Tage. Bei böigem Wind wählst du die Größe nach den Böen, nicht nach dem Mittelwind.",
+        "**Sicherheit:** Helm, Prallschutzweste und Leinenmesser. Speichere die Nummer der polnischen Wasserrettung: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Regeln und Sicherheit" },
+    {
+      "type": "text",
+      "text": "Eine einheitliche Regel für alle Seen gibt es nicht. Es entscheidet die Gemeinde, der Betreiber des Stausees oder das Naturschutzgebiet, und die Regeln können sich von Saison zu Saison ändern. Lies die Schilder am Wasser und frag die Locals, wo du reindarfst."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Starte nicht an oder neben einer Badestelle und fahr nicht in der Nähe von Hafeneinfahrten.",
+        "Halte Abstand zu Schilf und Vogelschutzzonen, besonders im Frühling, wenn die Vögel brüten.",
+        "Prüfe, ob in der Nähe des Startplatzes Stromleitungen verlaufen.",
+        "Wenn Gewitter vorhergesagt sind, geh vom Wasser, bevor die Wolke über dir ist. Die Böenfront vor einem Gewitter ist in wenigen Minuten da.",
+        "Achte in Masuren auf die Warnmasten: Langsames gelbes Blinken heißt Vorsicht, schnelles heißt sofort ans Ufer."
+      ]
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo kann man in Polen abseits des Meeres kitesurfen?",
+          "answer": "Auf großen, offenen Stauseen und Seen: Mietków, Turawa, dem Nysa-Stausee, Jeziorsko, dem Zegrze-Stausee und dem Tarnobrzeg-See, in Masuren auf Niegocin und Śniardwy."
+        },
+        {
+          "question": "Kann man Kitesurfen auf einem See lernen?",
+          "answer": "Das ist eine schlechte Idee. Der Wind ist böig, das Wasser oft tief und zum Starten ist wenig Platz, Anfänger haben also keinen Spielraum für Fehler. Nimm die ersten Stunden an der Putziger Bucht, zum Beispiel in [Jastarnia](/spot/jastarnia), und komm an die Seen zurück, wenn du selbstständig fährst."
+        },
+        {
+          "question": "Wo ist der nächste Kitespot bei Warschau?",
+          "answer": "Am [Zegrze-Stausee](/spot/zalew-zegrzynski), etwa eine halbe Autostunde nördlich der Stadt. Am besten funktioniert er bei Wind aus westlichen Richtungen. Im Sommer sind viele Boote unterwegs und das Wasser ist tief, du solltest also sicher fahren."
+        },
+        {
+          "question": "Wo kann man bei Breslau kitesurfen?",
+          "answer": "Der nächste Spot ist [Mietków](/spot/mietkow), gut bei West- oder Südwestwind. Bei Nordwind ist [Turawa Południe](/spot/turawa-poludnie) bei Oppeln die bessere Wahl."
+        },
+        {
+          "question": "Ist Kitesurfen auf Seen in Polen erlaubt?",
+          "answer": "Auf vielen ja, aber jeder See hat eigene Regeln. Die Ordnung des Tarnobrzeg-Sees erlaubt es ausdrücklich, im Schutzgebiet im Süden von Jeziorsko ist Wassersport dagegen verboten. Auch an Trinkwasserspeichern wie Goczałkowice gibt es Einschränkungen. Erkundige dich vor der Fahrt beim Betreiber."
+        },
+        {
+          "question": "Wann gibt es im polnischen Binnenland den meisten Wind?",
+          "answer": "Im Frühling und im Herbst, wenn Wetterfronten durchs Land ziehen: im April, Mai, September und Oktober. Im Sommer ist der Wind schwächer, und starker Wind kommt oft mit Gewittern, bei denen du nicht aufs Wasser gehörst."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Du hast ein freies Wochenende und im Norden sieht die Vorhersage gut aus? Dann lies auch [die besten Kitespots in Polen](/article/best-kitesurfing-spots-in-poland), mit der Halbinsel Hel und der offenen Ostsee."
+    }
+  ]
+}

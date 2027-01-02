@@ -1,0 +1,186 @@
+{
+  "title": "Lohesurf sisemaal: Poola järved",
+  "description": "Kus Poolas merest eemal lohesurfata: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg ja Masuuria. Tuulesuunad, ohud, reeglid ja tuul reaalajas.",
+  "imageAlt": "Lohesurfarid Mietkówi veehoidla kaldal Wrocławi lähedal, lohed vee kohal",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Poola sisemaa lohespotid, mida tasub teada, on lõunas **Mietków** Wrocławi lähedal, **Turawa** Opole lähedal ja **Nysa järv**, riigi keskosas **Jeziorsko** ja **Zegrze veehoidla**, kagus **Tarnobrzegi järv** ning Masuurias **Niegocin** ja **Śniardwy**. Peaaegu kõik töötavad läänetuulega ja parim tuul on kevadel ja sügisel."
+    },
+    {
+      "type": "text",
+      "text": "Need spotid sobivad sõitjatele, kes saavad juba iseseisvalt hakkama. Tuul on puhanguline, vesi sageli sügav ja stardiruumi vähe. Vastutasuks saad pärast tööd vee peale, selle asemel et pool päeva mere äärde sõita. Allpool on viisteist kohta piirkondade kaupa."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Mille poolest järv merest erineb" },
+    {
+      "type": "list",
+      "items": [
+        "**Puhanguline tuul:** puud, majad ja künkad tekitavad puhanguid ja auke. Mida kaugemal oled pealttuule kaldast, seda ühtlasemaks tuul läheb.",
+        "**Suund otsustab kõik:** sama veehoidla võib läänetuulega olla suurepärane ja idatuulega kasutu.",
+        "**Vähe ruumi:** stardikoht võib olla kitsas heinamaa puude vahel. Pane varustus kokku, stardi ja tee teistele ruumi.",
+        "**Muutuv veetase:** veehoidlatel võib rand vee alla kaduda või laiaks mudaribaks muutuda.",
+        "**Vähe abi:** paljudel järvedel pole ei kooli ega vetelpäästjat. Pead suutma ise kaldale tagasi jõuda."
+      ]
+    },
+    { "type": "heading", "text": "Alam-Sileesia ja Opole piirkond" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Wrocławi koduspott. Veehoidla on suur ja avatud, nii et lääne- ja edelatuulel on vee kohal piisavalt hoovõturuumi. Stardid murult, aga stardiala on väike ja puud on kalda lähedal. Tuulisel nädalavahetusel tule vara."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Turawa järve põhjakallas, mis sobib lõuna- ja edelatuulega. Rannad on väikesed ja puude tõttu on tuul kalda lähedal puhanguline. Arvesta ka tuulevarjuga muuli taga."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Sama järv, aga põhja-, loode- ja läänetuulele. Kallas on siin avatud ja puudeta, nii et tuul on ühtlasem kui teisel pool. Kontrolli enne minekut veetaset: kui veehoidla on täis, on rand üle ujutatud ja startida pole kusagilt."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Läände täiesti avatud, Skorochówi ümbruses on ruumi lohe murule ja liivale laiali laotada. Kui tammist vett alla lastakse, taandub veepiir kaugele ja paljastab pehme muda. Mõni kilomeeter lääne pool on [Otmuchówi järv](/spot/jezioro-otmuchowskie), mis töötab samade suundadega, nii et ühe päevaga jõuad mõlemad üle vaadata."
+    },
+    { "type": "heading", "text": "Ülem-Sileesia ja Beskiidid" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Sileesia tuntuim spott, suure heinamaaga ja Beskiidide mägedega taustal. Töötab edelatuulega. Vette pääseb kitsast kohast ja sellest vasakul on põhi kivine. See on joogiveehoidla, kus veesport on piiratud, nii et tutvu enne vee peale minekut kohapeal kehtivate reeglitega."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Dużel on üks suur eelis: see asub otse Gliwice kõrval, nii et pärast tööd on lihtne vee peale tulla. Parim on loodetuul. See võib olla puhanguline ja kalda ääres kasvavad puud. Enne vette minekut vaata veekvaliteedi teateid, sest 2024. aastal tappis kuldvetikas siin väga palju kalu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Üle ujutatud liivakarjäär Dąbrowa Górniczas, põhjast lõunasse umbes 5 km pikk. Töötab loode- ja põhjatuulega. Siin on tugevaid puhanguid ja vahel vaibub tuul järsku, nii et ära vali lohet piiri peal. Hoia ka madalikel silm peal, eriti foiliga."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Väiksem kahest siin kirjeldatud Dąbrowa Górnicza järvest, ilusa liivarannaga. Tuult on siin väga harva ja sõita saab ainult põhjatuulega. Muude suundadega pole mõtet tulla. Suvel pane tähele suplejaid."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Mägedevaheline spott, mis töötab ainult puhta lõunatuulega. Org surub tuule kokku ja tekib Venturi efekt, nii et see võib puhuda 8 kuni 10 sõlme tugevamalt, kui prognoos näitab. Võta väiksem lohe ja arvesta järskude iilidega. Loode- või kagutuulega vaata [Mucharzi](/spot/mucharz) Wadowice lähedal."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Kesk- ja Ida-Poola" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Suur veehoidla Warta jõel Łódźi ja Poznańi vahel. Olenevalt suunast saad valida kahe kalda vahel: Popów ja Zaspy. Lõunaosa on linnukaitseala, kus veesport on keelatud. Selle piiri märgivad kollased poid, nii et ära sõida neist mööda."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Pikk veehoidla Pilica jõel, Piotrkówi ja Tomaszów Mazowiecki lähedal. Töötab lääne-, loode- ja põhjatuulega ning enamik stardikohti on Bronisławówi ja Smardzewice ümbruses. Kaldad on metsased, nii et vali selline, kus tuul tuleb vee poolt."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Varssavi koduvesi, linnast poole tunni autosõidu kaugusel. Vesi on sügav ja suvistel nädalavahetustel on järv täis purjekaid ja mootorpaate. Tule argipäeval või väljaspool hooaega ning hoia eemale supluskohtadest ja sadamasuudmetest."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Üle ujutatud väävlikaevandus pika liivarannaga ja üks vähestest järvedest, mille eeskiri lohesurfi sõnaselgelt lubab. Lääne- või loodetuulega starditakse tavaliselt ranna vastaskaldalt. Vesi läheb kiiresti sügavaks ja suvel kuulub rand suplejatele."
+    },
+    { "type": "heading", "text": "Masuuria" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Suur ja sügav järv Giżycko lähedal, kus Wilkasys on lihtne vette minna. Läänetuul ajab siin üles korraliku säbarlaine. Juulis ja augustis on järv täis jahte, nii et parem tule mais, juunis või septembris."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Poola suurim järv, mis käitub tugeva läänetuulega nagu väike meri, lühikeste ja järskude lainetega. Tavaline stardikoht on Nowe Guty idakaldal. Siin on tühi ja abi on kaugel, nii et ära sõida üksi ega mine kaugemale, kui jõuaksid ilma loheta tagasi ujuda."
+    },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kuhu millise tuulega minna" },
+    {
+      "type": "list",
+      "items": [
+        "**Lääs ja edel:** Mietków, Nysa järv, Zegrze veehoidla, Niegocin ja Śniardwy.",
+        "**Loe ja põhi:** Turawa Południe, Pogoria IV, Sulejówi veehoidla ning loodetuulega ka Dzierżno, Jeziorsko ja Tarnobrzeg. Puhta põhjatuulega ka Pogoria III.",
+        "**Lõuna:** Międzybrodzie Bialskie ja Turawa Północ.",
+        "**Kagu:** Tarnobrzeg ja [Mucharz](/spot/mucharz).",
+        "**Ida:** sisemaal kõige raskem suund. Siis on tavaliselt parem sõita Pucki lahe äärde, [Pucki](/spot/puck) või [Rewasse](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Poola järvedel võrdle GFS-i prognoosi ICM-i mudeliga, millel on tihedam võrgustik ja mida Turawa kohalikud peavad täpsemaks. Selle saad valida spoti lehel mudelite loendist. Vaata ka puhanguid: kui need on keskmisest tuulest palju tugevamad, tuleb väsitav sõit. Loe lähemalt meie juhendist, [kuidas lugeda tuuleprognoosi](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Millal minna ja mida kaasa võtta" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprill ja mai:** sageli tuuline ja tühi, aga vesi on külm. 5/4 mm kalipso ja sussid, aprillis ka kapuuts ja kindad.",
+        "**Juunist augustini:** soe vesi, nõrgem tuul ja rahvast täis rannad. Abiks on suur lohe või foil. Hoidu äikese ja sinivetikate eest.",
+        "**September ja oktoober:** tuult on jälle rohkem ja suplejad on läinud. See on järvede jaoks parim aeg.",
+        "**Lohed:** umbes 75 kg sõitjale piisab enamikuks päevadeks 12 ja 9 m² lohest. Puhangulise tuulega vali suurus puhangute, mitte keskmise järgi.",
+        "**Ohutus:** kiiver, löögivest ja liininuga. Salvesta Poola vetelpääste number: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Reeglid ja ohutus" },
+    {
+      "type": "text",
+      "text": "Kõigi järvede jaoks ühtset reeglit pole. Otsustab vald, veehoidla haldaja või looduskaitseala ning reeglid võivad hooajati muutuda. Loe vee ääres silte ja küsi kohalikelt, kust vette minna."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ära stardi supluskohas ega selle kõrval ja ära sõida sadamasuudmete lähedal.",
+        "Hoia eemale pilliroost ja linnukaitsealadest, eriti kevadel, kui linnud pesitsevad.",
+        "Kontrolli, et stardikoha lähedal poleks elektriliine.",
+        "Kui lubatakse äikest, tule veest välja enne, kui pilv on sinu kohal. Äikese ees liikuv tuulepagi jõuab kohale mõne minutiga.",
+        "Masuurias jälgi hoiatusmaste: aeglased kollased vilkumised tähendavad, et ole ettevaatlik, kiired, et mine kohe kaldale."
+      ]
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus saab Poolas merest eemal lohesurfata?",
+          "answer": "Suurtel avatud veekogudel: Mietków, Turawa, Nysa järv, Jeziorsko, Zegrze veehoidla ja Tarnobrzegi järv, Masuurias Niegocin ja Śniardwy."
+        },
+        {
+          "question": "Kas lohesurfi saab õppida järvel?",
+          "answer": "See on halb mõte. Tuul on puhanguline, vesi sageli sügav ja stardiruumi vähe, nii et algajal pole eksimiseks varu. Võta esimesed tunnid Pucki lahel, näiteks [Jastarnias](/spot/jastarnia), ja tule järvedele tagasi siis, kui sõidad juba iseseisvalt."
+        },
+        {
+          "question": "Kus on Varssavile lähim lohesurfi koht?",
+          "answer": "[Zegrze veehoidla](/spot/zalew-zegrzynski), umbes poole tunni autosõidu kaugusel linnast põhjas. Kõige paremini töötab see läänekaare tuulega. Suvel on paadiliiklus tihe ja vesi on sügav, nii et pead kindlalt sõita oskama."
+        },
+        {
+          "question": "Kus saab Wrocławi lähedal lohesurfata?",
+          "answer": "Lähim spott on [Mietków](/spot/mietkow), mis sobib lääne- ja edelatuulega. Põhjatuulega on parem valik [Turawa Południe](/spot/turawa-poludnie) Opole lähedal."
+        },
+        {
+          "question": "Kas lohesurf on Poola järvedel lubatud?",
+          "answer": "Paljudel jah, aga igal järvel on oma reeglid. Tarnobrzegi järve eeskiri lubab seda sõnaselgelt, Jeziorsko lõunaosa kaitsealal on veesport aga keelatud. Piirangud kehtivad ka joogiveehoidlatel, näiteks Goczałkowices. Uuri reegleid haldajalt enne minekut."
+        },
+        {
+          "question": "Millal on Poola sisemaal kõige tuulisem?",
+          "answer": "Kevadel ja sügisel, kui üle riigi liiguvad frondid: aprillis, mais, septembris ja oktoobris. Suvel on tuul nõrgem ja tugev tuul tuleb sageli koos äikesega, mis pole sõitmiseks õige aeg."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "On sul vaba nädalavahetus ja põhjas hea prognoos? Vaata ka [parimaid lohesurfi kohti Poolas](/article/best-kitesurfing-spots-in-poland), kus on juttu Heli poolsaarest ja avatud Läänemerest."
+    }
+  ]
+}

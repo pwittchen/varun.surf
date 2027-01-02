@@ -1,0 +1,186 @@
+{
+  "title": "Kaitavimas toliau nuo jūros: Lenkijos ežerai",
+  "description": "Kur kaituoti Lenkijoje toliau nuo jūros: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg ir Mozūrija. Vėjo kryptys, pavojai, taisyklės ir vėjas gyvai.",
+  "imageAlt": "Kaiteriai ant Mietków tvenkinio kranto prie Vroclavo, virš vandens – aitvarai",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Kaitavimo spotai Lenkijoje toliau nuo jūros, kuriuos verta žinoti, yra **Mietków** prie Vroclavo, **Turawa** prie Opolės ir **Nysos ežeras** pietuose, **Jeziorsko** ir **Zegrze tvenkinys** šalies viduryje, **Tarnobrzego ežeras** pietryčiuose, o Mozūrijoje – **Niegocin** ir **Śniardwy**. Beveik visi jie tinka pučiant vakarų vėjui, o geriausias vėjas būna pavasarį ir rudenį."
+    },
+    {
+      "type": "text",
+      "text": "Šiuos spotus rinkis, jei jau plaukioji savarankiškai. Vėjas gūsingas, vanduo dažnai gilus, o vietos startui mažai. Užtat ant vandens gali būti po darbo, užuot pusę dienos važiavęs prie jūros. Žemiau rasi penkiolika vietų, suskirstytų pagal regionus."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Kuo ežeras skiriasi nuo jūros" },
+    {
+      "type": "list",
+      "items": [
+        "**Gūsingas vėjas:** dėl medžių, pastatų ir kalvų atsiranda gūsių ir duobių. Kuo toliau esi nuo kranto, iš kurio pučia, tuo vėjas tolygesnis.",
+        "**Viską lemia kryptis:** tas pats tvenkinys gali būti puikus pučiant vakarų vėjui ir visai netikti pučiant rytų.",
+        "**Mažai vietos:** startuoti gali tekti iš siauros pievos tarp medžių. Pasiruošk, startuok ir užleisk vietą kitiems.",
+        "**Kintantis vandens lygis:** užtvenktuose tvenkiniuose paplūdimys gali dingti po vandeniu arba virsti plačiu purvo ruožu.",
+        "**Mažai pagalbos:** prie daugelio ežerų nėra nei mokyklos, nei gelbėtojo. Turi mokėti pats grįžti į krantą."
+      ]
+    },
+    { "type": "heading", "text": "Žemutinė Silezija ir Opolės regionas" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Vroclavo kaiterių namų spotas. Tvenkinys didelis ir atviras, tad vakarų ar pietvakarių vėjas virš vandens turi kur įsibėgėti. Startuojama nuo žolės, bet vietos nedaug, o netoli kranto auga medžiai. Vėjuotą savaitgalį atvažiuok anksti."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Šiaurinis Turawos ežero krantas, tinkamas pučiant pietų ar pietvakarių vėjui. Paplūdimiai maži, o dėl medžių vėjas prie kranto gūsingas. Saugokis ir vėjo šešėlio už molo."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Tas pats ežeras, bet šiaurės, šiaurės vakarų ir vakarų vėjui. Krantas čia atviras, be medžių, todėl vėjas tolygesnis nei kitoje pusėje. Prieš važiuodamas pasitikrink vandens lygį: kai tvenkinys pilnas, paplūdimys užlietas ir startuoti nėra kur."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Plačiai atviras vakarams, o aplink Skorochów yra kur išsitiesti aitvarą ant žolės ir smėlio. Nuleidus vandenį per užtvanką, kranto linija atsitraukia toli ir atidengia minkštą dumblą. Už kelių kilometrų į vakarus yra [Otmuchówo ežeras](/spot/jezioro-otmuchowskie), kuriam tinka tos pačios kryptys, tad per dieną gali patikrinti abu."
+    },
+    { "type": "heading", "text": "Aukštutinė Silezija ir Beskidai" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Žinomiausias Silezijos spotas su didele pieva ir Beskidų kalnais fone. Tinka pietvakarių vėjas. Įėjimas į vandenį siauras, o į kairę nuo jo dugnas akmenuotas. Tai geriamojo vandens tvenkinys, kuriame vandens sportas ribojamas, todėl prieš lipdamas į vandenį susipažink su spote galiojančiomis taisyklėmis."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże turi vieną didelį privalumą: jis yra visai šalia Glivicų, tad lengva atvažiuoti paplaukioti po darbo. Geriausias yra šiaurės vakarų vėjas. Jis gali būti gūsingas, o prie kranto auga medžiai. Prieš lipdamas į vandenį patikrink pranešimus apie jo kokybę, nes 2024 m. auksadumbliai čia pražudė labai daug žuvų."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Užlietas smėlio karjeras Dąbrowa Górniczoje, apie 5 km ilgio iš šiaurės į pietus. Tinka pučiant šiaurės vakarų ir šiaurės vėjui. Čia būna stiprių gūsių, o kartais vėjas staiga nurimsta, tad nesirink aitvaro ties riba. Saugokis ir seklumų, ypač su foilu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Mažesnis iš dviejų čia aprašytų Dąbrowa Górniczos ežerų, su gražiu smėlio paplūdimiu. Vėjo čia būna labai retai, o plaukioti galima tik pučiant šiaurės vėjui. Esant kitoms kryptims važiuoti neverta. Vasarą saugokis besimaudančių."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Spotas tarp kalnų, veikiantis tik pučiant grynam pietų vėjui. Slėnis vėją suspaudžia ir susidaro Venturio efektas, tad jis gali būti 8–10 mazgų stipresnis, nei rodo prognozė. Imk mažesnį aitvarą ir būk pasiruošęs škvalams. Kai pučia šiaurės vakarų ar pietryčių vėjas, pasižiūrėk į [Mucharz](/spot/mucharz) prie Vadovicų."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Centrinė ir rytų Lenkija" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Didelis tvenkinys ant Vartos upės, tarp Lodzės ir Poznanės. Pagal kryptį gali rinktis vieną iš dviejų krantų – Popów arba Zaspy. Pietinė dalis yra paukščių rezervatas, kuriame vandens sportas draudžiamas. Jo ribą žymi geltoni plūdurai, tad už jų neplauk."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Ilgas tvenkinys ant Pilicos upės, netoli Piotrków ir Tomaszów Mazowiecki. Tinka vakarų, šiaurės vakarų ir šiaurės vėjas, o daugiausia starto vietų yra prie Bronisławówo ir Smardzewice. Krantai miškingi, tad rinkis tokį, į kurį vėjas pučia nuo vandens."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Varšuvos kaiterių namų vandenys, pusvalandis kelio automobiliu nuo miesto. Čia gilu, o vasaros savaitgaliais pilna burlaivių ir motorinių valčių. Atvažiuok darbo dieną arba ne sezono metu ir laikykis atokiau nuo maudyklų ir įplaukų į uostus."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Užlieta sieros kasykla su ilgu smėlio paplūdimiu ir vienas iš nedaugelio ežerų, kurių taisyklės kaituoti aiškiai leidžia. Pučiant vakarų ar šiaurės vakarų vėjui, paprastai startuojama nuo kranto priešais paplūdimį. Vanduo greitai gilėja, o vasarą paplūdimys priklauso besimaudantiems."
+    },
+    { "type": "heading", "text": "Mozūrija" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Didelis, gilus ežeras prie Giżycko, į kurį patogu įbristi Wilkasuose. Vakarų vėjas čia sukelia tikrą trumpą bangą. Liepą ir rugpjūtį pilna jachtų, tad geriau atvažiuok gegužę, birželį arba rugsėjį."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Didžiausias Lenkijos ežeras, kuris pučiant stipriam vakarų vėjui elgiasi kaip nedidelė jūra, su trumpomis, stačiomis bangomis. Įprastai startuojama iš Nowe Guty rytiniame krante. Čia tuščia, o pagalba toli, tad neplaukiok vienas ir nenutolk labiau, nei galėtum parplaukti be aitvaro."
+    },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kur važiuoti pučiant kokiam vėjui" },
+    {
+      "type": "list",
+      "items": [
+        "**Vakarų ir pietvakarių:** Mietków, Nysos ežeras, Zegrze tvenkinys, Niegocin ir Śniardwy.",
+        "**Šiaurės vakarų ir šiaurės:** Turawa Południe, Pogoria IV, Sulejówo tvenkinys, o pučiant šiaurės vakarų vėjui – dar ir Dzierżno, Jeziorsko bei Tarnobrzeg. Pučiant grynam šiaurės vėjui – ir Pogoria III.",
+        "**Pietų:** Międzybrodzie Bialskie ir Turawa Północ.",
+        "**Pietryčių:** Tarnobrzeg ir [Mucharz](/spot/mucharz).",
+        "**Rytų:** sunkiausia kryptis toliau nuo jūros. Tada paprastai geriau važiuoti prie Pucko įlankos, į [Pucką](/spot/puck) arba [Rewą](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Lenkijos ežerams palygink GFS prognozę su ICM modeliu: jo tinklelis tankesnis, o Turawos vietiniai laiko jį tikslesniu. Jį gali pasirinkti iš modelių sąrašo spoto puslapyje. Žiūrėk ir gūsius: jei jie daug stipresni už vidutinį vėją, plaukioti bus sunku. Daugiau rasi mūsų gide, [kaip skaityti vėjo prognozę](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Kada važiuoti ir ką pasiimti" },
+    {
+      "type": "list",
+      "items": [
+        "**Balandis ir gegužė:** dažnai vėjuota ir tuščia, bet vanduo šaltas. Reikia 5/4 mm hidrokostiumo ir batų, o balandį dar gobtuvo ir pirštinių.",
+        "**Nuo birželio iki rugpjūčio:** šiltas vanduo, silpnesnis vėjas ir pilni paplūdimiai. Praverčia didelis aitvaras arba foilas. Saugokis perkūnijų ir melsvadumblių.",
+        "**Rugsėjis ir spalis:** vėjo vėl daugiau, o besimaudančių nebėra. Tai geriausias metas ežerams.",
+        "**Aitvarai:** maždaug 75 kg sveriančiam kaiteriui daugumai dienų užteks 12 ir 9 m². Pučiant gūsingam vėjui, dydį rinkis pagal gūsius, o ne pagal vidurkį.",
+        "**Saugumas:** šalmas, smūgius sugerianti liemenė ir peilis stropoms. Išsisaugok Lenkijos vandens gelbėtojų numerį: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Taisyklės ir saugumas" },
+    {
+      "type": "text",
+      "text": "Vienos taisyklės visiems ežerams nėra. Sprendžia savivaldybė, tvenkinio valdytojas arba gamtos rezervatas, o taisyklės kas sezoną gali keistis. Perskaityk ženklus prie vandens ir paklausk vietinių, kur lipti į vandenį."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nestartuok maudykloje ar šalia jos ir neplaukiok prie įplaukų į uostus.",
+        "Laikykis atokiau nuo nendrynų ir paukščių apsaugos zonų, ypač pavasarį, kai paukščiai peri.",
+        "Patikrink, ar netoli starto vietos nėra elektros linijų.",
+        "Kai prognozuojama perkūnija, išlipk iš vandens anksčiau, nei debesis atsidurs virš tavęs. Škvalas prieš audrą atlekia per kelias minutes.",
+        "Mozūrijoje stebėk įspėjamuosius stiebus: lėti geltoni blyksniai reiškia, kad reikia būti atsargiam, greiti – kad reikia tuoj pat plaukti į krantą."
+      ]
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Lenkijoje galima kaituoti toliau nuo jūros?",
+          "answer": "Dideliuose, atviruose vandens telkiniuose: Mietków, Turawa, Nysos ežeras, Jeziorsko, Zegrze tvenkinys ir Tarnobrzego ežeras, o Mozūrijoje – Niegocin ir Śniardwy."
+        },
+        {
+          "question": "Ar galima mokytis kaituoti ežere?",
+          "answer": "Tai bloga mintis. Vėjas gūsingas, vanduo dažnai gilus, o vietos startui mažai, tad pradedantysis neturi jokios atsargos klaidoms. Pirmąsias pamokas imk Pucko įlankoje, pavyzdžiui, [Jastarnioje](/spot/jastarnia), ir grįžk prie ežerų, kai plaukiosi savarankiškai."
+        },
+        {
+          "question": "Kur arčiausiai Varšuvos galima kaituoti?",
+          "answer": "[Zegrze tvenkinyje](/spot/zalew-zegrzynski), maždaug pusvalandis kelio automobiliu į šiaurę nuo miesto. Geriausiai tinka vakarinio sektoriaus vėjas. Vasarą čia plaukioja daug laivų, o vanduo gilus, tad turi jaustis užtikrintai."
+        },
+        {
+          "question": "Kur galima kaituoti netoli Vroclavo?",
+          "answer": "Arčiausias spotas yra [Mietków](/spot/mietkow), tinkamas pučiant vakarų ar pietvakarių vėjui. Kai pučia šiaurės vėjas, geriau rinkis [Turawa Południe](/spot/turawa-poludnie) prie Opolės."
+        },
+        {
+          "question": "Ar Lenkijos ežeruose kaituoti leidžiama?",
+          "answer": "Daugelyje taip, bet kiekvienas ežeras turi savo taisykles. Tarnobrzego ežero taisyklės tai aiškiai leidžia, o rezervate Jeziorsko pietuose vandens sportas draudžiamas. Ribojimų yra ir geriamojo vandens tvenkiniuose, pavyzdžiui, Goczałkowice. Prieš važiuodamas pasiteirauk valdytojo."
+        },
+        {
+          "question": "Kada Lenkijoje toliau nuo jūros vėjuočiausia?",
+          "answer": "Pavasarį ir rudenį, kai per šalį slenka atmosferos frontai: balandį, gegužę, rugsėjį ir spalį. Vasarą vėjas silpnesnis, o stiprus dažnai ateina su perkūnija, kai kaituoti nevalia."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Turi laisvą savaitgalį, o šiaurėje gera prognozė? Pasižiūrėk ir [geriausias kaitavimo vietas Lenkijoje](/article/best-kitesurfing-spots-in-poland), kur rasi Helio pusiasalį ir atvirą Baltiją."
+    }
+  ]
+}

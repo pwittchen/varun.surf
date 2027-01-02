@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurf nell'entroterra: laghi della Polonia",
+  "description": "Dove fare kitesurf in Polonia lontano dal mare: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg e Masuria. Direzioni del vento, pericoli, regole e vento live.",
+  "imageAlt": "Kitesurfer sulla riva del lago artificiale di Mietków, vicino a Breslavia, con i kite sopra l'acqua",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Gli spot di kitesurf nell'entroterra polacco da conoscere sono **Mietków** vicino a Breslavia, **Turawa** vicino a Opole e il **lago di Nysa** al sud, **Jeziorsko** e il **lago di Zegrze** al centro, il **lago di Tarnobrzeg** a sud-est, e **Niegocin** e **Śniardwy** in Masuria. Quasi tutti funzionano con vento da ovest, e il vento migliore arriva in primavera e in autunno."
+    },
+    {
+      "type": "text",
+      "text": "Sono spot per chi è già autonomo. Il vento è rafficato, l'acqua è spesso profonda e lo spazio per decollare è poco. In cambio puoi uscire in acqua dopo il lavoro invece di guidare mezza giornata fino al mare. Qui sotto trovi quindici posti, divisi per regione."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "In cosa un lago è diverso dal mare" },
+    {
+      "type": "list",
+      "items": [
+        "**Vento rafficato:** alberi, edifici e colline creano raffiche e buchi. Più ti allontani dalla riva sopravento, più il vento è regolare.",
+        "**La direzione decide tutto:** lo stesso lago può essere ottimo con vento da ovest e inutile con vento da est.",
+        "**Poco spazio:** la zona di decollo può essere un prato stretto fra gli alberi. Arma, decolla e lascia posto agli altri.",
+        "**Il livello dell'acqua cambia:** nei laghi artificiali la spiaggia può finire sott'acqua o diventare una larga striscia di fango.",
+        "**Poco aiuto:** molti laghi non hanno né una scuola né un bagnino. Devi essere in grado di tornare a riva da solo."
+      ]
+    },
+    { "type": "heading", "text": "Bassa Slesia e regione di Opole" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Lo spot di casa di Breslavia. Il lago è grande e aperto, quindi il vento da ovest o sud-ovest ha un bel tratto d'acqua davanti. Si decolla dall'erba, ma la zona è piccola e ci sono alberi vicino a riva. Nei fine settimana ventosi arriva presto."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "La riva nord del lago di Turawa, quella giusta con vento da sud o sud-ovest. Le spiagge sono piccole e gli alberi rendono il vento rafficato vicino a riva. Attenzione anche alla zona senza vento dietro il molo."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Lo stesso lago, ma per il vento da nord, nord-ovest e ovest. Qui la riva è aperta e senza alberi, quindi il vento è più regolare che dall'altra parte. Controlla il livello dell'acqua prima di partire: quando il lago è pieno la spiaggia è sommersa e non c'è posto per decollare."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Molto aperto verso ovest, con spazio per stendere il kite su erba e sabbia nella zona di Skorochów. Quando la diga rilascia acqua la riva si ritira parecchio e scopre fango molle. Qualche chilometro più a ovest c'è il [lago di Otmuchów](/spot/jezioro-otmuchowskie), che funziona con le stesse direzioni, quindi puoi controllarli tutti e due in un giorno."
+    },
+    { "type": "heading", "text": "Alta Slesia e Beschidi" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Lo spot più conosciuto della Slesia, con un grande prato e i monti Beschidi sullo sfondo. Funziona con vento da sud-ovest. L'ingresso in acqua è stretto e alla sua sinistra il fondo è sassoso. È un bacino di acqua potabile dove gli sport acquatici sono soggetti a limitazioni, quindi prima di entrare in acqua informati sulle regole dello spot."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże ha un grande vantaggio: è proprio accanto a Gliwice, quindi è comodo per una session dopo il lavoro. Il vento migliore è da nord-ovest. Può essere rafficato e vicino a riva ci sono alberi. Prima di entrare controlla gli avvisi sulla qualità dell'acqua, perché nel 2024 l'alga dorata ha ucciso qui moltissimi pesci."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Una ex cava di sabbia allagata a Dąbrowa Górnicza, lunga circa 5 km da nord a sud. Funziona con vento da nord-ovest e da nord. Ci sono raffiche forti e a volte il vento cala all'improvviso, quindi non scegliere un kite troppo al limite. Attenzione anche alle secche, soprattutto in foil."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Il più piccolo dei due laghi di Dąbrowa Górnicza descritti qui, con una bella spiaggia di sabbia. Il vento è molto raro e si può uscire solo quando soffia da nord. Con altre direzioni non vale la pena venire. In estate attenzione ai bagnanti."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Uno spot fra le montagne che funziona solo con vento da sud pieno. La valle incanala il vento e crea un effetto Venturi, quindi può soffiare da 8 a 10 nodi più forte di quanto indica la previsione. Prendi un kite più piccolo e aspettati raffiche violente. Quando il vento è da nord-ovest o da sud-est, guarda [Mucharz](/spot/mucharz), vicino a Wadowice."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Polonia centrale e orientale" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Un grande lago artificiale sul fiume Warta, fra Łódź e Poznań. Puoi scegliere fra due rive, Popów e Zaspy, a seconda della direzione. La parte sud è una riserva per gli uccelli dove gli sport acquatici sono vietati. Il confine è segnato da boe gialle: non superarle."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Un lungo lago artificiale sul fiume Pilica, non lontano da Piotrków e Tomaszów Mazowiecki. Funziona con vento da ovest, nord-ovest e nord, e quasi tutti i punti di decollo sono intorno a Bronisławów e Smardzewice. Le rive sono boscose, quindi scegline una dove il vento arriva dall'acqua."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Lo spot di casa di Varsavia, a mezz'ora di macchina dalla città. È profondo e nei fine settimana estivi è pieno di barche a vela e a motore. Vieni in un giorno feriale o fuori stagione, e stai lontano dalle zone balneabili e dagli ingressi dei porti."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Una ex miniera di zolfo allagata, con una lunga spiaggia di sabbia, e uno dei pochi laghi il cui regolamento permette espressamente il kitesurf. Con vento da ovest o nord-ovest di solito si decolla dalla riva di fronte alla spiaggia. L'acqua diventa subito profonda e d'estate la spiaggia è dei bagnanti."
+    },
+    { "type": "heading", "text": "Masuria" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Un lago grande e profondo vicino a Giżycko, con un accesso comodo a Wilkasy. Il vento da ovest qui alza un bel chop. A luglio e agosto è pieno di barche a vela, quindi è meglio venire a maggio, giugno o settembre."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Il lago più grande della Polonia, che con un forte vento da ovest si comporta come un piccolo mare, con onde corte e ripide. Di solito si decolla a Nowe Guty, sulla riva est. Qui non c'è nessuno e i soccorsi sono lontani, quindi non uscire da solo e non allontanarti più di quanto riusciresti a tornare a nuoto senza kite."
+    },
+    { "type": "heading", "text": "Confronto" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Dove andare con quale vento" },
+    {
+      "type": "list",
+      "items": [
+        "**Ovest e sud-ovest:** Mietków, lago di Nysa, lago di Zegrze, Niegocin e Śniardwy.",
+        "**Nord-ovest e nord:** Turawa Południe, Pogoria IV, lago di Sulejów e, con vento da nord-ovest, anche Dzierżno, Jeziorsko e Tarnobrzeg. Con vento da nord pieno anche Pogoria III.",
+        "**Sud:** Międzybrodzie Bialskie e Turawa Północ.",
+        "**Sud-est:** Tarnobrzeg e [Mucharz](/spot/mucharz).",
+        "**Est:** la direzione più difficile nell'entroterra. In questo caso di solito conviene guidare fino alla baia di Puck, a [Puck](/spot/puck) o a [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Sui laghi polacchi confronta la previsione GFS con il modello ICM, che ha una griglia più fitta e che i local di Turawa considerano più preciso. Puoi sceglierlo dall'elenco dei modelli nella pagina dello spot. Guarda anche le raffiche: se c'è molta differenza rispetto al vento medio, la sessione sarà faticosa. Trovi di più nella nostra guida su [come leggere una previsione del vento](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Quando andare e cosa portare" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprile e maggio:** spesso c'è vento e poca gente, ma l'acqua è fredda. Muta 5/4 mm e calzari, ad aprile anche cappuccio e guanti.",
+        "**Da giugno ad agosto:** acqua calda, vento più leggero e spiagge affollate. Un kite grande o un foil aiutano. Attenzione ai temporali e ai cianobatteri.",
+        "**Settembre e ottobre:** torna più vento e i bagnanti non ci sono più. È il periodo migliore per i laghi.",
+        "**Kite:** 12 e 9 m² bastano per la maggior parte delle giornate se pesi circa 75 kg. Con vento rafficato scegli la misura in base alle raffiche, non alla media.",
+        "**Sicurezza:** casco, giubbotto antiurto e coltellino tagliacavi. Salva il numero del soccorso acquatico polacco: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Regole e sicurezza" },
+    {
+      "type": "text",
+      "text": "Non c'è una regola unica per tutti i laghi. Decide il comune, il gestore del bacino o la riserva naturale, e le regole possono cambiare da una stagione all'altra. Leggi i cartelli vicino all'acqua e chiedi ai local da dove entrare."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Non decollare in una zona balneabile o accanto, e non navigare vicino agli ingressi dei porti.",
+        "Stai lontano dai canneti e dalle zone di protezione degli uccelli, soprattutto in primavera, quando nidificano.",
+        "Controlla che non ci siano linee elettriche vicino alla zona di decollo.",
+        "Se sono previsti temporali, esci dall'acqua prima di avere la nuvola sopra la testa. La raffica che precede il temporale arriva in pochi minuti.",
+        "In Masuria tieni d'occhio i pali di segnalazione: i lampi gialli lenti significano attenzione, quelli veloci significano a riva subito."
+      ]
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Dove si può fare kitesurf in Polonia lontano dal mare?",
+          "answer": "Sui laghi artificiali grandi e aperti: Mietków, Turawa, lago di Nysa, Jeziorsko, lago di Zegrze e lago di Tarnobrzeg, e in Masuria su Niegocin e Śniardwy."
+        },
+        {
+          "question": "Si può imparare il kitesurf su un lago?",
+          "answer": "È una cattiva idea. Il vento è rafficato, l'acqua è spesso profonda e lo spazio per decollare è poco, quindi un principiante non ha margine di errore. Fai le prime lezioni nella baia di Puck, per esempio a [Jastarnia](/spot/jastarnia), e torna sui laghi quando sarai autonomo."
+        },
+        {
+          "question": "Qual è lo spot di kitesurf più vicino a Varsavia?",
+          "answer": "Il [lago di Zegrze](/spot/zalew-zegrzynski), a circa mezz'ora di macchina a nord della città. Funziona meglio con vento dai quadranti occidentali. D'estate c'è molto traffico di barche e l'acqua è profonda, quindi devi navigare con sicurezza."
+        },
+        {
+          "question": "Dove si può fare kitesurf vicino a Breslavia?",
+          "answer": "Lo spot più vicino è [Mietków](/spot/mietkow), buono con vento da ovest o sud-ovest. Quando il vento è da nord, è meglio [Turawa Południe](/spot/turawa-poludnie), vicino a Opole."
+        },
+        {
+          "question": "Il kitesurf sui laghi in Polonia è legale?",
+          "answer": "Su molti sì, ma ogni lago ha le sue regole. Il regolamento del lago di Tarnobrzeg lo permette espressamente, mentre nella riserva nella parte sud di Jeziorsko gli sport acquatici sono vietati. Anche i bacini di acqua potabile come Goczałkowice hanno limitazioni. Verifica le regole con il gestore prima di partire."
+        },
+        {
+          "question": "Quando c'è più vento nell'entroterra polacco?",
+          "answer": "In primavera e in autunno, quando le perturbazioni attraversano il paese: ad aprile, maggio, settembre e ottobre. D'estate il vento è più leggero, e quello forte arriva spesso con i temporali, che non sono il momento per uscire."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hai un fine settimana libero e una buona previsione al nord? Guarda anche [i migliori spot di kitesurf in Polonia](/article/best-kitesurfing-spots-in-poland), con la penisola di Hel e il Baltico aperto."
+    }
+  ]
+}

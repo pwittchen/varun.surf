@@ -1,0 +1,186 @@
+{
+  "title": "Kitesurfing inland: lakes in Poland",
+  "description": "Where to kitesurf in Poland away from the sea: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg and Masuria. Wind directions, hazards, rules and live wind.",
+  "imageAlt": "Kitesurfers on the shore of the Mietków reservoir near Wrocław, with kites over the water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Inland kitesurfing spots worth knowing in Poland are **Mietków** near Wrocław, **Turawa** near Opole and **Lake Nysa** in the south, **Jeziorsko** and the **Zegrze Reservoir** in the centre, **Lake Tarnobrzeg** in the south-east, and **Niegocin** and **Śniardwy** in Masuria. Almost all of them work in a westerly, and the best wind comes in spring and autumn."
+    },
+    {
+      "type": "text",
+      "text": "These are spots for riders who are already independent. The wind is gusty, the water is often deep and there is little room to launch. In return you can get on the water after work instead of driving half a day to the sea. Below you will find fifteen places, grouped by region."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "How a lake differs from the sea" },
+    {
+      "type": "list",
+      "items": [
+        "**Gusty wind:** trees, buildings and hills make gusts and holes. The further you are from the upwind shore, the steadier it gets.",
+        "**Direction decides everything:** the same reservoir can be great in a westerly and useless in an easterly.",
+        "**Little room:** the launch may be a narrow meadow between trees. Rig, launch and make space for others.",
+        "**Changing water level:** on dammed reservoirs the beach can disappear under water or turn into a wide strip of mud.",
+        "**Little help:** many lakes have neither a school nor a lifeguard. You have to be able to get back to shore on your own."
+      ]
+    },
+    { "type": "heading", "text": "Lower Silesia and the Opole region" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "The home spot of Wrocław. The reservoir is big and open, so a westerly or south-westerly has a good run over the water. You launch from grass, but the launch area is small and there are trees close to the shore. On a windy weekend, come early."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "The north shore of Lake Turawa, the side for a southerly or south-westerly. The beaches are small and the trees make it gusty near the shore. Watch out for the wind shadow behind the pier too."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "The same lake, but for wind from the north, north-west and west. The shore here is open and free of trees, so the wind is steadier than on the other side. Check the water level before you go: when the reservoir is full, the beach is flooded and there is nowhere to launch."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Wide open to the west, with room to lay out a kite on grass and sand around Skorochów. After water is released from the dam the shoreline moves far back and uncovers soft mud. A few kilometres further west lies [Lake Otmuchów](/spot/jezioro-otmuchowskie), which works in the same directions, so you can check both in one day."
+    },
+    { "type": "heading", "text": "Upper Silesia and the Beskids" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "The best known spot in Silesia, with a big meadow and the Beskid mountains in the background. It works in a south-westerly. The way into the water is narrow and the bottom to the left of it is rocky. This is a drinking water reservoir where water sports are restricted, so get to know the rules of the spot before you go out."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże has one big advantage: it is right next to Gliwice, so it is easy to come for a session after work. The best wind is north-westerly. It can be gusty, and there are trees near the shore. Check the water quality notices before you go in, because in 2024 golden algae killed a lot of fish here."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "A flooded sand mine in Dąbrowa Górnicza, about 5 km long from north to south. It works in a north-westerly or northerly. There are strong squalls and the wind sometimes suddenly drops, so do not pick a kite that only just fits. Watch out for shallows too, especially on a foil."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "The smaller of the two lakes in Dąbrowa Górnicza described here, with a nice sandy beach. It is very rarely windy, and you can ride only in a northerly. In other directions there is no point in coming. In summer watch out for swimmers."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "A spot between mountains that works only in a pure southerly. The valley squeezes the wind and creates a Venturi effect, so it can blow 8 to 10 knots stronger than the forecast shows. Take a smaller kite and expect squalls. When the wind is north-westerly or south-easterly, check [Mucharz](/spot/mucharz) near Wadowice."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Central and eastern Poland" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "A big reservoir on the Warta river, between Łódź and Poznań. You can choose between two shores, Popów and Zaspy, depending on the direction. The southern part is a bird reserve where water sports are banned. Yellow buoys mark its border, so do not ride past them."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "A long reservoir on the Pilica river, not far from Piotrków and Tomaszów Mazowiecki. It works in westerly, north-westerly and northerly wind, and most of the launches are around Bronisławów and Smardzewice. The shores are wooded, so pick one where the wind comes off the water."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "The home water of Warsaw, half an hour's drive from the city. It is deep, and on summer weekends it is full of sailing boats and motorboats. Come on a weekday or out of season, and keep away from the bathing areas and harbour entrances."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "A flooded sulphur mine with a long sandy beach, and one of the few lakes whose rules expressly allow kitesurfing. In a westerly or north-westerly people usually launch from the shore opposite the beach. The water gets deep quickly, and in summer the beach belongs to the swimmers."
+    },
+    { "type": "heading", "text": "Masuria" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "A big, deep lake near Giżycko with an easy way in at Wilkasy. A westerly builds proper chop here. In July and August it is full of yachts, so it is better to come in May, June or September."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "The largest lake in Poland, which in a strong westerly behaves like a small sea, with short, steep waves. The usual launch is at Nowe Guty on the eastern shore. It is empty here and help is far away, so do not ride alone and do not go further out than you could swim back without a kite."
+    },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Where to go in which wind" },
+    {
+      "type": "list",
+      "items": [
+        "**West and south-west:** Mietków, Lake Nysa, the Zegrze Reservoir, Niegocin and Śniardwy.",
+        "**North-west and north:** Turawa Południe, Pogoria IV, the Sulejów Reservoir, and in a north-westerly also Dzierżno, Jeziorsko and Tarnobrzeg. In a pure northerly also Pogoria III.",
+        "**South:** Międzybrodzie Bialskie and Turawa Północ.",
+        "**South-east:** Tarnobrzeg and [Mucharz](/spot/mucharz).",
+        "**East:** the hardest direction inland. It is usually better to drive to Puck Bay then, to [Puck](/spot/puck) or [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "On Polish lakes, compare the GFS forecast with the ICM model, which has a finer grid and is considered more accurate by the locals at Turawa. You can pick it from the list of models on the page of a spot. Look at the gusts too: a big gap between them and the average wind means a tiring session. Read more in our guide on [how to read a wind forecast](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "When to go and what to bring" },
+    {
+      "type": "list",
+      "items": [
+        "**April and May:** often windy and empty, but the water is cold. A 5/4 mm wetsuit and boots, plus a hood and gloves in April.",
+        "**June to August:** warm water, lighter wind and crowded beaches. A big kite or a foil helps. Watch out for thunderstorms and blue-green algae.",
+        "**September and October:** more wind again, and the swimmers are gone. This is the best time for the lakes.",
+        "**Kites:** 12 and 9 m² are enough for most days for a rider of about 75 kg. In gusty wind choose the size for the gusts, not for the average.",
+        "**Safety:** a helmet, an impact vest and a line knife. Save the Polish water rescue number: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Rules and safety" },
+    {
+      "type": "text",
+      "text": "There is no single rule for all lakes. The municipality, the operator of the reservoir or the nature reserve decides, and the rules may change from season to season. Read the signs by the water and ask the locals where to go in."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Do not launch at or next to a bathing area, and do not ride near harbour entrances.",
+        "Keep away from reeds and bird protection zones, especially in spring, when the birds are nesting.",
+        "Check that there are no power lines near the launch.",
+        "When thunderstorms are forecast, get off the water before the cloud is above you. The squall ahead of a storm arrives within minutes.",
+        "In Masuria, watch the warning masts: slow yellow flashes mean be careful, fast ones mean get to the shore at once."
+      ]
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where can you kitesurf in Poland away from the sea?",
+          "answer": "On big, open reservoirs: Mietków, Turawa, Lake Nysa, Jeziorsko, the Zegrze Reservoir and Lake Tarnobrzeg, and in Masuria on Niegocin and Śniardwy."
+        },
+        {
+          "question": "Can you learn kitesurfing on a lake?",
+          "answer": "It is a bad idea. The wind is gusty, the water is often deep and there is little room to launch, so a beginner has no margin for mistakes. Take your first lessons on Puck Bay, for example in [Jastarnia](/spot/jastarnia), and come back to the lakes once you ride independently."
+        },
+        {
+          "question": "Where is the nearest kitesurfing spot to Warsaw?",
+          "answer": "The [Zegrze Reservoir](/spot/zalew-zegrzynski), about half an hour's drive north of the city. It works best in wind from the western sector. In summer there is a lot of boat traffic and the water is deep, so you need to ride with confidence."
+        },
+        {
+          "question": "Where can you kitesurf near Wrocław?",
+          "answer": "The nearest spot is [Mietków](/spot/mietkow), good in a westerly or south-westerly. When the wind is northerly, [Turawa Południe](/spot/turawa-poludnie) near Opole is the better choice."
+        },
+        {
+          "question": "Is kitesurfing on lakes in Poland legal?",
+          "answer": "On many of them, yes, but each lake has its own rules. The rules of Lake Tarnobrzeg expressly allow it, while water sports are banned in the reserve in the south of Jeziorsko. Drinking water reservoirs such as Goczałkowice have restrictions too. Check the rules with the operator before you go."
+        },
+        {
+          "question": "When is it windiest inland in Poland?",
+          "answer": "In spring and autumn, when weather fronts cross the country: in April, May, September and October. Summer wind is lighter, and strong wind often comes with thunderstorms, which are no time to ride."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Do you have a free weekend and a good forecast in the north? See also [the best kitesurfing spots in Poland](/article/best-kitesurfing-spots-in-poland), with the Hel Peninsula and the open Baltic."
+    }
+  ]
+}

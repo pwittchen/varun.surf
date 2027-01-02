@@ -1,0 +1,186 @@
+{
+  "title": "Kaitbords iekšzemē: ezeri Polijā",
+  "description": "Kur kaitot Polijā tālāk no jūras: Mietków, Turawa, Nysa, Jeziorsko, Zegrze, Tarnobrzeg un Mazūrija. Vēja virzieni, riski, noteikumi un vējš reāllaikā.",
+  "imageAlt": "Kaitotāji Mietków ūdenskrātuves krastā pie Vroclavas, kaiti virs ūdens",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Iekšzemes kaitborda spoti Polijā, kurus vērts zināt, ir **Mietków** pie Vroclavas, **Turawa** pie Opoles un **Nysa ezers** dienvidos, **Jeziorsko** un **Zegrze ūdenskrātuve** valsts vidienē, **Tarnobrzeg ezers** dienvidaustrumos, kā arī **Niegocin** un **Śniardwy** Mazūrijā. Gandrīz visi strādā rietumu vējā, un labākais vējš ir pavasarī un rudenī."
+    },
+    {
+      "type": "text",
+      "text": "Šie spoti domāti tiem, kas jau brauc patstāvīgi. Vējš ir brāzmains, ūdens bieži ir dziļš un starta vietas maz. Toties uz ūdens vari tikt pēc darba, nevis pusi dienas braukt līdz jūrai. Zemāk atradīsi piecpadsmit vietas, sakārtotas pa reģioniem."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Ar ko ezers atšķiras no jūras" },
+    {
+      "type": "list",
+      "items": [
+        "**Brāzmains vējš:** koki, ēkas un pauguri rada brāzmas un bedres. Jo tālāk esi no krasta, no kura pūš, jo vienmērīgāks kļūst vējš.",
+        "**Virziens izšķir visu:** viena un tā pati ūdenskrātuve var būt lieliska rietumu vējā un nederīga austrumu vējā.",
+        "**Maz vietas:** starta vieta var būt šaura pļava starp kokiem. Sagatavo kaitu, startē un atbrīvo vietu citiem.",
+        "**Mainīgs ūdens līmenis:** uzpludinātās ūdenskrātuvēs pludmale var pazust zem ūdens vai pārvērsties platā dubļu joslā.",
+        "**Maz palīdzības:** pie daudziem ezeriem nav ne skolas, ne glābēja. Tev pašam jāspēj tikt atpakaļ krastā."
+      ]
+    },
+    { "type": "heading", "text": "Lejassilēzija un Opoles reģions" },
+    {
+      "type": "spot",
+      "spot": "mietkow",
+      "text": "Vroclavas kaitotāju mājas spots. Ūdenskrātuve ir liela un atklāta, tāpēc rietumu un dienvidrietumu vējam virs ūdens ir labs ieskrējiens. Startē no zāles, bet starta vieta ir maza un netālu no krasta aug koki. Vējainā nedēļas nogalē brauc agri."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-polnoc",
+      "text": "Turawa ezera ziemeļu krasts, kas der dienvidu un dienvidrietumu vējā. Pludmales ir mazas, un koku dēļ vējš krasta tuvumā ir brāzmains. Uzmanies arī no vēja ēnas aiz mola."
+    },
+    {
+      "type": "spot",
+      "spot": "turawa-poludnie",
+      "text": "Tas pats ezers, bet ziemeļu, ziemeļrietumu un rietumu vējam. Krasts te ir atklāts un bez kokiem, tāpēc vējš ir vienmērīgāks nekā otrā pusē. Pirms brauciena pārbaudi ūdens līmeni: kad ūdenskrātuve ir pilna, pludmale ir applūdusi un startēt nav kur."
+    },
+    {
+      "type": "spot",
+      "spot": "jezioro-nyskie",
+      "text": "Plaši atvērts rietumiem, un ap Skorochów ir vieta, kur izklāt kaitu uz zāles un smiltīm. Kad no dambja nolaiž ūdeni, krasta līnija atkāpjas tālu un atklāj mīkstas dūņas. Dažus kilometrus tālāk uz rietumiem ir [Otmuchów ezers](/spot/jezioro-otmuchowskie), kas strādā tajos pašos virzienos, tāpēc vienā dienā vari apskatīt abus."
+    },
+    { "type": "heading", "text": "Augšsilēzija un Beskidi" },
+    {
+      "type": "spot",
+      "spot": "goczalkowice",
+      "text": "Pazīstamākais spots Silēzijā, ar lielu pļavu un Beskidu kalniem fonā. Strādā dienvidrietumu vējā. Ieeja ūdenī ir šaura, un pa kreisi no tās grunts ir akmeņaina. Šī ir dzeramā ūdens krātuve, kur ūdenssports ir ierobežots, tāpēc pirms došanās uz ūdens iepazīsties ar spotā spēkā esošajiem noteikumiem."
+    },
+    {
+      "type": "spot",
+      "spot": "dzierzno",
+      "text": "Dzierżno Duże ir viena liela priekšrocība: tas atrodas tieši blakus Glivicei, tāpēc te ir viegli atbraukt pēc darba. Vislabākais ir ziemeļrietumu vējš. Tas var būt brāzmains, un krastā aug koki. Pirms kāp ūdenī, pārbaudi paziņojumus par tā kvalitāti, jo 2024. gadā zelta aļģes te nogalināja ļoti daudz zivju."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iv",
+      "text": "Applūdināts smilšu karjers pilsētā Dąbrowa Górnicza, aptuveni 5 km garš no ziemeļiem uz dienvidiem. Der ziemeļrietumu un ziemeļu vējā. Te ir stipras brāzmas, un dažreiz vējš pēkšņi norimst, tāpēc neizvēlies kaitu uz robežas. Uzmanies arī no sēkļiem, īpaši ar foilu."
+    },
+    {
+      "type": "spot",
+      "spot": "pogoria-iii",
+      "text": "Mazākais no diviem šeit aprakstītajiem Dąbrowa Górnicza ezeriem, ar jauku smilšu pludmali. Vējš te ir ļoti reti, un braukt var tikai ziemeļu vējā. Citos virzienos nav vērts braukt šurp. Vasarā uzmanies no peldētājiem."
+    },
+    {
+      "type": "spot",
+      "spot": "miedzybrodzie-bialskie",
+      "text": "Spots starp kalniem, kas strādā tikai tīrā dienvidu vējā. Ieleja vēju saspiež un rodas Venturi efekts, tāpēc tas var pūst par 8 līdz 10 mezgliem stiprāk, nekā rāda prognoze. Ņem mazāku kaitu un rēķinies ar krasām vētras brāzmām. Kad pūš ziemeļrietumu vai dienvidaustrumu vējš, apskati [Mucharz](/spot/mucharz) pie Vadovicem."
+    },
+    { "type": "spot-3d", "spot": "miedzybrodzie-bialskie" },
+    { "type": "heading", "text": "Polijas vidiene un austrumi" },
+    {
+      "type": "spot",
+      "spot": "jeziorsko",
+      "text": "Liela ūdenskrātuve uz Vartas upes, starp Lodzu un Poznaņu. Atkarībā no virziena vari izvēlēties vienu no diviem krastiem, Popów vai Zaspy. Dienvidu daļa ir putnu rezervāts, kur ūdenssports ir aizliegts. Tā robežu iezīmē dzeltenas bojas, tāpēc nebrauc aiz tām."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-sulejowski",
+      "text": "Gara ūdenskrātuve uz Pilicas upes, netālu no Piotrków un Tomaszów Mazowiecki. Strādā rietumu, ziemeļrietumu un ziemeļu vējā, un lielākā daļa starta vietu ir ap Bronisławów un Smardzewice. Krasti ir mežaini, tāpēc izvēlies tādu, kur vējš nāk no ūdens."
+    },
+    {
+      "type": "spot",
+      "spot": "zalew-zegrzynski",
+      "text": "Varšavas kaitotāju mājas ūdeņi, pusstundas braucienā no pilsētas. Te ir dziļš, un vasaras nedēļas nogalēs ir pilns ar buru jahtām un motorlaivām. Brauc darbdienā vai ārpus sezonas un turies tālāk no peldvietām un ostu ieejām."
+    },
+    {
+      "type": "spot",
+      "spot": "tarnobrzeg",
+      "text": "Applūdināta sēra raktuve ar garu smilšu pludmali un viens no nedaudzajiem ezeriem, kura noteikumi kaitot skaidri atļauj. Rietumu vai ziemeļrietumu vējā parasti startē no krasta pretī pludmalei. Ūdens ātri kļūst dziļš, un vasarā pludmale pieder peldētājiem."
+    },
+    { "type": "heading", "text": "Mazūrija" },
+    {
+      "type": "spot",
+      "spot": "niegocin",
+      "text": "Liels, dziļš ezers pie Giżycko ar ērtu ieeju ūdenī Wilkasy. Rietumu vējš te saceļ kārtīgus īsus viļņus. Jūlijā un augustā ir pilns ar jahtām, tāpēc labāk brauc maijā, jūnijā vai septembrī."
+    },
+    {
+      "type": "spot",
+      "spot": "sniardwy",
+      "text": "Lielākais ezers Polijā, kas stiprā rietumu vējā uzvedas kā maza jūra, ar īsiem, stāviem viļņiem. Parastā starta vieta ir Nowe Guty austrumu krastā. Te ir tukšs un palīdzība ir tālu, tāpēc nebrauc viens un nedodies tālāk, nekā spētu atpeldēt bez kaita."
+    },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kurp braukt kādā vējā" },
+    {
+      "type": "list",
+      "items": [
+        "**Rietumu un dienvidrietumu:** Mietków, Nysa ezers, Zegrze ūdenskrātuve, Niegocin un Śniardwy.",
+        "**Ziemeļrietumu un ziemeļu:** Turawa Południe, Pogoria IV, Sulejów ūdenskrātuve, bet ziemeļrietumu vējā arī Dzierżno, Jeziorsko un Tarnobrzeg. Tīrā ziemeļu vējā arī Pogoria III.",
+        "**Dienvidu:** Międzybrodzie Bialskie un Turawa Północ.",
+        "**Dienvidaustrumu:** Tarnobrzeg un [Mucharz](/spot/mucharz).",
+        "**Austrumu:** grūtākais virziens iekšzemē. Tad parasti labāk braukt uz Puckas līci, uz [Puck](/spot/puck) vai [Rewa](/spot/rewa) spotu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Polijas ezeriem salīdzini GFS prognozi ar ICM modeli, kam ir blīvāks režģis un ko Turawa vietējie uzskata par precīzāku. To vari izvēlēties modeļu sarakstā spota lapā. Skaties arī uz brāzmām: ja tās ir daudz stiprākas par vidējo vēju, brauciens būs nogurdinošs. Vairāk lasi mūsu ceļvedī par to, [kā lasīt vēja prognozi](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Kad braukt un ko ņemt līdzi" },
+    {
+      "type": "list",
+      "items": [
+        "**Aprīlis un maijs:** bieži vējains un tukšs, bet ūdens ir auksts. 5/4 mm hidrotērps un zābaki, aprīlī arī kapuce un cimdi.",
+        "**No jūnija līdz augustam:** silts ūdens, vājāks vējš un pilnas pludmales. Noder liels kaits vai foils. Uzmanies no pērkona negaisiem un zilaļģēm.",
+        "**Septembris un oktobris:** atkal vairāk vēja, un peldētāju vairs nav. Šis ir labākais laiks ezeriem.",
+        "**Kaiti:** apmēram 75 kg smagam braucējam lielākajai daļai dienu pietiek ar 12 un 9 m². Brāzmainā vējā izvēlies izmēru pēc brāzmām, nevis pēc vidējā vēja.",
+        "**Drošība:** ķivere, triecienveste un stropju nazis. Saglabā Polijas ūdens glābēju numuru: **601 100 100**."
+      ]
+    },
+    { "type": "calculator" },
+    { "type": "heading", "text": "Noteikumi un drošība" },
+    {
+      "type": "text",
+      "text": "Vienotu noteikumu visiem ezeriem nav. Lemj pašvaldība, ūdenskrātuves apsaimniekotājs vai dabas rezervāts, un noteikumi var mainīties no sezonas uz sezonu. Izlasi zīmes pie ūdens un pajautā vietējiem, kur iet ūdenī."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Nestartē peldvietā vai tai blakus un nebrauc ostu ieeju tuvumā.",
+        "Turies tālāk no niedrēm un putnu aizsardzības zonām, īpaši pavasarī, kad putni ligzdo.",
+        "Pārliecinies, ka starta vietas tuvumā nav elektrolīniju.",
+        "Ja prognozē negaisu, kāp ārā no ūdens, pirms mākonis ir virs tevis. Krasā brāzma negaisa priekšā atnāk dažu minūšu laikā.",
+        "Mazūrijā seko brīdinājuma mastiem: lēni dzelteni uzplaiksnījumi nozīmē, ka jāuzmanās, ātri – ka tūlīt jādodas krastā."
+      ]
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Polijā var kaitot tālāk no jūras?",
+          "answer": "Lielās, atklātās ūdenstilpēs: Mietków, Turawa, Nysa ezers, Jeziorsko, Zegrze ūdenskrātuve un Tarnobrzeg ezers, bet Mazūrijā Niegocin un Śniardwy."
+        },
+        {
+          "question": "Vai kaitot var mācīties ezerā?",
+          "answer": "Tā ir slikta doma. Vējš ir brāzmains, ūdens bieži ir dziļš un starta vietas maz, tāpēc iesācējam nav rezerves kļūdām. Pirmās nodarbības ņem Puckas līcī, piemēram, [Jastarnia](/spot/jastarnia) spotā, un atgriezies pie ezeriem, kad brauksi patstāvīgi."
+        },
+        {
+          "question": "Kur ir Varšavai tuvākais kaitborda spots?",
+          "answer": "[Zegrze ūdenskrātuve](/spot/zalew-zegrzynski), apmēram pusstundas braucienā uz ziemeļiem no pilsētas. Vislabāk tā strādā rietumu sektora vējā. Vasarā te ir daudz laivu un ūdens ir dziļš, tāpēc jāprot braukt droši."
+        },
+        {
+          "question": "Kur var kaitot Vroclavas tuvumā?",
+          "answer": "Tuvākais spots ir [Mietków](/spot/mietkow), kas der rietumu un dienvidrietumu vējā. Kad pūš ziemeļu vējš, labāka izvēle ir [Turawa Południe](/spot/turawa-poludnie) pie Opoles."
+        },
+        {
+          "question": "Vai Polijas ezeros kaitot ir atļauts?",
+          "answer": "Daudzos jā, bet katram ezeram ir savi noteikumi. Tarnobrzeg ezera noteikumi to skaidri atļauj, savukārt rezervātā Jeziorsko dienvidos ūdenssports ir aizliegts. Ierobežojumi ir arī dzeramā ūdens krātuvēs, piemēram, Goczałkowice. Pirms brauciena noskaidro noteikumus pie apsaimniekotāja."
+        },
+        {
+          "question": "Kad Polijas iekšzemē ir visvējainākais?",
+          "answer": "Pavasarī un rudenī, kad valsti šķērso atmosfēras frontes: aprīlī, maijā, septembrī un oktobrī. Vasarā vējš ir vājāks, un stiprs vējš bieži nāk kopā ar negaisu, kad braukt nedrīkst."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tev ir brīva nedēļas nogale un ziemeļos laba prognoze? Apskati arī [labākās kaitborda vietas Polijā](/article/best-kitesurfing-spots-in-poland), kur atradīsi Helas pussalu un atklāto Baltijas jūru."
+    }
+  ]
+}
