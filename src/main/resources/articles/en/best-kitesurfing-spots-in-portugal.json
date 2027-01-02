@@ -1,0 +1,147 @@
+{
+  "title": "The best kitesurfing spots in Portugal",
+  "description": "Where to kitesurf in Portugal: Guincho, Viana do Castelo, the Óbidos lagoon, Sagres, Alvor and the Algarve. Season, wind, level and hazards, with live wind.",
+  "imageAlt": "Kites over the waves at Guincho beach near Lisbon, with the Sintra hills behind",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The best-known kitesurfing spot in Portugal is **Guincho** near Lisbon: strong wind and big waves, for experienced riders. For flat water and lessons choose a lagoon, **Óbidos** north of Lisbon or **Ria de Alvor** in the Algarve. In the north, **Viana do Castelo** is known for its strong wind. The season runs from April to October."
+    },
+    {
+      "type": "text",
+      "text": "In those months the Nortada blows, a northerly wind strengthened by the summer heat. Mornings are often calm, around noon it starts to pick up, and the afternoon is the windiest. It also keeps the ocean cold: on the west coast the water rarely gets above 20°C, even in August. See where it is blowing now:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "The north: from Viana to Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "A wide beach with strong Nortada, waves and chop, about an hour from Porto. Good for jumping and for your first waves, but the shorebreak can be powerful, so come once you can ride upwind."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Two kinds of water in one place: flat in the mouth of the Cávado, behind the dunes, and waves on the ocean side. That suits a group of mixed levels. In the river mouth watch out for the tidal current, and keep off the dunes, which are protected."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "A shallow lagoon near Aveiro with a sandy bottom, waist-deep in most places, so many people learn here. The main channel is deep and has a current: keep away from it. Launching is not allowed everywhere, so ask at the school. For waves, cross to the ocean side, to [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Around Lisbon"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "A large lagoon about an hour north of Lisbon, with flat water for lessons and freestyle. From mid-June to mid-September the part closest to the sea is closed to kites and you ride further inside. The wind is usually lighter than at Guincho, so bring a big kite. If you want waves, [Peniche](/spot/peniche) is close by."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "A beach near Cascais, at the foot of the Sintra hills. On summer afternoons the wind can be very strong, and with it come big waves, currents and rocks. Bring your small kite and only go out if you are confident in waves. You share the water with surfers and windsurfers."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "A lagoon south of Lisbon, not to be confused with the resort of Albufeira in the Algarve. Flat water inside, waves just across the sandbar. In summer there is less water and more swimmers, and part of the lagoon is closed to kites. Never go near the channel to the sea: the current there is dangerous."
+    },
+    {
+      "type": "heading",
+      "text": "The south: Alentejo and the Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "A bay south of Sines, calmer than the open coast around it, with a sandy bottom and schools by the beach. A good stop on the way south, also for less experienced riders. Keep well away from the port."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "A kitesurfer riding off Sagres in the Algarve",
+      "text": "A bay at the south-western tip of Europe. The Nortada reaches it over land, so the water is flat and made for speed and freestyle. The same wind blows slightly offshore, though: do not ride alone and know who can come and get you. It works almost only in summer."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "The best-known flat-water spot in the Algarve. The wind usually starts between 1 and 2 pm. The tide matters as much as the forecast: ride while the water is rising, and ask a local school about the best hours. Stay away from the channel, which pulls out to sea. Shoes help, as there are sharp shells on the bottom."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "A lagoon in the Ria Formosa natural park, with flat water and an afternoon thermal wind. In the bathing season you ride only in the designated area, and the channel used by ferries and fishing boats is always off limits. Closer to the airport there is [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "When to go and what to bring"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**May and June:** good wind and fewer people on the beaches.",
+        "**July and August:** the strongest Nortada, but also the most swimmers and restrictions.",
+        "**September and October:** warmer water and emptier beaches, though the wind gets less certain.",
+        "**November to March:** instead of the Nortada there are Atlantic storms with big waves. For a winter trip choose [somewhere else](/article/where-to-kitesurf-in-winter).",
+        "**Wetsuit:** a 4/3 on the west coast, even in summer. In the Algarve a 3/2 is usually enough in summer."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "In the bathing season the local port authorities set the rules. In many areas you have to stay 300 m away from bathing beaches and go out only through marked corridors. Read the board at the beach or ask at a school before you launch."
+    },
+    {
+      "type": "heading",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "When is the best time to kitesurf in Portugal?",
+          "answer": "From April to October, when the Nortada blows. July and August are the windiest. June and September are a good compromise between wind and crowds."
+        },
+        {
+          "question": "Where in Portugal is best for beginners?",
+          "answer": "On the lagoons: Óbidos, Costa Nova near Aveiro and Ria de Alvor in the Algarve. The water is flat and shallow there, and there are schools. Guincho is not a place to learn."
+        },
+        {
+          "question": "Which kite sizes should I bring to Portugal?",
+          "answer": "A rider of about 75 kg will use a 9 and a 12 m² most of the time. For Guincho add a 7 m². Work out your own sizes with the [calculator](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Can you kitesurf in Nazaré?",
+          "answer": "Only if you are an expert. [Nazaré](/spot/nazare) is famous for some of the biggest waves in the world and has dangerous currents. The Óbidos lagoon, less than an hour's drive away, is a better choice."
+        },
+        {
+          "question": "Portugal or Tarifa?",
+          "answer": "For a summer trip Portugal is a great choice: you can pick between lagoons and waves. Tarifa is windy all year round, so it is better outside the summer. Compare it with the other [spots in Spain](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Photos: Guincho by [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres by [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), resized.*"
+    }
+  ]
+}

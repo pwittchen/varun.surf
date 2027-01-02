@@ -1,0 +1,147 @@
+{
+  "title": "Najlepsze spoty kitesurfingowe w Portugalii",
+  "description": "Gdzie pływać na kajcie w Portugalii: Guincho, Viana do Castelo, laguna Óbidos, Sagres, Alvor i Algarve. Sezon, wiatr, poziom i zagrożenia, z wiatrem na żywo.",
+  "imageAlt": "Latawce nad falami na plaży Guincho pod Lizboną, w tle wzgórza Sintry",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najbardziej znany spot kitesurfingowy w Portugalii to **Guincho** pod Lizboną: mocny wiatr i duże fale, dla doświadczonych. Na płaską wodę i naukę wybierz lagunę: **Óbidos** na północ od Lizbony albo **Ria de Alvor** w Algarve. Na północy kraju z mocnego wiatru słynie **Viana do Castelo**. Sezon trwa od kwietnia do października."
+    },
+    {
+      "type": "text",
+      "text": "W tych miesiącach wieje Nortada, północny wiatr, który wzmacnia letni upał. Rano często jest cisza, koło południa zaczyna wiać, a najmocniej wieje po południu. Przez ten wiatr ocean jest zimny: na zachodnim wybrzeżu woda rzadko ma więcej niż 20°C, nawet w sierpniu. Sprawdź, gdzie wieje teraz:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Północ: od Viany do Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "Szeroka plaża z mocną Nortadą, falami i czopem, około godziny drogi od Porto. Dobra do skakania i na pierwsze fale, ale przybój przy brzegu bywa silny, więc przyjedź, gdy już umiesz ostrzyć."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Dwie różne wody w jednym miejscu: płaska w ujściu rzeki Cávado, za wydmami, i fale od strony oceanu. To dobry wybór dla ekipy na różnym poziomie. W ujściu uważaj na prąd pływowy i nie wchodź na wydmy, bo są pod ochroną."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "Płytka laguna koło Aveiro z piaszczystym dnem. W większości miejsc woda sięga pasa, dlatego dużo osób się tu uczy. Główny kanał jest głęboki i ma prąd, więc trzymaj się od niego z daleka. Nie wszędzie wolno startować, zapytaj w szkole. Na fale przejdź na stronę oceanu, na [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Okolice Lizbony"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "Duża laguna około godziny na północ od Lizbony, z płaską wodą do nauki i freestyle'u. Od połowy czerwca do połowy września część najbliżej morza jest zamknięta dla latawców i pływa się dalej w głębi. Wieje tu zwykle słabiej niż w Guincho, więc weź duży latawiec. Jeśli wolisz fale, blisko jest [Peniche](/spot/peniche)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Plaża koło Cascais, u stóp wzgórz Sintry. W letnie popołudnia potrafi wiać bardzo mocno, a do tego dochodzą duże fale, prądy i skały. Weź mały latawiec i wchodź na wodę tylko wtedy, gdy dobrze radzisz sobie na falach. Spot dzielisz z surferami i windsurferami."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "Laguna na południe od Lizbony. Nie pomyl jej z kurortem Albufeira w Algarve. W środku jest płasko, a fale masz tuż za piaszczystą mierzeją. Latem wody jest mniej, kąpiących się więcej, a część laguny jest zamknięta dla latawców. Nigdy nie zbliżaj się do kanału łączącego lagunę z morzem, bo prąd jest tam groźny."
+    },
+    {
+      "type": "heading",
+      "text": "Południe: Alentejo i Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "Zatoka na południe od Sines, spokojniejsza niż otwarte wybrzeże obok, z piaszczystym dnem i szkołami przy plaży. Dobry przystanek w drodze na południe, także dla mniej doświadczonych. Do portu nie podpływaj."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "Kitesurfer na wodzie koło Sagres w Algarve",
+      "text": "Zatoka na południowo-zachodnim krańcu Europy. Nortada dociera tu znad lądu, więc woda jest płaska, w sam raz na prędkość i freestyle. Ten sam wiatr wieje jednak lekko od brzegu: nie pływaj sam i ustal, kto może po ciebie podpłynąć. Spot działa prawie wyłącznie latem."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Najbardziej znany spot na płaską wodę w Algarve. Wiatr rusza zwykle między 13 a 14. Pływy są tu równie ważne jak prognoza: pływaj, gdy wody przybywa, a o najlepsze godziny zapytaj w miejscowej szkole. Omijaj kanał, bo prąd wyciąga w morze. Przydadzą się buty, bo na dnie są ostre muszle."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "Laguna w parku przyrody Ria Formosa, z płaską wodą i popołudniową termiką. W sezonie kąpielowym pływasz tylko w wyznaczonej strefie, a na kanał, którym kursują promy i kutry, nie wpływaj nigdy. Bliżej lotniska jest [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Porównanie spotów"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kiedy jechać i co zabrać"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maj i czerwiec:** dobry wiatr i mniej ludzi na plażach.",
+        "**Lipiec i sierpień:** najmocniejsza Nortada, ale też najwięcej kąpiących się i ograniczeń.",
+        "**Wrzesień i październik:** cieplejsza woda i luźniejsze plaże, za to wiatr jest mniej pewny.",
+        "**Listopad-marzec:** zamiast Nortady są atlantyckie sztormy i duże fale. Na zimowy wyjazd wybierz [inne miejsce](/article/where-to-kitesurf-in-winter).",
+        "**Pianka:** na zachodnim wybrzeżu 4/3, nawet latem. W Algarve latem zwykle wystarczy 3/2."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "W sezonie kąpielowym zasady ustalają miejscowe kapitanaty portów. W wielu rejonach trzeba trzymać się 300 m od kąpielisk i wypływać tylko oznaczonymi korytarzami. Zanim wystartujesz, przeczytaj tablicę przy plaży albo zapytaj w szkole."
+    },
+    {
+      "type": "heading",
+      "text": "Najczęstsze pytania"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kiedy najlepiej jechać na kitesurfing do Portugalii?",
+          "answer": "Od kwietnia do października, gdy wieje Nortada. Najmocniej wieje w lipcu i sierpniu. Czerwiec i wrzesień to dobry kompromis między wiatrem a tłokiem."
+        },
+        {
+          "question": "Gdzie w Portugalii najlepiej uczyć się kitesurfingu?",
+          "answer": "Na lagunach: Óbidos, Costa Nova koło Aveiro i Ria de Alvor w Algarve. Woda jest tam płaska i płytka, a na miejscu są szkoły. Guincho nie nadaje się do nauki."
+        },
+        {
+          "question": "Jakie latawce zabrać do Portugalii?",
+          "answer": "Przy wadze około 75 kg najczęściej przydadzą się 9 i 12 m². Do Guincho dorzuć 7 m². Rozmiary dla siebie policzysz w [kalkulatorze](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Czy w Nazaré można pływać na kajcie?",
+          "answer": "Tylko jeśli jesteś ekspertem. [Nazaré](/spot/nazare) słynie z jednych z największych fal na świecie i ma groźne prądy. Lepszym wyborem jest laguna Óbidos, niecałą godzinę jazdy dalej."
+        },
+        {
+          "question": "Portugalia czy Tarifa?",
+          "answer": "Na lato Portugalia to świetny wybór, bo masz i laguny, i fale. W Tarifie wieje przez cały rok, więc lepiej sprawdza się poza latem. Porównaj ją z innymi [spotami w Hiszpanii](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Zdjęcia: Guincho – [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres – [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), zmniejszone.*"
+    }
+  ]
+}

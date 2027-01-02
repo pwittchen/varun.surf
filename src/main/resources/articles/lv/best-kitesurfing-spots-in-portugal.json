@@ -1,0 +1,147 @@
+{
+  "title": "Labākās kaitborda vietas Portugālē",
+  "description": "Kaitbords Portugālē: Guincho, Viana do Castelo, Óbidos lagūna, Sagres, Alvor un Algarve. Sezona, vējš, līmenis un briesmas, ar vēju tiešraidē.",
+  "imageAlt": "Kaiti virs viļņiem Guincho pludmalē pie Lisabonas, fonā Sintras pakalni",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Pazīstamākais kaitborda spots Portugālē ir **Guincho** pie Lisabonas: stiprs vējš un lieli viļņi, pieredzējušiem braucējiem. Līdzenam ūdenim un mācībām izvēlies lagūnu: **Óbidos** uz ziemeļiem no Lisabonas vai **Ria de Alvor** Algarvē. Ziemeļos ar stipru vēju ir pazīstama **Viana do Castelo**. Sezona ilgst no aprīļa līdz oktobrim."
+    },
+    {
+      "type": "text",
+      "text": "Šajos mēnešos pūš Nortada, ziemeļu vējš, ko pastiprina vasaras karstums. No rīta bieži ir mierīgs, ap pusdienlaiku vējš sāk pieņemties spēkā, un visstiprāk pūš pēcpusdienā. Tas arī uztur okeānu aukstu: rietumu krastā ūdens reti ir siltāks par 20°C, pat augustā. Apskaties, kur pūš tagad:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Ziemeļi: no Vianas līdz Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "Plaša pludmale ar stipru Nortadu, viļņiem un īsu vilni, apmēram stundu no Porto. Laba lēcieniem un pirmajiem viļņiem, bet krasta bangas var būt spēcīgas, tāpēc brauc, kad jau proti braukt pret vēju."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Divu veidu ūdens vienā vietā: līdzens Cávado upes grīvā aiz kāpām un viļņi okeāna pusē. Laba izvēle kompānijai ar dažādu līmeni. Grīvā uzmanies no paisuma un bēguma straumes un nekāp uz kāpām, jo tās ir aizsargātas."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "Sekla lagūna pie Aveiro ar smilšainu dibenu. Ūdens gandrīz visur ir līdz viduklim, tāpēc šeit daudzi mācās. Galvenais kanāls ir dziļš un ar straumi: turies no tā tālāk. Startēt drīkst ne visur, pajautā skolā. Ja gribi viļņus, dodies uz okeāna pusi, uz [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Lisabonas apkārtne"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "Liela lagūna apmēram stundu uz ziemeļiem no Lisabonas, ar līdzenu ūdeni mācībām un frīstailam. No jūnija vidus līdz septembra vidum jūrai tuvākā daļa kaitiem ir slēgta, un brauc dziļāk lagūnā. Vējš parasti ir vājāks nekā Guincho, tāpēc ņem lielu kaitu. Ja gribi viļņus, netālu ir [Peniche](/spot/peniche)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Pludmale pie Kaškaišas, Sintras pakalnu pakājē. Vasaras pēcpusdienās vējš var būt ļoti stiprs, un vēl ir lieli viļņi, straumes un klintis. Ņem mazo kaitu un ej ūdenī tikai tad, ja viļņos jūties droši. Ūdeni dali ar sērfotājiem un vindsērfotājiem."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "Lagūna uz dienvidiem no Lisabonas, nejauc to ar Albufeiras kūrortu Algarvē. Iekšpusē ūdens ir līdzens, un viļņi ir tūlīt aiz smilšu strēles. Vasarā ūdens ir mazāk un peldētāju vairāk, un daļa lagūnas kaitiem ir slēgta. Nekad netuvojies kanālam uz jūru: straume tur ir bīstama."
+    },
+    {
+      "type": "heading",
+      "text": "Dienvidi: Alenteju un Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "Līcis uz dienvidiem no Sinesas, mierīgāks par atklāto krastu apkārt, ar smilšainu dibenu un skolām pie pludmales. Laba pietura ceļā uz dienvidiem, arī mazāk pieredzējušiem. Turies tālu no ostas."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "Kaitotājs ūdenī pie Sagresas Algarvē",
+      "text": "Līcis Eiropas dienvidrietumu galā. Nortada šurp nāk pāri sauszemei, tāpēc ūdens ir līdzens un lieliski der ātrumam un frīstailam. Taču tas pats vējš pūš nedaudz prom no krasta: nebrauc bez kompānijas un zini, kurš var tev atbraukt pakaļ. Spots strādā gandrīz tikai vasarā."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Pazīstamākais līdzena ūdens spots Algarvē. Vējš parasti sākas starp plkst. 13 un 14. Paisums un bēgums ir tikpat svarīgi kā prognoze: brauc, kamēr ūdens ceļas, un par labākajām stundām pajautā vietējā skolā. Izvairies no kanāla, jo straume velk jūrā. Noderēs apavi, jo uz grunts ir asi gliemežvāki."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "Lagūna Ria Formosa dabas parkā, ar līdzenu ūdeni un pēcpusdienas termisko vēju. Peldsezonā drīkst braukt tikai norādītajā zonā, un prāmju un zvejas laivu kanāls ir aizliegts vienmēr. Tuvāk lidostai ir [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Salīdzinājums"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kad braukt un ko ņemt līdzi"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maijs un jūnijs:** labs vējš un mazāk cilvēku pludmalēs.",
+        "**Jūlijs un augusts:** visstiprākā Nortada, bet arī visvairāk peldētāju un ierobežojumu.",
+        "**Septembris un oktobris:** siltāks ūdens un tukšākas pludmales, taču vējš ir mazāk drošs.",
+        "**No novembra līdz martam:** Nortadas vietā nāk Atlantijas vētras ar lieliem viļņiem. Ziemas ceļojumam izvēlies [citu vietu](/article/where-to-kitesurf-in-winter).",
+        "**Hidrotērps:** rietumu krastā 4/3, arī vasarā. Algarvē vasarā parasti pietiek ar 3/2."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Peldsezonā noteikumus nosaka vietējās ostu pārvaldes. Daudzviet jāturas 300 m no peldvietām un jādodas ūdenī tikai pa iezīmētiem koridoriem. Pirms starta izlasi stendu pie pludmales vai pajautā skolā."
+    },
+    {
+      "type": "heading",
+      "text": "Biežāk uzdotie jautājumi"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kad ir labākais laiks kaitbordam Portugālē?",
+          "answer": "No aprīļa līdz oktobrim, kad pūš Nortada. Vējainākie mēneši ir jūlijs un augusts. Jūnijs un septembris ir labs kompromiss starp vēju un cilvēku daudzumu."
+        },
+        {
+          "question": "Kur Portugālē vislabāk mācīties kaitot?",
+          "answer": "Lagūnās: Óbidos, Costa Nova pie Aveiro un Ria de Alvor Algarvē. Ūdens tur ir līdzens un sekls, un ir skolas. Guincho nav vieta, kur mācīties."
+        },
+        {
+          "question": "Kādus kaitu izmērus ņemt uz Portugāli?",
+          "answer": "Ja sver ap 75 kg, visbiežāk noderēs 9 un 12 m². Uz Guincho paņem arī 7 m². Savus izmērus aprēķini ar [kalkulatoru](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Vai Nazaré var kaitot?",
+          "answer": "Tikai eksperta līmenī. [Nazaré](/spot/nazare) ir slavena ar vieniem no lielākajiem viļņiem pasaulē, un tur ir bīstamas straumes. Labāka izvēle ir Óbidos lagūna, mazāk nekā stundas brauciena attālumā."
+        },
+        {
+          "question": "Portugāle vai Tarifa?",
+          "answer": "Vasarai Portugāle ir lieliska izvēle, jo tur ir gan lagūnas, gan viļņi. Tarifā pūš visu gadu, tāpēc tā ir labāka ārpus vasaras. Salīdzini to ar citiem [spotiem Spānijā](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotogrāfijas: Guincho – [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres – [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), mainīts izmērs.*"
+    }
+  ]
+}

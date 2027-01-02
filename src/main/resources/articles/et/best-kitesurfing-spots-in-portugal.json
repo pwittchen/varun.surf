@@ -1,0 +1,147 @@
+{
+  "title": "Parimad lohesurfi kohad Portugalis",
+  "description": "Lohesurf Portugalis: Guincho, Viana do Castelo, Óbidose laguun, Sagres, Alvor ja Algarve. Hooaeg, tuul, tase ja ohud, koos reaalajas tuulega.",
+  "imageAlt": "Lohed lainete kohal Guincho rannas Lissaboni lähedal, taustal Sintra mäed",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Portugali tuntuim lohesurfi koht on **Guincho** Lissaboni lähedal: tugev tuul ja suured lained, kogenud sõitjatele. Sileda vee ja õppimise jaoks vali laguun: **Óbidos** Lissabonist põhjas või **Ria de Alvor** Algarves. Põhjas on tugeva tuule poolest tuntud **Viana do Castelo**. Hooaeg kestab aprillist oktoobrini."
+    },
+    {
+      "type": "text",
+      "text": "Neil kuudel puhub Nortada, põhjatuul, mida suvekuumus tugevdab. Hommikul on sageli vaikne, keskpäeva paiku hakkab tuul tõusma ja kõige rohkem puhub pärastlõunal. Tuul hoiab ka ookeani külmana: läänerannikul on vesi harva üle 20°C, isegi augustis. Vaata, kus praegu puhub:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Põhja-Portugal: Vianast Aveironi"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "Lai rand tugeva Nortada, lainete ja lühikese lainetusega, umbes tunni kaugusel Portost. Sobib hüpeteks ja esimesteks laineteks, aga rannamurd võib olla tugev, nii et tule siis, kui oskad juba vastutuult sõita."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Kahte sorti vesi ühes kohas: sile Cávado jõe suudmes luidete taga ja lained ookeani pool. Hea valik eri tasemega seltskonnale. Suudmes ole ettevaatlik tõusu-mõõna hoovusega ja ära mine luidetele, need on kaitse all."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "Madal liivapõhjaga laguun Aveiro lähedal. Vesi ulatub enamasti vööni, nii et siin õpivad paljud. Peakanal on sügav ja hoovusega: hoia eemale. Igalt poolt startida ei tohi, küsi koolist. Lainete jaoks mine ookeani poolele, [Praia da Barra](/spot/praia-da-barra-aveiro) randa."
+    },
+    {
+      "type": "heading",
+      "text": "Lissaboni ümbrus"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "Suur laguun umbes tunni kaugusel Lissabonist põhjas, sileda veega õppimiseks ja freestyle'iks. Juuni keskpaigast septembri keskpaigani on merepoolne osa lohedele suletud ja sõidetakse laguuni sisemuses. Tuul on tavaliselt nõrgem kui Guinchos, nii et võta suur lohe. Kui tahad laineid, on [Peniche](/spot/peniche) lähedal."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Rand Cascaisi lähedal Sintra mägede jalamil. Suvistel pärastlõunatel võib tuul olla väga tugev, lisaks on suured lained, hoovused ja kaljud. Võta väike lohe ja mine vette ainult siis, kui tunned end lainetes kindlalt. Vett jagad lainelauduritega ja purjelauduritega."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "Laguun Lissabonist lõunas, ära aja seda segi Algarve kuurordi Albufeiraga. Sees on vesi sile ja lained on kohe teisel pool liivariba. Suvel on vett vähem ja suplejaid rohkem ning osa laguunist on lohedele suletud. Ära mine kunagi merre viiva kanali lähedale: hoovus on seal ohtlik."
+    },
+    {
+      "type": "heading",
+      "text": "Lõuna-Portugal: Alentejo ja Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "Laht Sinesist lõunas, rahulikum kui avatud rannik selle ümber, liivapõhja ja rannaäärsete koolidega. Hea peatus teel lõunasse, ka vähem kogenutele. Hoia sadamast kaugele."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "Lohesurfar Sagrese lähedal Algarves",
+      "text": "Laht Euroopa edelatipus. Nortada tuleb siia üle maa, nii et vesi on sile ja ideaalne kiiruse ning freestyle'i jaoks. Sama tuul puhub aga kergelt rannast eemale: ära sõida üksi ja lepi kokku, kes sulle järele saab tulla. Koht töötab peaaegu ainult suvel."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Algarve tuntuim sileda vee koht. Tuul tõuseb tavaliselt kella 13 ja 14 vahel. Tõus ja mõõn on sama tähtsad kui prognoos: sõida siis, kui vesi tõuseb, ja küsi kohalikust koolist parimaid tunde. Väldi kanalit, sest hoovus tõmbab merele. Jalanõud kuluvad ära, sest põhjas on teravaid karpe."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "Laguun Ria Formosa looduspargis, sileda vee ja pärastlõunase termilise tuulega. Supelhooajal sõidetakse ainult selleks määratud alal ning praamide ja kalapaatide kanal on alati keelatud. Lennujaamale lähemal on [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Võrdlus"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Millal minna ja mida kaasa võtta"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mai ja juuni:** hea tuul ja randades vähem rahvast.",
+        "**Juuli ja august:** kõige tugevam Nortada, aga ka kõige rohkem suplejaid ja piiranguid.",
+        "**September ja oktoober:** soojem vesi ja tühjemad rannad, kuid tuul on vähem kindel.",
+        "**November kuni märts:** Nortada asemel tulevad Atlandi tormid suurte lainetega. Talvereisiks vali [mõni teine koht](/article/where-to-kitesurf-in-winter).",
+        "**Kalipso:** läänerannikul 4/3, ka suvel. Algarves piisab suvel tavaliselt 3/2-st."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Supelhooajal kehtestavad reeglid kohalikud sadamakaptenid. Paljudes piirkondades tuleb hoida supelrandadest 300 m kaugusele ja väljuda ainult märgistatud koridoride kaudu. Enne starti loe rannas olevat tahvlit või küsi koolist."
+    },
+    {
+      "type": "heading",
+      "text": "Korduma kippuvad küsimused"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Millal on parim aeg Portugalis lohesurfiks?",
+          "answer": "Aprillist oktoobrini, kui puhub Nortada. Kõige tuulisemad on juuli ja august. Juuni ja september on hea kompromiss tuule ja rahvahulga vahel."
+        },
+        {
+          "question": "Kus on Portugalis kõige parem lohesurfi õppida?",
+          "answer": "Laguunides: Óbidos, Costa Nova Aveiro lähedal ja Ria de Alvor Algarves. Vesi on seal sile ja madal ning kohapeal on koolid. Guincho ei ole õppimise koht."
+        },
+        {
+          "question": "Millised lohesuurused Portugali kaasa võtta?",
+          "answer": "Umbes 75 kg kaaluga kasutad enamasti 9 ja 12 m² lohet. Guincho jaoks lisa 7 m². Oma suurused arvuta välja [kalkulaatoriga](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Kas Nazarés saab lohega sõita?",
+          "answer": "Ainult eksperdi tasemel. [Nazaré](/spot/nazare) on kuulus maailma ühtede suurimate lainete poolest ja seal on ohtlikud hoovused. Parem valik on Óbidose laguun, vähem kui tunnise autosõidu kaugusel."
+        },
+        {
+          "question": "Portugal või Tarifa?",
+          "answer": "Suveks on Portugal suurepärane valik, sest seal on nii laguunid kui ka lained. Tarifas puhub aasta ringi, nii et see sobib paremini väljaspool suve. Võrdle seda teiste [kohtadega Hispaanias](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotod: Guincho – [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres – [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), suurust muudetud.*"
+    }
+  ]
+}

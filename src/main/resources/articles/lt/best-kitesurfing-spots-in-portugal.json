@@ -1,0 +1,147 @@
+{
+  "title": "Geriausios kaitavimo vietos Portugalijoje",
+  "description": "Kaitavimas Portugalijoje: Guincho, Viana do Castelo, Óbidos lagūna, Sagres, Alvor ir Algarvė. Sezonas, vėjas, lygis ir pavojai, su vėju tiesiogiai.",
+  "imageAlt": "Aitvarai virš bangų Guincho paplūdimyje netoli Lisabonos, fone Sintros kalvos",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Žinomiausias kaitavimo spotas Portugalijoje yra **Guincho** netoli Lisabonos: stiprus vėjas ir didelės bangos, skirtas patyrusiems. Lygiam vandeniui ir mokymuisi rinkis lagūną: **Óbidos** į šiaurę nuo Lisabonos arba **Ria de Alvor** Algarvėje. Šiaurėje stipriu vėju garsėja **Viana do Castelo**. Sezonas trunka nuo balandžio iki spalio."
+    },
+    {
+      "type": "text",
+      "text": "Šiais mėnesiais pučia Nortada, šiaurės vėjas, kurį sustiprina vasaros karštis. Rytais dažnai ramu, apie vidurdienį vėjas ima stiprėti, o labiausiai pučia po pietų. Dėl jo ir vandenynas šaltas: vakarinėje pakrantėje vanduo retai būna šiltesnis nei 20°C, net rugpjūtį. Pažiūrėk, kur pučia dabar:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Šiaurė: nuo Vianos iki Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "Platus paplūdimys su stipria Nortada, bangomis ir raibuliais, maždaug valanda nuo Porto. Tinka šuoliams ir pirmosioms bangoms, bet mūša prie kranto gali būti stipri, todėl atvažiuok, kai jau moki plaukti prieš vėją."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Dviejų rūšių vanduo vienoje vietoje: lygus Cávado upės žiotyse už kopų ir bangos iš vandenyno pusės. Tinka skirtingo lygio kompanijai. Žiotyse saugokis potvynio srovės ir nelipk ant kopų, nes jos saugomos."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "Sekli lagūna prie Aveiro su smėlio dugnu. Vanduo beveik visur siekia juosmenį, todėl čia daug kas mokosi. Pagrindinis kanalas gilus ir su srove, laikykis nuo jo atokiau. Startuoti galima ne visur, paklausk mokykloje. Jei nori bangų, važiuok į vandenyno pusę, į [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Lisabonos apylinkės"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "Didelė lagūna maždaug valanda į šiaurę nuo Lisabonos, su lygiu vandeniu mokytis ir freestyle. Nuo birželio vidurio iki rugsėjo vidurio arčiausiai jūros esanti dalis aitvarams uždaryta, todėl kaituojama giliau lagūnoje. Vėjas paprastai silpnesnis nei Guincho, tad pasiimk didelį aitvarą. Jei nori bangų, netoli yra [Peniche](/spot/peniche)."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Paplūdimys prie Kaškaišo, Sintros kalvų papėdėje. Vasaros popietėmis vėjas gali būti labai stiprus, o dar yra didelių bangų, srovių ir uolų. Pasiimk mažą aitvarą ir lipk į vandenį tik tada, kai bangose jautiesi tvirtai. Vandeniu daliniesi su banglentininkais ir burlentininkais."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "Lagūna į pietus nuo Lisabonos, nesupainiok jos su Albufeiros kurortu Algarvėje. Viduje vanduo lygus, o bangos iškart už smėlio nerijos. Vasarą vandens mažiau, besimaudančiųjų daugiau, o dalis lagūnos aitvarams uždaryta. Niekada nesiartink prie kanalo į jūrą: srovė ten pavojinga."
+    },
+    {
+      "type": "heading",
+      "text": "Pietūs: Alentežas ir Algarvė"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "Įlanka į pietus nuo Sineso, ramesnė už atvirą pakrantę aplink, su smėlio dugnu ir mokyklomis prie paplūdimio. Gera stotelė pakeliui į pietus, taip pat ir mažiau patyrusiems. Laikykis toliau nuo uosto."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "Kaituotojas ant vandens prie Sagreso Algarvėje",
+      "text": "Įlanka pietvakariniame Europos pakraštyje. Nortada čia ateina per sausumą, todėl vanduo lygus ir puikiai tinka greičiui bei freestyle. Tačiau tas pats vėjas pučia šiek tiek nuo kranto: neplauk be kompanijos ir žinok, kas gali tavęs atplaukti. Spotas veikia beveik tik vasarą."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Žinomiausias lygaus vandens spotas Algarvėje. Vėjas paprastai pakyla tarp 13 ir 14 valandos. Potvynis ir atoslūgis svarbūs tiek pat, kiek prognozė: kaituok, kai vanduo kyla, o geriausių valandų paklausk vietos mokykloje. Venk kanalo, nes srovė traukia į jūrą. Pravers batai, nes dugne yra aštrių kriauklių."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "Lagūna Ria Formosa gamtos parke, su lygiu vandeniu ir popietiniu terminiu vėju. Maudymosi sezonu kaituoti galima tik nurodytoje zonoje, o keltų ir žvejų laivų kanalas draudžiamas visada. Arčiau oro uosto yra [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Palyginimas"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kada važiuoti ir ką pasiimti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Gegužė ir birželis:** geras vėjas ir mažiau žmonių paplūdimiuose.",
+        "**Liepa ir rugpjūtis:** stipriausia Nortada, bet ir daugiausia besimaudančiųjų bei apribojimų.",
+        "**Rugsėjis ir spalis:** šiltesnis vanduo ir tuštesni paplūdimiai, tačiau vėjas mažiau patikimas.",
+        "**Lapkritis-kovas:** vietoj Nortados ateina Atlanto audros su didelėmis bangomis. Žiemos kelionei rinkis [kitą vietą](/article/where-to-kitesurf-in-winter).",
+        "**Hidrokostiumas:** vakarinėje pakrantėje 4/3, net vasarą. Algarvėje vasarą paprastai užtenka 3/2."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Maudymosi sezonu taisykles nustato vietos uostų kapitonatai. Daug kur reikia laikytis 300 m atstumu nuo maudyklų ir išplaukti tik pažymėtais koridoriais. Prieš startą perskaityk lentą prie paplūdimio arba paklausk mokykloje."
+    },
+    {
+      "type": "heading",
+      "text": "Dažniausi klausimai"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kada geriausia kaituoti Portugalijoje?",
+          "answer": "Nuo balandžio iki spalio, kai pučia Nortada. Vėjuočiausi mėnesiai yra liepa ir rugpjūtis. Birželis ir rugsėjis yra geras kompromisas tarp vėjo ir žmonių gausos."
+        },
+        {
+          "question": "Kur Portugalijoje geriausia mokytis kaituoti?",
+          "answer": "Lagūnose: Óbidos, Costa Nova prie Aveiro ir Ria de Alvor Algarvėje. Vanduo ten lygus ir seklus, yra mokyklų. Guincho mokytis netinka."
+        },
+        {
+          "question": "Kokių dydžių aitvarus vežtis į Portugaliją?",
+          "answer": "Sveriant apie 75 kg dažniausiai prireiks 9 ir 12 m². Į Guincho pasiimk dar ir 7 m². Savo dydžius apskaičiuok [skaičiuokle](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Ar galima kaituoti Nazaré?",
+          "answer": "Tik eksperto lygiu. [Nazaré](/spot/nazare) garsėja vienomis didžiausių bangų pasaulyje ir turi pavojingų srovių. Geresnis pasirinkimas yra Óbidos lagūna, mažiau nei valanda automobiliu."
+        },
+        {
+          "question": "Portugalija ar Tarifa?",
+          "answer": "Vasarai Portugalija yra puikus pasirinkimas, nes turi ir lagūnų, ir bangų. Tarifoje pučia ištisus metus, todėl ji geresnė ne vasarą. Palygink ją su kitais [spotais Ispanijoje](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Nuotraukos: Guincho – [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres – [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), pakeistas dydis.*"
+    }
+  ]
+}

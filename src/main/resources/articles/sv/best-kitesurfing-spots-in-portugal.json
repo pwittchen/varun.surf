@@ -1,0 +1,147 @@
+{
+  "title": "De bästa spotsen för kitesurfing i Portugal",
+  "description": "Kitesurfing i Portugal: Guincho, Viana do Castelo, Óbidoslagunen, Sagres, Alvor och Algarve. Säsong, vind, nivå och faror, med vind i realtid.",
+  "imageAlt": "Kitar över vågorna vid Guinchostranden nära Lissabon med Sintras kullar i bakgrunden",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den mest kända spotten för kitesurfing i Portugal är **Guincho** utanför Lissabon: stark vind och stora vågor, för erfarna kitare. Vill du ha platt vatten eller lära dig väljer du en lagun: **Óbidos** norr om Lissabon eller **Ria de Alvor** i Algarve. I norr är **Viana do Castelo** känt för sin starka vind. Säsongen varar från april till oktober."
+    },
+    {
+      "type": "text",
+      "text": "Under de månaderna blåser Nortada, en nordanvind som sommarvärmen förstärker. På morgonen är det ofta lugnt, runt lunch ökar vinden och på eftermiddagen blåser det som mest. Vinden håller också havet kallt: på västkusten blir vattnet sällan varmare än 20°C, inte ens i augusti. Se var det blåser just nu:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Norra Portugal: från Viana till Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "En bred strand med stark Nortada, vågor och chop, ungefär en timme från Porto. Bra för hopp och för dina första vågor, men strandbrottet kan vara kraftigt, så kom hit när du kan ta höjd."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Två sorters vatten på samma ställe: platt i floden Cávados mynning bakom dynerna och vågor på havssidan. Det passar en grupp med blandad nivå. Se upp för tidvattenströmmen i mynningen och håll dig borta från dynerna, de är skyddade."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "En grund lagun vid Aveiro med sandbotten. Vattnet når till midjan på de flesta ställen, så många lär sig här. Huvudrännan är djup och har ström: håll avstånd. Du får inte starta var som helst, så fråga på skolan. Vill du ha vågor tar du dig över till havssidan, till [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Runt Lissabon"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "En stor lagun ungefär en timme norr om Lissabon, med platt vatten för kurser och freestyle. Från mitten av juni till mitten av september är delen närmast havet stängd för kite och man kör längre in. Vinden är oftast svagare än i Guincho, så ta med en stor kite. Vill du ha vågor ligger [Peniche](/spot/peniche) nära."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "En strand nära Cascais, vid foten av Sintras kullar. På sommareftermiddagarna kan det blåsa väldigt hårt, och till det kommer stora vågor, strömmar och klippor. Ta med den lilla kiten och gå bara ut om du är trygg i vågor. Du delar vattnet med surfare och vindsurfare."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "En lagun söder om Lissabon, inte att förväxla med semesterorten Albufeira i Algarve. Innanför är vattnet platt och vågorna finns precis på andra sidan sandreveln. På sommaren är det mindre vatten och fler badande, och en del av lagunen är stängd för kite. Gå aldrig nära rännan ut mot havet: strömmen där är farlig."
+    },
+    {
+      "type": "heading",
+      "text": "Södern: Alentejo och Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "En bukt söder om Sines, lugnare än den öppna kusten runtomkring, med sandbotten och skolor vid stranden. Ett bra stopp på väg söderut, även för mindre erfarna. Håll dig långt från hamnen."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "En kitesurfare utanför Sagres i Algarve",
+      "text": "En bukt på Europas sydvästra spets. Nortada kommer in över land, så vattnet är platt och perfekt för fart och freestyle. Men samma vind blåser lätt från land: kitea inte ensam och vet vem som kan hämta dig. Spotten fungerar nästan bara på sommaren."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Den mest kända plattvattenspotten i Algarve. Vinden kommer oftast igång mellan 13 och 14. Tidvattnet är lika viktigt som prognosen: kör medan vattnet stiger och fråga en lokal skola om de bästa timmarna. Undvik rännan, strömmen drar ut mot havet. Skor är bra att ha, det ligger vassa skal på botten."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "En lagun i naturparken Ria Formosa, med platt vatten och termisk vind på eftermiddagen. Under badsäsongen kör du bara i den anvisade zonen, och rännan för färjor och fiskebåtar är alltid förbjuden. Närmare flygplatsen ligger [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Jämförelse"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "När ska man åka och vad ska man ta med?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maj och juni:** bra vind och färre människor på stränderna.",
+        "**Juli och augusti:** den starkaste Nortadan, men också flest badande och restriktioner.",
+        "**September och oktober:** varmare vatten och tommare stränder, men vinden är mindre säker.",
+        "**November till mars:** i stället för Nortada kommer atlantiska stormar med stora vågor. Välj hellre [ett annat resmål](/article/where-to-kitesurf-in-winter) för en vinterresa.",
+        "**Våtdräkt:** en 4/3 på västkusten, även på sommaren. I Algarve räcker oftast en 3/2 på sommaren."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Under badsäsongen är det de lokala hamnmyndigheterna som bestämmer reglerna. På många håll måste du hålla dig 300 m från badstränder och bara ta dig ut genom markerade korridorer. Läs skylten vid stranden eller fråga en skola innan du startar."
+    },
+    {
+      "type": "heading",
+      "text": "Vanliga frågor"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "När är bästa tiden för kitesurfing i Portugal?",
+          "answer": "Från april till oktober, när Nortada blåser. Det blåser mest i juli och augusti. Juni och september är en bra kompromiss mellan vind och trängsel."
+        },
+        {
+          "question": "Var i Portugal är det bäst att lära sig kitea?",
+          "answer": "I lagunerna: Óbidos, Costa Nova vid Aveiro och Ria de Alvor i Algarve. Vattnet är platt och grunt och det finns skolor. Guincho är inget ställe att lära sig på."
+        },
+        {
+          "question": "Vilka kitestorlekar ska jag ta med till Portugal?",
+          "answer": "Väger du runt 75 kg använder du oftast 9 och 12 m². Ta även med 7 m² till Guincho. Räkna ut dina egna storlekar med [kalkylatorn](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Går det att kitesurfa i Nazaré?",
+          "answer": "Bara om du är expert. [Nazaré](/spot/nazare) är känt för några av världens största vågor och har farliga strömmar. Óbidoslagunen, mindre än en timmes bilresa bort, är ett bättre val."
+        },
+        {
+          "question": "Portugal eller Tarifa?",
+          "answer": "För sommaren är Portugal ett mycket bra val, eftersom du har både laguner och vågor. I Tarifa blåser det året runt, så det passar bättre utanför sommaren. Jämför med de andra [spotsen i Spanien](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Foton: Guincho av [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres av [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), storleken ändrad.*"
+    }
+  ]
+}

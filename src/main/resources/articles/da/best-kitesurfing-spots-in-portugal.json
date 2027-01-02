@@ -1,0 +1,147 @@
+{
+  "title": "De bedste kitesurfing-spots i Portugal",
+  "description": "Kitesurfing i Portugal: Guincho, Viana do Castelo, Óbidos-lagunen, Sagres, Alvor og Algarve. Sæson, vind, niveau og farer, med live vind.",
+  "imageAlt": "Kites over bølgerne ved Guincho-stranden nær Lissabon med Sintras bakker i baggrunden",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Det mest kendte kitesurfing-spot i Portugal er **Guincho** ved Lissabon: kraftig vind og store bølger, for erfarne kitere. Vil du have fladt vand eller lære at kite, så vælg en lagune: **Óbidos** nord for Lissabon eller **Ria de Alvor** i Algarve. I nord er **Viana do Castelo** kendt for sin kraftige vind. Sæsonen går fra april til oktober."
+    },
+    {
+      "type": "text",
+      "text": "I de måneder blæser Nortada, en nordenvind, som sommervarmen forstærker. Om morgenen er det ofte stille, omkring middag friskner det, og om eftermiddagen blæser det mest. Vinden holder også havet koldt: på vestkysten bliver vandet sjældent over 20°C, selv i august. Se, hvor det blæser nu:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Nordportugal: fra Viana til Aveiro"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "En bred strand med kraftig Nortada, bølger og chop, omkring en time fra Porto. God til hop og til dine første bølger, men shorebreaket kan være voldsomt, så kom først, når du kan holde højde."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "To slags vand på samme sted: fladt i Cávado-flodens munding bag klitterne og bølger på havsiden. Det passer til en gruppe på blandet niveau. Pas på tidevandsstrømmen i mundingen, og hold dig fra klitterne, for de er fredede."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "En lavvandet lagune ved Aveiro med sandbund. Vandet når de fleste steder til livet, så mange lærer at kite her. Hovedrenden er dyb og har strøm: hold afstand. Du må ikke starte overalt, så spørg på skolen. Vil du have bølger, så tag over på havsiden til [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Omkring Lissabon"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "En stor lagune omkring en time nord for Lissabon med fladt vand til undervisning og freestyle. Fra midt i juni til midt i september er delen nærmest havet lukket for kites, og man kiter længere inde. Vinden er som regel svagere end i Guincho, så tag en stor kite med. Vil du have bølger, ligger [Peniche](/spot/peniche) tæt på."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "En strand ved Cascais for foden af Sintras bakker. På sommereftermiddage kan det blæse meget kraftigt, og dertil kommer store bølger, strøm og klipper. Tag den lille kite med, og gå kun ud, hvis du er tryg i bølger. Du deler vandet med surfere og windsurfere."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "En lagune syd for Lissabon, som ikke må forveksles med feriebyen Albufeira i Algarve. Indenfor er vandet fladt, og bølgerne er lige på den anden side af sandtangen. Om sommeren er der mindre vand og flere badende, og en del af lagunen er lukket for kites. Kom aldrig i nærheden af renden ud til havet: strømmen er farlig."
+    },
+    {
+      "type": "heading",
+      "text": "Syden: Alentejo og Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "En bugt syd for Sines, roligere end den åbne kyst omkring, med sandbund og skoler ved stranden. Et godt stop på vej sydpå, også for mindre erfarne. Hold god afstand til havnen."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "En kitesurfer ud for Sagres i Algarve",
+      "text": "En bugt på Europas sydvestlige spids. Nortada kommer ind over land, så vandet er fladt og perfekt til fart og freestyle. Men den samme vind er let fralands: kite ikke alene, og vid, hvem der kan hente dig. Spottet virker næsten kun om sommeren."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Det mest kendte fladvandsspot i Algarve. Vinden starter som regel mellem kl. 13 og 14. Tidevandet er lige så vigtigt som prognosen: kør, mens vandet stiger, og spørg en lokal skole om de bedste timer. Hold dig fra renden, for strømmen trækker mod havet. Sko er en god idé, da der ligger skarpe skaller på bunden."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "En lagune i naturparken Ria Formosa med fladt vand og termisk vind om eftermiddagen. I badesæsonen må du kun kite i den afmærkede zone, og renden til færger og fiskerbåde er altid forbudt. Tættere på lufthavnen ligger [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Sammenligning"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Hvornår skal du tage af sted, og hvad skal du have med?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Maj og juni:** god vind og færre mennesker på strandene.",
+        "**Juli og august:** den stærkeste Nortada, men også flest badende og restriktioner.",
+        "**September og oktober:** varmere vand og tommere strande, men vinden er mindre sikker.",
+        "**November til marts:** i stedet for Nortada kommer der atlantiske storme med store bølger. Vælg hellere [et andet sted](/article/where-to-kitesurf-in-winter) til en vintertur.",
+        "**Våddragt:** en 4/3 på vestkysten, også om sommeren. I Algarve er en 3/2 som regel nok om sommeren."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "I badesæsonen er det de lokale havnemyndigheder, der fastsætter reglerne. Mange steder skal du holde dig 300 m fra badestrande og kun sejle ud gennem afmærkede korridorer. Læs skiltet ved stranden, eller spørg en skole, før du starter."
+    },
+    {
+      "type": "heading",
+      "text": "Ofte stillede spørgsmål"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Hvornår er det bedst at kitesurfe i Portugal?",
+          "answer": "Fra april til oktober, når Nortada blæser. Det blæser mest i juli og august. Juni og september er et godt kompromis mellem vind og trængsel."
+        },
+        {
+          "question": "Hvor i Portugal er det bedst at lære at kite?",
+          "answer": "I lagunerne: Óbidos, Costa Nova ved Aveiro og Ria de Alvor i Algarve. Vandet er fladt og lavt, og der er skoler. Guincho er ikke et sted at lære."
+        },
+        {
+          "question": "Hvilke kitestørrelser skal jeg tage med til Portugal?",
+          "answer": "Vejer du omkring 75 kg, bruger du for det meste 9 og 12 m². Tag også 7 m² med til Guincho. Beregn dine egne størrelser med [beregneren](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Kan man kitesurfe i Nazaré?",
+          "answer": "Kun hvis du er ekspert. [Nazaré](/spot/nazare) er berømt for nogle af verdens største bølger og har farlig strøm. Lagunen i Óbidos, under en times kørsel væk, er et bedre valg."
+        },
+        {
+          "question": "Portugal eller Tarifa?",
+          "answer": "Til sommeren er Portugal et rigtig godt valg, for du har både laguner og bølger. I Tarifa blæser det hele året, så det er bedre uden for sommeren. Sammenlign med de andre [spots i Spanien](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotos: Guincho af [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres af [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), størrelsen er ændret.*"
+    }
+  ]
+}

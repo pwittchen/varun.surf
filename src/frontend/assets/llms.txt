@@ -63,6 +63,7 @@ Both are rendered from the same hourly wind grid the map uses, aligned to whole 
 - [Kitesurfing on the Hel Peninsula: spots, wind and getting there](https://varun.surf/llms/articles/kitesurfing-on-the-hel-peninsula.md)
 - [Kitesurfing inland: lakes in Poland](https://varun.surf/llms/articles/kitesurfing-on-lakes-in-poland.md)
 - [The best kitesurfing spots in Spain](https://varun.surf/llms/articles/best-kitesurfing-spots-in-spain.md)
+- [The best kitesurfing spots in Portugal](https://varun.surf/llms/articles/best-kitesurfing-spots-in-portugal.md)
 - [The best kitesurfing spots in Denmark](https://varun.surf/llms/articles/best-kitesurfing-spots-in-denmark.md)
 - [Kitesurfing on Alpine lakes: a road trip from Poland](https://varun.surf/llms/articles/kitesurfing-on-alpine-lakes.md)
 - [Kitesurfing in Sardinia](https://varun.surf/llms/articles/best-kitesurfing-spots-in-sardinia.md)

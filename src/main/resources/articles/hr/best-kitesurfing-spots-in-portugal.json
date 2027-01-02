@@ -1,0 +1,147 @@
+{
+  "title": "Najbolji kitesurfing spotovi u Portugalu",
+  "description": "Kitesurfing u Portugalu: Guincho, Viana do Castelo, laguna Óbidos, Sagres, Alvor i Algarve. Sezona, vjetar, razina i opasnosti, s vjetrom uživo.",
+  "imageAlt": "Kiteovi iznad valova na plaži Guincho kraj Lisabona, u pozadini brda Sintre",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najpoznatiji kitesurfing spot u Portugalu je **Guincho** kraj Lisabona: jak vjetar i veliki valovi, za iskusne. Za ravnu vodu i učenje odaberi lagunu: **Óbidos** sjeverno od Lisabona ili **Ria de Alvor** u Algarveu. Na sjeveru je po jakom vjetru poznat **Viana do Castelo**. Sezona traje od travnja do listopada."
+    },
+    {
+      "type": "text",
+      "text": "Tih mjeseci puše Nortada, sjeverni vjetar koji pojačava ljetna vrućina. Ujutro je često mirno, oko podneva počinje jačati, a najjače puše poslijepodne. Vjetar drži i ocean hladnim: na zapadnoj obali voda rijetko prijeđe 20°C, čak ni u kolovozu. Pogledaj gdje sada puše:"
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Sjever: od Viane do Aveira"
+    },
+    {
+      "type": "spot",
+      "spot": "viana-do-castelo",
+      "text": "Široka plaža s jakom Nortadom, valovima i chopom, oko sat vremena od Porta. Dobra je za skakanje i prve valove, ali lom valova uz obalu zna biti jak, pa dođi kad već znaš voziti uz vjetar."
+    },
+    {
+      "type": "spot",
+      "spot": "esposende-ofir",
+      "text": "Dvije vrste vode na jednom mjestu: ravna na ušću rijeke Cávado, iza dina, i valovi na strani oceana. Dobar izbor za ekipu različitih razina. Na ušću pazi na struju plime i oseke i ne hodaj po dinama jer su zaštićene."
+    },
+    {
+      "type": "spot",
+      "spot": "costa-nova-ria-de-aveiro",
+      "text": "Plitka laguna kraj Aveira s pješčanim dnom. Voda je uglavnom do struka, pa mnogi uče ovdje. Glavni kanal je dubok i ima struju: drži se podalje. Ne smije se startati svugdje, pitaj u školi. Za valove prijeđi na stranu oceana, na [Praia da Barra](/spot/praia-da-barra-aveiro)."
+    },
+    {
+      "type": "heading",
+      "text": "Okolica Lisabona"
+    },
+    {
+      "type": "spot",
+      "spot": "obidos-lagoon",
+      "text": "Velika laguna oko sat vremena sjeverno od Lisabona, s ravnom vodom za učenje i freestyle. Od sredine lipnja do sredine rujna dio najbliži moru zatvoren je za kiteove pa se vozi dublje u laguni. Obično puše slabije nego u Guinchu, zato ponesi veliki kite. Ako želiš valove, [Peniche](/spot/peniche) je blizu."
+    },
+    {
+      "type": "spot",
+      "spot": "guincho",
+      "text": "Plaža kraj Cascaisa, u podnožju brda Sintre. Ljeti poslijepodne zna puhati vrlo jako, a tu su i veliki valovi, struje i stijene. Ponesi mali kite i ulazi samo ako se dobro snalaziš u valovima. Vodu dijeliš sa surferima i windsurferima."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "guincho"
+    },
+    {
+      "type": "spot",
+      "spot": "lagoa-de-albufeira-sesimbra",
+      "text": "Laguna južno od Lisabona, nemoj je zamijeniti s ljetovalištem Albufeira u Algarveu. Unutra je voda ravna, a valovi su odmah s druge strane pješčanog spruda. Ljeti ima manje vode i više kupača, a dio lagune zatvoren je za kiteove. Nikad se ne približavaj kanalu prema moru: struja je ondje opasna."
+    },
+    {
+      "type": "heading",
+      "text": "Jug: Alentejo i Algarve"
+    },
+    {
+      "type": "spot",
+      "spot": "sines-sao-torpes",
+      "text": "Uvala južno od Sinesa, mirnija od otvorene obale oko nje, s pješčanim dnom i školama uz plažu. Dobra stanica na putu prema jugu, i za manje iskusne. Od luke se drži što dalje."
+    },
+    {
+      "type": "spot",
+      "spot": "martinhal-sagres",
+      "image": "articles/sagres.jpg",
+      "alt": "Kitesurfer na vodi kraj Sagresa u Algarveu",
+      "text": "Uvala na krajnjem jugozapadu Europe. Nortada ovamo stiže preko kopna, pa je voda ravna i idealna za brzinu i freestyle. No isti vjetar puše blago od obale: ne vozi bez društva i dogovori tko može doći po tebe. Spot radi gotovo samo ljeti."
+    },
+    {
+      "type": "spot",
+      "spot": "ria-de-alvor",
+      "text": "Najpoznatiji spot s ravnom vodom u Algarveu. Vjetar obično kreće između 13 i 14 sati. Plima i oseka važne su koliko i prognoza: vozi dok voda raste, a za najbolje sate pitaj u lokalnoj školi. Izbjegavaj kanal jer struja vuče prema moru. Dobro dođu cipelice jer su na dnu oštre školjke."
+    },
+    {
+      "type": "spot",
+      "spot": "fuseta",
+      "text": "Laguna u parku prirode Ria Formosa, s ravnom vodom i poslijepodnevnom termikom. U sezoni kupanja vozi se samo u označenoj zoni, a kanal za trajekte i ribarske brodove uvijek je zabranjen. Bliže zračnoj luci je [Praia de Faro](/spot/praia-de-faro-ria-formosa)."
+    },
+    {
+      "type": "heading",
+      "text": "Usporedba"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kada ići i što ponijeti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Svibanj i lipanj:** dobar vjetar i manje ljudi na plažama.",
+        "**Srpanj i kolovoz:** najjača Nortada, ali i najviše kupača i ograničenja.",
+        "**Rujan i listopad:** toplija voda i praznije plaže, ali je vjetar manje siguran.",
+        "**Od studenoga do ožujka:** umjesto Nortade dolaze atlantske oluje s velikim valovima. Za zimsko putovanje odaberi [drugo mjesto](/article/where-to-kitesurf-in-winter).",
+        "**Neopren:** 4/3 na zapadnoj obali, i ljeti. U Algarveu je ljeti obično dovoljan 3/2."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "U sezoni kupanja pravila određuju lokalne lučke kapetanije. Na mnogim područjima moraš biti 300 m od plaža za kupanje i izlaziti samo kroz označene koridore. Prije starta pročitaj ploču na plaži ili pitaj u školi."
+    },
+    {
+      "type": "heading",
+      "text": "Česta pitanja"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kada je najbolje ići na kitesurfing u Portugal?",
+          "answer": "Od travnja do listopada, kad puše Nortada. Najviše puše u srpnju i kolovozu. Lipanj i rujan dobar su kompromis između vjetra i gužve."
+        },
+        {
+          "question": "Gdje je u Portugalu najbolje učiti kitesurfing?",
+          "answer": "Na lagunama: Óbidos, Costa Nova kraj Aveira i Ria de Alvor u Algarveu. Voda je ondje ravna i plitka, a ima i škola. Guincho nije mjesto za učenje."
+        },
+        {
+          "question": "Koje veličine kitea ponijeti u Portugal?",
+          "answer": "S oko 75 kg najčešće ćeš koristiti 9 i 12 m². Za Guincho dodaj 7 m². Svoje veličine izračunaj [kalkulatorom](/article/what-size-kite-do-i-need)."
+        },
+        {
+          "question": "Može li se kitati u Nazaréu?",
+          "answer": "Samo na razini stručnjaka. [Nazaré](/spot/nazare) je poznat po nekima od najvećih valova na svijetu i ima opasne struje. Bolji je izbor laguna Óbidos, manje od sat vremena vožnje."
+        },
+        {
+          "question": "Portugal ili Tarifa?",
+          "answer": "Za ljeto je Portugal odličan izbor jer imaš i lagune i valove. U Tarifi puše cijele godine, pa je bolja izvan ljeta. Usporedi je s ostalim [spotovima u Španjolskoj](/article/best-kitesurfing-spots-in-spain)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "*Fotografije: Guincho – [Abspires40](https://commons.wikimedia.org/wiki/File:Guincho_Beach,_Portugal_%2843427850700%29.jpg), Sagres – [Glen Bowman](https://commons.wikimedia.org/wiki/File:Kitesurfing_-_Fortaleza_-_The_end_of_the_world_-_Sagres_-_The_Algarve,_Portugal_%281388520408%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), promijenjena veličina.*"
+    }
+  ]
+}
