@@ -404,6 +404,10 @@ public class ArticleRenderer {
             case ArticleBlock.SPOT -> spot(block.spot())
                     .map(spot -> spotCard(spot, block, language, labels))
                     .orElse("");
+            case ArticleBlock.SPOT_3D -> spot(block.spot())
+                    .map(spot -> "<div class=\"article-widget\" data-widget=\"spot-3d\" data-spots=\""
+                            + spot.wgId() + "\"></div>")
+                    .orElse("");
             case ArticleBlock.SPOTS_TABLE -> table(article, block, labels);
             case ArticleBlock.SPOTS_MAP, ArticleBlock.SPOTS_WIND -> "<div class=\"article-widget\" data-widget=\""
                     + block.type() + "\" data-spots=\"" + spots(article.spotsOf(block)).stream()

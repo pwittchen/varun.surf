@@ -40,8 +40,8 @@ class ArticlesDataProviderTest {
     private static final Pattern LINK = Pattern.compile("]\\(([^)]+)\\)");
     private static final Set<String> TYPES = Set.of(
             ArticleBlock.TEXT, ArticleBlock.HEADING, ArticleBlock.LIST, ArticleBlock.TIP, ArticleBlock.IMAGE,
-            ArticleBlock.GALLERY, ArticleBlock.VIDEO, ArticleBlock.SPOT, ArticleBlock.SPOTS_MAP,
-            ArticleBlock.SPOTS_WIND, ArticleBlock.SPOTS_TABLE, ArticleBlock.CALCULATOR, ArticleBlock.SEASON_MAP,
+            ArticleBlock.GALLERY, ArticleBlock.VIDEO, ArticleBlock.SPOT, ArticleBlock.SPOT_3D,
+            ArticleBlock.SPOTS_MAP, ArticleBlock.SPOTS_WIND, ArticleBlock.SPOTS_TABLE, ArticleBlock.CALCULATOR, ArticleBlock.SEASON_MAP,
             ArticleBlock.SEASON_TABLE, ArticleBlock.FAQ);
 
     private static ArticlesDataProvider articles;

@@ -794,6 +794,8 @@ function renderWindHud(hud, wind) {
  * @param {function(object): object|null} [options.getConditions] - Conditions the
  *   scene shows for a spot; the page passes one that follows its forecast slider.
  *   Defaults to the spot's live (or current forecast) reading
+ * @param {boolean} [options.zoomAfterClick] - Leave the wheel to the page until the
+ *   scene is clicked, and again once the pointer leaves it
  * @returns {{update: function(object), refresh: function(), resize: function(), dispose: function(), isConnected: function(): boolean}}
  */
 export function create(container, spot, options = {}) {
@@ -839,7 +841,7 @@ export function create(container, spot, options = {}) {
     };
 
     loadThree()
-        .then(THREE => buildScene(THREE, container, spot, wind))
+        .then(THREE => buildScene(THREE, container, spot, wind, options.zoomAfterClick === true))
         .then(built => {
             if (disposed) {
                 built.dispose();
@@ -858,7 +860,7 @@ export function create(container, spot, options = {}) {
     return view;
 }
 
-async function buildScene(THREE, container, spot, initialWind) {
+async function buildScene(THREE, container, spot, initialWind, zoomAfterClick) {
     const lat = Number(spot.coordinates.lat);
     const lon = Number(spot.coordinates.lon);
 
@@ -1146,8 +1148,11 @@ async function buildScene(THREE, container, spot, initialWind) {
 
     const canvas = renderer.domElement;
     let drag = null;
+    let wheelZooms = !zoomAfterClick;
+    const onPointerLeave = () => { wheelZooms = !zoomAfterClick; };
     const onPointerDown = (event) => {
         idleSpin = false;
+        wheelZooms = true;
         drag = {
             x: event.clientX,
             y: event.clientY,
@@ -1191,6 +1196,9 @@ async function buildScene(THREE, container, spot, initialWind) {
         container.classList.remove('dragging');
     };
     const onWheel = (event) => {
+        if (!wheelZooms) {
+            return;
+        }
         event.preventDefault();
         idleSpin = false;
         orbit.radius = Math.min(Math.max(orbit.radius * Math.exp(event.deltaY * 0.001), minRadius), maxRadius);
@@ -1201,6 +1209,7 @@ async function buildScene(THREE, container, spot, initialWind) {
     canvas.addEventListener('pointermove', onPointerMove);
     canvas.addEventListener('pointerup', onPointerUp);
     canvas.addEventListener('pointercancel', onPointerUp);
+    canvas.addEventListener('pointerleave', onPointerLeave);
     canvas.addEventListener('wheel', onWheel, { passive: false });
     canvas.addEventListener('contextmenu', onContextMenu);
 
@@ -1218,6 +1227,11 @@ async function buildScene(THREE, container, spot, initialWind) {
     resize();
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
+    let onScreen = true;
+    const screenObserver = new IntersectionObserver(entries => {
+        onScreen = entries[entries.length - 1].isIntersecting;
+    });
+    screenObserver.observe(container);
 
     let frame = 0;
     let last = performance.now();
@@ -1226,9 +1240,9 @@ async function buildScene(THREE, container, spot, initialWind) {
         frame = requestAnimationFrame(tick);
         const dt = Math.min((now - last) / 1000, 0.1);
         last = now;
-        // Nothing to draw while the tab is hidden, the panel is not showing, or
-        // the page is in the background
-        if (document.hidden || !container.isConnected || container.offsetParent === null) {
+        // Nothing to draw while the tab is hidden, the panel is not showing or is
+        // scrolled away, or the page is in the background
+        if (document.hidden || !onScreen || !container.isConnected || container.offsetParent === null) {
             return;
         }
         elapsed += dt;
@@ -1262,10 +1276,12 @@ async function buildScene(THREE, container, spot, initialWind) {
         dispose() {
             cancelAnimationFrame(frame);
             resizeObserver.disconnect();
+            screenObserver.disconnect();
             canvas.removeEventListener('pointerdown', onPointerDown);
             canvas.removeEventListener('pointermove', onPointerMove);
             canvas.removeEventListener('pointerup', onPointerUp);
             canvas.removeEventListener('pointercancel', onPointerUp);
+            canvas.removeEventListener('pointerleave', onPointerLeave);
             canvas.removeEventListener('wheel', onWheel);
             canvas.removeEventListener('contextmenu', onContextMenu);
             threeScene.traverse(object => {

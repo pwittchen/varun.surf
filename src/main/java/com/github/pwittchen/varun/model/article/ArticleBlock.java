@@ -11,7 +11,7 @@ import java.util.List;
  * @param ordered   whether the list is numbered
  * @param image     path under {@code /images}
  * @param images    pictures of a gallery
- * @param spot      slug of the spot a spot card shows
+ * @param spot      slug of the spot a spot card or a 3D view shows
  * @param spots     slugs a widget shows, every spot with a card when left out
  * @param video     YouTube video id
  * @param questions the questions of an FAQ
@@ -38,6 +38,7 @@ public record ArticleBlock(
     public static final String GALLERY = "gallery";
     public static final String VIDEO = "video";
     public static final String SPOT = "spot";
+    public static final String SPOT_3D = "spot-3d";
     public static final String SPOTS_MAP = "spots-map";
     public static final String SPOTS_WIND = "spots-wind";
     public static final String SPOTS_TABLE = "spots-table";

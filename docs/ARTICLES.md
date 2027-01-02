@@ -60,6 +60,7 @@ a language (`/article/<slug>`) and leads to the reader's one. HTML is shown as t
 | `gallery` | `images`: a list of `image`, `alt`, `caption` | Pictures side by side |
 | `video` | `video` (YouTube id), `text` (title) | A video, loaded when clicked |
 | `spot` | `spot` (slug), `text`, `image` and `alt` (optional) | A spot: photo, your text, facts from `spot-info`, live wind and the coming days |
+| `spot-3d` | `spot` (slug) | The 3D view of the spot page: terrain, water and the current wind. Desktop with WebGL 2 only, so put it next to the `spot` block rather than in place of it |
 | `spots-wind` | `spots` (optional) | Live ranking: where it is windiest now, in 24 h, in 3 days |
 | `spots-map` | `spots` (optional) | Map with the wind and a slider 72 hours ahead |
 | `spots-table` | `spots` (optional) | Comparison table |
