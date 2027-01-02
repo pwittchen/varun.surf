@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Beginner tot gevorderd",
     "launch": "De gemarkeerde zone naast de golfbreker aan de stadskant van het strand is het hele jaar open; het deel in natuurpark Los Toruños verderop is in de zomer gesloten voor de vaart vanwege broedende vogels",
-    "hazards": "Levante is hier aflandig en geen wind om bij te varen; varen in het park Los Toruños is van juni tot en met augustus verboden; bijna 8 km strand betekent lange wandelingen als je geen hoogte kunt lopen; in de winter meer swell en een verschuivende zandbank aan de parkkant",
+    "hazards": "Levante is hier aflandig en geen wind om bij te varen; varen in het park Los Toruños is in het broedseizoen, tussen april en augustus, verboden; bijna 8 km strand betekent lange wandelingen als je geen hoogte kunt lopen; in de winter meer swell en een verschuivende zandbank aan de parkkant",
     "season": "Het hele jaar, beste tijd maart-oktober",
     "description": "Het belangrijkste kitestrand van de Baai van Cádiz, bijna acht kilometer ondiep zand vanaf de stad tot in de moerassen van Los Toruños. De Poniente is de lokale motor - in de warme maanden schone, constante W/SW-thermiek die side-onshore binnenkomt over water dat bij de kant zo ondiep is dat beginners tot heel ver kunnen staan. In de zomer is het in feite vlak water; in de winter komt er meer swell binnen en varen rijders aan de linkerkant richting het park. De permanent gemarkeerde zone bij de golfbreker houdt de spot zelfs in het hoogseizoen bruikbaar, wat zeldzaam is aan deze kust."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Beginner tot gevorderd",
-    "launch": "Lang recht strand voor de badplaats, met kilometers verlaten zand richting de duinen van Doñana in het westen",
-    "hazards": "Nationaal park Doñana begint direct ten westen van de stad en is niet toegankelijk - vaar of land er niet; door het grote getijverschil blijft er een breed nat strand over; druk met badgasten in juli en augustus; geen beschutting tegen swell",
+    "launch": "Lang recht strand voor de badplaats, met kilometers rustiger zand in het westen, richting Mazagón; ga in de zomer het water in en uit via de gemarkeerde kanalen",
+    "hazards": "Nationaal park Doñana begint direct ten oosten van de stad, benedenwinds bij Poniente, en aan land gaan is er verboden - blijf er ruim bovenwinds van; door het grote getijverschil blijft er een breed nat strand over; druk met badgasten in juli en augustus; geen beschutting tegen swell",
     "season": "Maart-november",
-    "description": "De enige badplaats van de hele kust van Doñana, een strook appartementenblokken waarvandaan Nationaal Park Doñana naar het westen loopt met zo'n dertig ononderbroken kilometers duin en dennen. De wind volgt hetzelfde patroon als de rest van de Costa de la Luz - de W/SW-Poniente als zomerthermiek en de rest van het jaar als frontwind - over een open, onbeschut strand met chop en kleine golven in plaats van vlak water. Het getijverschil is groot, dus de breedte van het bruikbare strand verandert in de loop van de dag."
+    "description": "De enige badplaats van de hele kust van Doñana, een strook appartementenblokken waarvandaan Nationaal Park Doñana naar het oosten loopt met zo'n dertig ononderbroken kilometers duin en dennen. De wind volgt hetzelfde patroon als de rest van de Costa de la Luz - de W/SW-Poniente als zomerthermiek en de rest van het jaar als frontwind - over een open, onbeschut strand met chop en kleine golven in plaats van vlak water. Het getijverschil is groot, dus de breedte van het bruikbare strand verandert in de loop van de dag."
   },
   "48748": {
     "type": "Atlantisch strand en getijden-ría, vlak water en golven",

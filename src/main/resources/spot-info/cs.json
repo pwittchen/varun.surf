@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Začátečníci až pokročilí",
     "launch": "Vyznačená zóna vedle vlnolamu na městském konci pláže je otevřená celoročně; úsek přírodního parku Los Toruños o kus dál je v létě pro plavbu uzavřen kvůli hnízdění ptáků",
-    "hazards": "Levante je tu od břehu a na ježdění není; v parku Los Toruños je od června do srpna zakázána plavba; téměř 8 km pláže znamená dlouhé pochody, pokud neumíš jezdit proti větru; v zimě větší swell a na straně parku pohyblivá mělčina",
+    "hazards": "Levante je tu od břehu a na ježdění není; v parku Los Toruños je v době hnízdění, mezi dubnem a srpnem, zakázána plavba; téměř 8 km pláže znamená dlouhé pochody, pokud neumíš jezdit proti větru; v zimě větší swell a na straně parku pohyblivá mělčina",
     "season": "Celoročně, nejlepší březen-říjen",
     "description": "Hlavní kitepláž Cádizského zálivu, téměř osm kilometrů mělkého písku od města až k mokřadům Los Toruños. Místním motorem je Poniente - v teplých měsících čistá, stálá termika W/SW, která přichází šikmo na břeh nad vodou tak mělkou, že začátečníci stačí ještě daleko od břehu. V létě je to v podstatě plochá voda; v zimě přichází víc swellu a jezdí se na levé straně směrem k parku. Díky trvale vyznačené zóně u vlnolomu se dá spot využívat i v hlavní sezóně, což je na tomto pobřeží vzácnost."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Začátečníci až pokročilí",
-    "launch": "Dlouhá rovná pláž před resortem, s kilometry prázdného písku na západ směrem k dunám Doñany",
-    "hazards": "Hned západně od města začíná národní park Doñana, kam je vstup zakázán - nejezdi v něm ani tam nepřistávej; velký rozdíl přílivu nechává širokou mokrou pláž; v červenci a srpnu plno koupajících se; žádná ochrana před swellem",
+    "launch": "Dlouhá rovná pláž před resortem, s kilometry prázdnějšího písku na západ, směrem k Mazagónu; v létě vstupuj do vody a vycházej z ní vyznačenými kanály",
+    "hazards": "Hned východně od města začíná národní park Doñana, při Poniente po větru, a přistávat tam je zakázáno - drž se dostatečně návětrně; velký rozdíl přílivu nechává širokou mokrou pláž; v červenci a srpnu plno koupajících se; žádná ochrana před swellem",
     "season": "Březen-listopad",
-    "description": "Jediné letovisko na celém pobřeží Doñana, pás bytových domů, od kterého se na západ táhne národní park Doñana s asi třiceti nepřerušenými kilometry dun a borovic. Vítr se chová stejně jako na zbytku Costa de la Luz - Poniente W/SW v létě jako termika a po zbytek roku jako frontální vítr - nad otevřenou exponovanou pláží, kde je místo ploché vody chop a malé vlny. Rozdíl přílivu a odlivu je velký, takže se šířka použitelné pláže během dne mění."
+    "description": "Jediné letovisko na celém pobřeží Doñana, pás bytových domů, od kterého se na východ táhne národní park Doñana s asi třiceti nepřerušenými kilometry dun a borovic. Vítr se chová stejně jako na zbytku Costa de la Luz - Poniente W/SW v létě jako termika a po zbytek roku jako frontální vítr - nad otevřenou exponovanou pláží, kde je místo ploché vody chop a malé vlny. Rozdíl přílivu a odlivu je velký, takže se šířka použitelné pláže během dne mění."
   },
   "48748": {
     "type": "Atlantská pláž a přílivová ría, hladká voda a vlny",

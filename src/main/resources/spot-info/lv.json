@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "No iesācējiem līdz pieredzējušiem",
     "launch": "Marķētā zona pie viļņlauža pludmales pilsētas galā ir atvērta visu gadu; Los Toruños dabas parka posms tālāk vasarā ir slēgts kuģošanai ligzdojošu putnu dēļ",
-    "hazards": "Levante te pūš no krasta, un tajā nebrauc; no jūnija līdz augustam Los Toruños parkā kuģošana aizliegta; pludmale ir gandrīz 8 km gara, tāpēc, ja neproti braukt pret vēju, būs daudz jāstaigā; ziemā parka pusē lielākas bangas un mainīgs sēklis",
+    "hazards": "Levante te pūš no krasta, un tajā nebrauc; ligzdošanas laikā, starp aprīli un augustu, Los Toruños parkā kuģošana aizliegta; pludmale ir gandrīz 8 km gara, tāpēc, ja neproti braukt pret vēju, būs daudz jāstaigā; ziemā parka pusē lielākas bangas un mainīgs sēklis",
     "season": "Visu gadu, vislabāk marts-oktobris",
     "description": "Kadisas līča galvenā kaitborda pludmale, gandrīz astoņi kilometri seklu smilšu no pilsētas līdz Los Toruños purviem. Vietējais dzinējs ir poniente - siltajos mēnešos tīra, pastāvīga W/SW termika, kas nāk slīpi uz krastu pār ūdeni, kurš pie krasta ir tik sekls, ka iesācēji var stāvēt tālu no krasta. Vasarā ūdens būtībā ir gluds; ziemā ienāk vairāk viļņu, un braucēji izmanto kreiso pusi parka virzienā. Pastāvīgi iezīmētā zona pie mola ļauj spotu izmantot arī sezonas kulminācijā, kas šajā piekrastē ir retums."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "No iesācējiem līdz pieredzējušiem",
-    "launch": "Gara, taisna pludmale pretī kūrortam, rietumos Doñana kāpu virzienā kilometriem tukšu smilšu",
-    "hazards": "Doñana nacionālais parks sākas tieši uz rietumiem no pilsētas, un piekļuve tam ir slēgta - nebrauc un nenosēdini tajā; lielās plūdmaiņas atstāj platu, slapju pludmali; jūlijā un augustā daudz peldētāju; no bangām nav aizsardzības",
+    "launch": "Gara, taisna pludmale pretī kūrortam, rietumos Mazagón virzienā kilometriem tukšāku smilšu; vasarā ej ūdenī un nāc ārā pa marķētajiem kanāliem",
+    "hazards": "Doñana nacionālais parks sākas tieši uz austrumiem no pilsētas, Poniente laikā pa vējam, un izkāpt tur krastā ir aizliegts - turies krietni pret vēju no tā; lielās plūdmaiņas atstāj platu, slapju pludmali; jūlijā un augustā daudz peldētāju; no bangām nav aizsardzības",
     "season": "Marts-novembris",
-    "description": "Vienīgais kūrorts visā Doñana piekrastē – daudzdzīvokļu ēku josla, no kuras uz rietumiem apmēram trīsdesmit kilometru garumā nepārtraukti stiepjas Doñana nacionālā parka kāpas un priedes. Vējš uzvedas tāpat kā pārējā Costa de la Luz - W/SW poniente vasarā kā termika un pārējā gadā kā frontes vējš - pār atklātu pludmali, kur ir īsi vilnīši un nelieli viļņi, nevis gluds ūdens. Paisuma un bēguma starpība ir liela, tāpēc izmantojamās pludmales platums dienas gaitā mainās."
+    "description": "Vienīgais kūrorts visā Doñana piekrastē – daudzdzīvokļu ēku josla, no kuras uz austrumiem apmēram trīsdesmit kilometru garumā nepārtraukti stiepjas Doñana nacionālā parka kāpas un priedes. Vējš uzvedas tāpat kā pārējā Costa de la Luz - W/SW poniente vasarā kā termika un pārējā gadā kā frontes vējš - pār atklātu pludmali, kur ir īsi vilnīši un nelieli viļņi, nevis gluds ūdens. Paisuma un bēguma starpība ir liela, tāpēc izmantojamās pludmales platums dienas gaitā mainās."
   },
   "48748": {
     "type": "Atlantijas okeāna pludmale un plūdmaiņu ría, gluds ūdens un viļņi",

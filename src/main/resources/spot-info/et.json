@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Algajast edasijõudnuni",
     "launch": "Tähistatud tsoon lainemurdja kõrval ranna linnapoolses otsas on avatud aasta ringi; edasi jääv Los Toruñose looduspargi osa on suvel pesitsevate lindude tõttu veeliiklusele suletud",
-    "hazards": "Levante puhub siin maalt ega ole sõitmise tuul; Los Toruñose pargis on veeliiklus juunist augustini keelatud; peaaegu 8 km randa tähendab pikki jalutuskäike, kui sa kõrgust võtta ei suuda; talvel on pargi pool rohkem ummiklainet ja liikuv madalik",
+    "hazards": "Levante puhub siin maalt ega ole sõitmise tuul; Los Toruñose pargis on veeliiklus pesitsusajal aprilli ja augusti vahel keelatud; peaaegu 8 km randa tähendab pikki jalutuskäike, kui sa kõrgust võtta ei suuda; talvel on pargi pool rohkem ummiklainet ja liikuv madalik",
     "season": "Aasta ringi, parim märts-oktoober",
     "description": "Cádizi lahe peamine loherand, ligi kaheksa kilomeetrit madalat liiva linnast Los Toruñose märgaladeni. Kohalik mootor on Poniente - puhas püsiv W/SW termika soojadel kuudel, mis puhub kaldu randa üle vee, mis on kalda lähedal nii madal, et algajatel on põhi kaugele jalge all. Suvel on vesi sisuliselt sile; talvel tuleb rohkem ummiklainet ja sõidetakse vasakul pool pargi suunas. Lainemurdja kõrval asuv alaline tähistatud ala hoiab spoti kasutatavana ka kõrghooajal, mis on sel rannikul haruldane."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Algajast edasijõudnuni",
-    "launch": "Pikk sirge rand kuurordi ees, läänes kilomeetrite kaupa tühja liiva Doñana luidete suunas",
-    "hazards": "Doñana rahvuspark algab kohe linnast läänes ja sinna ei tohi minna - ära seal sõida ega maandu; suur loodete ulatus jätab laia märja ranna; juulis ja augustis palju suplejaid; ummiklaine eest varju pole",
+    "launch": "Pikk sirge rand kuurordi ees, läänes Mazagóni suunas kilomeetrite kaupa tühjemat liiva; suvel mine vette ja tule välja märgistatud kanalite kaudu",
+    "hazards": "Doñana rahvuspark algab kohe linnast idas, Ponientega allatuult, ja seal on randumine keelatud - hoia sellest piisavalt ülestuult; suur loodete ulatus jätab laia märja ranna; juulis ja augustis palju suplejaid; ummiklaine eest varju pole",
     "season": "Märts-november",
-    "description": "Ainus kuurort kogu Doñana rannikul: kortermajade rida, millest läände kulgeb Doñana rahvuspark umbes kolmkümmend katkematut kilomeetrit luiteid ja mände. Tuul järgib sama mustrit mis mujal Costa de la Luzil - W/SW Poniente suvel termikana ja ülejäänud aasta frontidega - üle avatud ranna, kus on sileda vee asemel säbarlaine ja väike laine. Tõusu-mõõna vahe on suur, nii et kasutatava ranna laius muutub päeva jooksul."
+    "description": "Ainus kuurort kogu Doñana rannikul: kortermajade rida, millest itta kulgeb Doñana rahvuspark umbes kolmkümmend katkematut kilomeetrit luiteid ja mände. Tuul järgib sama mustrit mis mujal Costa de la Luzil - W/SW Poniente suvel termikana ja ülejäänud aasta frontidega - üle avatud ranna, kus on sileda vee asemel säbarlaine ja väike laine. Tõusu-mõõna vahe on suur, nii et kasutatava ranna laius muutub päeva jooksul."
   },
   "48748": {
     "type": "Atlandi rand ja loodetega ría, sile vesi ja lained",

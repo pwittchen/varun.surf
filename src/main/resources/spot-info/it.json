@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Da principiante ad avanzato",
     "launch": "La zona segnalata accanto al frangiflutti all'estremità urbana della spiaggia è aperta tutto l'anno; il tratto del parco naturale Los Toruños più avanti è chiuso alla navigazione in estate per la nidificazione degli uccelli",
-    "hazards": "Qui il Levante è da terra e non è un vento con cui uscire; la navigazione nel parco Los Toruños è vietata da giugno ad agosto; quasi 8 km di spiaggia significano lunghe camminate se non si sa bolinare; in inverno più swell e un banco mobile sul lato del parco",
+    "hazards": "Qui il Levante è da terra e non è un vento con cui uscire; la navigazione nel parco Los Toruños è vietata nel periodo di nidificazione, tra aprile e agosto; quasi 8 km di spiaggia significano lunghe camminate se non si sa bolinare; in inverno più swell e un banco mobile sul lato del parco",
     "season": "Tutto l'anno, meglio marzo-ottobre",
     "description": "La principale spiaggia kite della baia di Cadice, quasi otto chilometri di sabbia con acqua bassa che dalla città arrivano alle paludi di Los Toruños. Il motore locale è il Ponente - una termica da W/SW pulita e costante nei mesi caldi, che arriva side-onshore su acqua così bassa vicino a riva che i principianti toccano fino a molto al largo. In estate è di fatto acqua piatta; in inverno arriva più swell e i rider lavorano il lato sinistro, verso il parco. La zona permanente segnalata vicino alla diga mantiene lo spot utilizzabile anche in alta stagione, cosa rara su questa costa."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Ponente), S",
     "waterTemp": "15-24°C",
     "experience": "Da principiante ad avanzato",
-    "launch": "Lunga spiaggia rettilinea davanti alla località, con chilometri di sabbia deserta verso le dune di Doñana a ovest",
-    "hazards": "Il Parco nazionale di Doñana inizia subito a ovest della cittadina ed è chiuso all'accesso - non navigare né atterrare al suo interno; la grande escursione di marea lascia un'ampia spiaggia bagnata; affollato di bagnanti a luglio e agosto; nessun riparo dallo swell",
+    "launch": "Lunga spiaggia rettilinea davanti alla località, con chilometri di sabbia più deserta a ovest, verso Mazagón; in estate entrare e uscire dall'acqua dai corridoi segnalati",
+    "hazards": "Il Parco nazionale di Doñana inizia subito a est della cittadina, sottovento con il Ponente, ed è vietato sbarcarvi - restare ben sopravento; la grande escursione di marea lascia un'ampia spiaggia bagnata; affollato di bagnanti a luglio e agosto; nessun riparo dallo swell",
     "season": "Marzo-novembre",
-    "description": "L'unica località turistica di tutta la costa di Doñana, una striscia di condomini da cui il Parco nazionale di Doñana si estende verso ovest per una trentina di chilometri ininterrotti di dune e pini. Il vento segue lo stesso schema del resto della Costa de la Luz - il Ponente da W/SW come termica estiva e come vento frontale nel resto dell'anno - su una spiaggia aperta ed esposta che prende chop e piccole onde invece dell'acqua piatta. L'escursione di marea è ampia, quindi la spiaggia utilizzabile cambia larghezza nel corso della giornata."
+    "description": "L'unica località turistica di tutta la costa di Doñana, una striscia di condomini da cui il Parco nazionale di Doñana si estende verso est per una trentina di chilometri ininterrotti di dune e pini. Il vento segue lo stesso schema del resto della Costa de la Luz - il Ponente da W/SW come termica estiva e come vento frontale nel resto dell'anno - su una spiaggia aperta ed esposta che prende chop e piccole onde invece dell'acqua piatta. L'escursione di marea è ampia, quindi la spiaggia utilizzabile cambia larghezza nel corso della giornata."
   },
   "48748": {
     "type": "Spiaggia atlantica e ría di marea, acqua piatta e onde",

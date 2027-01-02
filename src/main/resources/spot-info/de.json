@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Anfänger bis Fortgeschrittene",
     "launch": "Die markierte Zone neben dem Wellenbrecher am stadtseitigen Ende des Strands ist ganzjährig geöffnet; der Abschnitt weiter hinten im Naturpark Los Toruños ist im Sommer wegen brütender Vögel für die Befahrung gesperrt",
-    "hazards": "Levante ist hier ablandig und kein Wind zum Fahren; im Park Los Toruños ist das Befahren von Juni bis August verboten; fast 8 km Strand bedeuten lange Fußwege, wenn man keine Höhe läuft; im Winter mehr Swell und eine wandernde Sandbank auf der Parkseite",
+    "hazards": "Levante ist hier ablandig und kein Wind zum Fahren; im Park Los Toruños ist das Befahren in der Brutzeit, zwischen April und August, verboten; fast 8 km Strand bedeuten lange Fußwege, wenn man keine Höhe läuft; im Winter mehr Swell und eine wandernde Sandbank auf der Parkseite",
     "season": "Ganzjährig, am besten März-Oktober",
     "description": "Der wichtigste Kitestrand der Bucht von Cádiz, fast acht Kilometer flacher Sand von der Stadt bis hinaus in die Marschen von Los Toruños. Der Poniente ist der lokale Motor - eine saubere, konstante W/SW-Thermik in den warmen Monaten, die side-onshore über Wasser kommt, das in Ufernähe so flach ist, dass Anfänger noch weit draußen stehen können. Im Sommer ist es praktisch Flachwasser; im Winter kommt mehr Swell an, und man fährt auf der linken Seite Richtung Park. Die dauerhaft markierte Zone am Wellenbrecher hält den Spot auch in der Hochsaison nutzbar, was an dieser Küste selten ist."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Anfänger bis Fortgeschrittene",
-    "launch": "Langer gerader Strand vor dem Ferienort, mit kilometerlangem leerem Sand Richtung Dünen von Doñana im Westen",
-    "hazards": "Der Nationalpark Doñana beginnt direkt westlich des Orts und ist gesperrt - dort nicht fahren oder landen; großer Tidenhub hinterlässt einen breiten nassen Strand; im Juli und August viele Badegäste; kein Schutz vor Swell",
+    "launch": "Langer gerader Strand vor dem Ferienort, mit kilometerlangem, leererem Sand im Westen Richtung Mazagón; im Sommer nur durch die markierten Kanäle ins und aus dem Wasser",
+    "hazards": "Der Nationalpark Doñana beginnt direkt östlich des Orts, bei Poniente in Lee, und Anlanden ist dort verboten - halte dich weit in Luv davon; großer Tidenhub hinterlässt einen breiten nassen Strand; im Juli und August viele Badegäste; kein Schutz vor Swell",
     "season": "März-November",
-    "description": "Der einzige Badeort an der gesamten Doñana-Küste, ein Streifen aus Apartmentblocks, an den sich nach Westen auf rund dreißig ununterbrochenen Kilometern aus Dünen und Kiefern der Nationalpark Doñana anschließt. Der Wind folgt demselben Muster wie an der übrigen Costa de la Luz - W/SW-Poniente als Sommerthermik und den Rest des Jahres als Frontenwind - über einem offenen, exponierten Strand mit Chop und kleinen Wellen statt Flachwasser. Der Tidenhub ist groß, der nutzbare Strand ändert also im Tagesverlauf seine Breite."
+    "description": "Der einzige Badeort an der gesamten Doñana-Küste, ein Streifen aus Apartmentblocks, an den sich nach Osten auf rund dreißig ununterbrochenen Kilometern aus Dünen und Kiefern der Nationalpark Doñana anschließt. Der Wind folgt demselben Muster wie an der übrigen Costa de la Luz - W/SW-Poniente als Sommerthermik und den Rest des Jahres als Frontenwind - über einem offenen, exponierten Strand mit Chop und kleinen Wellen statt Flachwasser. Der Tidenhub ist groß, der nutzbare Strand ändert also im Tagesverlauf seine Breite."
   },
   "48748": {
     "type": "Atlantikstrand und Gezeiten-Ría, Flachwasser und Wellen",

@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Débutant à confirmé",
     "launch": "La zone balisée à côté du brise-lames, à l'extrémité urbaine de la plage, est ouverte toute l'année ; le secteur du parc naturel de Los Toruños, plus loin, est fermé à la navigation en été en raison de la nidification des oiseaux",
-    "hazards": "Le Levante est offshore ici et n'est pas un vent à naviguer ; la navigation dans le parc de Los Toruños est interdite de juin à août ; près de 8 km de plage signifient de longues marches si l'on ne remonte pas au vent ; plus de houle et un banc mouvant côté parc en hiver",
+    "hazards": "Le Levante est offshore ici et n'est pas un vent à naviguer ; la navigation dans le parc de Los Toruños est interdite pendant la nidification, entre avril et août ; près de 8 km de plage signifient de longues marches si l'on ne remonte pas au vent ; plus de houle et un banc mouvant côté parc en hiver",
     "season": "Toute l'année, idéal mars-octobre",
     "description": "La principale plage de kite de la baie de Cadix, près de huit kilomètres de sable à faible pente, de la ville jusqu'aux marais de Los Toruños. Le Poniente est le moteur local - un thermique de W/SW propre et constant pendant les mois chauds, qui arrive side-onshore sur une eau si peu profonde près du bord que les débutants ont pied très loin. En été, c'est pratiquement de l'eau plate ; en hiver, plus de houle arrive et les riders exploitent le côté gauche, vers le parc. La zone balisée permanente près du brise-lames garde le spot utilisable même en haute saison, ce qui est rare sur cette côte."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Débutant à confirmé",
-    "launch": "Longue plage rectiligne devant la station, avec des kilomètres de sable désert vers les dunes de Doñana à l'ouest",
-    "hazards": "Le parc national de Doñana commence juste à l'ouest de la ville et est fermé d'accès - ne pas y naviguer ni y atterrir ; le fort marnage laisse une large plage mouillée ; beaucoup de baigneurs en juillet et août ; aucun abri contre la houle",
+    "launch": "Longue plage rectiligne devant la station, avec des kilomètres de sable plus désert à l'ouest, vers Mazagón ; en été, entrer et sortir de l'eau par les chenaux balisés",
+    "hazards": "Le parc national de Doñana commence juste à l'est de la ville, sous le vent par Poniente, et il est interdit d'y débarquer - rester bien au vent ; le fort marnage laisse une large plage mouillée ; beaucoup de baigneurs en juillet et août ; aucun abri contre la houle",
     "season": "Mars-novembre",
-    "description": "La seule station balnéaire de toute la côte de Doñana, une rangée d'immeubles d'où le parc national de Doñana s'étend vers l'ouest sur une trentaine de kilomètres ininterrompus de dunes et de pins. Le vent suit le même schéma que sur le reste de la Costa de la Luz - le Poniente de W/SW en thermique d'été et en vent de front le reste de l'année - sur une plage ouverte et exposée qui reçoit du clapot et de petites vagues plutôt que de l'eau plate. Le marnage est important : la largeur de plage utilisable change donc au fil de la journée."
+    "description": "La seule station balnéaire de toute la côte de Doñana, une rangée d'immeubles d'où le parc national de Doñana s'étend vers l'est sur une trentaine de kilomètres ininterrompus de dunes et de pins. Le vent suit le même schéma que sur le reste de la Costa de la Luz - le Poniente de W/SW en thermique d'été et en vent de front le reste de l'année - sur une plage ouverte et exposée qui reçoit du clapot et de petites vagues plutôt que de l'eau plate. Le marnage est important : la largeur de plage utilisable change donc au fil de la journée."
   },
   "48748": {
     "type": "Plage atlantique et ría à marée, eau plate et vagues",

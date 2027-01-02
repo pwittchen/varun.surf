@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Od početnika do naprednih",
     "launch": "Označena zona uz valobran na gradskom kraju plaže otvorena je cijele godine; dio u parku prirode Los Toruños dalje niz plažu ljeti je zatvoren za plovidbu zbog gniježđenja ptica",
-    "hazards": "Levante ovdje puše s kopna i po njemu se ne vozi; plovidba u parku Los Toruños zabranjena je od lipnja do kolovoza; gotovo 8 km plaže znači dugo pješačenje ako ne znate voziti uz vjetar; zimi na strani parka više swella i pomični sprud",
+    "hazards": "Levante ovdje puše s kopna i po njemu se ne vozi; plovidba u parku Los Toruños zabranjena je u vrijeme gniježđenja, između travnja i kolovoza; gotovo 8 km plaže znači dugo pješačenje ako ne znate voziti uz vjetar; zimi na strani parka više swella i pomični sprud",
     "season": "Cijele godine, najbolje ožujak-listopad",
     "description": "Glavna kite plaža zaljeva Cádiz, gotovo osam kilometara plitkog pijeska od grada do močvara Los Toruños. Lokalni je motor Poniente - čista, postojana W/SW termika u toplim mjesecima koja puše koso prema obali, preko vode toliko plitke uz obalu da početnici mogu stajati daleko od nje. Ljeti je to praktički ravna voda; zimi stiže više swella, a vozi se na lijevoj strani prema parku. Stalna označena zona kod lukobrana drži spot upotrebljivim i u špici sezone, što je na ovoj obali rijetkost."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Od početnika do naprednih",
-    "launch": "Duga ravna plaža ispred turističkog mjesta, s kilometrima pustog pijeska prema dinama Doñane na zapadu",
-    "hazards": "Nacionalni park Doñana počinje odmah zapadno od grada i pristup je zabranjen - ne vozite i ne slijećite u njemu; velika plimna razlika ostavlja široku mokru plažu; u srpnju i kolovozu puno kupača; nema zaklona od swella",
+    "launch": "Duga ravna plaža ispred turističkog mjesta, s kilometrima praznijeg pijeska na zapadu, prema Mazagónu; ljeti ulazite u vodu i izlazite iz nje označenim kanalima",
+    "hazards": "Nacionalni park Doñana počinje odmah istočno od grada, niz vjetar po Ponienteu, i ondje je zabranjeno pristajati - držite se dovoljno uz vjetar; velika plimna razlika ostavlja široku mokru plažu; u srpnju i kolovozu puno kupača; nema zaklona od swella",
     "season": "Ožujak-studeni",
-    "description": "Jedino ljetovalište na cijeloj obali Doñane, niz stambenih zgrada od kojeg se na zapad pruža Nacionalni park Doñana, tridesetak neprekinutih kilometara dina i borova. Vjetar slijedi isti obrazac kao na ostatku Costa de la Luz - W/SW Poniente, ljeti kao termika, a ostatak godine kao frontalni vjetar - preko otvorene, izložene plaže koja ima chop i male valove, a ne ravnu vodu. Razlika plime i oseke je velika, pa plaža tijekom dana mijenja širinu."
+    "description": "Jedino ljetovalište na cijeloj obali Doñane, niz stambenih zgrada od kojeg se na istok pruža Nacionalni park Doñana, tridesetak neprekinutih kilometara dina i borova. Vjetar slijedi isti obrazac kao na ostatku Costa de la Luz - W/SW Poniente, ljeti kao termika, a ostatak godine kao frontalni vjetar - preko otvorene, izložene plaže koja ima chop i male valove, a ne ravnu vodu. Razlika plime i oseke je velika, pa plaža tijekom dana mijenja širinu."
   },
   "48748": {
     "type": "Atlantska plaža i plimna ría, ravna voda i valovi",

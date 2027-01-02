@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Nuo pradedančiųjų iki pažengusiųjų",
     "launch": "Pažymėta zona prie bangolaužio miesto pusės gale atvira ištisus metus; toliau esantis Los Toruños gamtos parko ruožas vasarą plaukiojimui uždarytas dėl perinčių paukščių",
-    "hazards": "Levante čia pučia nuo kranto, plaukioti su juo nereikėtų; Los Toruños parke birželį-rugpjūtį plaukioti draudžiama; beveik 8 km paplūdimys – nemokant plaukti prieš vėją laukia ilgi žygiai pėsčiomis; žiemą parko pusėje didesnės bangos ir slenkanti sekluma",
+    "hazards": "Levante čia pučia nuo kranto, plaukioti su juo nereikėtų; Los Toruños parke perėjimo metu, tarp balandžio ir rugpjūčio, plaukioti draudžiama; beveik 8 km paplūdimys – nemokant plaukti prieš vėją laukia ilgi žygiai pėsčiomis; žiemą parko pusėje didesnės bangos ir slenkanti sekluma",
     "season": "Ištisus metus, geriausia kovą-spalį",
     "description": "Pagrindinis Kadiso įlankos kaitavimo paplūdimys: beveik aštuoni kilometrai seklaus smėlio nuo miesto iki Los Toruños pelkių. Vietinis variklis – Poniente, švarus, pastovus W/SW terminis vėjas, šiltaisiais mėnesiais pučiantis įstrižai į krantą virš tokio seklaus vandens, kad pradedantieji gali stovėti toli nuo kranto. Vasarą vanduo praktiškai lygus; žiemą ateina daugiau bangų, ir kaituojama kairėje pusėje, link parko. Dėl nuolatinės pažymėtos zonos prie molo spotu galima naudotis net sezono įkarštyje, o šioje pakrantėje tai retenybė."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Nuo pradedančiųjų iki pažengusiųjų",
-    "launch": "Ilgas tiesus paplūdimys priešais kurortą, į vakarus Doñana kopų link – kilometrai tuščio smėlio",
-    "hazards": "Iškart į vakarus nuo miestelio prasideda Doñana nacionalinis parkas, patekti į jį draudžiama – ten neplaukioti ir neišlipti; dėl didelio potvynio ir atoslūgio skirtumo lieka platus šlapias paplūdimys; liepą ir rugpjūtį daug besimaudančiųjų; nuo bangų užuovėjos nėra",
+    "launch": "Ilgas tiesus paplūdimys priešais kurortą, į vakarus, Mazagón link – kilometrai tuštesnio smėlio; vasarą į vandenį ir iš jo – tik pažymėtais kanalais",
+    "hazards": "Iškart į rytus nuo miestelio prasideda Doñana nacionalinis parkas, pučiant Poniente jis yra pavėjui, o išlipti ten draudžiama – laikykis gerokai prieš vėją nuo jo; dėl didelio potvynio ir atoslūgio skirtumo lieka platus šlapias paplūdimys; liepą ir rugpjūtį daug besimaudančiųjų; nuo bangų užuovėjos nėra",
     "season": "Kovas-lapkritis",
-    "description": "Vienintelis kurortas visoje Doñana pakrantėje: daugiabučių juosta, nuo kurios į vakarus apie trisdešimt nepertraukiamų kilometrų kopų ir pušynų tęsiasi Doñana nacionalinis parkas. Vėjas toks pat kaip visoje Costa de la Luz: W/SW Poniente vasarą pučia kaip terminis, o kitu metu – kaip frontinis; paplūdimys atviras ir neapsaugotas, tad vietoj lygaus vandens čia trumpa banga ir nedidelės bangos. Potvynio ir atoslūgio skirtumas didelis, todėl tinkamo paplūdimio plotis per dieną kinta."
+    "description": "Vienintelis kurortas visoje Doñana pakrantėje: daugiabučių juosta, nuo kurios į rytus apie trisdešimt nepertraukiamų kilometrų kopų ir pušynų tęsiasi Doñana nacionalinis parkas. Vėjas toks pat kaip visoje Costa de la Luz: W/SW Poniente vasarą pučia kaip terminis, o kitu metu – kaip frontinis; paplūdimys atviras ir neapsaugotas, tad vietoj lygaus vandens čia trumpa banga ir nedidelės bangos. Potvynio ir atoslūgio skirtumas didelis, todėl tinkamo paplūdimio plotis per dieną kinta."
   },
   "48748": {
     "type": "Atlanto paplūdimys ir potvynių ría, lygus vanduo ir bangos",

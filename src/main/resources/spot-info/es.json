@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "De principiante a avanzado",
     "launch": "La zona balizada junto al rompeolas, en el extremo urbano de la playa, está abierta todo el año; el tramo del parque natural de Los Toruños, más adelante, está cerrado a la navegación en verano por la nidificación de aves",
-    "hazards": "Aquí el Levante es offshore y no es viento para navegar; la navegación en el parque de Los Toruños está prohibida de junio a agosto; casi 8 km de playa significan largas caminatas si no remontas; más swell y un banco cambiante en el lado del parque en invierno",
+    "hazards": "Aquí el Levante es offshore y no es viento para navegar; la navegación en el parque de Los Toruños está prohibida en época de cría, entre abril y agosto; casi 8 km de playa significan largas caminatas si no remontas; más swell y un banco cambiante en el lado del parque en invierno",
     "season": "Todo el año, mejor marzo-octubre",
     "description": "La principal playa de kite de la Bahía de Cádiz, casi ocho kilómetros de arena poco profunda que van desde la ciudad hasta las marismas de Los Toruños. El Poniente es el motor local: un térmico del W/SW limpio y constante durante los meses cálidos, que entra side-onshore sobre agua tan poco profunda cerca de la orilla que los principiantes hacen pie hasta muy adentro. En verano es prácticamente agua plana; en invierno llega más oleaje y los riders se mueven por el lado izquierdo, hacia el parque. La zona señalizada permanente junto al espigón mantiene el spot aprovechable incluso en temporada alta, algo raro en esta costa."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "De principiante a avanzado",
-    "launch": "Playa larga y recta delante de la urbanización, con kilómetros de arena vacía hacia las dunas de Doñana al oeste",
-    "hazards": "El Parque Nacional de Doñana empieza justo al oeste de la localidad y está cerrado al acceso: no navegues ni aterrices dentro; la gran amplitud de marea deja una playa ancha y mojada; llena de bañistas en julio y agosto; sin resguardo del swell",
+    "launch": "Playa larga y recta delante de la urbanización, con kilómetros de arena más vacía al oeste, hacia Mazagón; en verano entra y sal del agua por los canales balizados",
+    "hazards": "El Parque Nacional de Doñana empieza justo al este de la localidad, a sotavento con Poniente, y está prohibido desembarcar allí: mantente bien a barlovento; la gran amplitud de marea deja una playa ancha y mojada; llena de bañistas en julio y agosto; sin resguardo del swell",
     "season": "Marzo-noviembre",
-    "description": "El único núcleo turístico de toda la costa de Doñana, una franja de bloques de apartamentos con el Parque Nacional de Doñana extendiéndose hacia el oeste durante unos treinta kilómetros ininterrumpidos de dunas y pinos. El viento sigue el mismo patrón que en el resto de la Costa de la Luz (Poniente del W/SW, como térmico en verano y como viento de frentes el resto del año) sobre una playa abierta y expuesta que tiene chop y olas pequeñas más que agua plana. El rango de marea es grande, así que la playa aprovechable cambia de anchura a lo largo del día."
+    "description": "El único núcleo turístico de toda la costa de Doñana, una franja de bloques de apartamentos con el Parque Nacional de Doñana extendiéndose hacia el este durante unos treinta kilómetros ininterrumpidos de dunas y pinos. El viento sigue el mismo patrón que en el resto de la Costa de la Luz (Poniente del W/SW, como térmico en verano y como viento de frentes el resto del año) sobre una playa abierta y expuesta que tiene chop y olas pequeñas más que agua plana. El rango de marea es grande, así que la playa aprovechable cambia de anchura a lo largo del día."
   },
   "48748": {
     "type": "Playa atlántica y ría, agua plana y olas",

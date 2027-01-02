@@ -4025,7 +4025,7 @@
     "waterTemp": "15-24°C",
     "experience": "Nybörjare till avancerad",
     "launch": "Den utmärkta zonen intill vågbrytaren vid strandens stadsände är öppen hela året; delen i naturparken Los Toruños längre bort är stängd för trafik på vattnet under sommaren på grund av häckande fåglar",
-    "hazards": "Levante är frånlandsvind här och ingen vind att köra i; trafik på vattnet i parken Los Toruños är förbjuden från juni till augusti; nästan 8 km strand betyder långa promenader om du inte kan ta höjd; mer dyning och en skiftande bank på parksidan på vintern",
+    "hazards": "Levante är frånlandsvind här och ingen vind att köra i; trafik på vattnet i parken Los Toruños är förbjuden under häckningstiden, mellan april och augusti; nästan 8 km strand betyder långa promenader om du inte kan ta höjd; mer dyning och en skiftande bank på parksidan på vintern",
     "season": "Året runt, bäst mars-oktober",
     "description": "Huvudstranden för kite i Cádizbukten, nästan åtta kilometer grund sand från staden ut i våtmarkerna Los Toruños. Poniente är den lokala motorn - ren, konstant W/SW-termik under de varma månaderna som kommer in snett pålands över vatten så grunt nära stranden att nybörjare bottnar långt ut. På sommaren är det i praktiken plattvatten; på vintern kommer mer dyning och åkarna håller till på vänstra sidan mot parken. Den permanenta markerade zonen vid vågbrytaren gör spotten användbar även under högsäsong, vilket är ovanligt på den här kusten."
   },
@@ -4064,10 +4064,10 @@
     "bestWind": "W, SW (Poniente), S",
     "waterTemp": "15-24°C",
     "experience": "Nybörjare till avancerad",
-    "launch": "Lång rak strand framför turistorten, med kilometer av öde sand mot Doñanas dyner i väster",
-    "hazards": "Doñanas nationalpark börjar direkt väster om orten och är stängd för tillträde - kör eller landa inte där; stora tidvattenskillnader lämnar en bred blöt strand; många badande i juli och augusti; inget skydd mot dyning",
+    "launch": "Lång rak strand framför turistorten, med kilometer av ödsligare sand västerut, mot Mazagón; på sommaren går du i och ur vattnet genom de markerade kanalerna",
+    "hazards": "Doñanas nationalpark börjar direkt öster om orten, nedvinds i Poniente, och det är förbjudet att gå i land där - håll dig väl uppvinds; stora tidvattenskillnader lämnar en bred blöt strand; många badande i juli och augusti; inget skydd mot dyning",
     "season": "Mars-november",
-    "description": "Den enda badorten på hela Doñanakusten, en rad hyreshus med Doñana nationalpark som breder ut sig västerut i omkring trettio obrutna kilometer av dyner och tallar. Vinden följer samma mönster som på resten av Costa de la Luz - W/SW Poniente som termik på sommaren och som frontvind resten av året - över en öppen, exponerad strand som får chop och små vågor snarare än plattvatten. Tidvattenskillnaden är stor, så den användbara stranden ändrar bredd under dagen."
+    "description": "Den enda badorten på hela Doñanakusten, en rad hyreshus med Doñana nationalpark som breder ut sig österut i omkring trettio obrutna kilometer av dyner och tallar. Vinden följer samma mönster som på resten av Costa de la Luz - W/SW Poniente som termik på sommaren och som frontvind resten av året - över en öppen, exponerad strand som får chop och små vågor snarare än plattvatten. Tidvattenskillnaden är stor, så den användbara stranden ändrar bredd under dagen."
   },
   "48748": {
     "type": "Atlantstrand och tidvattenpåverkad ría, flatvatten och vågor",
