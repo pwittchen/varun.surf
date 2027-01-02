@@ -42,7 +42,7 @@ junit = "4.13.2"
 truth = "1.4.5"
 turbine = "1.2.1"
 mockk = "1.14.11"
-robolectric = "4.18.1"
+robolectric = "4.19"
 androidxTestExtJunit = "1.3.0"
 androidxTestCore = "1.7.0"
 
