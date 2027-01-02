@@ -1,0 +1,162 @@
+{
+  "title": "Où faire du kitesurf toute l'année : 10 spots ventés chaque mois",
+  "description": "Spots de kitesurf pour toute l'année : Aruba, Dakhla, Canaries, Tarifa, Égypte et Caraïbes. Fréquence du vent pendant le mois le plus calme, matériel et prévisions en direct.",
+  "imageAlt": "Ailes de kite au-dessus de la lagune de Dakhla, drapeaux d'une école sur la plage et désert au fond",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Le vent le plus fiable toute l'année souffle à **Aruba** : même pendant le mois le plus calme, il y a du vent plus de deux jours sur trois. Plus près de l'Europe, c'est **Dakhla** qui s'en sort le mieux, devant **Lanzarote** et **Fuerteventura**. À **Tarifa** et en **Égypte**, tu peux aussi naviguer chaque mois, mais avec des pauses en hiver."
+    },
+    {
+      "type": "text",
+      "text": "Aucun endroit n'a du vent tous les jours. Mais il y en a où tu peux prendre un billet pour n'importe quel mois avec de bonnes chances de naviguer. En voici dix, chacun avec son mois le plus calme, car c'est lui qui en dit le plus."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Quel vent pendant le mois le plus calme ?"
+    },
+    {
+      "type": "text",
+      "text": "Nous avons compté les jours avec au moins 12 nœuds pendant trois heures ou plus entre 8 h et 18 h. C'est une moyenne sur 2016-2025, tirée des données météo ERA5. D'abord le mois le plus calme, puis le meilleur :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba :** 72 % des jours en novembre, 99 % en juillet.",
+        "**Dakhla :** 56 % en décembre, 95 % en juillet.",
+        "**Long Bay Beach (Îles Turques-et-Caïques) :** 50 % en octobre, 92 % en juillet.",
+        "**Famara (Lanzarote) :** 46 % en octobre, 95 % en juillet.",
+        "**Sotavento (Fuerteventura) :** 35 % en octobre, 91 % en juillet.",
+        "**Cabo de la Vela (Colombie) :** 32 % en octobre, 95 % en juillet.",
+        "**El Gouna (Égypte) :** 29 % en novembre, 70 % en septembre.",
+        "**Soma Bay (Égypte) :** 28 % en novembre, 72 % en septembre."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ces données ont une maille d'environ 25 km et ne voient pas les endroits où le relief accélère le vent. C'est pourquoi Tarifa et El Médano manquent dans la liste : le détroit et les montagnes y renforcent le vent, et le modèle en montre beaucoup trop peu. Sers-toi de ces chiffres pour comparer, pas comme d'une promesse."
+    },
+    {
+      "type": "heading",
+      "text": "Afrique : l'océan et la mer Rouge"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Le meilleur choix pour toute l'année près de l'Europe. La lagune plate est pour tout le monde, les vagues côté océan pour les plus expérimentés. D'avril à septembre, ça souffle presque tous les jours ; en novembre et décembre, environ un jour sur deux, alors ajoute une grande aile en hiver. Une combinaison est utile en toute saison."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Une lagune chaude et peu profonde et beaucoup d'écoles : un bon endroit pour un premier stage. Le meilleur vent souffle du printemps à septembre. De novembre à janvier, il y a des jours sans vent, alors reste au moins une semaine et prends ta plus grande aile."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Un vent proche de celui d'El Gouna et une grande lagune plate, idéale pour le freestyle. Le vent est offshore par endroits, alors reste là où une sécurité est assurée. Prévois des chaussons pour le récif."
+    },
+    {
+      "type": "heading",
+      "text": "Les Canaries et Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "En été, c'est l'un des vents les plus fiables d'Europe ; en automne et en hiver, il vient par périodes de quelques jours. Seule une grande marée haute remplit la lagune, alors regarde aussi les marées pour choisir tes dates. Le vent est souvent offshore : surveille ta distance à la plage."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "D'après les données, le vent le plus régulier des Canaries, même en hiver. Mais c'est une plage avec des vagues, du shorebreak et des courants sous de hautes falaises : viens quand tu remontes bien au vent. En hiver, les vagues peuvent être vraiment grosses."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Facile d'accès en toute saison, avec tout à deux pas de la plage. Les alizés sont plus forts de juin à septembre et vont et viennent en hiver. La baie a du clapot et des vagues, et des rochers sous le vent."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Deux vents au lieu d'un : quand le Levante ne souffle pas, c'est souvent le Poniente qui prend le relais. Tarifa fonctionne donc toute l'année, même si le vent peut être très fort et rafaleux. En été, il y a du monde et beaucoup de plages du coin limitent le kite, alors vérifie les règles en vigueur. En hiver, tu as de la place, mais prends une combinaison plus épaisse."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Les Caraïbes : alizés et eau chaude"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Le numéro un de cette liste. Les alizés soufflent presque sans pause de décembre à août et faiblissent à peine en automne. L'eau est chaude et assez plate. Le vent est side-offshore, alors ne navigue pas en solo et assure-toi que quelqu'un peut venir te chercher."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Quelques kilomètres de plage et une vaste zone où tu as pied : parfait pour apprendre et naviguer tranquillement. En septembre et octobre, les alizés faiblissent et c'est le cœur de la saison des ouragans : mieux vaut éviter ces deux mois."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Un village dans le désert, des alizés puissants et une large baie. Octobre est le mois le plus faible, mais de décembre à juillet, ça souffle presque tous les jours. Le trajet est long et le confort est simple. Avant de partir, consulte les conseils aux voyageurs en vigueur pour la région."
+    },
+    {
+      "type": "heading",
+      "text": "Comparatif"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Comment choisir"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Tu veux le vent le plus sûr :** Aruba ou, plus près de l'Europe, Dakhla.",
+        "**Tu veux apprendre :** El Gouna, Dakhla ou Long Bay Beach. Partout, l'eau est plate et peu profonde.",
+        "**Tu veux des vagues :** Famara ou le côté océan de Dakhla.",
+        "**Tu n'as que quelques jours :** les Canaries ou Tarifa. Attends que les prévisions soient bonnes pour réserver.",
+        "**Tu veux naviguer sans combinaison :** Aruba, Long Bay Beach ou Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tu ne sais pas quelles ailes emporter ? Regarde le vent habituel du spot et utilise notre [guide des tailles d'aile avec calculateur](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Questions fréquentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Y a-t-il un endroit avec du vent tous les jours de l'année ?",
+          "answer": "Non. Aruba s'en approche le plus : de décembre à août, ça souffle plus de 90 % des jours, mais en octobre et novembre, environ un jour sur quatre est trop faible."
+        },
+        {
+          "question": "Quel est le mois le plus calme sur les spots ventés toute l'année ?",
+          "answer": "En général octobre ou novembre, et décembre à Dakhla. En automne, mieux vaut le [Brésil](/spot/cumbuco), alors en pleine saison. Tous les mois sont dans le [calendrier des saisons de vent](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Y a-t-il du vent toute l'année au Brésil ?",
+          "answer": "Non. Dans le Nordeste, le vent est superbe de juillet à janvier, mais de février à mai, c'est la saison des pluies et il y a peu de vent. Vas-y en saison, pas au hasard."
+        },
+        {
+          "question": "Y a-t-il aussi du vent toute l'année dans le nord de l'Europe ?",
+          "answer": "Oui, en mer du Nord, ça souffle souvent chaque mois, par exemple à [Hvide Sande](/spot/hvide-sande-south), au Danemark. Mais en hiver, ce sont des tempêtes et une eau glaciale : c'est réservé aux riders expérimentés. Regarde les [spots du Danemark](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

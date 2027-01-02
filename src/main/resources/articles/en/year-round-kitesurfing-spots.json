@@ -1,0 +1,162 @@
+{
+  "title": "Where to kitesurf all year round: 10 spots with wind in every month",
+  "description": "Year-round kitesurfing spots: Aruba, Dakhla, the Canary Islands, Tarifa, Egypt and the Caribbean. How often it blows in the calmest month, what to pack and live forecasts.",
+  "imageAlt": "Kites over the lagoon in Dakhla, with kite school flags on the beach and the desert behind",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "The most reliable year-round wind is on **Aruba**: even in the calmest month it blows on more than two thirds of the days. Closer to Europe, **Dakhla** does best, followed by **Lanzarote** and **Fuerteventura**. You can also ride in every month in **Tarifa** and **Egypt**, but expect breaks in the wind in winter."
+    },
+    {
+      "type": "text",
+      "text": "No place has wind every single day. There are places, though, where you can book a flight for any month and have a good chance of riding. Here are ten of them, each with its calmest month, because that is the one that tells you most."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "How windy is the calmest month?"
+    },
+    {
+      "type": "text",
+      "text": "We counted the days with at least 12 knots for three hours or more between 8 am and 6 pm. This is an average for 2016-2025 from ERA5 weather data. The calmest month comes first, then the best one:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72% of days in November, 99% in July.",
+        "**Dakhla:** 56% in December, 95% in July.",
+        "**Long Bay Beach (Turks and Caicos):** 50% in October, 92% in July.",
+        "**Famara (Lanzarote):** 46% in October, 95% in July.",
+        "**Sotavento (Fuerteventura):** 35% in October, 91% in July.",
+        "**Cabo de la Vela (Colombia):** 32% in October, 95% in July.",
+        "**El Gouna (Egypt):** 29% in November, 70% in September.",
+        "**Soma Bay (Egypt):** 28% in November, 72% in September."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "This data has a grid of about 25 km, so it misses places where the land speeds up the wind. That is why Tarifa and El Médano are not on the list: the strait and the mountains make the wind stronger there, and the model shows far too little. Use the numbers to compare places, not as a promise."
+    },
+    {
+      "type": "heading",
+      "text": "Africa: the ocean and the Red Sea"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "The best year-round choice near Europe. The flat lagoon is for everyone, and the waves on the ocean side are for more experienced riders. From April to September it blows almost every day, in November and December roughly every other day, so add a big kite in winter. You will want a wetsuit at any time of year."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "A shallow, warm lagoon and plenty of schools make this a good place for a first course. The best wind is from spring to September. From November to January some days are windless, so stay for at least a week and bring your largest kite."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Similar wind to El Gouna and a large flat lagoon that is good for freestyle. The wind is offshore in places, so stay where there is rescue cover. Bring boots for the reef."
+    },
+    {
+      "type": "heading",
+      "text": "The Canary Islands and Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "In summer this is some of the most reliable wind in Europe. In autumn and winter it comes in spells of a few days. Only a high tide fills the lagoon, so check the tides as well when you pick your dates. The wind is often offshore: watch your distance from the beach."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "According to the data, this is the steadiest wind in the Canaries, winter included. But it is a beach with waves, shorebreak and currents under high cliffs, so come once you can stay upwind with confidence. Winter waves can be really big."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Easy to reach at any time of year, with everything within walking distance of the beach. The trade wind is strongest from June to September and comes and goes in winter. The bay has chop and waves, and there are rocks downwind."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Two winds instead of one: when the Levante is not blowing, the Poniente often is. That keeps Tarifa going all year, although the wind can be very strong and gusty. Summer is crowded and many beaches in the area restrict kites, so check the current rules. In winter you have space, but bring a thicker wetsuit."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "The Caribbean: trade wind and warm water"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Number one on this list. The trade wind blows almost without a break from December to August and only eases a little in autumn. The water is warm and fairly flat. The wind is side-offshore, so do not ride alone, and make sure someone can come and get you."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "A few kilometres of beach and a wide shallow area where you can stand: great for learning and relaxed riding. In September and October the trade wind weakens, and it is the middle of the hurricane season, so those two months are best avoided."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "A desert village, a strong trade wind and a wide bay. October is the weakest month, but from December to July it blows nearly every day. The journey is long and conditions are basic. Check the current travel advice for the region before you go."
+    },
+    {
+      "type": "heading",
+      "text": "Comparison"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "How to choose"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**You want the safest bet for wind:** Aruba, or Dakhla if you want to stay closer to Europe.",
+        "**You want to learn:** El Gouna, Dakhla or Long Bay Beach. All of them are shallow and flat.",
+        "**You want waves:** Famara or the ocean side of Dakhla.",
+        "**You only have a few days:** the Canary Islands or Tarifa. Wait to book until the forecast looks good.",
+        "**You want to ride without a wetsuit:** Aruba, Long Bay Beach or Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Not sure which kites to pack? Check the usual wind at the spot and use the [kite size guide and calculator](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Is there a place with wind every day of the year?",
+          "answer": "No. Aruba comes closest: from December to August it blows on more than 90% of days, but in October and November about one day in four is too light."
+        },
+        {
+          "question": "Which month is the calmest at year-round spots?",
+          "answer": "Usually October or November, and December in Dakhla. In autumn, [Brazil](/spot/cumbuco) is a better choice, as it is high season there. You will find every month in the [wind season calendar](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Is it windy in Brazil all year?",
+          "answer": "No. The north-east has great wind from July to January, but February to May is the rainy season and there is little wind. Go in season rather than taking a chance."
+        },
+        {
+          "question": "Is it windy all year in northern Europe too?",
+          "answer": "Yes, on the North Sea it often blows in every month, for example in [Hvide Sande](/spot/hvide-sande-south) in Denmark. In winter, however, that means storms and icy water, so it is for experienced riders. See the [spots in Denmark](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

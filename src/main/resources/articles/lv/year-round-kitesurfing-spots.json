@@ -1,0 +1,162 @@
+{
+  "title": "Kur kaitot visu gadu: 10 spoti, kur vējš pūš katru mēnesi",
+  "description": "Kaitborda spoti visam gadam: Aruba, Dakhla, Kanāriju salas, Tarifa, Ēģipte un Karību jūra. Cik bieži pūš vājākajā mēnesī, ko ņemt līdzi un prognoze tiešraidē.",
+  "imageAlt": "Kaiti virs Dakhla lagūnas, pludmalē kaitborda skolas karogi, aiz tiem tuksnesis",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Visuzticamākais vējš visa gada garumā ir **Arubā**: pat vājākajā mēnesī tur pūš vairāk nekā divas trešdaļas dienu. Tuvāk Eiropai vislabākā ir **Dakhla**, aiz tās seko **Lansarote** un **Fuerteventura**. Katru mēnesi vari kaitot arī **Tarifā** un **Ēģiptē**, tikai ziemā rēķinies ar pārtraukumiem."
+    },
+    {
+      "type": "text",
+      "text": "Nav tādas vietas, kur pūstu katru dienu. Taču ir vietas, uz kurām vari pirkt biļeti jebkuram mēnesim un ar labām izredzēm tikt uz ūdens. Lūk, desmit no tām, katra ar savu vājāko mēnesi, jo tas pasaka visvairāk."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Cik daudz pūš vājākajā mēnesī?"
+    },
+    {
+      "type": "text",
+      "text": "Saskaitījām dienas, kad no plkst. 8 līdz 18 vismaz trīs stundas pūta 12 mezgli vai vairāk. Tas ir 2016.-2025. gada vidējais rādītājs no ERA5 laikapstākļu datiem. Vispirms vājākais mēnesis, tad labākais:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % dienu novembrī, 99 % jūlijā.",
+        "**Dakhla:** 56 % decembrī, 95 % jūlijā.",
+        "**Long Bay Beach (Tērksa un Kaikosa):** 50 % oktobrī, 92 % jūlijā.",
+        "**Famara (Lansarote):** 46 % oktobrī, 95 % jūlijā.",
+        "**Sotavento (Fuerteventura):** 35 % oktobrī, 91 % jūlijā.",
+        "**Cabo de la Vela (Kolumbija):** 32 % oktobrī, 95 % jūlijā.",
+        "**El Gouna (Ēģipte):** 29 % novembrī, 70 % septembrī.",
+        "**Soma Bay (Ēģipte):** 28 % novembrī, 72 % septembrī."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Šo datu režģis ir aptuveni 25 km, tāpēc tie neredz vietas, kur vēju paātrina reljefs. Tādēļ sarakstā nav Tarifas un El Médano: jūras šaurums un kalni tur vēju pastiprina, bet modelis to rāda krietni par maz. Izmanto skaitļus vietu salīdzināšanai, nevis kā solījumu."
+    },
+    {
+      "type": "heading",
+      "text": "Āfrika: okeāns un Sarkanā jūra"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Labākā izvēle visam gadam netālu no Eiropas. Gludā lagūna der visiem, bet viļņi okeāna pusē – pieredzējušākiem. No aprīļa līdz septembrim pūš gandrīz katru dienu, novembrī un decembrī apmēram katru otro, tāpēc ziemā ņem līdzi arī lielu kaitu. Hidrotērps noderēs jebkurā gadalaikā."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Sekla, silta lagūna un daudz skolu: laba vieta pirmajam kursam. Vislabāk pūš no pavasara līdz septembrim. No novembra līdz janvārim mēdz būt arī dienas bez vēja, tāpēc brauc vismaz uz nedēļu un ņem līdzi savu lielāko kaitu."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Vējš ir līdzīgs kā El Gouna, un lielā, gludā lagūna ir laba frīstailam. Vietām vējš pūš no krasta, tāpēc turies tur, kur ir glābšanas dienests. Rifam paņem apavus."
+    },
+    {
+      "type": "heading",
+      "text": "Kanāriju salas un Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Vasarā tas ir viens no uzticamākajiem vējiem Eiropā, bet rudenī un ziemā tas nāk uz dažām dienām. Lagūnu piepilda tikai augsts paisums, tāpēc, izvēloties datumus, apskaties arī paisuma tabulu. Vējš bieži pūš no krasta: seko līdzi attālumam līdz pludmalei."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Pēc datiem tas ir vienmērīgākais vējš Kanāriju salās, arī ziemā. Tomēr tā ir pludmale ar viļņiem, kas lūst pie krasta, un straumēm zem augstām klintīm, tāpēc brauc tad, kad jau droši brauc pret vēju. Ziemā viļņi var būt patiešām lieli."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Viegli sasniedzams jebkurā gadalaikā, un no pludmales viss ir ejams kājām. Pasāts visstiprākais ir no jūnija līdz septembrim, bet ziemā tas nāk un iet. Līcī ir īsi vilnīši un lielāki viļņi, bet pa vējam – klintis."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Divi vēji viena vietā: kad nepūš Levante, bieži pūš Poniente. Tāpēc Tarifa strādā visu gadu, lai gan vējš var būt ļoti stiprs un brāzmains. Vasarā ir daudz cilvēku, un daudzās apkārtnes pludmalēs kaitošana ir ierobežota, tāpēc pārbaudi spēkā esošos noteikumus. Ziemā vietas pietiek, bet ņem biezāku hidrotērpu."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karību jūra: pasāts un silts ūdens"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Šī saraksta pirmais numurs. Pasāts gandrīz bez pārtraukuma pūš no decembra līdz augustam un rudenī tikai nedaudz pierimst. Ūdens ir silts un diezgan gluds. Vējš pūš slīpi no krasta, tāpēc nebrauc viens un parūpējies, lai kāds var tev atbraukt pakaļ."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Daži kilometri pludmales un plašs sēklis, kurā vari stāvēt: lieliski piemērots mācībām un mierīgai braukšanai. Septembrī un oktobrī pasāts pavājinās, un tas ir viesuļvētru sezonas vidus, tāpēc šos divus mēnešus labāk izlaid."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Ciems tuksnesī, stiprs pasāts un plašs līcis. Vājākais ir oktobris, bet no decembra līdz jūlijam pūš gandrīz katru dienu. Ceļš ir garš, un apstākļi ir vienkārši. Pirms brauciena pārbaudi aktuālos ceļošanas ieteikumus šim reģionam."
+    },
+    {
+      "type": "heading",
+      "text": "Salīdzinājums"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kā izvēlēties"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Gribi pēc iespējas drošāku vēju:** Aruba vai, tuvāk Eiropai, Dakhla.",
+        "**Gribi mācīties:** El Gouna, Dakhla vai Long Bay Beach. Visur ir sekls un gluds ūdens.",
+        "**Gribi viļņus:** Famara vai Dakhla okeāna puse.",
+        "**Tev ir tikai dažas dienas:** Kanāriju salas vai Tarifa. Biļeti pērc tikai tad, kad prognoze izskatās laba.",
+        "**Gribi kaitot bez hidrotērpa:** Aruba, Long Bay Beach vai Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nezini, kurus kaitus ņemt līdzi? Apskaties, kāds vējš spotā ir ierasts, un izmanto [kaita izmēra ceļvedi ar kalkulatoru](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Biežāk uzdotie jautājumi"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Vai ir vieta, kur vējš pūš katru dienu visu gadu?",
+          "answer": "Nē. Vistuvāk tam ir Aruba: no decembra līdz augustam pūš vairāk nekā 90 % dienu, bet oktobrī un novembrī apmēram katra ceturtā diena ir par vāju."
+        },
+        {
+          "question": "Kurš mēnesis ir vājākais spotos, kas strādā visu gadu?",
+          "answer": "Parasti oktobris vai novembris, bet Dakhla – decembris. Rudenī labāka izvēle ir [Brazīlija](/spot/cumbuco), kur tad ir pats sezonas karstums. Visus mēnešus atradīsi [vēja sezonu kalendārā](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Vai Brazīlijā pūš visu gadu?",
+          "answer": "Nē. Ziemeļaustrumos vējš ir lielisks no jūlija līdz janvārim, bet no februāra līdz maijam ir lietus sezona un vēja ir maz. Brauc sezonā, nevis uz labu laimi."
+        },
+        {
+          "question": "Vai arī Ziemeļeiropā pūš visu gadu?",
+          "answer": "Jā, pie Ziemeļjūras bieži pūš katru mēnesi, piemēram, [Hvide Sande](/spot/hvide-sande-south) Dānijā. Tomēr ziemā tas nozīmē vētras un ledainu ūdeni, tāpēc tas ir pieredzējušiem. Apskati [spotus Dānijā](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

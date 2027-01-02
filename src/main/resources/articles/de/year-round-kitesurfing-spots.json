@@ -1,0 +1,162 @@
+{
+  "title": "Kitesurfen das ganze Jahr: 10 Spots mit Wind in jedem Monat",
+  "description": "Kitespots für das ganze Jahr: Aruba, Dakhla, Kanaren, Tarifa, Ägypten und Karibik. Wie oft es im schwächsten Monat bläst, was du einpackst und Live-Vorhersagen.",
+  "imageAlt": "Kites über der Lagune von Dakhla, am Strand Fahnen einer Kiteschule, dahinter die Wüste",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den zuverlässigsten Wind rund ums Jahr hat **Aruba**: Selbst im schwächsten Monat bläst es dort an mehr als zwei Dritteln der Tage. Näher an Europa schneidet **Dakhla** am besten ab, gefolgt von **Lanzarote** und **Fuerteventura**. Auch in **Tarifa** und **Ägypten** kannst du in jedem Monat kiten, im Winter aber mit Windpausen."
+    },
+    {
+      "type": "text",
+      "text": "Wind an jedem einzelnen Tag gibt es nirgends. Es gibt aber Orte, für die du in jedem Monat einen Flug buchen kannst und gute Chancen hast, aufs Wasser zu kommen. Hier sind zehn davon, jeweils mit dem schwächsten Monat, denn der sagt am meisten aus."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Wie viel Wind hat der schwächste Monat?"
+    },
+    {
+      "type": "text",
+      "text": "Wir haben die Tage gezählt, an denen es zwischen 8 und 18 Uhr mindestens drei Stunden lang mit 12 Knoten oder mehr geblasen hat. Das ist der Durchschnitt für 2016-2025 aus ERA5-Wetterdaten. Zuerst der schwächste Monat, dann der beste:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % der Tage im November, 99 % im Juli.",
+        "**Dakhla:** 56 % im Dezember, 95 % im Juli.",
+        "**Long Bay Beach (Turks- und Caicosinseln):** 50 % im Oktober, 92 % im Juli.",
+        "**Famara (Lanzarote):** 46 % im Oktober, 95 % im Juli.",
+        "**Sotavento (Fuerteventura):** 35 % im Oktober, 91 % im Juli.",
+        "**Cabo de la Vela (Kolumbien):** 32 % im Oktober, 95 % im Juli.",
+        "**El Gouna (Ägypten):** 29 % im November, 70 % im September.",
+        "**Soma Bay (Ägypten):** 28 % im November, 72 % im September."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Das Raster dieser Daten ist etwa 25 km grob, deshalb fehlen Stellen, an denen das Gelände den Wind beschleunigt. Darum stehen Tarifa und El Médano nicht in der Liste: Meerenge und Berge verstärken dort den Wind, und das Modell zeigt viel zu wenig. Nimm die Zahlen als Vergleich, nicht als Versprechen."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: Ozean und Rotes Meer"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Die beste Wahl fürs ganze Jahr in der Nähe von Europa. Die glatte Lagune ist für alle da, die Wellen auf der Ozeanseite für Erfahrenere. Von April bis September bläst es fast täglich, im November und Dezember etwa jeden zweiten Tag, also pack im Winter einen großen Kite dazu. Einen Neo brauchst du zu jeder Jahreszeit."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Eine flache, warme Lagune und viele Schulen: ein guter Ort für den ersten Kurs. Am besten bläst es vom Frühling bis September. Von November bis Januar gibt es auch Tage ohne Wind, also bleib mindestens eine Woche und nimm deinen größten Kite mit."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Ähnlicher Wind wie in El Gouna und eine große, glatte Lagune, gut für Freestyle. Stellenweise ist der Wind ablandig, bleib also dort, wo es einen Rettungsdienst gibt. Für das Riff brauchst du Schuhe."
+    },
+    {
+      "type": "heading",
+      "text": "Kanaren und Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Im Sommer gehört der Wind hier zu den zuverlässigsten in Europa, im Herbst und Winter kommt er in Phasen von ein paar Tagen. Erst eine hohe Flut füllt die Lagune, also achte bei der Reiseplanung auch auf die Gezeiten. Der Wind ist oft ablandig: Behalte den Abstand zum Strand im Auge."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Laut den Daten der gleichmäßigste Wind der Kanaren, auch im Winter. Es ist aber ein Strand mit Wellen, Shorebreak und Strömungen unter hohen Klippen, also komm erst, wenn du sicher Höhe läufst. Im Winter können die Wellen richtig groß werden."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Zu jeder Jahreszeit leicht zu erreichen, und vom Strand aus ist alles zu Fuß erreichbar. Der Passat ist von Juni bis September am stärksten und macht im Winter Pausen. In der Bucht gibt es Chop und Wellen, in Lee liegen Felsen."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Zwei Winde statt einem: Wenn der Levante nicht bläst, kommt oft der Poniente. So funktioniert Tarifa das ganze Jahr, auch wenn der Wind sehr stark und böig sein kann. Im Sommer ist es voll, und an vielen Stränden der Gegend gelten Einschränkungen für Kites, informiere dich also über die aktuellen Regeln. Im Winter hast du Platz, brauchst aber einen dickeren Neo."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karibik: Passat und warmes Wasser"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Die Nummer eins auf dieser Liste. Der Passat bläst von Dezember bis August fast ohne Pause und lässt im Herbst nur etwas nach. Das Wasser ist warm und ziemlich glatt. Der Wind kommt schräg ablandig, also kite nicht allein und stell sicher, dass dich jemand holen kann."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Ein paar Kilometer Strand und ein breiter Flachwasserbereich, in dem du stehen kannst: ideal zum Lernen und für entspannte Sessions. Im September und Oktober wird der Passat schwächer, und es ist mitten in der Hurrikansaison, also lass diese beiden Monate lieber aus."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Ein Dorf in der Wüste, kräftiger Passat und eine weite Bucht. Der Oktober ist am schwächsten, aber von Dezember bis Juli bläst es fast jeden Tag. Die Anreise ist lang und alles ist einfach gehalten. Prüfe vor der Reise die aktuellen Reisehinweise für die Region."
+    },
+    {
+      "type": "heading",
+      "text": "Die Spots im Vergleich"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "So findest du den richtigen Spot"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Du willst möglichst sicheren Wind:** Aruba, oder näher an Europa Dakhla.",
+        "**Du willst lernen:** El Gouna, Dakhla oder Long Bay Beach. Überall ist es flach und glatt.",
+        "**Du willst Wellen:** Famara oder die Ozeanseite von Dakhla.",
+        "**Du hast nur ein paar Tage:** die Kanaren oder Tarifa. Buche erst, wenn die Vorhersage gut aussieht.",
+        "**Du willst ohne Neo kiten:** Aruba, Long Bay Beach oder Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Du weißt nicht, welche Kites mitsollen? Schau nach, wie viel Wind am Spot üblich ist, und nutze unseren [Guide zur Kitegröße mit Rechner](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Häufige Fragen"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gibt es einen Ort, an dem es das ganze Jahr jeden Tag bläst?",
+          "answer": "Nein. Am nächsten kommt Aruba: Von Dezember bis August bläst es an mehr als 90 % der Tage, aber im Oktober und November ist es etwa an jedem vierten Tag zu schwach."
+        },
+        {
+          "question": "Welcher Monat ist an Ganzjahresspots der schwächste?",
+          "answer": "Meistens der Oktober oder November, in Dakhla der Dezember. Im Herbst ist [Brasilien](/spot/cumbuco) die bessere Wahl, dort ist dann Hochsaison. Alle Monate findest du im [Kalender der Windsaisons](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Bläst es in Brasilien das ganze Jahr?",
+          "answer": "Nein. Im Nordosten ist der Wind von Juli bis Januar großartig, aber von Februar bis Mai ist Regenzeit und es gibt wenig Wind. Fahr in der Saison hin, nicht auf gut Glück."
+        },
+        {
+          "question": "Gibt es auch in Nordeuropa das ganze Jahr Wind?",
+          "answer": "Ja, an der Nordsee bläst es in jedem Monat oft, zum Beispiel in [Hvide Sande](/spot/hvide-sande-south) in Dänemark. Im Winter heißt das aber Sturm und eiskaltes Wasser, also nur für Erfahrene. Schau dir die [Spots in Dänemark](/article/best-kitesurfing-spots-in-denmark) an."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "Gdzie na kitesurfing przez cały rok: 10 spotów, na których wieje w każdym miesiącu",
+  "description": "Spoty kitesurfingowe na cały rok: Aruba, Dakhla, Kanary, Tarifa, Egipt i Karaiby. Ile dni wieje w najsłabszym miesiącu, co zabrać i prognoza na żywo.",
+  "imageAlt": "Latawce nad laguną w Dakhli, na plaży flagi szkoły kitesurfingu, w tle pustynia",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najpewniejszy wiatr przez cały rok ma **Aruba**: nawet w najsłabszym miesiącu wieje tam przez ponad dwie trzecie dni. Bliżej Europy najlepiej wypada **Dakhla**, a zaraz za nią **Lanzarote** i **Fuerteventura**. W **Tarifie** i w **Egipcie** też popływasz w każdym miesiącu, tylko zimą trzeba liczyć się z przerwami."
+    },
+    {
+      "type": "text",
+      "text": "Nie ma miejsca, w którym wieje codziennie. Są za to takie, do których możesz kupić bilet na dowolny miesiąc i mieć dużą szansę, że popływasz. Poniżej znajdziesz dziesięć z nich, razem z ich najsłabszym miesiącem, bo to on mówi najwięcej."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Ile wieje w najsłabszym miesiącu"
+    },
+    {
+      "type": "text",
+      "text": "Policzyliśmy dni, w których między 8 a 18 wiało co najmniej 12 węzłów przez minimum trzy godziny. To średnia z lat 2016-2025, z danych pogodowych ERA5. Najpierw najsłabszy miesiąc, potem najlepszy:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72% dni w listopadzie, 99% w lipcu.",
+        "**Dakhla:** 56% w grudniu, 95% w lipcu.",
+        "**Long Bay Beach (Turks i Caicos):** 50% w październiku, 92% w lipcu.",
+        "**Famara (Lanzarote):** 46% w październiku, 95% w lipcu.",
+        "**Sotavento (Fuerteventura):** 35% w październiku, 91% w lipcu.",
+        "**Cabo de la Vela (Kolumbia):** 32% w październiku, 95% w lipcu.",
+        "**El Gouna (Egipt):** 29% w listopadzie, 70% we wrześniu.",
+        "**Soma Bay (Egipt):** 28% w listopadzie, 72% we wrześniu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Te dane mają oczka siatki po około 25 km, więc nie widzą lokalnych przyspieszeń wiatru. Dlatego na liście brakuje Tarify i El Médano: cieśnina i góry wzmacniają tam wiatr, a model mocno go zaniża. Traktuj liczby jako porównanie miejsc, a nie obietnicę."
+    },
+    {
+      "type": "heading",
+      "text": "Afryka: ocean i Morze Czerwone"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Najlepszy całoroczny wybór niedaleko Europy. Płaska laguna jest dla każdego, a fale po stronie oceanu dla bardziej doświadczonych. Od kwietnia do września wieje prawie codziennie, a w listopadzie i grudniu mniej więcej co drugi dzień, więc zimą dorzuć duży latawiec. Pianka przyda się o każdej porze roku."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Płytka, ciepła laguna i dużo szkół, więc to dobre miejsce na pierwszy kurs. Najlepiej wieje od wiosny do września. Od listopada do stycznia zdarzają się dni bez wiatru, więc przyjedź na co najmniej tydzień i weź największy latawiec."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Podobny wiatr jak w El Gounie i duża płaska laguna, dobra na freestyle. Miejscami wieje od brzegu, więc trzymaj się strefy, w której działa asekuracja. Na rafę przydadzą się buty."
+    },
+    {
+      "type": "heading",
+      "text": "Wyspy Kanaryjskie i Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Latem jeden z najpewniejszych wiatrów w Europie, jesienią i zimą przychodzi falami, po kilka dni. Lagunę wypełnia dopiero wysoki przypływ, więc termin wyjazdu dobierz także do pływów. Wieje tu często od brzegu: pilnuj odległości."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Według danych najrówniejszy wiatr na Kanarach, także zimą. To jednak plaża z falami, przybojem i prądami pod wysokimi klifami, więc przyjedź, gdy pewnie ostrzysz. Zimą fale bywają naprawdę duże."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Łatwo tu dolecieć o każdej porze roku, a wszystko masz na piechotę od plaży. Pasat jest najmocniejszy od czerwca do września, zimą wieje z przerwami. W zatoce jest czop i fale, a po zawietrznej skały."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Dwa wiatry zamiast jednego: gdy nie wieje Levante, często wieje Poniente. Dzięki temu Tarifa działa przez cały rok, chociaż wiatr bywa bardzo mocny i szarpany. Latem jest tłoczno, a wiele plaż w okolicy ma ograniczenia dla latawców, więc sprawdź aktualne zasady. Zimą masz miejsce, ale weź grubszą piankę."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karaiby: pasat i ciepła woda"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Numer jeden na tej liście. Pasat wieje prawie bez przerwy od grudnia do sierpnia, a jesienią tylko trochę słabnie. Woda jest ciepła i dość płaska. Wiatr wieje skośnie od brzegu, więc nie pływaj sam i upewnij się, że ktoś może po ciebie podpłynąć."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Kilka kilometrów plaży i płycizna, na której długo sięgasz dna: świetne miejsce do nauki i na spokojne pływanie. We wrześniu i październiku pasat słabnie, a to środek sezonu huraganów, więc te dwa miesiące lepiej odpuścić."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Wioska na pustyni, mocny pasat i szeroka zatoka. Najsłabszy jest październik, za to od grudnia do lipca wieje niemal dzień w dzień. Dojazd jest długi, a warunki proste. Przed wyjazdem sprawdź aktualne zalecenia dla podróżnych w tym regionie."
+    },
+    {
+      "type": "heading",
+      "text": "Porównanie spotów"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Jak wybrać"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Chcesz mieć jak największą pewność wiatru:** Aruba, a bliżej Europy Dakhla.",
+        "**Chcesz się uczyć:** El Gouna, Dakhla albo Long Bay Beach. Wszędzie jest płytko i płasko.",
+        "**Chcesz fal:** Famara albo oceaniczna strona Dakhli.",
+        "**Masz tylko kilka dni:** Kanary albo Tarifa. Bilet kup dopiero wtedy, gdy prognoza wygląda dobrze.",
+        "**Chcesz pływać bez pianki:** Aruba, Long Bay Beach albo Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nie wiesz, które latawce spakować? Sprawdź, ile zwykle wieje na miejscu, i użyj [poradnika z kalkulatorem rozmiaru](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Najczęstsze pytania"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Czy jest miejsce, w którym wieje codziennie przez cały rok?",
+          "answer": "Nie. Najbliżej tego jest Aruba, gdzie od grudnia do sierpnia wieje przez ponad 90% dni, ale w październiku i listopadzie mniej więcej co czwarty dzień jest za słaby."
+        },
+        {
+          "question": "Który miesiąc jest najsłabszy na całorocznych spotach?",
+          "answer": "Zwykle październik albo listopad, a w Dakhli grudzień. Jesienią lepsza jest [Brazylia](/spot/cumbuco), która ma wtedy szczyt sezonu. Wszystkie miesiące znajdziesz w [kalendarzu sezonów wiatrowych](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Czy w Brazylii wieje przez cały rok?",
+          "answer": "Nie. Na północnym wschodzie wieje świetnie od lipca do stycznia, ale od lutego do maja trwa pora deszczowa i wiatru jest mało. Jedź tam w sezonie, nie w ciemno."
+        },
+        {
+          "question": "Czy w Europie na północy też wieje przez cały rok?",
+          "answer": "Tak, nad Morzem Północnym, na przykład w [Hvide Sande](/spot/hvide-sande-south) w Danii, wieje często w każdym miesiącu. Zimą są to jednak sztormy, a woda jest lodowata, więc to pływanie dla doświadczonych. Zobacz [spoty w Danii](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "Kur kaituoti ištisus metus: 10 spotų, kur vėjas pučia kiekvieną mėnesį",
+  "description": "Kaitavimo spotai visiems metams: Aruba, Dakhla, Kanarai, Tarifa, Egiptas ir Karibai. Kaip dažnai pučia silpniausią mėnesį, ką pasiimti ir prognozė gyvai.",
+  "imageAlt": "Aitvarai virš Dakhlos lagūnos, paplūdimyje kaitavimo mokyklos vėliavos, už jų dykuma",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Patikimiausias vėjas ištisus metus pučia **Aruboje**: net silpniausią mėnesį ten pučia daugiau nei du trečdalius dienų. Arčiau Europos geriausia yra **Dakhla**, po jos – **Lansarotė** ir **Fuerteventūra**. Kiekvieną mėnesį gali kaituoti ir **Tarifoje** bei **Egipte**, tik žiemą tikėkis pertraukų."
+    },
+    {
+      "type": "text",
+      "text": "Nėra vietos, kur pūstų kasdien. Tačiau yra vietų, į kurias gali pirkti bilietą bet kuriam mėnesiui ir turėti gerą progą išplaukti. Štai dešimt tokių, kiekviena su savo silpniausiu mėnesiu, nes jis pasako daugiausia."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Kiek pučia silpniausią mėnesį?"
+    },
+    {
+      "type": "text",
+      "text": "Suskaičiavome dienas, kai tarp 8 ir 18 valandos bent tris valandas pūtė 12 mazgų ar stipriau. Tai 2016-2025 m. vidurkis pagal ERA5 orų duomenis. Pirmiausia silpniausias mėnuo, tada geriausias:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % dienų lapkritį, 99 % liepą.",
+        "**Dakhla:** 56 % gruodį, 95 % liepą.",
+        "**Long Bay Beach (Terksas ir Kaikosas):** 50 % spalį, 92 % liepą.",
+        "**Famara (Lansarotė):** 46 % spalį, 95 % liepą.",
+        "**Sotavento (Fuerteventūra):** 35 % spalį, 91 % liepą.",
+        "**Cabo de la Vela (Kolumbija):** 32 % spalį, 95 % liepą.",
+        "**El Gouna (Egiptas):** 29 % lapkritį, 70 % rugsėjį.",
+        "**Soma Bay (Egiptas):** 28 % lapkritį, 72 % rugsėjį."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Šių duomenų tinklelis yra apie 25 km, todėl jie nemato vietų, kur vėją pagreitina reljefas. Dėl to sąraše nėra Tarifos ir El Médano: sąsiauris ir kalnai ten sustiprina vėją, o modelis rodo jo gerokai per mažai. Skaičius naudok vietoms palyginti, o ne kaip pažadą."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: vandenynas ir Raudonoji jūra"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Geriausias pasirinkimas ištisus metus netoli Europos. Lygi lagūna tinka visiems, o bangos vandenyno pusėje – labiau patyrusiems. Nuo balandžio iki rugsėjo pučia beveik kasdien, lapkritį ir gruodį maždaug kas antrą dieną, tad žiemą pasiimk ir didelį aitvarą. Hidrokostiumo prireiks bet kuriuo metų laiku."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Sekli, šilta lagūna ir daug mokyklų: gera vieta pirmiems kursams. Geriausiai pučia nuo pavasario iki rugsėjo. Nuo lapkričio iki sausio būna ir dienų be vėjo, tad atvyk bent savaitei ir pasiimk didžiausią aitvarą."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Vėjas panašus kaip El Gounoje, o didelė lygi lagūna tinka laisvajam stiliui. Kai kur vėjas pučia nuo kranto, tad būk ten, kur veikia gelbėjimo tarnyba. Rifui pasiimk batelius."
+    },
+    {
+      "type": "heading",
+      "text": "Kanarai ir Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Vasarą tai vienas patikimiausių vėjų Europoje, o rudenį ir žiemą jis ateina kelių dienų tarpsniais. Lagūną užpildo tik aukštas potvynis, tad rinkdamasis datas pažiūrėk ir potvynių lentelę. Vėjas dažnai pučia nuo kranto: stebėk atstumą iki paplūdimio."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Pagal duomenis tai pastoviausias vėjas Kanaruose, net ir žiemą. Tačiau čia bangos, lūžtančios prie kranto, ir srovės po aukštomis uolomis, tad atvyk, kai jau užtikrintai plauki prieš vėją. Žiemą bangos būna tikrai didelės."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Lengva pasiekti bet kuriuo metų laiku, o nuo paplūdimio viskas pasiekiama pėsčiomis. Pasatas stipriausias nuo birželio iki rugsėjo, o žiemą tai ateina, tai dingsta. Įlankoje trumpa banga ir didesnės bangos, o pavėjui – uolos."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Du vėjai vietoj vieno: kai nepučia Levante, dažnai pučia Poniente. Todėl Tarifa veikia ištisus metus, nors vėjas gali būti labai stiprus ir gūsingas. Vasarą čia daug žmonių, o daugelyje apylinkių paplūdimių kaitavimas ribojamas, tad pasitikrink galiojančias taisykles. Žiemą vietos daug, bet pasiimk storesnį hidrokostiumą."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karibai: pasatas ir šiltas vanduo"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Šio sąrašo numeris vienas. Pasatas beveik be pertraukų pučia nuo gruodžio iki rugpjūčio, o rudenį tik šiek tiek susilpnėja. Vanduo šiltas ir gana lygus. Vėjas pučia įstrižai nuo kranto, tad neplauk vienas ir pasirūpink, kad kas nors galėtų tave parplukdyti."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Keli kilometrai paplūdimio ir plati sekluma, kurioje gali stovėti: puiku mokytis ir ramiai plaukioti. Rugsėjį ir spalį pasatas susilpnėja, o tai ir uraganų sezono vidurys, tad šių dviejų mėnesių geriau vengti."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Kaimas dykumoje, stiprus pasatas ir plati įlanka. Silpniausias yra spalis, bet nuo gruodžio iki liepos pučia beveik kasdien. Kelionė ilga, o sąlygos paprastos. Prieš keliaudamas pasitikrink naujausias kelionių rekomendacijas šiam regionui."
+    },
+    {
+      "type": "heading",
+      "text": "Palyginimas"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kaip išsirinkti"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Nori kuo patikimesnio vėjo:** Aruba, o arčiau Europos – Dakhla.",
+        "**Nori mokytis:** El Gouna, Dakhla arba Long Bay Beach. Visur seklu ir lygu.",
+        "**Nori bangų:** Famara arba Dakhlos vandenyno pusė.",
+        "**Turi tik kelias dienas:** Kanarai arba Tarifa. Bilietą pirk tik tada, kai prognozė gera.",
+        "**Nori plaukioti be hidrokostiumo:** Aruba, Long Bay Beach arba Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nežinai, kokius aitvarus pasiimti? Pasižiūrėk, koks vėjas spote įprastas, ir pasinaudok [aitvaro dydžio gidu su skaičiuokle](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Dažniausi klausimai"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Ar yra vieta, kur vėjas pučia kasdien ištisus metus?",
+          "answer": "Ne. Arčiausiai to yra Aruba: nuo gruodžio iki rugpjūčio pučia daugiau nei 90 % dienų, bet spalį ir lapkritį maždaug kas ketvirta diena per silpna."
+        },
+        {
+          "question": "Kuris mėnuo silpniausias spotuose, kurie veikia ištisus metus?",
+          "answer": "Dažniausiai spalis arba lapkritis, o Dakhloje – gruodis. Rudenį geriau rinktis [Braziliją](/spot/cumbuco), kur tuo metu pats sezono pikas. Visus mėnesius rasi [vėjo sezonų kalendoriuje](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Ar Brazilijoje vėjas pučia ištisus metus?",
+          "answer": "Ne. Šiaurės rytuose puikiai pučia nuo liepos iki sausio, bet nuo vasario iki gegužės trunka lietingasis sezonas ir vėjo mažai. Važiuok per sezoną, o ne aklai."
+        },
+        {
+          "question": "Ar Šiaurės Europoje taip pat pučia ištisus metus?",
+          "answer": "Taip, prie Šiaurės jūros dažnai pučia kiekvieną mėnesį, pavyzdžiui, [Hvide Sande](/spot/hvide-sande-south) Danijoje. Tačiau žiemą tai reiškia audras ir ledinį vandenį, tad tai skirta patyrusiems. Peržiūrėk [spotus Danijoje](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

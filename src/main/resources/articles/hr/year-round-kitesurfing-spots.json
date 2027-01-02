@@ -1,0 +1,162 @@
+{
+  "title": "Gdje na kitesurfing cijele godine: 10 spotova s vjetrom u svakom mjesecu",
+  "description": "Spotovi za kitesurfing cijele godine: Aruba, Dakhla, Kanari, Tarifa, Egipat i Karibi. Koliko često puše u najslabijem mjesecu, što ponijeti i prognoza uživo.",
+  "imageAlt": "Kiteovi nad lagunom u Dakhli, na plaži zastave kite škole, a iza njih pustinja",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Najpouzdaniji vjetar tijekom cijele godine ima **Aruba**: čak i u najslabijem mjesecu puše više od dvije trećine dana. Bliže Europi najbolja je **Dakhla**, a za njom **Lanzarote** i **Fuerteventura**. Svaki mjesec možeš voziti i u **Tarifi** i u **Egiptu**, samo zimi računaj na stanke."
+    },
+    {
+      "type": "text",
+      "text": "Nigdje ne puše baš svaki dan. No postoje mjesta za koja možeš kupiti kartu za bilo koji mjesec i imati dobre izglede da ćeš voziti. Evo ih deset, svako sa svojim najslabijim mjesecom, jer on govori najviše."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Koliko puše u najslabijem mjesecu?"
+    },
+    {
+      "type": "text",
+      "text": "Brojili smo dane u kojima je između 8 i 18 sati barem tri sata puhalo 12 čvorova ili više. To je prosjek za 2016.-2025. iz meteoroloških podataka ERA5. Prvo najslabiji mjesec, zatim najbolji:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % dana u studenom, 99 % u srpnju.",
+        "**Dakhla:** 56 % u prosincu, 95 % u srpnju.",
+        "**Long Bay Beach (Turks i Caicos):** 50 % u listopadu, 92 % u srpnju.",
+        "**Famara (Lanzarote):** 46 % u listopadu, 95 % u srpnju.",
+        "**Sotavento (Fuerteventura):** 35 % u listopadu, 91 % u srpnju.",
+        "**Cabo de la Vela (Kolumbija):** 32 % u listopadu, 95 % u srpnju.",
+        "**El Gouna (Egipat):** 29 % u studenom, 70 % u rujnu.",
+        "**Soma Bay (Egipat):** 28 % u studenom, 72 % u rujnu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ovi podaci imaju mrežu od oko 25 km pa ne vide mjesta na kojima teren ubrzava vjetar. Zato na popisu nema Tarife i El Médana: tjesnac i planine ondje pojačavaju vjetar, a model ga pokazuje premalo. Brojke ti služe za usporedbu mjesta, a ne kao obećanje."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: ocean i Crveno more"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Najbolji cjelogodišnji izbor blizu Europe. Ravna laguna je za sve, a valovi na oceanskoj strani za iskusnije. Od travnja do rujna puše gotovo svaki dan, u studenom i prosincu otprilike svaki drugi, pa zimi dodaj i veliki kite. Odijelo će ti trebati u svako doba godine."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Plitka, topla laguna i mnogo škola: dobro mjesto za prvi tečaj. Najbolje puše od proljeća do rujna. Od studenoga do siječnja bude i dana bez vjetra, pa ostani barem tjedan dana i ponesi najveći kite."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Vjetar je sličan kao u El Gouni, a velika ravna laguna dobra je za freestyle. Mjestimice puše s kopna, pa ostani ondje gdje postoji služba spašavanja. Za greben ponesi cipelice."
+    },
+    {
+      "type": "heading",
+      "text": "Kanari i Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Ljeti je ovo jedan od najpouzdanijih vjetrova u Europi, a u jesen i zimu dolazi u razdobljima od nekoliko dana. Lagunu puni samo visoka plima, pa pri odabiru datuma pogledaj i plimu i oseku. Često puše s kopna: pazi na udaljenost od plaže."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Prema podacima, najstalniji vjetar na Kanarima, i zimi. No to je plaža s valovima, shorebreakom i strujama pod visokim liticama, pa dođi kad sigurno voziš uz vjetar. Zimi valovi znaju biti zaista veliki."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Lako se stiže u svako doba godine, a od plaže je sve nadohvat pješice. Pasat je najjači od lipnja do rujna, a zimi dolazi i odlazi. U zaljevu ima chopa i valova, a niz vjetar stijena."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Dva vjetra umjesto jednog: kad ne puše Levante, često puše Poniente. Zato Tarifa radi cijele godine, iako vjetar zna biti vrlo jak i na mahove. Ljeti je gužva i mnoge plaže u okolici ograničavaju kiteove, pa provjeri važeća pravila. Zimi ima mjesta, ali ponesi deblje odijelo."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karibi: pasat i topla voda"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Broj jedan na ovom popisu. Pasat puše gotovo bez prekida od prosinca do kolovoza, a u jesen samo malo oslabi. Voda je topla i prilično ravna. Vjetar puše koso s kopna, pa ne vozi sam i pobrini se da netko može doći po tebe."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Nekoliko kilometara plaže i širok plićak u kojem možeš stajati: odlično za učenje i opuštenu vožnju. U rujnu i listopadu pasat slabi, a to je i sredina sezone uragana, pa ta dva mjeseca radije preskoči."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Selo u pustinji, jak pasat i širok zaljev. Najslabiji je listopad, ali od prosinca do srpnja puše gotovo svaki dan. Put je dug, a uvjeti jednostavni. Prije puta provjeri aktualne savjete za putovanje u tu regiju."
+    },
+    {
+      "type": "heading",
+      "text": "Usporedba"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kako odabrati"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Želiš što sigurniji vjetar:** Aruba, a bliže Europi Dakhla.",
+        "**Želiš učiti:** El Gouna, Dakhla ili Long Bay Beach. Svugdje je voda plitka i ravna.",
+        "**Želiš valove:** Famara ili oceanska strana Dakhle.",
+        "**Imaš samo nekoliko dana:** Kanari ili Tarifa. Kartu kupi tek kad prognoza izgleda dobro.",
+        "**Želiš voziti bez odijela:** Aruba, Long Bay Beach ili Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ne znaš koje kiteove spakirati? Provjeri kakav je vjetar na spotu uobičajen i posluži se našim [vodičem za veličinu kitea s kalkulatorom](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Česta pitanja"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Postoji li mjesto gdje puše svaki dan cijele godine?",
+          "answer": "Ne. Najbliže tome je Aruba: od prosinca do kolovoza puše više od 90 % dana, ali u listopadu i studenom otprilike je svaki četvrti dan preslab."
+        },
+        {
+          "question": "Koji je mjesec najslabiji na cjelogodišnjim spotovima?",
+          "answer": "Obično listopad ili studeni, a u Dakhli prosinac. U jesen je bolji [Brazil](/spot/cumbuco), gdje je tada vrhunac sezone. Sve mjesece naći ćeš u [kalendaru sezona vjetra](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Puše li u Brazilu cijele godine?",
+          "answer": "Ne. Na sjeveroistoku je vjetar odličan od srpnja do siječnja, ali od veljače do svibnja traje kišno razdoblje i vjetra je malo. Idi u sezoni, a ne naslijepo."
+        },
+        {
+          "question": "Puše li cijele godine i na sjeveru Europe?",
+          "answer": "Da, na Sjevernom moru često puše u svakom mjesecu, na primjer u [Hvide Sandeu](/spot/hvide-sande-south) u Danskoj. Zimi to ipak znači oluje i ledenu vodu, pa je za iskusne. Pogledaj [spotove u Danskoj](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

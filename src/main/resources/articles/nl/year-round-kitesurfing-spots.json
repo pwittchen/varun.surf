@@ -1,0 +1,162 @@
+{
+  "title": "Het hele jaar kitesurfen: 10 spots met wind in elke maand",
+  "description": "Kitespots voor het hele jaar: Aruba, Dakhla, de Canarische Eilanden, Tarifa, Egypte en de Cariben. Hoe vaak het waait in de rustigste maand, wat je meeneemt en live verwachtingen.",
+  "imageAlt": "Kites boven de lagune van Dakhla, met vlaggen van een kiteschool op het strand en de woestijn erachter",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "De betrouwbaarste wind het hele jaar door vind je op **Aruba**: zelfs in de rustigste maand waait het daar op meer dan twee derde van de dagen. Dichter bij Europa scoort **Dakhla** het best, gevolgd door **Lanzarote** en **Fuerteventura**. Ook in **Tarifa** en **Egypte** kun je elke maand kiten, maar reken in de winter op windpauzes."
+    },
+    {
+      "type": "text",
+      "text": "Nergens waait het echt elke dag. Er zijn wel plekken waar je voor elke maand een vlucht kunt boeken met een goede kans dat je het water op gaat. Hier zijn er tien, elk met de rustigste maand, want die zegt het meest."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Hoeveel waait het in de rustigste maand?"
+    },
+    {
+      "type": "text",
+      "text": "We telden de dagen waarop het tussen 8 en 18 uur minstens drie uur lang 12 knopen of meer waaide. Het is het gemiddelde over 2016-2025 uit ERA5-weerdata. Eerst de rustigste maand, dan de beste:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72% van de dagen in november, 99% in juli.",
+        "**Dakhla:** 56% in december, 95% in juli.",
+        "**Long Bay Beach (Turks- en Caicoseilanden):** 50% in oktober, 92% in juli.",
+        "**Famara (Lanzarote):** 46% in oktober, 95% in juli.",
+        "**Sotavento (Fuerteventura):** 35% in oktober, 91% in juli.",
+        "**Cabo de la Vela (Colombia):** 32% in oktober, 95% in juli.",
+        "**El Gouna (Egypte):** 29% in november, 70% in september.",
+        "**Soma Bay (Egypte):** 28% in november, 72% in september."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Deze data hebben een raster van ongeveer 25 km en missen dus plekken waar het landschap de wind versnelt. Daarom ontbreken Tarifa en El Médano: de zeestraat en de bergen maken de wind daar sterker en het model laat veel te weinig zien. Gebruik de cijfers om plekken te vergelijken, niet als belofte."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: de oceaan en de Rode Zee"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "De beste keuze voor het hele jaar in de buurt van Europa. De vlakke lagune is voor iedereen, de golven aan de oceaankant zijn voor ervaren kiters. Van april tot en met september waait het bijna elke dag, in november en december ongeveer om de dag, dus neem in de winter ook een grote kite mee. Een wetsuit heb je in elk seizoen nodig."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Een ondiepe, warme lagune en veel scholen: een goede plek voor je eerste cursus. De beste wind staat er van het voorjaar tot en met september. Van november tot en met januari zijn er ook windstille dagen, dus blijf minstens een week en neem je grootste kite mee."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Vergelijkbare wind als in El Gouna en een grote, vlakke lagune die goed is voor freestyle. Op sommige plekken is de wind aflandig, dus blijf waar er een reddingsdienst is. Neem schoentjes mee voor het rif."
+    },
+    {
+      "type": "heading",
+      "text": "De Canarische Eilanden en Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "In de zomer is dit een van de betrouwbaarste winden van Europa, in de herfst en winter komt hij in periodes van een paar dagen. Alleen een hoge vloed vult de lagune, dus kijk bij het kiezen van je data ook naar het getij. De wind is vaak aflandig: houd je afstand tot het strand in de gaten."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Volgens de data de constantste wind van de Canarische Eilanden, ook in de winter. Maar het is een strand met golven, shorebreak en stroming onder hoge kliffen, dus kom als je goed hoogte kunt houden. In de winter kunnen de golven echt groot zijn."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "In elk seizoen makkelijk te bereiken, met alles op loopafstand van het strand. De passaat is het sterkst van juni tot en met september en komt en gaat in de winter. In de baai heb je chop en golven, en benedenwinds liggen rotsen."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Twee winden in plaats van één: als de Levante niet waait, waait vaak de Poniente. Zo werkt Tarifa het hele jaar, al kan de wind erg hard en vlagerig zijn. In de zomer is het druk en op veel stranden in de buurt gelden beperkingen voor kites, dus check de actuele regels. In de winter heb je ruimte, maar neem een dikker wetsuit mee."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "De Cariben: passaat en warm water"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "De nummer één van deze lijst. De passaat waait bijna zonder pauze van december tot en met augustus en neemt in de herfst maar een beetje af. Het water is warm en vrij vlak. De wind is side-offshore, dus kite niet alleen en zorg dat iemand je kan ophalen."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Een paar kilometer strand en een brede ondiepte waar je kunt staan: ideaal om te leren en rustig te kiten. In september en oktober neemt de passaat af en is het midden in het orkaanseizoen, dus sla die twee maanden liever over."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Een dorp in de woestijn, een sterke passaat en een brede baai. Oktober is de zwakste maand, maar van december tot en met juli waait het bijna elke dag. De reis is lang en de voorzieningen zijn eenvoudig. Bekijk voor vertrek het actuele reisadvies voor de regio."
+    },
+    {
+      "type": "heading",
+      "text": "Vergelijking"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Hoe kies je de juiste spot"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Je wilt zo veel mogelijk zekerheid over wind:** Aruba, of dichter bij Europa Dakhla.",
+        "**Je wilt leren:** El Gouna, Dakhla of Long Bay Beach. Overal is het ondiep en vlak.",
+        "**Je wilt golven:** Famara of de oceaankant van Dakhla.",
+        "**Je hebt maar een paar dagen:** de Canarische Eilanden of Tarifa. Boek pas als de verwachting er goed uitziet.",
+        "**Je wilt zonder wetsuit kiten:** Aruba, Long Bay Beach of Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Weet je niet welke kites je moet inpakken? Kijk hoeveel wind er meestal staat op de spot en gebruik de [gids voor kitematen met calculator](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Veelgestelde vragen"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Is er een plek waar het elke dag van het jaar waait?",
+          "answer": "Nee. Aruba komt het dichtst in de buurt: van december tot en met augustus waait het op meer dan 90% van de dagen, maar in oktober en november is het ongeveer één op de vier dagen te zwak."
+        },
+        {
+          "question": "Wat is de rustigste maand op spots die het hele jaar werken?",
+          "answer": "Meestal oktober of november, en in Dakhla december. In de herfst is [Brazilië](/spot/cumbuco) een betere keuze, want dan is het daar hoogseizoen. Alle maanden vind je in de [kalender van de windseizoenen](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Waait het in Brazilië het hele jaar?",
+          "answer": "Nee. In het noordoosten is de wind geweldig van juli tot en met januari, maar van februari tot en met mei is het regentijd en waait het weinig. Ga in het seizoen en niet op de gok."
+        },
+        {
+          "question": "Waait het in Noord-Europa ook het hele jaar?",
+          "answer": "Ja, aan de Noordzee waait het in elke maand vaak, bijvoorbeeld in [Hvide Sande](/spot/hvide-sande-south) in Denemarken. In de winter betekent dat wel storm en ijskoud water, dus het is voor ervaren kiters. Bekijk de [spots in Denemarken](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

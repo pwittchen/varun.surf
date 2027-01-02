@@ -1,0 +1,162 @@
+{
+  "title": "Kam na kitesurfing po celý rok: 10 spotů, kde fouká každý měsíc",
+  "description": "Spoty na kitesurfing po celý rok: Aruba, Dakhla, Kanárské ostrovy, Tarifa, Egypt a Karibik. Jak často fouká v nejslabším měsíci, co si sbalit a živá předpověď.",
+  "imageAlt": "Kity nad lagunou v Dakhle, na pláži vlajky kiteškoly a v pozadí poušť",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Nejspolehlivější vítr po celý rok má **Aruba**: i v nejslabším měsíci tam fouká víc než dvě třetiny dnů. Blíž k Evropě je na tom nejlíp **Dakhla**, za ní **Lanzarote** a **Fuerteventura**. Každý měsíc si zajezdíš i v **Tarifě** a v **Egyptě**, jen v zimě počítej s přestávkami."
+    },
+    {
+      "type": "text",
+      "text": "Místo, kde fouká každý den, neexistuje. Jsou ale místa, kam si můžeš koupit letenku na kterýkoli měsíc a máš velkou šanci, že se dostaneš na vodu. Tady je deset z nich, u každého i nejslabší měsíc, protože ten řekne nejvíc."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Jak fouká v nejslabším měsíci"
+    },
+    {
+      "type": "text",
+      "text": "Spočítali jsme dny, kdy mezi 8. a 18. hodinou foukalo aspoň 12 uzlů po dobu tří hodin nebo déle. Je to průměr za roky 2016-2025 z meteorologických dat ERA5. Nejdřív nejslabší měsíc, potom nejlepší:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % dnů v listopadu, 99 % v červenci.",
+        "**Dakhla:** 56 % v prosinci, 95 % v červenci.",
+        "**Long Bay Beach (Turks a Caicos):** 50 % v říjnu, 92 % v červenci.",
+        "**Famara (Lanzarote):** 46 % v říjnu, 95 % v červenci.",
+        "**Sotavento (Fuerteventura):** 35 % v říjnu, 91 % v červenci.",
+        "**Cabo de la Vela (Kolumbie):** 32 % v říjnu, 95 % v červenci.",
+        "**El Gouna (Egypt):** 29 % v listopadu, 70 % v září.",
+        "**Soma Bay (Egypt):** 28 % v listopadu, 72 % v září."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Data mají síť asi po 25 km, takže nevidí místa, kde krajina vítr zrychluje. Proto v seznamu chybí Tarifa a El Médano: průliv a hory tam vítr zesilují a model ho ukazuje mnohem méně. Ber čísla jako srovnání míst, ne jako slib."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: oceán a Rudé moře"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Nejlepší celoroční volba nedaleko Evropy. Hladká laguna je pro každého, vlny na straně oceánu pro zkušenější. Od dubna do září fouká skoro každý den, v listopadu a prosinci zhruba každý druhý, takže na zimu přibal velký kite. Neopren se hodí v každé roční době."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Mělká teplá laguna a hodně škol: dobré místo na první kurz. Nejlíp fouká od jara do září. Od listopadu do ledna bývají i dny bez větru, takže přijeď aspoň na týden a vezmi si největší kite."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Podobný vítr jako v El Gouně a velká hladká laguna, dobrá na freestyle. Místy fouká od břehu, takže zůstaň tam, kde funguje záchrana. Na útes se hodí boty."
+    },
+    {
+      "type": "heading",
+      "text": "Kanárské ostrovy a Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "V létě je to jeden z nejspolehlivějších větrů v Evropě, na podzim a v zimě přichází po několika dnech. Lagunu naplní jen vysoký příliv, takže při výběru termínu sleduj i příliv a odliv. Často fouká od břehu: hlídej si vzdálenost od pláže."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Podle dat nejstálejší vítr na Kanárech, i v zimě. Je to ale pláž s vlnami, shorebreakem a proudy pod vysokými útesy, takže přijeď, až budeš jistě stoupat proti větru. V zimě umí být vlny opravdu velké."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Snadno se sem dostaneš v každé roční době a všechno máš pěšky od pláže. Pasát je nejsilnější od června do září, v zimě přichází a odchází. V zátoce je chop a vlny, po větru skály."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Dva větry místo jednoho: když nefouká Levante, často fouká Poniente. Tarifa díky tomu funguje celý rok, i když vítr umí být hodně silný a nárazový. V létě je tu plno a mnoho pláží v okolí kity omezuje, takže si ověř aktuální pravidla. V zimě je místa dost, ale vezmi si tlustší neopren."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karibik: pasát a teplá voda"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Jednička tohoto seznamu. Pasát fouká od prosince do srpna skoro bez přestávky a na podzim zeslábne jen trochu. Voda je teplá a docela hladká. Vítr fouká šikmo od břehu, takže nejezdi sám a zajisti si, že pro tebe může někdo dojet."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Několik kilometrů pláže a široká mělčina, kde stačíš: skvělé místo na učení i pohodové ježdění. V září a říjnu pasát slábne a je střed hurikánové sezóny, takže tyhle dva měsíce raději vynech."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Vesnice v poušti, silný pasát a široká zátoka. Nejslabší je říjen, ale od prosince do července fouká skoro každý den. Cesta je dlouhá a podmínky jednoduché. Před cestou si ověř aktuální cestovní doporučení pro tuto oblast."
+    },
+    {
+      "type": "heading",
+      "text": "Srovnání"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Jak vybrat"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Chceš co největší jistotu větru:** Aruba, blíž k Evropě Dakhla.",
+        "**Chceš se učit:** El Gouna, Dakhla nebo Long Bay Beach. Všude je mělko a hladko.",
+        "**Chceš vlny:** Famara nebo oceánská strana Dakhly.",
+        "**Máš jen pár dní:** Kanárské ostrovy nebo Tarifa. Letenku kup, až bude předpověď vypadat dobře.",
+        "**Chceš jezdit bez neoprenu:** Aruba, Long Bay Beach nebo Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nevíš, které kity sbalit? Zjisti si, jak na spotu obvykle fouká, a použij našeho [průvodce velikostí kitu s kalkulačkou](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Časté dotazy"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Je někde místo, kde fouká každý den po celý rok?",
+          "answer": "Není. Nejblíž k tomu má Aruba: od prosince do srpna tam fouká víc než 90 % dnů, ale v říjnu a listopadu je zhruba každý čtvrtý den moc slabý."
+        },
+        {
+          "question": "Který měsíc je na celoročních spotech nejslabší?",
+          "answer": "Obvykle říjen nebo listopad, v Dakhle prosinec. Na podzim je lepší [Brazílie](/spot/cumbuco), která má hlavní sezónu. Všechny měsíce najdeš v [kalendáři větrných sezón](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Fouká v Brazílii celý rok?",
+          "answer": "Ne. Na severovýchodě fouká skvěle od července do ledna, ale od února do května je období dešťů a větru je málo. Jeď tam v sezóně, ne naslepo."
+        },
+        {
+          "question": "Fouká celý rok i na severu Evropy?",
+          "answer": "Ano, u Severního moře fouká často v každém měsíci, třeba v [Hvide Sande](/spot/hvide-sande-south) v Dánsku. V zimě to ale znamená bouře a ledovou vodu, takže je to pro zkušené. Podívej se na [spoty v Dánsku](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

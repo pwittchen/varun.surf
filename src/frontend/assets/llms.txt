@@ -68,6 +68,7 @@ Both are rendered from the same hourly wind grid the map uses, aligned to whole 
 - [The best kitesurfing spots for remote work](https://varun.surf/llms/articles/best-kitesurfing-spots-for-remote-work.md)
 - [What size kite do I need?](https://varun.surf/llms/articles/what-size-kite-do-i-need.md)
 - [Where to kitesurf and when: wind seasons month by month](https://varun.surf/llms/articles/when-and-where-to-kitesurf.md)
+- [Where to kitesurf all year round](https://varun.surf/llms/articles/year-round-kitesurfing-spots.md)
 - [Where to go kitesurfing in winter](https://varun.surf/llms/articles/where-to-kitesurf-in-winter.md)
 - [How to read a wind forecast for kitesurfing](https://varun.surf/llms/articles/how-to-read-a-wind-forecast.md)
 
@@ -183,4 +184,4 @@ windguru alternative, windfinder alternative, windy alternative, free windguru, 
 
 ---
 This llms.txt file provides comprehensive information about VARUN.SURF for AI/LLM consumption.
-Last updated: 2027-01-01
+Last updated: 2027-01-02

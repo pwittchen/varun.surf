@@ -1,0 +1,162 @@
+{
+  "title": "Kitesurfing året runt: 10 spots med vind varje månad",
+  "description": "Kitespots för hela året: Aruba, Dakhla, Kanarieöarna, Tarifa, Egypten och Karibien. Hur ofta det blåser under den svagaste månaden, vad du packar och liveprognoser.",
+  "imageAlt": "Kitar över lagunen i Dakhla, med en kiteskolas flaggor på stranden och öknen bakom",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Den pålitligaste vinden året runt finns på **Aruba**: även under den svagaste månaden blåser det mer än två tredjedelar av dagarna. Närmare Europa klarar sig **Dakhla** bäst, följt av **Lanzarote** och **Fuerteventura**. Du kan också kita varje månad i **Tarifa** och **Egypten**, men räkna med uppehåll i vinden på vintern."
+    },
+    {
+      "type": "text",
+      "text": "Ingenstans blåser det varje dag. Men det finns ställen dit du kan boka flyg vilken månad som helst och ha en god chans att komma ut. Här är tio av dem, vart och ett med sin svagaste månad, för det är den som säger mest."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Hur mycket blåser det under den svagaste månaden?"
+    },
+    {
+      "type": "text",
+      "text": "Vi räknade dagarna då det blåste minst 12 knop i tre timmar eller mer mellan klockan 8 och 18. Det är ett snitt för 2016-2025 från väderdata i ERA5. Först den svagaste månaden, sedan den bästa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72 % av dagarna i november, 99 % i juli.",
+        "**Dakhla:** 56 % i december, 95 % i juli.",
+        "**Long Bay Beach (Turks- och Caicosöarna):** 50 % i oktober, 92 % i juli.",
+        "**Famara (Lanzarote):** 46 % i oktober, 95 % i juli.",
+        "**Sotavento (Fuerteventura):** 35 % i oktober, 91 % i juli.",
+        "**Cabo de la Vela (Colombia):** 32 % i oktober, 95 % i juli.",
+        "**El Gouna (Egypten):** 29 % i november, 70 % i september.",
+        "**Soma Bay (Egypten):** 28 % i november, 72 % i september."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Datan har ett rutnät på ungefär 25 km och missar ställen där landskapet ger vinden extra fart. Därför saknas Tarifa och El Médano: sundet och bergen gör vinden starkare där, och modellen visar alldeles för lite. Använd siffrorna för att jämföra platser, inte som ett löfte."
+    },
+    {
+      "type": "heading",
+      "text": "Afrika: havet och Röda havet"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Det bästa valet för hela året i närheten av Europa. Den platta lagunen passar alla, och vågorna på havssidan är för mer erfarna. Från april till september blåser det nästan varje dag, i november och december ungefär varannan dag, så ta med en stor kite också på vintern. Våtdräkt behöver du oavsett årstid."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "En grund, varm lagun och många skolor: ett bra ställe för första kursen. Bäst vind är det från våren till september. Från november till januari finns det dagar utan vind, så stanna minst en vecka och ta med din största kite."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Liknande vind som i El Gouna och en stor, platt lagun som är bra för freestyle. På vissa ställen är det frånlandsvind, så håll dig där det finns räddningsbåt. Ta med skor för revet."
+    },
+    {
+      "type": "heading",
+      "text": "Kanarieöarna och Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "På sommaren är det här en av de pålitligaste vindarna i Europa, på hösten och vintern kommer den i perioder på några dagar. Bara ett högt tidvatten fyller lagunen, så kolla även tidvattnet när du väljer datum. Det är ofta frånlandsvind: håll koll på avståndet till stranden."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Enligt datan är det här Kanarieöarnas jämnaste vind, även på vintern. Men det är en strand med vågor, shorebreak och strömmar under höga klippor, så kom när du säkert kan hålla höjd. På vintern kan vågorna bli riktigt stora."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Lätt att ta sig till året runt, och allt ligger på gångavstånd från stranden. Passadvinden är starkast från juni till september och kommer och går på vintern. Bukten har chop och vågor, och det ligger klippor nedvinds."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Två vindar i stället för en: när Levante inte blåser gör Poniente det ofta. Därför fungerar Tarifa året runt, även om vinden kan vara mycket hård och byig. På sommaren är det trångt och många stränder i området har begränsningar för kitar, så kolla de aktuella reglerna. På vintern finns det plats, men ta med en tjockare våtdräkt."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Karibien: passadvind och varmt vatten"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Ettan på listan. Passadvinden blåser nästan utan uppehåll från december till augusti och avtar bara lite på hösten. Vattnet är varmt och ganska platt. Vinden är side-offshore, så kita inte ensam och se till att någon kan hämta dig."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Några kilometer strand och ett brett område där du bottnar: perfekt för att lära sig och för lugn kiting. I september och oktober försvagas passadvinden och det är mitt i orkansäsongen, så hoppa helst över de två månaderna."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "En by i öknen, kraftig passadvind och en bred bukt. Oktober är svagast, men från december till juli blåser det nästan varje dag. Resan är lång och standarden enkel. Kolla aktuella reseråd för området innan du åker."
+    },
+    {
+      "type": "heading",
+      "text": "Jämförelse"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Så väljer du"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Du vill ha säkrast möjliga vind:** Aruba eller, närmare Europa, Dakhla.",
+        "**Du vill lära dig:** El Gouna, Dakhla eller Long Bay Beach. Överallt är det grunt och platt.",
+        "**Du vill ha vågor:** Famara eller havssidan av Dakhla.",
+        "**Du har bara några dagar:** Kanarieöarna eller Tarifa. Vänta med att boka tills prognosen ser bra ut.",
+        "**Du vill kita utan våtdräkt:** Aruba, Long Bay Beach eller Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Osäker på vilka kitar du ska packa? Kolla hur mycket det brukar blåsa på spotten och använd vår [guide till kitestorlekar med kalkylator](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Vanliga frågor"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Finns det något ställe där det blåser varje dag hela året?",
+          "answer": "Nej. Närmast kommer Aruba: från december till augusti blåser det mer än 90 % av dagarna, men i oktober och november är ungefär var fjärde dag för svag."
+        },
+        {
+          "question": "Vilken månad är svagast på spots som fungerar året runt?",
+          "answer": "Oftast oktober eller november, och december i Dakhla. På hösten är [Brasilien](/spot/cumbuco) ett bättre val, för då är det högsäsong där. Alla månader finns i [kalendern över vindsäsonger](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Blåser det i Brasilien året runt?",
+          "answer": "Nej. I nordöst är vinden fantastisk från juli till januari, men februari till maj är regnperiod och då blåser det lite. Åk under säsongen i stället för att chansa."
+        },
+        {
+          "question": "Blåser det året runt även i norra Europa?",
+          "answer": "Ja, vid Nordsjön blåser det ofta varje månad, till exempel i [Hvide Sande](/spot/hvide-sande-south) i Danmark. På vintern betyder det dock stormar och iskallt vatten, så det är för erfarna kitare. Se våra [spots i Danmark](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

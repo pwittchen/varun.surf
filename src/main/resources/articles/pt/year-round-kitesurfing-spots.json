@@ -1,0 +1,162 @@
+{
+  "title": "Onde fazer kitesurf todo o ano: 10 spots com vento em todos os meses",
+  "description": "Spots de kitesurf para todo o ano: Aruba, Dakhla, Canárias, Tarifa, Egito e Caraíbas. Quantos dias há vento no mês mais fraco, o que levar e previsão em direto.",
+  "imageAlt": "Kites sobre a lagoa de Dakhla, com bandeiras de uma escola na praia e o deserto ao fundo",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "O vento mais fiável de todo o ano está em **Aruba**: mesmo no mês mais fraco, sopra em mais de dois terços dos dias. Mais perto da Europa, o melhor é **Dakhla**, seguida de **Lanzarote** e **Fuerteventura**. Em **Tarifa** e no **Egito** também podes velejar em qualquer mês, mas no inverno conta com pausas."
+    },
+    {
+      "type": "text",
+      "text": "Não há nenhum sítio com vento todos os dias. Mas há lugares para onde podes marcar voo em qualquer mês, com boas hipóteses de velejar. Aqui estão dez, cada um com o seu mês mais fraco, porque é esse que diz mais."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Quanto vento há no mês mais fraco?"
+    },
+    {
+      "type": "text",
+      "text": "Contámos os dias com pelo menos 12 nós durante três horas ou mais, entre as 8h e as 18h. É a média de 2016-2025, a partir dos dados meteorológicos ERA5. Primeiro o mês mais fraco, depois o melhor:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72% dos dias em novembro, 99% em julho.",
+        "**Dakhla:** 56% em dezembro, 95% em julho.",
+        "**Long Bay Beach (Turcas e Caicos):** 50% em outubro, 92% em julho.",
+        "**Famara (Lanzarote):** 46% em outubro, 95% em julho.",
+        "**Sotavento (Fuerteventura):** 35% em outubro, 91% em julho.",
+        "**Cabo de la Vela (Colômbia):** 32% em outubro, 95% em julho.",
+        "**El Gouna (Egito):** 29% em novembro, 70% em setembro.",
+        "**Soma Bay (Egito):** 28% em novembro, 72% em setembro."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Estes dados têm uma grelha de cerca de 25 km, por isso não veem os sítios onde o terreno acelera o vento. É por isso que faltam Tarifa e El Médano: o estreito e as montanhas reforçam ali o vento, e o modelo mostra muito menos do que há. Usa os números para comparar lugares, não como promessa."
+    },
+    {
+      "type": "heading",
+      "text": "África: o oceano e o mar Vermelho"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "A melhor escolha para todo o ano perto da Europa. A lagoa lisa é para todos e as ondas do lado do oceano são para quem tem mais experiência. De abril a setembro há vento quase todos os dias, em novembro e dezembro cerca de um dia em cada dois, por isso no inverno junta um kite grande. O fato faz falta em qualquer altura do ano."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Uma lagoa quente e pouco profunda e muitas escolas: um bom sítio para o primeiro curso. O melhor vento vai da primavera a setembro. De novembro a janeiro há dias sem vento, por isso fica pelo menos uma semana e leva o teu kite maior."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Vento parecido com o de El Gouna e uma grande lagoa lisa, boa para freestyle. Em alguns pontos o vento sopra de terra, por isso fica onde há apoio de resgate. Leva botas para o recife."
+    },
+    {
+      "type": "heading",
+      "text": "Canárias e Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "No verão é um dos ventos mais fiáveis da Europa; no outono e no inverno aparece em períodos de alguns dias. Só uma maré bem cheia enche a lagoa, por isso vê também as marés quando escolheres as datas. O vento é muitas vezes offshore: atenção à distância à praia."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Segundo os dados, é o vento mais constante das Canárias, também no inverno. Mas é uma praia com ondas, rebentação na areia e correntes por baixo de falésias altas, por isso vem quando já bolinares bem. No inverno as ondas podem ser mesmo grandes."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Fácil de chegar em qualquer altura do ano e com tudo a pé da praia. Os alísios são mais fortes de junho a setembro e no inverno vão e vêm. A baía tem chop e ondas, e há rochas a sotavento."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Dois ventos em vez de um: quando não sopra o Levante, muitas vezes sopra o Poniente. Por isso Tarifa funciona todo o ano, embora o vento possa ser muito forte e rajado. No verão há muita gente e muitas praias da zona limitam o kite, por isso confirma as regras em vigor. No inverno há espaço, mas leva um fato mais grosso."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Caraíbas: alísios e água quente"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "O número um desta lista. Os alísios sopram quase sem parar de dezembro a agosto e no outono só abrandam um pouco. A água é quente e bastante lisa. O vento é side-offshore, por isso não velejes sozinho e garante que alguém te pode ir buscar."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Alguns quilómetros de praia e uma zona larga onde tens pé: ótima para aprender e velejar com calma. Em setembro e outubro os alísios enfraquecem e é o meio da época de furacões, por isso é melhor evitar esses dois meses."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Uma aldeia no deserto, alísios fortes e uma baía larga. Outubro é o mês mais fraco, mas de dezembro a julho há vento quase todos os dias. A viagem é longa e as condições são simples. Antes de ires, consulta os conselhos aos viajantes atuais para a região."
+    },
+    {
+      "type": "heading",
+      "text": "Comparação"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Como escolher"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Queres a maior certeza de vento:** Aruba ou, mais perto da Europa, Dakhla.",
+        "**Queres aprender:** El Gouna, Dakhla ou Long Bay Beach. Em todas a água é lisa e pouco profunda.",
+        "**Queres ondas:** Famara ou o lado do oceano em Dakhla.",
+        "**Só tens alguns dias:** Canárias ou Tarifa. Compra o bilhete só quando a previsão estiver boa.",
+        "**Queres velejar sem fato:** Aruba, Long Bay Beach ou Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Não sabes que kites levar? Vê o vento habitual do spot e usa o [guia de tamanhos de kite com calculadora](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Há algum lugar com vento todos os dias do ano?",
+          "answer": "Não. O que fica mais perto é Aruba: de dezembro a agosto há vento em mais de 90% dos dias, mas em outubro e novembro cerca de um dia em cada quatro é fraco demais."
+        },
+        {
+          "question": "Qual é o mês mais fraco nos spots de todo o ano?",
+          "answer": "Normalmente outubro ou novembro, e dezembro em Dakhla. No outono é melhor o [Brasil](/spot/cumbuco), que está em época alta. Tens todos os meses no [calendário das épocas de vento](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Há vento no Brasil todo o ano?",
+          "answer": "Não. No nordeste o vento é ótimo de julho a janeiro, mas de fevereiro a maio é a época das chuvas e há pouco vento. Vai na época certa, não às cegas."
+        },
+        {
+          "question": "Também há vento todo o ano no norte da Europa?",
+          "answer": "Sim, no mar do Norte há vento com frequência em todos os meses, por exemplo em [Hvide Sande](/spot/hvide-sande-south), na Dinamarca. Mas no inverno isso significa tempestades e água gelada, por isso é para riders experientes. Vê os [spots na Dinamarca](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}

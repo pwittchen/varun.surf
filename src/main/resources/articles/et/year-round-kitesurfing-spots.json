@@ -1,0 +1,162 @@
+{
+  "title": "Kus lohesurfata aasta ringi: 10 spotti, kus tuult on igas kuus",
+  "description": "Lohesurfi spotid kogu aastaks: Aruba, Dakhla, Kanaarid, Tarifa, Egiptus ja Kariibi meri. Kui tihti puhub kõige nõrgemal kuul, mida kaasa võtta ja reaalajas prognoos.",
+  "imageAlt": "Lohed Dakhla laguuni kohal, rannas lohekooli lipud ja taamal kõrb",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Aasta ringi on tuul kõige kindlam **Arubal**: isegi kõige nõrgemal kuul puhub seal üle kahe kolmandiku päevadest. Euroopale lähemal on parim **Dakhla**, järgmisena tulevad **Lanzarote** ja **Fuerteventura**. Igas kuus saab sõita ka **Tarifas** ja **Egiptuses**, aga talvel arvesta pausidega."
+    },
+    {
+      "type": "text",
+      "text": "Kohta, kus puhub iga päev, pole olemas. Küll aga on kohti, kuhu võid osta lennupileti mis tahes kuuks ja kus on hea võimalus vee peale saada. Siin on neist kümme koos kõige nõrgema kuuga, sest just see ütleb kõige rohkem."
+    },
+    {
+      "type": "spots-wind"
+    },
+    {
+      "type": "spots-map"
+    },
+    {
+      "type": "heading",
+      "text": "Kui palju puhub kõige nõrgemal kuul?"
+    },
+    {
+      "type": "text",
+      "text": "Lugesime kokku päevad, mil kella 8 ja 18 vahel puhus vähemalt kolm tundi 12 sõlme või rohkem. See on aastate 2016-2025 keskmine ERA5 ilmaandmetest. Kõigepealt kõige nõrgem kuu, siis parim:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Aruba:** 72% päevadest novembris, 99% juulis.",
+        "**Dakhla:** 56% detsembris, 95% juulis.",
+        "**Long Bay Beach (Turks ja Caicos):** 50% oktoobris, 92% juulis.",
+        "**Famara (Lanzarote):** 46% oktoobris, 95% juulis.",
+        "**Sotavento (Fuerteventura):** 35% oktoobris, 91% juulis.",
+        "**Cabo de la Vela (Colombia):** 32% oktoobris, 95% juulis.",
+        "**El Gouna (Egiptus):** 29% novembris, 70% septembris.",
+        "**Soma Bay (Egiptus):** 28% novembris, 72% septembris."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Andmete ruudustik on umbes 25 km, seega ei näe need kohti, kus maastik tuult kiirendab. Sellepärast puuduvad nimekirjast Tarifa ja El Médano: väin ja mäed teevad tuule seal tugevamaks ning mudel näitab seda liiga vähe. Kasuta numbreid kohtade võrdlemiseks, mitte lubadusena."
+    },
+    {
+      "type": "heading",
+      "text": "Aafrika: ookean ja Punane meri"
+    },
+    {
+      "type": "spot",
+      "spot": "dakhla",
+      "text": "Parim aastaringne valik Euroopa lähedal. Sile laguun sobib kõigile, ookeanipoolsed lained kogenumatele. Aprillist septembrini puhub peaaegu iga päev, novembris ja detsembris umbes üle päeva, nii et talvel võta kaasa ka suur lohe. Kalipsot läheb vaja igal aastaajal."
+    },
+    {
+      "type": "spot",
+      "spot": "el-gouna",
+      "text": "Madal soe laguun ja palju koole: hea koht esimeseks kursuseks. Parim tuul on kevadest septembrini. Novembrist jaanuarini on ka tuuleta päevi, nii et tule vähemalt nädalaks ja võta kaasa oma suurim lohe."
+    },
+    {
+      "type": "spot",
+      "spot": "soma-bay",
+      "text": "Tuul on sarnane El Gounaga ja suur sile laguun sobib hästi freestyle'iks. Kohati puhub tuul maalt merele, nii et püsi seal, kus on päästeteenus. Rifi jaoks võta jalanõud."
+    },
+    {
+      "type": "heading",
+      "text": "Kanaarid ja Tarifa"
+    },
+    {
+      "type": "spot",
+      "spot": "sotavento-fuerteventura-canary-islands",
+      "text": "Suvel on see üks Euroopa kindlamaid tuuli, sügisel ja talvel tuleb see mõne päeva kaupa. Laguuni täidab ainult kõrge tõus, nii et vaata kuupäevi valides ka tõusu ja mõõna. Tuul puhub tihti maalt merele: jälgi kaugust rannast."
+    },
+    {
+      "type": "spot",
+      "spot": "famara-lanzarote-canary-islands",
+      "text": "Andmete järgi Kanaaride kõige ühtlasem tuul, ka talvel. See on aga lainete, rannamurdlaine ja hoovustega rand kõrgete kaljude all, nii et tule siis, kui hoiad kindlalt kõrgust. Talvel võivad lained olla tõesti suured."
+    },
+    {
+      "type": "spot",
+      "spot": "el-medano-tenerife-canary-islands",
+      "text": "Siia on igal aastaajal lihtne tulla ja rannast on kõik jalutuskäigu kaugusel. Passaattuul on kõige tugevam juunist septembrini, talvel tuleb ja läheb. Lahes on lühilaine ja lained, allatuult kivid."
+    },
+    {
+      "type": "spot",
+      "spot": "tarifa-valdevaqueros",
+      "text": "Kaks tuult ühe asemel: kui Levante ei puhu, puhub tihti Poniente. Nii töötab Tarifa aasta ringi, kuigi tuul võib olla väga tugev ja puhanguline. Suvel on rahvast palju ja paljudes ümbruskonna randades on lohedele piirangud, nii et uuri kehtivaid reegleid. Talvel on ruumi, aga võta paksem kalipso."
+    },
+    {
+      "type": "spot-3d",
+      "spot": "tarifa-valdevaqueros"
+    },
+    {
+      "type": "heading",
+      "text": "Kariibi meri: passaattuul ja soe vesi"
+    },
+    {
+      "type": "spot",
+      "spot": "fisherman-s-huts",
+      "text": "Selle nimekirja number üks. Passaattuul puhub detsembrist augustini peaaegu vahetpidamata ja nõrgeneb sügisel vaid veidi. Vesi on soe ja üsna sile. Tuul puhub viltu maalt merele, nii et ära sõida üksi ja hoolitse, et keegi saaks sulle järele tulla."
+    },
+    {
+      "type": "spot",
+      "spot": "long-bay-beach",
+      "text": "Mõni kilomeeter randa ja lai madal ala, kus jalad ulatuvad põhja: suurepärane õppimiseks ja rahulikuks sõiduks. Septembris ja oktoobris passaattuul nõrgeneb ja käes on orkaanihooaja keskpaik, nii et need kaks kuud jäta parem vahele."
+    },
+    {
+      "type": "spot",
+      "spot": "cabo-de-la-vela",
+      "text": "Küla kõrbes, tugev passaattuul ja lai laht. Kõige nõrgem on oktoober, aga detsembrist juulini puhub peaaegu iga päev. Tee on pikk ja olud lihtsad. Enne reisi vaata selle piirkonna kehtivaid reisisoovitusi."
+    },
+    {
+      "type": "heading",
+      "text": "Võrdlus"
+    },
+    {
+      "type": "spots-table"
+    },
+    {
+      "type": "heading",
+      "text": "Kuidas valida"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Tahad võimalikult kindlat tuult:** Aruba või Euroopale lähemal Dakhla.",
+        "**Tahad õppida:** El Gouna, Dakhla või Long Bay Beach. Kõikjal on vesi madal ja sile.",
+        "**Tahad laineid:** Famara või Dakhla ookeanipoolne külg.",
+        "**Sul on ainult mõni päev:** Kanaarid või Tarifa. Osta pilet alles siis, kui prognoos on hea.",
+        "**Tahad sõita ilma kalipsota:** Aruba, Long Bay Beach või Cabo de la Vela."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ei tea, milliseid lohesid kaasa pakkida? Vaata, milline tuul spotis tavaliselt puhub, ja kasuta [lohe suuruse juhendit ja kalkulaatorit](/article/what-size-kite-do-i-need)."
+    },
+    {
+      "type": "heading",
+      "text": "Korduma kippuvad küsimused"
+    },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kas on kohta, kus puhub aasta ringi iga päev?",
+          "answer": "Ei ole. Kõige lähemal on sellele Aruba: detsembrist augustini puhub üle 90% päevadest, aga oktoobris ja novembris on umbes iga neljas päev liiga nõrk."
+        },
+        {
+          "question": "Milline kuu on aastaringsetes spottides kõige nõrgem?",
+          "answer": "Tavaliselt oktoober või november, Dakhlas detsember. Sügisel on parem valik [Brasiilia](/spot/cumbuco), kus on siis kõrghooaeg. Kõik kuud leiad [tuulehooaegade kalendrist](/article/when-and-where-to-kitesurf)."
+        },
+        {
+          "question": "Kas Brasiilias puhub aasta ringi?",
+          "answer": "Ei. Kirdeosas on tuul suurepärane juulist jaanuarini, aga veebruarist maini on vihmaperiood ja tuult on vähe. Mine hooajal, mitte huupi."
+        },
+        {
+          "question": "Kas ka Põhja-Euroopas puhub aasta ringi?",
+          "answer": "Jah, Põhjamere ääres puhub tihti igas kuus, näiteks Taanis [Hvide Sandes](/spot/hvide-sande-south). Talvel tähendab see aga torme ja jääkülma vett, nii et see on kogenutele. Vaata [Taani spotte](/article/best-kitesurfing-spots-in-denmark)."
+        }
+      ]
+    }
+  ]
+}
