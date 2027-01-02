@@ -31,5 +31,7 @@
   "peakSeason": "Vrhunac sezone",
   "goodSeason": "Dobar mjesec",
   "offSeason": "Izvan sezone",
-  "averageWind": "Prosječan vjetar"
+  "averageWind": "Prosječan vjetar",
+  "widenText": "Proširi tekst",
+  "narrowText": "Suzi tekst"
 }

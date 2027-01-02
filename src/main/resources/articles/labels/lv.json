@@ -31,5 +31,7 @@
   "peakSeason": "Sezonas kulminācija",
   "goodSeason": "Labs mēnesis",
   "offSeason": "Ārpus sezonas",
-  "averageWind": "Vidējais vējš"
+  "averageWind": "Vidējais vējš",
+  "widenText": "Paplašināt tekstu",
+  "narrowText": "Sašaurināt tekstu"
 }

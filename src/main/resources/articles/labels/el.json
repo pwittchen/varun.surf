@@ -31,5 +31,7 @@
   "peakSeason": "Υψηλή σεζόν",
   "goodSeason": "Καλός μήνας",
   "offSeason": "Εκτός σεζόν",
-  "averageWind": "Μέσος άνεμος"
+  "averageWind": "Μέσος άνεμος",
+  "widenText": "Φάρδυνε το κείμενο",
+  "narrowText": "Στένεψε το κείμενο"
 }

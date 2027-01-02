@@ -31,5 +31,7 @@
   "peakSeason": "Högsäsong",
   "goodSeason": "Bra månad",
   "offSeason": "Lågsäsong",
-  "averageWind": "Medelvind"
+  "averageWind": "Medelvind",
+  "widenText": "Gör texten bredare",
+  "narrowText": "Gör texten smalare"
 }

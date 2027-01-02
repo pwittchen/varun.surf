@@ -293,6 +293,55 @@ function mapWidget(widget) {
     return draw;
 }
 
+/** The terrain, the water and the wind of a spot, as on its own page. Desktop only, as there. */
+function spot3dWidget(widget) {
+    if (!window.matchMedia('(min-width: 1005px)').matches) {
+        widget.remove();
+        return null;
+    }
+    const title = element('p', 'article-widget-title', translations.t('view3dTabLabel'));
+    const canvas = element('div', 'spot-3d-view article-3d');
+    widget.replaceChildren(title, canvas);
+
+    let spot3d = null;
+    let view = null;
+
+    const conditions = spot => {
+        const wind = windNow(spot);
+        return wind && {...wind, isCurrent: wind.isLive};
+    };
+
+    function draw() {
+        const [spot] = spotsOf(widget);
+        if (!spot3d || !spot?.coordinates) {
+            return;
+        }
+        title.textContent = `${translations.t('view3dTabLabel')}: ${spot.name}`;
+        if (view) {
+            view.update(spot);
+        } else {
+            view = spot3d.create(canvas, spot, {getConditions: conditions, zoomAfterClick: true});
+        }
+    }
+
+    whenNear(widget, async () => {
+        try {
+            const scene = await import('../common/spot3d.js');
+            if (!scene.isSupported()) {
+                widget.remove();
+                return;
+            }
+            spot3d = scene;
+            draw();
+        } catch (error) {
+            console.error(error);
+            widget.remove();
+        }
+    });
+
+    return draw;
+}
+
 const OFF_SEASON = 0;
 const GOOD_SEASON = 1;
 const PEAK_SEASON = 2;
@@ -519,10 +568,68 @@ const WIDGETS = {
     'spot': spotWidget,
     'spots-wind': rankingWidget,
     'spots-map': mapWidget,
+    'spot-3d': spot3dWidget,
     'season-map': seasonMapWidget,
     'calculator': calculatorWidget,
     'video': videoWidget
 };
+
+// ============================================================================
+// HEADER
+// ============================================================================
+
+const icon = path => `<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
+
+const CHEVRON_ICON = icon('m9 6 6 6-6 6');
+const WIDEN_ICON = icon('M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4');
+const NARROW_ICON = icon('M2 12h7M22 12h-7M6 8l4 4-4 4M18 8l-4 4 4 4');
+
+// Before the rest is set up, so that a stored choice does not move the text later
+document.body.classList.toggle('article-wide', state.getArticleWide());
+
+/** "Articles > the article", the first part leading back to the list. */
+function setupTitle(title) {
+    const list = element('a', 'page-title-parent', labels.articles);
+    list.href = routing.buildArticlesUrl(language);
+    const arrow = element('span', 'page-title-arrow');
+    arrow.innerHTML = CHEVRON_ICON;
+    const current = element('span', 'page-title-current', title);
+    current.title = title;
+    const pageTitle = document.getElementById('pageTitle');
+    pageTitle.classList.add('page-title-path');
+    pageTitle.replaceChildren(list, arrow, current);
+}
+
+function setupWidthToggle() {
+    const toggle = element('button', 'theme-toggle article-width-toggle');
+    toggle.type = 'button';
+
+    function show() {
+        const wide = state.getArticleWide();
+        const label = wide ? labels.narrowText : labels.widenText;
+        document.body.classList.toggle('article-wide', wide);
+        toggle.innerHTML = wide ? NARROW_ICON : WIDEN_ICON;
+        toggle.title = label;
+        toggle.setAttribute('aria-label', label);
+    }
+
+    toggle.addEventListener('click', () => {
+        // The text above changes its height with the width, so what is being read is put back in its place
+        const top = document.querySelector('.fixed-header').offsetHeight;
+        const anchor = [...document.querySelectorAll('.article > *')]
+            .find(block => block.getBoundingClientRect().bottom > top);
+        const before = anchor?.getBoundingClientRect().top;
+        state.setArticleWide(!state.getArticleWide());
+        show();
+        // Leaflet measures its maps again only when the window changes
+        window.dispatchEvent(new Event('resize'));
+        if (anchor && window.scrollY > 0) {
+            window.scrollBy({top: anchor.getBoundingClientRect().top - before, behavior: 'instant'});
+        }
+    });
+    show();
+    document.querySelector('.header-actions').append(toggle);
+}
 
 // ============================================================================
 // INITIALIZATION
@@ -552,7 +659,13 @@ document.addEventListener('DOMContentLoaded', async () => {
             window.location.href = routing.buildArticlesUrl(picked, slug);
         }
     });
-    document.getElementById('pageTitle').textContent = labels.articles;
+    const title = document.querySelector('.article h1')?.textContent;
+    if (title) {
+        setupTitle(title);
+        setupWidthToggle();
+    } else {
+        document.getElementById('pageTitle').textContent = labels.articles;
+    }
     document.getElementById('articlesLink').setAttribute('aria-current', 'page');
 
     const redraws = [...document.querySelectorAll('[data-widget]')]

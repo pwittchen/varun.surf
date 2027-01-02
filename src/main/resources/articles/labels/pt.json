@@ -31,5 +31,7 @@
   "peakSeason": "Época alta",
   "goodSeason": "Bom mês",
   "offSeason": "Fora de época",
-  "averageWind": "Vento médio"
+  "averageWind": "Vento médio",
+  "widenText": "Alargar o texto",
+  "narrowText": "Estreitar o texto"
 }

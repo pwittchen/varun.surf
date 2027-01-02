@@ -31,5 +31,7 @@
   "peakSeason": "Hoogseizoen",
   "goodSeason": "Goede maand",
   "offSeason": "Buiten het seizoen",
-  "averageWind": "Gemiddelde wind"
+  "averageWind": "Gemiddelde wind",
+  "widenText": "Tekst breder maken",
+  "narrowText": "Tekst smaller maken"
 }

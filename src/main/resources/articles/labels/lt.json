@@ -31,5 +31,7 @@
   "peakSeason": "Sezono pikas",
   "goodSeason": "Geras mėnuo",
   "offSeason": "Ne sezonas",
-  "averageWind": "Vidutinis vėjas"
+  "averageWind": "Vidutinis vėjas",
+  "widenText": "Praplatinti tekstą",
+  "narrowText": "Susiaurinti tekstą"
 }

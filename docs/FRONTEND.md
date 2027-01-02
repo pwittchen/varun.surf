@@ -341,7 +341,8 @@ DOM Manipulation (vanilla JS)
 The server fills the template with the whole article (`ArticleRenderer`); `page/articles.js` draws the widgets into
 the `data-widget` placeholders and refreshes their data every minute. The address decides the language
 (`state.setPageLanguage`), and the language switch navigates to the address of the picked one
-(`toolsPage.setup({onLanguagePick})`). Content and block types: [ARTICLES.md](ARTICLES.md).
+(`toolsPage.setup({onLanguagePick})`). On an article the header shows "Articles > title" and, on desktop, a button
+that widens the text column from 720 to 1200 px (remembered in `localStorage` as `articleWide`). Content and block types: [ARTICLES.md](ARTICLES.md).
 
 #### 6. Metrics Dashboard (`metrics.html`)
 **URL Pattern**:

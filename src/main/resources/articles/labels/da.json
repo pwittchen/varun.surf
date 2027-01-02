@@ -31,5 +31,7 @@
   "peakSeason": "Højsæson",
   "goodSeason": "God måned",
   "offSeason": "Uden for sæsonen",
-  "averageWind": "Gennemsnitlig vind"
+  "averageWind": "Gennemsnitlig vind",
+  "widenText": "Gør teksten bredere",
+  "narrowText": "Gør teksten smallere"
 }

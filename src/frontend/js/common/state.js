@@ -57,6 +57,9 @@ export const STORAGE_KEYS = {
     SIDEBAR_COLLAPSED: 'sidebarCollapsed',
 
 
+    // Articles shown in the wide column
+    ARTICLE_WIDE: 'articleWide',
+
     // The one-off invitation to install the Android app has been shown
     ANDROID_APP_PROMPT_SHOWN: 'androidAppPromptShown'
 };
@@ -278,6 +281,18 @@ export function getGlobeAutoRotate() {
 
 export function setGlobeAutoRotate(enabled) {
     localStorage.setItem(STORAGE_KEYS.GLOBE_AUTO_ROTATE, enabled ? 'true' : 'false');
+}
+
+// ============================================================================
+// ARTICLE WIDTH
+// ============================================================================
+
+export function getArticleWide() {
+    return localStorage.getItem(STORAGE_KEYS.ARTICLE_WIDE) === 'true';
+}
+
+export function setArticleWide(wide) {
+    localStorage.setItem(STORAGE_KEYS.ARTICLE_WIDE, wide ? 'true' : 'false');
 }
 
 // ============================================================================

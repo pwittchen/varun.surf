@@ -31,5 +31,7 @@
   "peakSeason": "Kõrghooaeg",
   "goodSeason": "Hea kuu",
   "offSeason": "Hooajaväline aeg",
-  "averageWind": "Keskmine tuul"
+  "averageWind": "Keskmine tuul",
+  "widenText": "Tee tekst laiemaks",
+  "narrowText": "Tee tekst kitsamaks"
 }

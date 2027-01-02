@@ -31,5 +31,7 @@
   "peakSeason": "Hlavní sezóna",
   "goodSeason": "Dobrý měsíc",
   "offSeason": "Mimo sezónu",
-  "averageWind": "Průměrný vítr"
+  "averageWind": "Průměrný vítr",
+  "widenText": "Rozšířit text",
+  "narrowText": "Zúžit text"
 }

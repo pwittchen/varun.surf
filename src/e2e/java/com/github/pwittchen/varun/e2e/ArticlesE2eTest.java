@@ -50,6 +50,38 @@ class ArticlesE2eTest extends BaseE2eTest {
     }
 
     @Test
+    @DisplayName("Should name the article in the header and lead back to the list")
+    void shouldNameTheArticleInTheHeader() {
+        open("/article/" + POLAND);
+
+        page.locator(".page-title-current").waitFor();
+        assertThat(page.locator(".page-title-current").textContent())
+                .isEqualTo(page.locator(".article h1").textContent());
+        page.locator(".page-title-parent").click();
+        page.waitForURL(BASE_URL + "/articles");
+        assertThat(page.locator(".article-width-toggle").count()).isEqualTo(0);
+    }
+
+    @Test
+    @DisplayName("Should widen the text and remember it")
+    void shouldWidenTheText() {
+        open("/article/" + POLAND);
+
+        Locator toggle = page.locator(".article-width-toggle");
+        toggle.waitFor();
+        double narrow = page.locator(".article").boundingBox().width;
+        toggle.click();
+        double wide = page.locator(".article").boundingBox().width;
+        assertThat(wide).isGreaterThan(narrow);
+
+        page.reload();
+        toggle.waitFor();
+        assertThat(page.locator(".article").boundingBox().width).isEqualTo(wide);
+        toggle.click();
+        assertThat(page.locator(".article").boundingBox().width).isEqualTo(narrow);
+    }
+
+    @Test
     @DisplayName("Should draw the widgets")
     void shouldDrawTheWidgets() {
         open("/article/" + POLAND);

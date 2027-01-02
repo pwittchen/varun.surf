@@ -7740,6 +7740,66 @@ body.spot-page .weather-table tbody tr:has(.live-indicator) {
     }
 }
 
+/* An article names itself after the list it belongs to */
+.page-title-path {
+    /* Leaves the width toggle its place */
+    right: 52px;
+    gap: 6px;
+}
+
+.page-title-parent {
+    flex: none;
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.page-title-parent:hover {
+    color: var(--text-primary);
+}
+
+.page-title-arrow {
+    flex: none;
+    display: flex;
+    color: var(--text-tertiary);
+}
+
+.page-title-arrow .icon {
+    width: 16px;
+    height: 16px;
+}
+
+.page-title-current {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.article-width-toggle,
+.article-width-toggle:hover {
+    padding: 0;
+    border-color: transparent;
+    background: none;
+}
+
+/* In line with the title */
+.header-actions:has(.article-width-toggle) {
+    top: 0;
+    bottom: 0;
+}
+
+/* The wordmark takes the left side of a phone's header, which leaves no room for a title */
+@media (max-width: 929px) {
+    .page-title-path {
+        right: 0;
+    }
+
+    .page-title-arrow,
+    .page-title-current {
+        display: none;
+    }
+}
+
 /* On a phone these pages are read, not configured: the header is left with the
    wordmark alone, which leads back to the dashboard. They follow the language
    picked on the main page, or the browser's. */
@@ -8390,6 +8450,11 @@ body.sidebar-collapsed .palette-toggle-key {
     max-width: 1200px;
 }
 
+/* The reader's own choice, from the button in the header */
+.article-wide .articles-page:has(.article) {
+    max-width: 1200px;
+}
+
 .articles-page a {
     color: var(--accent-primary);
     text-underline-offset: 3px;
@@ -8825,6 +8890,13 @@ body.sidebar-collapsed .palette-toggle-key {
     height: 340px;
     border-radius: var(--radius-md);
     /* Keeps Leaflet's own layers under the fixed header */
+    isolation: isolate;
+}
+
+.article-3d {
+    height: 420px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
     isolation: isolate;
 }
 
