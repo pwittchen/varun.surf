@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Španělsko má tři různé větrné oblasti: Gibraltarský průliv, středomořské pobřeží a Kanáry. Když je v jedné klid, v jiné obvykle fouká. Podívej se, kde má vítr právě teď:"
+      "text": "Španělsko má čtyři různé větrné oblasti: Gibraltarský průliv, atlantské pobřeží na západ od něj, středomořské pobřeží a Kanáry. Když je v jedné klid, v jiné obvykle fouká. Podívej se, kde má vítr právě teď:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Zátoka pod velkou dunou, devět kilometrů od Tarify. Funguje na oba větry a při slabém Poniente je to často jediná pláž, kde fouká dost. V hlavní sezóně za to zaplatíš davem na vodě."
+    },
+    { "type": "heading", "text": "Na západ od Tarify: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Za Punta Paloma se pobřeží stáčí na severozápad, k Cádizu, Huelvě a portugalské hranici. Tady už jsi mimo trychtýř průlivu, takže obvykle fouká slaběji a pláže jsou prázdnější. Počítej hlavně s **Poniente**. **Levante** na většině těchto pláží fouká od pevniny, takže ho nech zkušeným."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "První zátoka na západ od Valdevaqueros, s velkou dunou a ruinami římského města. Při Levante tu fouká méně než v Tarifě, ale vlny jsou větší. Při Poniente startuj dál od duny, protože hned vedle ní je větrný stín."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Pět kilometrů písku, půl hodiny jízdy od Tarify. Levante je tu obvykle o jeden až dva stupně Beauforta slabší, což pomůže, když v Tarifě fouká moc. Fouká ale šikmo od břehu, takže je jen pro zkušené. Na Poniente tu můžou jezdit i začátečníci."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Odpoledne se zvedá lehké a stálé Poniente a u ústí Río Salado je hladká a mělká voda na učení. V letní koupací sezóně se smí kitovat jen u pláže nalevo od řeky, ne v samotném ústí."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Hlavní kitová pláž Cádizského zálivu s mělkou vodou a západní termikou v teplých měsících. Zóna u vlnolamu je otevřená celý rok, ale část Los Toruños je v době hnízdění ptáků, mezi dubnem a srpnem, zavřená. Při Levante zůstaň na břehu: fouká od pevniny."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Dva spoty v jednom: hladká voda v přílivovém zálivu za městem a vlny na straně oceánu. Asi 80 % větru přichází ze západu a Levante tu prakticky nikdy nefunguje. Pozor na přílivový proud a lodě mířící do Huelvy."
+    },
+    {
+      "type": "text",
+      "text": "Další spoty na tomto pobřeží, čím dál dál od Tarify:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): hladší voda než na sousedních plážích, hodí se, když jsou tam vlny moc velké.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) a [El Palmar](/spot/el-palmar-vejer-de-la-frontera): vlny pro pokročilé.",
+        "[Rota](/spot/rota): místo na Levante v Cádizském zálivu. Po větru jsou skály a ostré ústřicové lavice.",
+        "[Chipiona](/spot/chipiona) a [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): severní vítr, nejlépe od září do května. V létě může platit zákaz nebo omezení, takže se nejdřív zeptej na místě.",
+        "[Matalascañas](/spot/matalascanas) a [Isla Cristina](/spot/isla-cristina): dlouhé pláže na Poniente v provincii Huelva. Hned na východ od Matalascañas začíná národní park Doñana, při Poniente po větru, a přistávat tam je zakázáno."
+      ]
     },
     { "type": "heading", "text": "Kanárské ostrovy" },
     {

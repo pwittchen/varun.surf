@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Hispaanias on kolm erinevat tuulepiirkonda: Gibraltari väin, Vahemere rannik ja Kanaari saared. Kui ühes on vaikus, siis mõnes teises tavaliselt puhub. Vaata, kus praegu tuult on:"
+      "text": "Hispaanias on neli erinevat tuulepiirkonda: Gibraltari väin, Atlandi rannik sellest läänes, Vahemere rannik ja Kanaari saared. Kui ühes on vaikus, siis mõnes teises tavaliselt puhub. Vaata, kus praegu tuult on:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Laht suure luite all, üheksa kilomeetrit Tarifast. Töötab mõlema tuulega ja nõrga Poniente päevadel on see sageli ainus rand, kus jõudu piisab. Hind on rahvamass tipphooajal."
+    },
+    { "type": "heading", "text": "Tarifast läänes: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Punta Paloma järel pöördub rannik loodesse, Cádizi, Huelva ja Portugali piiri poole. Siin oled väina tuulelehtrist väljas, nii et tuul on tavaliselt nõrgem ja rannad tühjemad. Arvesta **Ponientega**. **Levante** puhub enamikus neist randadest maa poolt, seega jäta see kogenud sõitjatele."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Esimene laht Valdevaquerosest läänes, suure luite ja Rooma linna varemetega. Levantega puhub siin nõrgemalt kui Tarifas, aga lained on suuremad. Ponientega stardi luitest eemal, sest otse selle kõrval on tuulevari."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Viis kilomeetrit liiva, pool tundi sõitu Tarifast. Levante on siin tavaliselt ühe või kahe Beauforti võrra nõrgem, mis aitab, kui Tarifas puhub liiga tugevalt. See puhub aga viltu maa poolt ja sobib ainult kogenutele. Ponientega saavad siin sõita ka algajad."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Pärastlõunal tõuseb kerge ja ühtlane Poniente ning Río Salado suudmes on õppimiseks sile ja madal vesi. Suvisel suplushooajal tohib lohesurfata ainult jõest vasakul asuva ranna ääres, mitte suudmes endas."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Cádizi lahe peamine lohesurfirand, kus on madal vesi ja soojadel kuudel läänekaare termiline tuul. Lainemurdja juures olev tsoon on avatud aasta ringi, kuid Los Toruñose osa on lindude pesitsusajal, aprilli ja augusti vahel, suletud. Levantega jää kaldale: see puhub maalt merele."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Kaks spotti ühes: sile vesi linna taga asuvas loodetega lahes ja lained ookeani pool. Umbes 80% tuulest tuleb läänest ja Levante ei tööta siin praktiliselt kunagi. Ettevaatust hoovuse ja Huelvasse suunduvate laevadega."
+    },
+    {
+      "type": "text",
+      "text": "Teised spotid sellel rannikul, Tarifast aina kaugemal:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): siledam vesi kui naaberrandades, hea valik, kui lained on seal liiga suured.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) ja [El Palmar](/spot/el-palmar-vejer-de-la-frontera): lained edasijõudnutele.",
+        "[Rota](/spot/rota): koht Levante jaoks Cádizi lahes. Allatuult on kivid ja teravad austripangad.",
+        "[Chipiona](/spot/chipiona) ja [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): põhjatuul, kõige parem septembrist maini. Suvel võib kehtida keeld või piirang, nii et küsi enne kohapeal järele.",
+        "[Matalascañas](/spot/matalascanas) ja [Isla Cristina](/spot/isla-cristina): pikad rannad Poniente jaoks Huelva provintsis. Kohe Matalascañasest idas algab Doñana rahvuspark, Ponientega allatuult, ja seal on randumine keelatud."
+      ]
     },
     { "type": "heading", "text": "Kanaari saared" },
     {

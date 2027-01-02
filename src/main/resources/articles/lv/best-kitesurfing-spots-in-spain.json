@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Spānijā ir trīs atšķirīgi vēja reģioni: Gibraltāra šaurums, Vidusjūras piekraste un Kanāriju salas. Kad vienā ir bezvējš, citā parasti pūš. Skaties, kur vējš ir tagad:"
+      "text": "Spānijā ir četri atšķirīgi vēja reģioni: Gibraltāra šaurums, Atlantijas piekraste uz rietumiem no tā, Vidusjūras piekraste un Kanāriju salas. Kad vienā ir bezvējš, citā parasti pūš. Skaties, kur vējš ir tagad:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Līcis zem lielās kāpas, deviņus kilometrus no Tarifas. Strādā abos vējos, un vāja Poniente dienās bieži ir vienīgā pludmale, kur vēja pietiek. Cena par to ir pūļi sezonas karstumā."
+    },
+    { "type": "heading", "text": "Uz rietumiem no Tarifas: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Aiz Punta Paloma krasts pagriežas uz ziemeļrietumiem, Kadisas, Velvas un Portugāles robežas virzienā. Šeit šauruma piltuve beidzas, tāpēc vējš parasti ir vājāks un pludmales tukšākas. Rēķinies ar **Poniente**. **Levante** lielākajā daļā šo pludmaļu pūš no krasta, tāpēc atstāj to pieredzējušiem."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Pirmais līcis uz rietumiem no Valdevaqueros, ar lielu kāpu un romiešu pilsētas drupām. Levante vējā te pūš vājāk nekā Tarifā, bet viļņi ir lielāki. Poniente vējā sāc tālāk no kāpas, jo tieši blakus tai ir vēja ēna."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Pieci kilometri smilšu, pusstundas brauciens no Tarifas. Levante te parasti ir par vienu vai divām Boforta ballēm vājāks, un tas palīdz, kad Tarifā pūš par stipru. Taču tas pūš slīpi no krasta un ir tikai pieredzējušiem. Poniente vējā te var braukt arī iesācēji."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Pēcpusdienā ieskrienas viegls, vienmērīgs Poniente, un pie Río Salado grīvas ir gluds un sekls ūdens, kur mācīties. Vasaras peldsezonā kaitot drīkst tikai pie pludmales pa kreisi no upes, nevis pašā grīvā."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Galvenā Kadisas līča kaitborda pludmale ar seklu ūdeni un rietumu termiku siltajos mēnešos. Zona pie mola ir atvērta visu gadu, bet Los Toruños daļa putnu ligzdošanas laikā, starp aprīli un augustu, ir slēgta. Levante vējā paliec krastā: tas pūš no krasta."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Divi spoti vienā: gluds ūdens paisuma līcī aiz pilsētas un viļņi okeāna pusē. Apmēram 80% vēja nāk no rietumiem, un Levante te praktiski nekad nestrādā. Uzmanies no paisuma straumes un kuģiem, kas dodas uz Velvu."
+    },
+    {
+      "type": "text",
+      "text": "Citi šīs piekrastes spoti, arvien tālāk no Tarifas:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): gludāks ūdens nekā blakus pludmalēs, labs variants, kad tur viļņi ir par lielu.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) un [El Palmar](/spot/el-palmar-vejer-de-la-frontera): viļņi pieredzējušiem.",
+        "[Rota](/spot/rota): vieta Levante vējam Kadisas līcī. Pa vējam ir klintis un asas austeru kolonijas.",
+        "[Chipiona](/spot/chipiona) un [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): ziemeļu vējš, vislabāk no septembra līdz maijam. Vasarā var būt spēkā aizliegums vai ierobežojumi, tāpēc vispirms pajautā uz vietas.",
+        "[Matalascañas](/spot/matalascanas) un [Isla Cristina](/spot/isla-cristina): garas pludmales Poniente vējam Velvas provincē. Tieši uz austrumiem no Matalascañas sākas Doñanas nacionālais parks, Poniente laikā pa vējam, un izkāpt tur krastā ir aizliegts."
+      ]
     },
     { "type": "heading", "text": "Kanāriju salas" },
     {

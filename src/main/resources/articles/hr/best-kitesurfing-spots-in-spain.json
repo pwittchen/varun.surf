@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Španjolska ima tri različita vjetrovna područja: Gibraltarski tjesnac, sredozemnu obalu i Kanare. Kad je u jednom bonaca, u drugom obično puše. Pogledaj gdje sada ima vjetra:"
+      "text": "Španjolska ima četiri različita vjetrovna područja: Gibraltarski tjesnac, atlantsku obalu zapadno od njega, sredozemnu obalu i Kanare. Kad je u jednom bonaca, u drugom obično puše. Pogledaj gdje sada ima vjetra:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Uvala ispod velike dine, devet kilometara od Tarife. Radi na oba vjetra, a kad je Poniente slab, često je jedina plaža s dovoljno snage. Cijena je gužva u visokoj sezoni."
+    },
+    { "type": "heading", "text": "Zapadno od Tarife: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Iza Punta Palome obala skreće prema sjeverozapadu, prema Cádizu, Huelvi i portugalskoj granici. Ovdje izlaziš iz lijevka tjesnaca, pa obično puše slabije, a plaže su praznije. Računaj na **Poniente**. **Levante** na većini ovih plaža puše s kopna, pa ga prepusti iskusnima."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Prva uvala zapadno od Valdevaquerosa, s velikom dinom i ruševinama rimskog grada. Po Levanteu puše slabije nego u Tarifi, ali su valovi veći. Po Ponienteu kreni podalje od dine, jer je odmah uz nju zavjetrina."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Pet kilometara pijeska, pola sata vožnje od Tarife. Levante je ovdje obično jedan do dva Beauforta slabiji, što pomaže kad u Tarifi puše prejako, ali puše koso od obale i samo je za iskusne. Po Ponienteu ovdje mogu voziti i početnici."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Poslijepodne se diže lagan i postojan Poniente, a na ušću Río Salada voda je ravna i plitka, dobra za učenje. U ljetnoj sezoni kupanja kitanje je dopušteno samo uz plažu lijevo od rijeke, a ne u samom ušću."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Glavna kite plaža Cádiskog zaljeva, s plitkom vodom i zapadnom termikom u toplim mjesecima. Zona uz lukobran otvorena je cijele godine, a dio Los Toruños zatvoren je u vrijeme gniježđenja ptica, između travnja i kolovoza. Po Levanteu ostani na obali: puše s kopna."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Dva spota u jednom: ravna voda u plimnom zaljevu iza grada i valovi na oceanskoj strani. Oko 80 % vjetra dolazi sa zapada, a Levante ovdje praktički nikad ne radi. Pazi na struju plime i oseke i na brodove za Huelvu."
+    },
+    {
+      "type": "text",
+      "text": "Drugi spotovi na ovoj obali, sve dalje od Tarife:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): ravnija voda nego na susjednim plažama, dobra opcija kad su ondje valovi preveliki.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) i [El Palmar](/spot/el-palmar-vejer-de-la-frontera): valovi za napredne.",
+        "[Rota](/spot/rota): mjesto za Levante u Cádiskom zaljevu. Niz vjetar su stijene i oštre kolonije kamenica.",
+        "[Chipiona](/spot/chipiona) i [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): sjeverni vjetar, najbolje od rujna do svibnja. Ljeti može vrijediti zabrana ili ograničenje, pa prvo pitaj na licu mjesta.",
+        "[Matalascañas](/spot/matalascanas) i [Isla Cristina](/spot/isla-cristina): duge plaže za Poniente u pokrajini Huelva. Odmah istočno od Matalascañasa počinje Nacionalni park Doñana, niz vjetar po Ponienteu, i ondje je zabranjeno pristajati."
+      ]
     },
     { "type": "heading", "text": "Kanarski otoci" },
     {

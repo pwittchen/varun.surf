@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "L'Espagne a trois zones de vent bien distinctes : le détroit de Gibraltar, la côte méditerranéenne et les Canaries. Quand l'une est à plat, une autre souffle en général. Regarde où il y a du vent en ce moment :"
+      "text": "L'Espagne a quatre zones de vent bien distinctes : le détroit de Gibraltar, la côte atlantique à l'ouest du détroit, la côte méditerranéenne et les Canaries. Quand l'une est à plat, une autre souffle en général. Regarde où il y a du vent en ce moment :"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "La baie au pied de la grande dune, à neuf kilomètres de Tarifa. Elle marche avec les deux vents et, les jours de petit Poniente, c'est souvent la seule plage où il y a assez de puissance. En contrepartie, c'est bondé en haute saison."
+    },
+    { "type": "heading", "text": "À l'ouest de Tarifa : la Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Après Punta Paloma, la côte part vers le nord-ouest, en direction de Cadix, de Huelva et de la frontière portugaise. Tu sors ici de l'entonnoir du détroit : le vent est en général plus faible et les plages plus vides. Le vent à viser est le **Poniente**. Sur la plupart de ces plages, le **Levante** souffle de la terre : laisse-le aux riders expérimentés."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "La première baie à l'ouest de Valdevaqueros, avec une grande dune et les ruines d'une ville romaine. Par Levante, il y a moins de vent qu'à Tarifa, mais les vagues sont plus grosses. Par Poniente, décolle loin de la dune, car il y a une zone de dévent juste à côté."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Cinq kilomètres de sable à une demi-heure de route de Tarifa. Le Levante y est en général plus faible d'un ou deux Beaufort, ce qui aide quand ça souffle trop fort à Tarifa, mais il est side-offshore et réservé aux riders expérimentés. Par Poniente, les débutants peuvent aussi naviguer ici."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "L'après-midi, un Poniente léger et régulier se lève, et l'embouchure du Río Salado offre une eau plate et peu profonde pour apprendre. Pendant la saison de baignade, le kite n'est autorisé que sur la plage à gauche de la rivière, pas dans l'embouchure elle-même."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "La principale plage de kite de la baie de Cadix, avec peu de fond et un thermique d'ouest pendant les mois chauds. La zone près de la digue est ouverte toute l'année, mais la partie Los Toruños est fermée pendant la nidification des oiseaux, entre avril et août. Par Levante, reste à terre : il est offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Deux spots en un : de l'eau plate dans la ría derrière la ville et des vagues côté océan. Environ 80 % du vent vient de l'ouest et le Levante ne marche pratiquement jamais. Attention au courant de marée et aux navires qui vont à Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Les autres spots de cette côte, en s'éloignant de Tarifa :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate) : une eau plus plate que sur les plages voisines, pratique quand les vagues y sont trop grosses.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) et [El Palmar](/spot/el-palmar-vejer-de-la-frontera) : des vagues pour riders confirmés.",
+        "[Rota](/spot/rota) : l'adresse pour le Levante dans la baie de Cadix. Sous le vent, il y a des rochers et des bancs d'huîtres coupantes.",
+        "[Chipiona](/spot/chipiona) et [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda) : vent du nord, de préférence de septembre à mai. En été, il peut y avoir une interdiction ou des restrictions : renseigne-toi d'abord sur place.",
+        "[Matalascañas](/spot/matalascanas) et [Isla Cristina](/spot/isla-cristina) : de longues plages pour le Poniente dans la province de Huelva. Le parc national de Doñana commence juste à l'est de Matalascañas, sous le vent par Poniente, et il est interdit d'y débarquer."
+      ]
     },
     { "type": "heading", "text": "Îles Canaries" },
     {

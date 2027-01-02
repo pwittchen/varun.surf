@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "La Spagna ha tre zone di vento diverse: lo Stretto di Gibilterra, la costa mediterranea e le Canarie. Quando una è ferma, di solito un'altra lavora. Guarda dove c'è vento adesso:"
+      "text": "La Spagna ha quattro zone di vento diverse: lo Stretto di Gibilterra, la costa atlantica a ovest dello Stretto, la costa mediterranea e le Canarie. Quando una è ferma, di solito un'altra lavora. Guarda dove c'è vento adesso:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "La baia sotto la grande duna, a nove chilometri da Tarifa. Funziona con entrambi i venti e, nelle giornate di Poniente debole, è spesso l'unica spiaggia con abbastanza potenza. Il prezzo da pagare è la folla in alta stagione."
+    },
+    { "type": "heading", "text": "A ovest di Tarifa: la Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Dopo Punta Paloma la costa piega verso nord-ovest, in direzione di Cadice, Huelva e del confine con il Portogallo. Qui esci dall'imbuto dello Stretto, quindi il vento di solito è più debole e le spiagge sono più vuote. Il vento su cui puntare è il **Poniente**. Su gran parte di queste spiagge il **Levante** soffia da terra: lascialo ai rider esperti."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "La prima baia a ovest di Valdevaqueros, con una grande duna e le rovine di una città romana. Con il Levante c'è meno vento che a Tarifa, ma le onde sono più grandi. Con il Poniente parti lontano dalla duna, perché proprio lì accanto c'è una zona d'ombra di vento."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Cinque chilometri di sabbia a mezz'ora d'auto da Tarifa. Qui il Levante è di solito più debole di uno o due Beaufort, il che aiuta quando a Tarifa soffia troppo forte, ma è side-offshore e va bene solo per i rider esperti. Con il Poniente possono uscire anche i principianti."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Nel pomeriggio si alza un Poniente leggero e regolare, e alla foce del Río Salado c'è acqua piatta e bassa per imparare. Nella stagione balneare il kite è permesso solo sulla spiaggia a sinistra del fiume, non nella foce stessa."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "La principale spiaggia da kite della baia di Cadice, con acqua bassa e termico da ovest nei mesi caldi. La zona vicino al molo è aperta tutto l'anno, mentre il tratto di Los Toruños è chiuso durante la nidificazione degli uccelli, tra aprile e agosto. Con il Levante resta a terra: è offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Due spot in uno: acqua piatta nella ría dietro la cittadina e onde sul lato dell'oceano. Circa l'80% del vento arriva da ovest e il Levante non funziona praticamente mai. Attenzione alla corrente di marea e alle navi dirette a Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Altri spot di questa costa, allontanandosi da Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): acqua più piatta che nelle spiagge vicine, utile quando lì le onde sono troppo grandi.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) e [El Palmar](/spot/el-palmar-vejer-de-la-frontera): onde per rider avanzati.",
+        "[Rota](/spot/rota): il posto per il Levante nella baia di Cadice. Sottovento ci sono rocce e banchi di ostriche taglienti.",
+        "[Chipiona](/spot/chipiona) e [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): vento da nord, meglio da settembre a maggio. In estate possono esserci divieti o limitazioni: chiedi prima sul posto.",
+        "[Matalascañas](/spot/matalascanas) e [Isla Cristina](/spot/isla-cristina): lunghe spiagge per il Poniente nella provincia di Huelva. Il Parco nazionale di Doñana inizia subito a est di Matalascañas, sottovento con il Poniente, ed è vietato sbarcarvi."
+      ]
     },
     { "type": "heading", "text": "Isole Canarie" },
     {

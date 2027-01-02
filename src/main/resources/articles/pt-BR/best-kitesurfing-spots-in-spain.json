@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "A Espanha tem três regiões de vento diferentes: o Estreito de Gibraltar, a costa do Mediterrâneo e as Canárias. Quando uma está parada, em outra geralmente está ventando. Veja onde tem vento agora:"
+      "text": "A Espanha tem quatro regiões de vento diferentes: o Estreito de Gibraltar, a costa atlântica a oeste do estreito, a costa do Mediterrâneo e as Canárias. Quando uma está parada, em outra geralmente está ventando. Veja onde tem vento agora:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "A baía embaixo da grande duna, a nove quilômetros de Tarifa. Funciona com os dois ventos e, nos dias de Poniente fraco, muitas vezes é a única praia com força suficiente. O preço é a lotação na alta temporada."
+    },
+    { "type": "heading", "text": "A oeste de Tarifa: a Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Depois de Punta Paloma, a costa vira para noroeste, em direção a Cádiz, Huelva e à fronteira com Portugal. Aqui você sai do funil do estreito, então o vento costuma ser mais fraco e as praias ficam mais vazias. O vento para planejar é o **Poniente**. Na maioria dessas praias o **Levante** sopra da terra, então deixe-o para velejadores experientes."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "A primeira baía a oeste de Valdevaqueros, com uma grande duna e as ruínas de uma cidade romana. Com Levante venta menos do que em Tarifa, mas as ondas são maiores. Com Poniente, decole longe da duna, porque bem ao lado dela há uma sombra de vento."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Cinco quilômetros de areia a meia hora de carro de Tarifa. Aqui o Levante costuma ser um ou dois Beaufort mais fraco, o que ajuda quando em Tarifa venta demais, mas ele é side-offshore e só serve para velejadores experientes. Com Poniente, iniciantes também podem velejar aqui."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "À tarde entra um Poniente leve e constante, e na foz do Río Salado há água lisa e rasa para aprender. Na temporada de banho o kite só é permitido na praia à esquerda do rio, não na própria foz."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "A principal praia de kite da baía de Cádiz, com água rasa e vento térmico de oeste nos meses quentes. A área ao lado do quebra-mar fica aberta o ano todo, mas a parte de Los Toruños fecha na época de reprodução das aves, entre abril e agosto. Com Levante, fique em terra: ele é offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Dois spots em um: água lisa na ria atrás da cidade e ondas do lado do oceano. Cerca de 80% do vento vem do oeste e o Levante praticamente nunca funciona. Cuidado com a corrente da maré e com os navios que vão para Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Outros spots dessa costa, cada vez mais longe de Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): água mais lisa do que nas praias vizinhas, boa opção quando as ondas lá estão grandes demais.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) e [El Palmar](/spot/el-palmar-vejer-de-la-frontera): ondas para velejadores avançados.",
+        "[Rota](/spot/rota): o lugar para o Levante na baía de Cádiz. A sotavento há pedras e bancos de ostras afiadas.",
+        "[Chipiona](/spot/chipiona) e [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): vento norte, melhor de setembro a maio. No verão pode haver proibição ou restrições, então pergunte antes no local.",
+        "[Matalascañas](/spot/matalascanas) e [Isla Cristina](/spot/isla-cristina): praias longas para o Poniente na província de Huelva. O Parque Nacional de Doñana começa logo a leste de Matalascañas, a sotavento com Poniente, e é proibido desembarcar lá."
+      ]
     },
     { "type": "heading", "text": "Ilhas Canárias" },
     {

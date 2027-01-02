@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Spania har tre ulike vindområder: Gibraltarstredet, middelhavskysten og Kanariøyene. Når det er stille ett sted, blåser det som regel et av de andre. Se hvor det er vind nå:"
+      "text": "Spania har fire ulike vindområder: Gibraltarstredet, Atlanterhavskysten vest for stredet, middelhavskysten og Kanariøyene. Når det er stille ett sted, blåser det som regel et av de andre. Se hvor det er vind nå:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Bukta under den store sanddynen, ni kilometer fra Tarifa. Den fungerer i begge vindene, og på dager med svak Poniente er dette ofte den eneste stranden med nok trykk. Prisen er folkemengden i høysesongen."
+    },
+    { "type": "heading", "text": "Vest for Tarifa: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Etter Punta Paloma svinger kysten mot nordvest, mot Cádiz, Huelva og grensen til Portugal. Her er du ute av trakten i stredet, så vinden er som regel svakere og strendene tommere. Planlegg etter **Poniente**. På de fleste av disse strendene blåser **Levante** fra land, så overlat den til erfarne kitere."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Den første bukta vest for Valdevaqueros, med en stor sanddyne og ruinene av en romersk by. I Levante blåser det mindre enn i Tarifa, men bølgene er større. I Poniente bør du starte et stykke unna sanddynen, for rett ved siden av den er det vindskygge."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Fem kilometer med sand, en halvtimes kjøring fra Tarifa. Levante er som regel en eller to Beaufort svakere her, og det hjelper når det blåser for hardt i Tarifa. Men den er skrått fralands og bare for erfarne. I Poniente kan også nybegynnere kjøre her."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Om ettermiddagen kommer en lett, jevn Poniente, og ved munningen av Río Salado er vannet flatt og grunt nok til å lære i. I badesesongen er kiting bare tillatt ved stranden til venstre for elva, ikke i selve munningen."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Den viktigste kitestranden i Cádizbukta, med grunt vann og termisk vestavind i de varme månedene. Sonen ved moloen er åpen hele året, men delen ved Los Toruños er stengt i fuglenes hekketid, mellom april og august. Bli på land i Levante: den er fralands."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "To spoter i én: flatt vann i tidevannsbukta bak byen og bølger på havsiden. Rundt 80 % av vinden kommer fra vest, og Levante fungerer nesten aldri. Pass på tidevannsstrømmen og skipene til Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Andre spoter langs kysten, stadig lenger fra Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): flatere vann enn på nabostrendene, fint når bølgene der er for store.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) og [El Palmar](/spot/el-palmar-vejer-de-la-frontera): bølger for viderekomne.",
+        "[Rota](/spot/rota): stedet for Levante i Cádizbukta. Nedvinds ligger det steiner og skarpe østersbanker.",
+        "[Chipiona](/spot/chipiona) og [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): nordavind, best fra september til mai. Om sommeren kan det være forbud eller begrensninger, så spør på stedet først.",
+        "[Matalascañas](/spot/matalascanas) og [Isla Cristina](/spot/isla-cristina): lange strender for Poniente i Huelva-provinsen. Rett øst for Matalascañas begynner nasjonalparken Doñana, nedvinds i Poniente, og det er forbudt å gå i land der."
+      ]
     },
     { "type": "heading", "text": "Kanariøyene" },
     {

@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Spain has three different wind regions: the Strait of Gibraltar, the Mediterranean coast and the Canaries. When one is calm, another is usually blowing. See which one has wind now:"
+      "text": "Spain has four different wind regions: the Strait of Gibraltar, the Atlantic coast west of it, the Mediterranean coast and the Canaries. When one is calm, another is usually blowing. See which one has wind now:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "The bay under the big dune, nine kilometres from Tarifa. It works in both winds, and on weak Poniente days it is often the only beach with enough power. The price is the crowd in high season."
+    },
+    { "type": "heading", "text": "West of Tarifa: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Past Punta Paloma the coast turns north-west, towards Cádiz, Huelva and the Portuguese border. Here you leave the funnel of the Strait, so the wind is usually weaker and the beaches are emptier. The wind to plan for is the **Poniente**. On most of these beaches the **Levante** blows off the land, so leave it to experienced riders."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "The first bay west of Valdevaqueros, with a big dune and the ruins of a Roman town. In a Levante there is less wind than in Tarifa, but the waves are bigger. In a Poniente launch away from the dune, because there is a wind shadow next to it."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Five kilometres of sand, half an hour's drive from Tarifa. The Levante is usually one or two Beaufort weaker here, which helps when Tarifa is too strong, but it blows side-offshore and is only for experienced riders. In a Poniente beginners can ride here too."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "A light, steady Poniente picks up in the afternoon, and the mouth of the Río Salado has flat, shallow water to learn on. In the summer bathing season kites are allowed only on the beach to the left of the river, not in the river mouth itself."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "The main kite beach of the Bay of Cádiz, with shallow water and a westerly thermal in the warm months. The zone by the breakwater is open all year, but the Los Toruños part is closed in the nesting season, between April and August, to protect the birds. Stay on the beach in a Levante: it blows offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Two spots in one: flat water in the tidal inlet behind the town and waves on the ocean side. About 80% of the wind comes from the west, and the Levante practically never works. Watch out for the tidal current and the ships heading for Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Other spots on this coast, going away from Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): flatter water than at the neighbouring beaches, good when the waves there are too big.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) and [El Palmar](/spot/el-palmar-vejer-de-la-frontera): waves for advanced riders.",
+        "[Rota](/spot/rota): the place for a Levante in the Bay of Cádiz. Downwind there are rocks and sharp oyster beds.",
+        "[Chipiona](/spot/chipiona) and [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): northerly wind, best from September to May. In summer there may be a ban or restrictions, so ask locally first.",
+        "[Matalascañas](/spot/matalascanas) and [Isla Cristina](/spot/isla-cristina): long beaches for a Poniente in the province of Huelva. The Doñana National Park begins just east of Matalascañas, downwind in a Poniente, and landing there is banned."
+      ]
     },
     { "type": "heading", "text": "Canary Islands" },
     {

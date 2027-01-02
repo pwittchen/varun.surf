@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Ispanijoje yra trys skirtingi vėjo regionai: Gibraltaro sąsiauris, Viduržemio jūros pakrantė ir Kanarai. Kai viename ramu, kitame dažniausiai pučia. Pažiūrėk, kur vėjo yra dabar:"
+      "text": "Ispanijoje yra keturi skirtingi vėjo regionai: Gibraltaro sąsiauris, Atlanto pakrantė į vakarus nuo jo, Viduržemio jūros pakrantė ir Kanarai. Kai viename ramu, kitame dažniausiai pučia. Pažiūrėk, kur vėjo yra dabar:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Įlanka po didžiąja kopa, devyni kilometrai nuo Tarifos. Tinka abu vėjai, o kai Poniente silpnas, dažnai tai vienintelis paplūdimys, kur vėjo pakanka. Už tai sezono įkarštyje sumoki žmonių spūstimi."
+    },
+    { "type": "heading", "text": "Į vakarus nuo Tarifos: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Už Punta Paloma pakrantė suka į šiaurės vakarus, Kadiso, Uelvos ir Portugalijos sienos link. Čia sąsiaurio piltuvas baigiasi, todėl vėjas dažniausiai silpnesnis, o paplūdimiai tuštesni. Planuok pagal **Poniente**. **Levante** daugumoje šių paplūdimių pučia nuo kranto, todėl palik jį patyrusiems."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Pirmoji įlanka į vakarus nuo Valdevaqueros, su didele kopa ir romėnų miesto griuvėsiais. Pučiant Levante vėjas čia silpnesnis nei Tarifoje, bet bangos didesnės. Pučiant Poniente startuok atokiau nuo kopos, nes prie pat jos yra vėjo šešėlis."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Penki kilometrai smėlio, pusvalandis kelio automobiliu nuo Tarifos. Levante čia dažniausiai vienu ar dviem Boforto balais silpnesnis, ir tai gelbsti, kai Tarifoje pučia per stipriai. Tačiau jis pučia įstrižai nuo kranto ir tinka tik patyrusiems. Pučiant Poniente čia gali plaukioti ir pradedantieji."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Po pietų pakyla lengvas, pastovus Poniente, o Río Salado žiotyse vanduo lygus ir seklus, tinkamas mokytis. Vasaros maudymosi sezonu kaituoti leidžiama tik prie paplūdimio į kairę nuo upės, bet ne pačiose žiotyse."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Pagrindinis Kadiso įlankos kaitavimo paplūdimys su sekliu vandeniu ir vakarų termika šiltaisiais mėnesiais. Zona prie molo veikia ištisus metus, o Los Toruños dalis uždaroma paukščių perėjimo metu, tarp balandžio ir rugpjūčio. Pučiant Levante lik krante: jis pučia nuo kranto."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Du spotai viename: lygus vanduo potvynių įlankoje už miesto ir bangos vandenyno pusėje. Apie 80 % vėjo ateina iš vakarų, o Levante čia praktiškai niekada netinka. Saugokis potvynių srovės ir į Uelvą plaukiančių laivų."
+    },
+    {
+      "type": "text",
+      "text": "Kiti šios pakrantės spotai, vis toliau nuo Tarifos:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): lygesnis vanduo nei gretimuose paplūdimiuose, gera išeitis, kai ten bangos per didelės.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) ir [El Palmar](/spot/el-palmar-vejer-de-la-frontera): bangos pažengusiems.",
+        "[Rota](/spot/rota): vieta Levante vėjui Kadiso įlankoje. Pavėjui yra uolų ir aštrių austrių sankaupų.",
+        "[Chipiona](/spot/chipiona) ir [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): šiaurės vėjas, geriausia nuo rugsėjo iki gegužės. Vasarą gali galioti draudimas ar apribojimai, tad pirmiausia pasiklausk vietoje.",
+        "[Matalascañas](/spot/matalascanas) ir [Isla Cristina](/spot/isla-cristina): ilgi paplūdimiai Poniente vėjui Uelvos provincijoje. Iškart į rytus nuo Matalascañas prasideda Doñanos nacionalinis parkas, pučiant Poniente jis yra pavėjui, o išlipti ten draudžiama."
+      ]
     },
     { "type": "heading", "text": "Kanarų salos" },
     {

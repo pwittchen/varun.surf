@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Spanien hat drei verschiedene Windregionen: die Straße von Gibraltar, die Mittelmeerküste und die Kanaren. Ist in der einen Flaute, bläst es meist in einer anderen. Hier siehst du, wo gerade Wind ist:"
+      "text": "Spanien hat vier verschiedene Windregionen: die Straße von Gibraltar, die Atlantikküste westlich davon, die Mittelmeerküste und die Kanaren. Ist in der einen Flaute, bläst es meist in einer anderen. Hier siehst du, wo gerade Wind ist:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Die Bucht unter der großen Düne, neun Kilometer von Tarifa. Sie funktioniert bei beiden Winden, und an schwachen Poniente-Tagen ist sie oft der einzige Strand mit genug Druck. Der Preis dafür ist das Gedränge in der Hochsaison."
+    },
+    { "type": "heading", "text": "Westlich von Tarifa: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Hinter Punta Paloma biegt die Küste nach Nordwesten ab, Richtung Cádiz, Huelva und portugiesische Grenze. Hier bist du aus der Düse der Meerenge heraus: Der Wind ist meist schwächer und die Strände sind leerer. Plane mit dem **Poniente**. Der **Levante** weht an den meisten dieser Strände ablandig, überlass ihn also erfahrenen Kitern."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Die erste Bucht westlich von Valdevaqueros, mit einer großen Düne und den Ruinen einer römischen Stadt. Bei Levante weht es schwächer als in Tarifa, dafür sind die Wellen größer. Bei Poniente starte mit Abstand zur Düne, denn direkt daneben liegt ein Windschatten."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Fünf Kilometer Sand, eine halbe Autostunde von Tarifa. Der Levante ist hier meist ein bis zwei Beaufort schwächer, was hilft, wenn es in Tarifa zu stark weht. Er kommt aber schräg ablandig und ist nur etwas für Erfahrene. Bei Poniente können hier auch Anfänger fahren."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Nachmittags setzt ein leichter, gleichmäßiger Poniente ein, und an der Mündung des Río Salado gibt es flaches, glattes Wasser zum Lernen. In der sommerlichen Badesaison ist Kiten nur am Strand links vom Fluss erlaubt, nicht in der Mündung selbst."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Der wichtigste Kitestrand der Bucht von Cádiz, mit flachem Wasser und westlicher Thermik in den warmen Monaten. Die Zone an der Mole ist das ganze Jahr offen, der Abschnitt Los Toruños dagegen in der Brutzeit der Vögel, zwischen April und August, gesperrt. Bei Levante bleib an Land: Er weht ablandig."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Zwei Spots in einem: Flachwasser im Gezeitenarm hinter dem Ort und Wellen auf der Ozeanseite. Rund 80 % des Windes kommen aus Westen, Levante funktioniert hier praktisch nie. Achte auf die Gezeitenströmung und die Schiffe nach Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Weitere Spots an dieser Küste, immer weiter weg von Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): glatteres Wasser als an den Nachbarstränden, gut, wenn dort die Wellen zu groß sind.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) und [El Palmar](/spot/el-palmar-vejer-de-la-frontera): Wellen für Fortgeschrittene.",
+        "[Rota](/spot/rota): die Adresse für Levante in der Bucht von Cádiz. In Lee liegen Felsen und scharfe Austernbänke.",
+        "[Chipiona](/spot/chipiona) und [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): Nordwind, am besten von September bis Mai. Im Sommer kann Kiten verboten oder eingeschränkt sein, frag also vorher vor Ort nach.",
+        "[Matalascañas](/spot/matalascanas) und [Isla Cristina](/spot/isla-cristina): lange Strände für Poniente in der Provinz Huelva. Direkt östlich von Matalascañas beginnt der Nationalpark Doñana, bei Poniente in Lee, und Anlanden ist dort verboten."
+      ]
     },
     { "type": "heading", "text": "Kanarische Inseln" },
     {

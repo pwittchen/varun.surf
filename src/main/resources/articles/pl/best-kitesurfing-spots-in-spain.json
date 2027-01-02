@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Hiszpania ma trzy różne regiony wiatrowe: Cieśninę Gibraltarską, wybrzeże Morza Śródziemnego i Kanary. Gdy w jednym jest cisza, w innym zwykle wieje. Sprawdź, gdzie wieje teraz:"
+      "text": "Hiszpania ma cztery różne regiony wiatrowe: Cieśninę Gibraltarską, wybrzeże Atlantyku na zachód od niej, wybrzeże Morza Śródziemnego i Kanary. Gdy w jednym jest cisza, w innym zwykle wieje. Sprawdź, gdzie wieje teraz:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "Zatoka pod wielką wydmą, dziewięć kilometrów od Tarify. Działa na oba wiatry, a przy słabym Poniente to często jedyna plaża, na której wieje wystarczająco. W szczycie sezonu płacisz za to tłokiem."
+    },
+    { "type": "heading", "text": "Na zachód od Tarify: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Za Punta Paloma wybrzeże skręca na północny zachód, w stronę Kadyksu, Huelvy i granicy z Portugalią. Cieśnina już tu tak nie przyspiesza wiatru, więc zwykle wieje słabiej, a na plażach jest luźniej. Nastaw się na **Poniente**. **Levante** na większości tych plaż wieje od lądu, więc zostaw je doświadczonym."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "Pierwsza zatoka na zachód od Valdevaqueros, z wielką wydmą i ruinami rzymskiego miasta. Przy Levante wieje tu słabiej niż w Tarifie, ale fale są większe. Przy Poniente startuj z dala od wydmy, bo tuż obok niej jest cień wiatrowy."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Pięć kilometrów piasku, pół godziny jazdy od Tarify. Levante jest tu zwykle o jeden lub dwa stopnie Beauforta słabsze, co ratuje dzień, gdy w Tarifie wieje za mocno. Wieje jednak skośnie od brzegu, więc jest tylko dla doświadczonych. Przy Poniente popływają tu też początkujący."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Po południu rusza lekkie, równe Poniente, a przy ujściu Río Salado jest płaska i płytka woda do nauki. Latem, w sezonie kąpielowym, na kajcie wolno pływać tylko przy plaży na lewo od rzeki, a nie w samym ujściu."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Główna plaża kitesurfingowa Zatoki Kadyksu, z płytką wodą i zachodnią termiką w ciepłych miesiącach. Strefa przy falochronie działa cały rok, ale część Los Toruños jest zamykana w okresie lęgowym ptaków, między kwietniem a sierpniem. Przy Levante nie wchodź na wodę, bo wieje od brzegu."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Dwa spoty w jednym: płaska woda w zatoce pływowej za miastem i fale od strony oceanu. Około 80% wiatru przychodzi z zachodu, a Levante praktycznie nigdy tu nie działa. Uważaj na prąd pływowy i statki płynące do Huelvy."
+    },
+    {
+      "type": "text",
+      "text": "Inne spoty na tym wybrzeżu, coraz dalej od Tarify:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): woda bardziej płaska niż na sąsiednich plażach, dobra opcja, gdy fale są tam za duże.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) i [El Palmar](/spot/el-palmar-vejer-de-la-frontera): fale dla zaawansowanych.",
+        "[Rota](/spot/rota): miejsce na Levante w Zatoce Kadyksu. Po zawietrznej są skały i ostre ławice ostryg.",
+        "[Chipiona](/spot/chipiona) i [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): wiatr z północy, najlepiej od września do maja. Latem może obowiązywać zakaz albo ograniczenia, więc najpierw zapytaj na miejscu.",
+        "[Matalascañas](/spot/matalascanas) i [Isla Cristina](/spot/isla-cristina): długie plaże na Poniente w prowincji Huelva. Tuż na wschód od Matalascañas zaczyna się Park Narodowy Doñana. Przy Poniente znosi w jego stronę, a lądować tam nie wolno."
+      ]
     },
     { "type": "heading", "text": "Wyspy Kanaryjskie" },
     {

@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "Spanje heeft drie verschillende windgebieden: de Straat van Gibraltar, de Middellandse Zeekust en de Canarische Eilanden. Is het in het ene gebied windstil, dan waait het meestal wel in een ander. Kijk waar nu wind staat:"
+      "text": "Spanje heeft vier verschillende windgebieden: de Straat van Gibraltar, de Atlantische kust ten westen daarvan, de Middellandse Zeekust en de Canarische Eilanden. Is het in het ene gebied windstil, dan waait het meestal wel in een ander. Kijk waar nu wind staat:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "De baai onder de grote duin, negen kilometer van Tarifa. Werkt met beide winden, en op dagen met een zwakke Poniente is het vaak het enige strand met genoeg power. De prijs die je betaalt is de drukte in het hoogseizoen."
+    },
+    { "type": "heading", "text": "Ten westen van Tarifa: Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Voorbij Punta Paloma buigt de kust af naar het noordwesten, richting Cádiz, Huelva en de Portugese grens. Hier ben je uit de trechter van de Straat, dus het waait meestal minder hard en de stranden zijn leger. Reken op de **Poniente**. Op de meeste van deze stranden waait de **Levante** van het land af, dus laat die over aan ervaren kiters."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "De eerste baai ten westen van Valdevaqueros, met een grote duin en de ruïnes van een Romeinse stad. Bij Levante waait het minder hard dan in Tarifa, maar de golven zijn hoger. Start bij Poniente uit de buurt van de duin, want vlak ernaast ligt een windschaduw."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Vijf kilometer zand, een halfuur rijden van Tarifa. De Levante is hier meestal één of twee Beaufort zwakker, wat helpt als het in Tarifa te hard waait, maar hij staat schuin aflandig en is alleen voor ervaren kiters. Bij Poniente kunnen ook beginners hier varen."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "'s Middags steekt een lichte, constante Poniente op, en bij de monding van de Río Salado is het water vlak en ondiep genoeg om te leren. In het zomerse badseizoen mag je alleen kiten bij het strand links van de rivier, niet in de monding zelf."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "Het belangrijkste kitestrand van de Baai van Cádiz, met ondiep water en westelijke thermiek in de warme maanden. De zone bij de golfbreker is het hele jaar open, maar het deel bij Los Toruños is dicht in het broedseizoen van de vogels, tussen april en augustus. Blijf bij Levante aan land: die is aflandig."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Twee spots in één: vlak water in de getijdengeul achter het stadje en golven aan de oceaankant. Zo'n 80% van de wind komt uit het westen en de Levante werkt hier vrijwel nooit. Pas op voor de getijdenstroom en de schepen naar Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Andere spots aan deze kust, steeds verder van Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): vlakker water dan op de stranden ernaast, handig als de golven daar te hoog zijn.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) en [El Palmar](/spot/el-palmar-vejer-de-la-frontera): golven voor gevorderden.",
+        "[Rota](/spot/rota): de plek voor Levante in de Baai van Cádiz. Benedenwinds liggen rotsen en scherpe oesterbanken.",
+        "[Chipiona](/spot/chipiona) en [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): noordenwind, het best van september tot en met mei. In de zomer kan er een verbod of beperking gelden, dus vraag het eerst ter plaatse na.",
+        "[Matalascañas](/spot/matalascanas) en [Isla Cristina](/spot/isla-cristina): lange stranden voor Poniente in de provincie Huelva. Direct ten oosten van Matalascañas begint het nationaal park Doñana, benedenwinds bij Poniente, en aan land gaan is er verboden."
+      ]
     },
     { "type": "heading", "text": "Canarische Eilanden" },
     {

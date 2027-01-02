@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "text": "España tiene tres zonas de viento distintas: el estrecho de Gibraltar, la costa mediterránea y Canarias. Cuando una está en calma, en otra suele soplar. Mira dónde hay viento ahora:"
+      "text": "España tiene cuatro zonas de viento distintas: el estrecho de Gibraltar, la costa atlántica al oeste del Estrecho, la costa mediterránea y Canarias. Cuando una está en calma, en otra suele soplar. Mira dónde hay viento ahora:"
     },
     { "type": "spots-wind" },
     { "type": "spots-map" },
@@ -27,6 +27,50 @@
       "type": "spot",
       "spot": "tarifa-valdevaqueros",
       "text": "La ensenada bajo la gran duna, a nueve kilómetros de Tarifa. Funciona con los dos vientos y, en días de Poniente flojo, suele ser la única playa con fuerza suficiente. El precio es la gente en temporada alta."
+    },
+    { "type": "heading", "text": "Al oeste de Tarifa: la Costa de la Luz" },
+    {
+      "type": "text",
+      "text": "Pasada Punta Paloma, la costa gira al noroeste, hacia Cádiz, Huelva y la frontera con Portugal. Aquí sales del embudo del Estrecho, así que el viento suele ser más flojo y las playas están más vacías. El viento que buscas es el **Poniente**. En la mayoría de estas playas el **Levante** sopla de tierra, así que déjalo para riders con experiencia."
+    },
+    {
+      "type": "spot",
+      "spot": "bolonia",
+      "text": "La primera ensenada al oeste de Valdevaqueros, con una gran duna y las ruinas de una ciudad romana. Con Levante sopla menos que en Tarifa, pero las olas son más grandes. Con Poniente sal lejos de la duna, porque justo al lado hay una sombra de viento."
+    },
+    {
+      "type": "spot",
+      "spot": "zahara-de-los-atunes",
+      "text": "Cinco kilómetros de arena a media hora en coche de Tarifa. El Levante suele ser aquí uno o dos Beaufort más flojo, lo que ayuda cuando en Tarifa sopla demasiado, pero entra side-offshore y es solo para riders con experiencia. Con Poniente también pueden navegar los principiantes."
+    },
+    {
+      "type": "spot",
+      "spot": "conil-de-la-frontera",
+      "text": "Por la tarde entra un Poniente suave y constante, y en la desembocadura del río Salado hay agua plana y poco profunda para aprender. En la temporada de baño solo se puede hacer kite en la playa a la izquierda del río, no en la propia desembocadura."
+    },
+    {
+      "type": "spot",
+      "spot": "valdelagrana-el-puerto-de-santa-maria",
+      "text": "La principal playa de kite de la bahía de Cádiz, con poca profundidad y térmico del oeste en los meses cálidos. La zona junto al espigón está abierta todo el año, pero la parte de Los Toruños se cierra en la época de cría de las aves, entre abril y agosto. Con Levante quédate en tierra: sopla offshore."
+    },
+    {
+      "type": "spot",
+      "spot": "punta-umbria",
+      "text": "Dos spots en uno: agua plana en la ría, detrás del pueblo, y olas en el lado del océano. Cerca del 80 % del viento viene del oeste y el Levante casi nunca funciona. Cuidado con la corriente de la marea y con los barcos que van a Huelva."
+    },
+    {
+      "type": "text",
+      "text": "Otros spots de esta costa, cada vez más lejos de Tarifa:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "[Barbate](/spot/barbate): agua más plana que en las playas vecinas, una buena opción cuando allí las olas son demasiado grandes.",
+        "[Los Caños de Meca](/spot/los-canos-de-meca) y [El Palmar](/spot/el-palmar-vejer-de-la-frontera): olas para riders avanzados.",
+        "[Rota](/spot/rota): el sitio para el Levante en la bahía de Cádiz. A sotavento hay rocas y ostiones afilados.",
+        "[Chipiona](/spot/chipiona) y [Sanlúcar de Barrameda](/spot/sanlucar-de-barrameda): viento del norte, mejor de septiembre a mayo. En verano puede haber prohibiciones o restricciones, así que pregunta antes en la zona.",
+        "[Matalascañas](/spot/matalascanas) e [Isla Cristina](/spot/isla-cristina): playas largas para el Poniente en la provincia de Huelva. El Parque Nacional de Doñana empieza justo al este de Matalascañas, a sotavento con Poniente, y está prohibido desembarcar allí."
+      ]
     },
     { "type": "heading", "text": "Islas Canarias" },
     {
