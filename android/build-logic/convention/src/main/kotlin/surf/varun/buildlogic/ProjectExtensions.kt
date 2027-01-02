@@ -45,6 +45,9 @@ internal fun Project.configureAndroidCommon(extension: CommonExtension) {
         lint.warningsAsErrors = false
         lint.abortOnError = true
         lint.checkDependencies = false
+        // No lintVital in release builds: CI runs the full lintDebug before them, and lint
+        // running in parallel modules crashes at random ("BuiltinsVirtualFileProvider duplicated")
+        lint.checkReleaseBuilds = false
     }
     configureKotlin()
 }
