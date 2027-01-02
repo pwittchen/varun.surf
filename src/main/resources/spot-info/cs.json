@@ -245,9 +245,9 @@
     "waterTemp": "10-22°C",
     "experience": "Mírně pokročilí až pokročilí",
     "launch": "Písek a tráva na jižním břehu, vedle spouštěcí rampy",
-    "hazards": "Mělčiny a písečné lavice, téměř žádné zázemí, nárazový vítr u stromů",
+    "hazards": "Mělčiny a písečné lavice, téměř žádné zázemí, silné poryvy, vítr občas náhle padne",
     "season": "Duben-září",
-    "description": "Největší z jezer Pogoria v Dąbrowě Górniczé, nádrž Kuźnica Warężyńska, dlouhá asi 5 km od severu k jihu. Břehy jsou většinou otevřené a nezastavěné, proto je lepší volbou při větru NW, zatímco Pogoria III na jihu funguje lépe při čistém N."
+    "description": "Největší z jezer Pogoria v Dąbrowě Górniczé, nádrž Kuźnica Warężyńska, dlouhá asi 5 km od severu k jihu. Břehy jsou většinou otevřené a nezastavěné, proto je lepší volbou při větru NW, zatímco Pogoria III na jihu funguje lépe při čistém N. Počítej se silnými poryvy a s tím, že vítr občas náhle padne."
   },
   "68544": {
     "type": "Jezero",

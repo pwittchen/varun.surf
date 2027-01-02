@@ -250,10 +250,10 @@
     "waterTemp": "10-22°C",
     "experience": "Od średniozaawansowanego do zaawansowanego",
     "launch": "Piach i trawa na południowym brzegu, obok slipu",
-    "hazards": "Płycizny i łachy piachu, prawie brak infrastruktury, porywisty wiatr przy drzewach",
+    "hazards": "Płycizny i łachy piachu, prawie brak infrastruktury, mocne szkwały, wiatr czasami nagle siada",
     "season": "Kwiecień-Wrzesień",
-    "description": "Największe z jezior Pogoria w Dąbrowie Górniczej, czyli zbiornik Kuźnica Warężyńska, długi na jakieś 5 km z północy na południe. Brzegi są w większości otwarte i niezabudowane, więc przy wietrze NW to lepszy wybór niż leżąca na południe Pogoria III, która z kolei wygrywa przy czystym N.",
-    "llmComment": "Jedno z dwóch jezior Pogoria opisanych w serwisie, to północne i większe, czyli zalana kopalnia piasku znana jako Kuźnica Warężyńska. Długa oś N-S daje spory rozbieg przy NW i N i dlatego przy tych kierunkach bije Pogorię III. Otwarte brzegi sprawiają, że wiatr jest tu równiejszy niż na Pogorii III, ale przy starcie nie ma żadnej infrastruktury, a część zbiornika jest płytka i ma łachy piachu."
+    "description": "Największe z jezior Pogoria w Dąbrowie Górniczej, czyli zbiornik Kuźnica Warężyńska, długi na jakieś 5 km z północy na południe. Brzegi są w większości otwarte i niezabudowane, więc przy wietrze NW to lepszy wybór niż leżąca na południe Pogoria III, która z kolei wygrywa przy czystym N. Trzeba liczyć się z mocnymi szkwałami i z tym, że wiatr czasami nagle siada.",
+    "llmComment": "Jedno z dwóch jezior Pogoria opisanych w serwisie, to północne i większe, czyli zalana kopalnia piasku znana jako Kuźnica Warężyńska. Długa oś N-S daje spory rozbieg przy NW i N i dlatego przy tych kierunkach bije Pogorię III. Mimo otwartych brzegów wiatr nie jest tu równy: zdarzają się mocne szkwały, a czasami wiatr nagle siada, więc nie opisuj go jako stabilnego i zwróć uwagę na różnicę między średnim wiatrem a porywami. Przy starcie nie ma żadnej infrastruktury, a część zbiornika jest płytka i ma łachy piachu."
   },
   "68544": {
     "type": "Jezioro",

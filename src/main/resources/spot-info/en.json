@@ -250,10 +250,10 @@
     "waterTemp": "10-22°C",
     "experience": "Intermediate to Advanced",
     "launch": "Sand and grass on the southern shore, next to the slipway",
-    "hazards": "Shallows and sandbanks, almost no infrastructure, gusty wind near the trees",
+    "hazards": "Shallows and sandbanks, almost no infrastructure, strong squalls, wind that sometimes suddenly drops",
     "season": "April-September",
-    "description": "The largest of the Pogoria lakes in Dąbrowa Górnicza, the Kuźnica Warężyńska reservoir, about 5 km long from north to south. The shores are mostly open and undeveloped, which makes it the better choice in a NW wind, while Pogoria III to the south works better in a clean N.",
-    "llmComment": "One of the two Pogoria lakes covered here, the northern and larger one, a flooded sand mine known as Kuźnica Warężyńska. Its long N-S axis gives a long fetch in NW and N, which is why it beats Pogoria III in those directions. Wide open shores mean the wind is steadier here than on Pogoria III, but there is no infrastructure at the launch and parts of the reservoir are shallow with sandbanks."
+    "description": "The largest of the Pogoria lakes in Dąbrowa Górnicza, the Kuźnica Warężyńska reservoir, about 5 km long from north to south. The shores are mostly open and undeveloped, which makes it the better choice in a NW wind, while Pogoria III to the south works better in a clean N. Expect strong squalls, and wind that sometimes suddenly drops.",
+    "llmComment": "One of the two Pogoria lakes covered here, the northern and larger one, a flooded sand mine known as Kuźnica Warężyńska. Its long N-S axis gives a long fetch in NW and N, which is why it beats Pogoria III in those directions. Despite the open shores the wind is not steady here: there are strong squalls and it sometimes suddenly drops, so do not describe it as stable and point out the gap between the average wind and the gusts. There is no infrastructure at the launch and parts of the reservoir are shallow with sandbanks."
   },
   "68544": {
     "type": "Lake",
