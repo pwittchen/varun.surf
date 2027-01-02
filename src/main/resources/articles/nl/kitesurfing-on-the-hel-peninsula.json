@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfen op het schiereiland Hel: spots, wind en hoe je er komt",
+  "description": "Kitesurfen op het schiereiland Hel in Polen: Chałupy, Kuźnica, Jastarnia, Jurata en Hel. Windrichtingen voor de baai en de zee, een kaart, 3D-beeld en regels.",
+  "imageAlt": "Kites boven de Baai van Puck in Kuźnica op het schiereiland Hel, met vissersboten op het water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Op het schiereiland Hel in Polen kun je kitesurfen in **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** en **Hel**. Het meeste gebeurt aan de kant van de Baai van Puck: het water is daar ondiep en vlak, en westen- of zuidwestenwind werkt er het best. Aan de andere kant van de smalle strook land ligt de open Oostzee met haar golven."
+    },
+    {
+      "type": "text",
+      "text": "Beginners leren hier en experts trainen hier, vaak op dezelfde camping. Hieronder vind je zeven spots, van het begin van het schiereiland tot de punt, en waar je heen kunt als de wind niet goed staat voor de baai. Daar komt Mewia Rewa bij, een zandbank midden in de baai."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Baai of zee: zo lees je de wind" },
+    {
+      "type": "text",
+      "text": "Het schiereiland is lang en smal en loopt van noordwest naar zuidoost. Op veel plekken loop je in een paar minuten van de baai naar het zeestrand. Daarom duwt dezelfde wind je aan de ene kant naar de oever toe en aan de andere kant ervan af."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**West en zuidwest:** de klassieke wind voor de baai. Alle spots van Chałupy tot Jastarnia werken.",
+        "**Noordwest:** waait min of meer in de lengte van het schiereiland. Op de baai kan het vlagerig zijn, omdat er bomen en gebouwen in de weg staan, en op zee bouwt deze wind golven op.",
+        "**Noord en noordoost:** op de baai is deze wind aflandig, dus sla die over. Gevorderden gaan naar de zeekant, en voor vlak water kun je beter naar [Rewa](/spot/rewa) of [Rzucewo](/spot/rzucewo) rijden.",
+        "**Oost:** ga naar de andere kant van de baai, naar [Puck](/spot/puck) of [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Op zonnige dagen kan de wind dicht bij de kant anders zijn dan voorspeld. Check de livewind en kijk naar het water voordat je je kite uitlegt. Lees meer in onze gids over [hoe je een windvoorspelling leest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy en Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "De eerste spot als je uit Władysławowo komt. De camping ligt direct aan de baai, het water blijft tot ver uit de kant ondiep en er zijn scholen ter plaatse. Een goede plek voor een paar dagen waarin je de auto laat staan."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Nog een camping in Chałupy en het hart van de lokale kitescene. In de zomer is het levendig op de kant en krap op het water, dus vaar weg van de lesgroepen voordat je gaat springen. 's Ochtends en 's avonds is het rustiger."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Een vissersdorp op het smalste deel van het schiereiland, kleiner en rustiger dan Chałupy. Je launcht vanaf gras en een klein strandje, en de baai is ondiep. Let op visnetten en blijf er ruim vandaan."
+    },
+    { "type": "heading", "text": "Jastarnia en Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Een camping vlak voor Jastarnia, dicht bij zowel de baai als de zee. Er is een school met verhuur ter plaatse. Het strand aan de baaikant is klein, dus let voor het launchen op de bunker, de tenten en de zwemmers."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "De handigste uitvalsbasis als je niet wilt kamperen: er zijn winkels, restaurants en een station, en ook scholen en de ondiepe baai. Aan de andere kant van het stadje wacht een breed strand aan open zee."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Een rustige badplaats in het bos. Aan de baaikant is de launchplek klein en van beton, dus dit is een spot voor kiters die met zekerheid oplaten en landen. Staan er golven, ga dan naar het brede strand aan de zeekant."
+    },
+    { "type": "heading", "text": "Hel: diep water aan het eind van het schiereiland" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "De baai is hier diep, dus je kunt er niet staan zoals in Chałupy. Je moet goed hoogte kunnen lopen. Blijf weg van de haven, de veerroute en de gemarkeerde militaire zones, en blijf bij de punt uit de buurt van de plek waar de zeehonden rusten."
+    },
+    { "type": "heading", "text": "Mewia Rewa: een zandbank midden in de baai" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Een lange zandbank die van Kuźnica tot de landtong van Rewa door de baai loopt. Het water is vlak en op sommige plekken maar kniediep. Je launcht hier niet vanaf de kant: je gaat er met een boot heen, meestal met een school uit Rewa of Chałupy. Pas op voor de stroming in de geul Głębinka en bedenk dat de kant ver weg is."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Vergelijking" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Wanneer ga je en wat neem je mee" },
+    {
+      "type": "list",
+      "items": [
+        "**Mei en juni:** goede wind en minder mensen, maar het water is nog fris. Een 4/3 of 5/4 mm wetsuit.",
+        "**Juli en augustus:** het warmste water, de grootste drukte en lichtere wind. Neem een grote kite of een foil mee.",
+        "**September:** het water is nog warm, er is meer wind en de campings lopen leeg. Veel kitesurfers komen juist dan.",
+        "**Oktober:** harde wind en lege spots. Een dikker wetsuit en schoentjes helpen.",
+        "**Kites:** weeg je rond de 75 kg, dan heb je op de meeste dagen genoeg aan een 9 en een 12 m². Reken het uit in onze gids over [welke maat kite je nodig hebt](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Hoe je er komt en waar je slaapt" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** er loopt maar één weg naar het schiereiland en die staat in de zomer vast. Kom vroeg in de ochtend of buiten het weekend.",
+        "**Trein:** stopt in Chałupy, Kuźnica, Jastarnia, Jurata en Hel. In het seizoen is de trein vaak sneller dan de auto, en handig om van de ene spot naar de andere te gaan.",
+        "**Overnachten:** de campings in Chałupy en vlak voor Jastarnia liggen direct aan het water. Boek voor juli en augustus ruim van tevoren.",
+        "**Fiets:** er loopt een fietspad over het schiereiland, dus als je er eenmaal bent heb je geen auto nodig."
+      ]
+    },
+    { "type": "heading", "text": "Regels en veiligheid" },
+    {
+      "type": "text",
+      "text": "Het hele schiereiland ligt in het Kustlandschapspark en een deel van de Baai van Puck is beschermd. De regels kunnen per seizoen veranderen, dus zoek uit welke op jouw spot gelden voordat je het water op gaat."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Launch en land alleen waar het mag, uit de buurt van de zwemzones.",
+        "Vertrap het riet en de duinen niet en gebruik de gemarkeerde paden naar het strand.",
+        "Wees voorzichtig bij Mewia Rewa en respecteer de natuur: jaag de vogels niet op, houd afstand en volg de aanduidingen ter plaatse.",
+        "Blijf ruim uit de buurt van visnetten, vaarroutes en havens.",
+        "Spring niet dicht bij de kant in het ondiepe: kniediep water breekt je val niet.",
+        "Sla het nummer van de Poolse waterreddingsdienst op: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Veelgestelde vragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Waar kun je leren kitesurfen op het schiereiland Hel?",
+          "answer": "Aan de kant van de Baai van Puck, in [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) of [Jastarnia](/spot/jastarnia). Het water is er ondiep en vlak, en er zijn veel scholen. Het stadje Hel en de zeekant zijn niet geschikt voor je eerste lessen."
+        },
+        {
+          "question": "Welke wind is het best voor het schiereiland Hel?",
+          "answer": "Voor de baai west en zuidwest. Bij noorden- of noordoostenwind is de wind op de baai aflandig, en bij oostenwind kun je beter naar Puck of Rewa."
+        },
+        {
+          "question": "Chałupy of Jastarnia?",
+          "answer": "Chałupy als je op een camping aan het water wilt staan, tussen andere kitesurfers. Jastarnia als je liever een kamer hebt, met restaurants en winkels dichtbij. De omstandigheden aan de baaikant zijn vergelijkbaar."
+        },
+        {
+          "question": "Kun je aan de zeekant kitesurfen?",
+          "answer": "Ja, maar het is een plek voor gevorderden. Er zijn golven, shorebreak en stromingen, en in de zomer liggen de stranden vol badgasten. Ga het water niet op bij aflandige wind."
+        },
+        {
+          "question": "Wanneer is het kitesurfseizoen op het schiereiland Hel?",
+          "answer": "Van mei tot en met oktober. Buiten de zomervakantie is er meestal meer wind en zijn er minder mensen, en in september is het water nog warm."
+        },
+        {
+          "question": "Kun je zonder auto op het schiereiland Hel komen?",
+          "answer": "Ja. De trein stopt in elke plaats met een spot en bij de scholen kun je materiaal huren. In de zomer vermijd je zo de files."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Op zoek naar andere plekken? Bekijk [de beste kitesurfspots in Polen](/article/best-kitesurfing-spots-in-poland) of [de meren in het binnenland](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

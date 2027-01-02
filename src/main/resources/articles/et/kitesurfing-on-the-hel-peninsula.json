@@ -1,0 +1,154 @@
+{
+  "title": "Lohesurf Heli poolsaarel: spotid, tuul ja kohalejõudmine",
+  "description": "Kus Poolas Heli poolsaarel lohesurfata: Chałupy, Kuźnica, Jastarnia, Jurata ja Hel. Tuulesuunad lahel ja merel, kaart, 3D-vaade, kohalejõudmine ja reeglid.",
+  "imageAlt": "Lohed Pucki lahe kohal Kuźnicas Heli poolsaarel, vee peal kalapaadid",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Poolas Heli poolsaarel saab lohesurfata kohtades **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** ja **Hel**. Enamasti sõidetakse Pucki lahe poolel: seal on vesi madal ja sile ning parim tuul puhub läänest või edelast. Kitsa maariba teisel pool on avatud Läänemeri oma lainetega."
+    },
+    {
+      "type": "text",
+      "text": "Siin õpivad algajad ja treenivad tipud, sageli samas kämpingus. Allpool on seitse spotti poolsaare algusest tipuni ja soovitused, kuhu minna siis, kui tuul lahele ei sobi. Lisaks on Mewia Rewa, madalik keset lahte."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Laht või meri: kuidas tuult lugeda" },
+    {
+      "type": "text",
+      "text": "Poolsaar on pikk ja kitsas ning kulgeb loodest kagusse. Paljudes kohtades jalutad lahe äärest mereranda mõne minutiga. Seepärast lükkab sama tuul sind ühel pool kalda poole ja teisel pool kaldast eemale."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Lääs ja edel:** lahe klassikaline tuul. Töötavad kõik spotid Chałupyst Jastarniani.",
+        "**Loe:** puhub enam-vähem piki poolsaart. Lahel võib tuul olla puhanguline, sest teele jäävad puud ja majad, merel aga kasvatab see laineid.",
+        "**Põhi ja kirre:** lahel puhub see maalt vee poole, nii et jäta vahele. Edasijõudnud lähevad mere poolele, sileda vee jaoks on aga parem sõita [Rewasse](/spot/rewa) või [Rzucewosse](/spot/rzucewo).",
+        "**Ida:** mine teisele poole lahte, [Pucki](/spot/puck) või [Rewasse](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Päikeselistel päevadel võib tuul kalda lähedal prognoosist erineda. Enne lohe laotamist vaata tuult reaalajas ja heida pilk veele. Loe lähemalt meie juhendist, [kuidas tuuleprognoosi lugeda](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy ja Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Esimene spott, kui tulla Władysławowo poolt. Kämping on otse lahe ääres, vesi on kaugele välja madal ja koolid on kohapeal. Hea koht, kus veeta paar päeva ilma autot liigutamata."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Veel üks kämping Chałupys ja kohaliku lohesurfi süda. Suvel on kaldal elu ja vee peal kitsas, nii et enne hüppama hakkamist mine koolide gruppidest eemale. Hommikud ja õhtud on rahulikumad."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Kaluriküla poolsaare kõige kitsamas kohas, väiksem ja rahulikum kui Chałupy. Stardid murult ja väikesest rannast ning laht on madal. Jälgi kalavõrke ja hoia neist eemale."
+    },
+    { "type": "heading", "text": "Jastarnia ja Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kämping vahetult enne Jastarniat, nii lahe kui ka mere lähedal. Kohapeal on kool koos varustuse laenutusega. Lahepoolne rand on väike, nii et enne starti vaata, kus on punker, telgid ja suplejad."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Kõige mugavam baas, kui sa telkida ei taha: siin on poed, restoranid ja raudteejaam, lisaks koolid ja madal laht. Teisel pool linna ootab lai rand avatud mere ääres."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Vaikne kuurort metsa sees. Lahe poolel on stardikoht väike ja betoonist, nii et see spott sobib neile, kes stardivad ja maanduvad kindlalt. Kui on laineid, mine mere poolele laiale rannale."
+    },
+    { "type": "heading", "text": "Hel: sügav vesi poolsaare lõpus" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Siin on laht sügav, nii et jalad põhja ei ulatu nagu Chałupys. Pead oskama kindlalt vastutuult tõusta. Hoia eemale sadamast, praamiteest ja tähistatud sõjaväealadest ning poolsaare tipus ka kohast, kus hülged puhkavad."
+    },
+    { "type": "heading", "text": "Mewia Rewa: madalik keset lahte" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Pikk madalik, mis kulgeb üle lahe Kuźnicast Rewa neemeni. Vesi on sile ja ulatub kohati ainult põlvini. Kaldalt siin ei stardita: kohale saab paadiga, tavaliselt koos Rewa või Chałupy kooliga. Hoia silm peal hoovusel Głębinka kanalis ja pea meeles, et kallas on kaugel."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Võrdlus" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Millal minna ja mida kaasa võtta" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai ja juuni:** hea tuul ja vähem rahvast, aga vesi on veel jahe. Kalipso 4/3 või 5/4 mm.",
+        "**Juuli ja august:** kõige soojem vesi, kõige rohkem rahvast ja nõrgem tuul. Võta kaasa suur lohe või foil.",
+        "**September:** vesi on veel soe, tuult on rohkem ja kämpingud jäävad tühjemaks. Paljud lohesurfarid tulevad just siis.",
+        "**Oktoober:** tugev tuul ja tühjad spotid. Abiks on paksem kalipso ja sussid.",
+        "**Lohed:** umbes 75 kg kaaluvale sõitjale piisab enamikuks päevadeks 9 ja 12 m² lohest. Arvuta enda oma välja juhendis, [kui suurt lohet sul vaja on](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Kuidas kohale jõuda ja kus ööbida" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** poolsaarele viib üks tee ja suvel on see ummikus. Tule varahommikul või väljaspool nädalavahetust.",
+        "**Rong:** peatub Chałupys, Kuźnicas, Jastarnias, Juratas ja Helis. Hooajal on see sageli autost kiirem ja mugav ka spottide vahel liikumiseks.",
+        "**Ööbimine:** kämpingud Chałupys ja enne Jastarniat on otse vee ääres. Juuliks ja augustiks broneeri aegsasti.",
+        "**Ratas:** piki poolsaart kulgeb rattatee, nii et kohapeal sul autot vaja ei ole."
+      ]
+    },
+    { "type": "heading", "text": "Reeglid ja ohutus" },
+    {
+      "type": "text",
+      "text": "Kogu poolsaar asub Ranniku maastikupargis ja osa Pucki lahest on kaitse all. Reeglid võivad hooajati muutuda, nii et tee enne veele minekut selgeks, mis sinu spotis kehtib."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Stardi ja maandu ainult seal, kus see on lubatud, supluskohtadest eemal.",
+        "Ära talla pilliroogu ega luiteid ja mine randa tähistatud radu pidi.",
+        "Ole Mewia Rewal ettevaatlik ja austa loodust: ära hirmuta linde, hoia neist eemale ja järgi kohapealseid märgiseid.",
+        "Hoia eemale kalavõrkudest, laevateedest ja sadamatest.",
+        "Ära hüppa madalas vees kalda lähedal: põlvekõrgune vesi kukkumist ei pehmenda.",
+        "Salvesta Poola veepääste number: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Korduma kippuvad küsimused" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kus saab Heli poolsaarel lohesurfi õppida?",
+          "answer": "Pucki lahe poolel, [Chałupys](/spot/chalupy-6), [Kuźnicas](/spot/kuznica) või [Jastarnias](/spot/jastarnia). Seal on vesi madal ja sile ning koole on palju. Heli linn ja mere pool esimesteks tundideks ei sobi."
+        },
+        {
+          "question": "Milline tuul sobib Heli poolsaarele kõige paremini?",
+          "answer": "Lahele lääne- ja edelatuul. Põhja- või kirdetuulega puhub lahel maalt vee poole ja idatuulega on parem minna Pucki või Rewasse."
+        },
+        {
+          "question": "Chałupy või Jastarnia?",
+          "answer": "Chałupy, kui tahad ööbida vee ääres kämpingus teiste lohesurfarite keskel. Jastarnia, kui eelistad tuba ning tahad, et restoranid ja poed oleksid käepärast. Lahe poolel on tingimused sarnased."
+        },
+        {
+          "question": "Kas mere poolel saab lohesurfata?",
+          "answer": "Jah, aga see on koht edasijõudnutele. Seal on lained, rannamurdlaine ja hoovused ning suvel on rannad suplejaid täis. Ära mine vette, kui tuul puhub maalt merele."
+        },
+        {
+          "question": "Millal on Heli poolsaarel lohesurfi hooaeg?",
+          "answer": "Maist oktoobrini. Väljaspool suvevaheaega on tavaliselt rohkem tuult ja vähem rahvast ning septembris on vesi veel soe."
+        },
+        {
+          "question": "Kas Heli poolsaarele saab ilma autota?",
+          "answer": "Jah. Rong peatub igas linnas ja külas, kus on spott, ning varustust saab koolidest laenutada. Suvel pääsed nii ka ummikutest."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Otsid teisi kohti? Vaata [Poola parimaid lohesurfi kohti](/article/best-kitesurfing-spots-in-poland) või [sisemaa järvi](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

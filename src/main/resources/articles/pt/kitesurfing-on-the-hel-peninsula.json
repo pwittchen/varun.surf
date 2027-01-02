@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurf na península de Hel: spots, vento e como chegar",
+  "description": "Onde fazer kitesurf na península de Hel, na Polónia: Chałupy, Kuźnica, Jastarnia, Jurata e Hel. Direções do vento na baía e no mar, mapa, vista 3D e regras.",
+  "imageAlt": "Kites sobre a baía de Puck em Kuźnica, na península de Hel, com barcos de pesca na água",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Na península de Hel, na Polónia, podes fazer kitesurf em **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** e **Hel**. Quase tudo se passa do lado da baía de Puck: a água é lisa e pouco profunda, e o melhor vento é o de oeste ou sudoeste. Do outro lado da estreita faixa de terra fica o Báltico aberto, com as suas ondas."
+    },
+    {
+      "type": "text",
+      "text": "Aqui aprendem os principiantes e treinam os experientes, muitas vezes no mesmo parque de campismo. Mais abaixo encontras sete spots, do início da península até à ponta, e para onde ir quando o vento não serve para a baía. A isto junta-se Mewia Rewa, um baixio no meio da baía."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Baía ou mar: como interpretar o vento" },
+    {
+      "type": "text",
+      "text": "A península é comprida e estreita, e estende-se de noroeste para sudeste. Em muitos sítios vai-se a pé da baía à praia do mar em poucos minutos. É por isso que o mesmo vento te empurra para terra de um lado e te afasta dela do outro."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Oeste e sudoeste:** o vento clássico da baía. Funcionam todos os spots, de Chałupy a Jastarnia.",
+        "**Noroeste:** sopra mais ou menos ao longo da península. Na baía pode ser rajado, porque apanha árvores e edifícios pelo caminho, e no mar levanta ondas.",
+        "**Norte e nordeste:** na baía é offshore, por isso esquece. Os riders avançados vão para o lado do mar e, para água lisa, é melhor ires de carro até [Rewa](/spot/rewa) ou [Rzucewo](/spot/rzucewo).",
+        "**Leste:** vai para o outro lado da baía, para [Puck](/spot/puck) ou [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nos dias de sol, o vento junto à margem pode ser diferente do previsto. Antes de estenderes o kite, vê o vento ao vivo e olha para a água. Lê mais no nosso guia sobre [como ler uma previsão de vento](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy e Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "O primeiro spot para quem vem de Władysławowo. O parque de campismo fica mesmo em cima da baía, tens pé até muito longe e há escolas no local. Um bom sítio para passar uns dias sem mexer no carro."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Outro parque de campismo em Chałupy e o coração da cena local do kite. No verão há animação em terra e pouco espaço na água, por isso afasta-te dos grupos das escolas antes de começares a saltar. De manhã e ao fim do dia é mais calmo."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Uma aldeia de pescadores na parte mais estreita da península, mais pequena e mais calma do que Chałupy. Lança-se o kite na relva e numa praia pequena, e a baía é pouco profunda. Atenção às redes de pesca: mantém-te longe delas."
+    },
+    { "type": "heading", "text": "Jastarnia e Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Um parque de campismo logo antes de Jastarnia, perto tanto da baía como do mar. Há no local uma escola com aluguer de material. A praia do lado da baía é pequena, por isso, antes de lançares o kite, repara no bunker, nas tendas e nos banhistas."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "A base mais prática se não quiseres acampar: há lojas, restaurantes e estação de comboios, além de escolas e da baía pouco profunda. Do outro lado da vila espera-te uma praia larga no mar aberto."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Uma estância sossegada no meio da floresta. Do lado da baía a zona de lançamento é pequena e de betão, por isso é um spot para quem lança e aterra o kite com segurança. Quando houver ondas, vai para a praia larga do lado do mar."
+    },
+    { "type": "heading", "text": "Hel: água funda na ponta da península" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Aqui a baía é funda, por isso não tens pé como em Chałupy. Tens de bolinar com confiança. Mantém-te longe do porto, da rota do ferry e das zonas militares assinaladas e, na ponta, não te aproximes do sítio onde as focas descansam."
+    },
+    { "type": "heading", "text": "Mewia Rewa: um baixio no meio da baía" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Um longo baixio que atravessa a baía de Kuźnica até ao cabo de Rewa. A água é lisa e em alguns sítios só dá pelo joelho. Aqui não se sai da margem: chega-se de barco, normalmente com uma escola de Rewa ou Chałupy. Atenção à corrente no canal Głębinka e lembra-te de que a margem fica longe."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Comparação" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quando vir e o que trazer" },
+    {
+      "type": "list",
+      "items": [
+        "**Maio e junho:** bom vento e menos gente, mas a água ainda está fresca. Fato de 4/3 ou 5/4 mm.",
+        "**Julho e agosto:** a água mais quente, as maiores enchentes e vento mais fraco. Traz um kite grande ou um foil.",
+        "**Setembro:** a água ainda está quente, há mais vento e os parques de campismo esvaziam. Muitos kiters vêm precisamente nessa altura.",
+        "**Outubro:** vento forte e spots vazios. Um fato mais grosso e botins dão jeito.",
+        "**Kites:** para um rider de cerca de 75 kg, um de 9 e outro de 12 m² chegam para a maioria dos dias. Faz as contas no nosso guia sobre [o tamanho de kite de que precisas](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Como chegar e onde ficar" },
+    {
+      "type": "list",
+      "items": [
+        "**Carro:** só há uma estrada para a península e no verão fica entupida. Vem de manhã cedo ou fora do fim de semana.",
+        "**Comboio:** para em Chałupy, Kuźnica, Jastarnia, Jurata e Hel. Na época alta é muitas vezes mais rápido do que o carro e dá jeito para andar de spot em spot.",
+        "**Alojamento:** os parques de campismo de Chałupy e o que fica antes de Jastarnia estão mesmo em cima da água. Para julho e agosto, reserva com muita antecedência.",
+        "**Bicicleta:** há uma ciclovia ao longo da península, por isso, depois de chegares, não precisas de carro."
+      ]
+    },
+    { "type": "heading", "text": "Regras e segurança" },
+    {
+      "type": "text",
+      "text": "Toda a península faz parte do Parque Paisagístico Costeiro e uma parte da baía de Puck está protegida. As regras podem mudar de época para época, por isso informa-te sobre as do teu spot antes de entrares na água."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Lança e aterra o kite só onde é permitido, longe das zonas de banhos.",
+        "Não pises os caniços nem as dunas, e usa os caminhos assinalados para a praia.",
+        "Em Mewia Rewa tem cuidado e respeita a natureza: não espantes as aves, mantém a distância e segue a sinalização no local.",
+        "Mantém-te longe das redes de pesca, das rotas de navegação e dos portos.",
+        "Não saltes perto da margem onde há pouca água: água pelos joelhos não amortece uma queda.",
+        "Guarda no telemóvel o número do salvamento aquático polaco: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Perguntas frequentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Onde se pode aprender kitesurf na península de Hel?",
+          "answer": "Do lado da baía de Puck, em [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) ou [Jastarnia](/spot/jastarnia). A água é lisa e pouco profunda, e há muitas escolas. A vila de Hel e o lado do mar não são adequados para as primeiras aulas."
+        },
+        {
+          "question": "Qual é o melhor vento para a península de Hel?",
+          "answer": "Para a baía, oeste e sudoeste. Com vento de norte ou nordeste, a baía fica com vento offshore, e com vento de leste é melhor ires para Puck ou Rewa."
+        },
+        {
+          "question": "Chałupy ou Jastarnia?",
+          "answer": "Chałupy, se quiseres ficar num parque de campismo em cima da água, entre outros kiters. Jastarnia, se preferires um quarto, com restaurantes e lojas à mão. As condições do lado da baía são parecidas."
+        },
+        {
+          "question": "Pode fazer-se kitesurf do lado do mar?",
+          "answer": "Sim, mas é um sítio para riders avançados. Há ondas, shorebreak e correntes, e no verão as praias estão cheias de banhistas. Não entres quando o vento estiver offshore."
+        },
+        {
+          "question": "Quando é a época de kitesurf na península de Hel?",
+          "answer": "De maio a outubro. Fora das férias de verão costuma haver mais vento e menos gente, e em setembro a água ainda está quente."
+        },
+        {
+          "question": "É possível chegar à península de Hel sem carro?",
+          "answer": "Sim. O comboio para em todas as localidades que têm um spot e podes alugar o material nas escolas. No verão, assim evitas os engarrafamentos."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Procuras outros sítios? Vê [os melhores spots de kitesurf da Polónia](/article/best-kitesurfing-spots-in-poland) ou [os lagos do interior](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

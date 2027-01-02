@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfing na poloostrově Hel: spoty, vítr a doprava",
+  "description": "Kam na kite na poloostrově Hel v Polsku: Chałupy, Kuźnica, Jastarnia, Jurata a Hel. Směry větru pro záliv i moře, mapa, 3D pohled, doprava a pravidla.",
+  "imageAlt": "Kity nad Puckým zálivem v Kuźnici na poloostrově Hel, na vodě rybářské lodě",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Na poloostrově Hel v Polsku se dá jezdit na kitu na těchto místech: **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** a **Hel**. Většina se odehrává na straně Puckého zálivu: voda je tam mělká a hladká a nejlepší je západní nebo jihozápadní vítr. Na druhé straně úzkého pruhu země je otevřený Balt s vlnami."
+    },
+    {
+      "type": "text",
+      "text": "Začátečníci se tu učí a experti trénují, často ve stejném kempu. Níže najdeš sedm spotů od začátku poloostrova až po jeho špičku a také tipy, kam jet, když vítr zálivu nesedí. K tomu je tu Mewia Rewa, mělčina uprostřed zálivu."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Záliv, nebo moře: jak číst vítr" },
+    {
+      "type": "text",
+      "text": "Poloostrov je dlouhý a úzký a táhne se od severozápadu k jihovýchodu. Na mnoha místech dojdeš od zálivu na pláž u moře pěšky za pár minut. Proto tě stejný vítr na jedné straně tlačí ke břehu a na druhé od něj."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Západ a jihozápad:** klasický vítr pro záliv. Fungují všechny spoty od Chałup po Jastarnii.",
+        "**Severozápad:** fouká víceméně podél poloostrova. Na zálivu může být nárazový, protože mu v cestě stojí stromy a domy, a na moři zvedá vlny.",
+        "**Sever a severovýchod:** na zálivu fouká od břehu, takže tam nechoď. Pokročilí jezdci míří na stranu k moři a za hladkou vodou je lepší dojet do [Rewy](/spot/rewa) nebo [Rzucewa](/spot/rzucewo).",
+        "**Východ:** jeď na druhou stranu zálivu, do [Pucku](/spot/puck) nebo [Rewy](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Za slunečných dnů se může vítr u břehu lišit od předpovědi. Než rozbalíš kite, zkontroluj vítr živě a podívej se na vodu. Víc se dočteš v našem průvodci, [jak číst předpověď větru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy a Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "První spot, když přijíždíš z Władysławowa. Kemp je přímo u zálivu, voda je mělká daleko od břehu a školy jsou na místě. Dobré místo na pár dní, kdy nemusíš hnout autem."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Další kemp v Chałupách a srdce místní kitové scény. V létě je na břehu živo a na vodě těsno, takže než začneš skákat, odjeď dál od skupinek ze škol. Ráno a večer je tu větší klid."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Rybářská vesnice v nejužší části poloostrova, menší a klidnější než Chałupy. Startuje se z trávy a z malé pláže a záliv je mělký. Dávej pozor na rybářské sítě a drž se od nich dál."
+    },
+    { "type": "heading", "text": "Jastarnia a Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kemp těsně před Jastarnií, odkud to máš blízko k zálivu i k moři. Na místě je škola s půjčovnou. Pláž u zálivu je malá, takže se před startem rozhlédni, kde je bunkr, stany a lidé ve vodě."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Nejpohodlnější základna, pokud nechceš kempovat: jsou tu obchody, restaurace a nádraží, k tomu školy a mělký záliv. Na druhé straně města čeká široká pláž u otevřeného moře."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Klidné letovisko v lese. U zálivu je místo na start malé a betonové, takže je to spot pro ty, kdo startují a přistávají s jistotou. Když jsou vlny, běž na širokou pláž na straně k moři."
+    },
+    { "type": "heading", "text": "Hel: hluboká voda na konci poloostrova" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Záliv je tu hluboký, takže si nestoupneš na dno jako v Chałupách. Musíš s jistotou stoupat proti větru. Drž se dál od přístavu, trasy trajektu a vyznačených vojenských zón a na špičce se vyhni místu, kde odpočívají tuleni."
+    },
+    { "type": "heading", "text": "Mewia Rewa: mělčina uprostřed zálivu" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Dlouhá mělčina, která se táhne přes záliv od Kuźnice až k mysu u Rewy. Voda je hladká a místy sahá jen po kolena. Ze břehu se tu nestartuje: jezdí se sem lodí, obvykle se školou z Rewy nebo Chałup. Pozor na proud v průplavu Głębinka a pamatuj, že ke břehu je daleko."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Srovnání" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kdy přijet a co si vzít" },
+    {
+      "type": "list",
+      "items": [
+        "**Květen a červen:** dobrý vítr a méně lidí, voda je ale ještě chladná. Neopren 4/3 nebo 5/4 mm.",
+        "**Červenec a srpen:** nejteplejší voda, nejvíc lidí a slabší vítr. Vezmi si velký kite nebo foil.",
+        "**Září:** voda je ještě teplá, fouká víc a kempy se vyprazdňují. Spousta kiterů jezdí právě v tuhle dobu.",
+        "**Říjen:** silný vítr a prázdné spoty. Hodí se tlustší neopren a boty.",
+        "**Kity:** jezdci kolem 75 kg stačí na většinu dní 9 a 12 m². Spočítej si to v našem průvodci, [jakou velikost kitu potřebuješ](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Jak se tam dostat a kde bydlet" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** na poloostrov vede jediná silnice a v létě se na ní tvoří kolony. Přijeď brzy ráno nebo mimo víkend.",
+        "**Vlak:** zastavuje na zastávkách Chałupy, Kuźnica, Jastarnia, Jurata a Hel. V sezóně je často rychlejší než auto a hodí se i na přejezdy mezi spoty.",
+        "**Ubytování:** kempy v Chałupách a před Jastarnií jsou přímo u vody. Na červenec a srpen rezervuj s velkým předstihem.",
+        "**Kolo:** podél poloostrova vede cyklostezka, takže na místě auto nepotřebuješ."
+      ]
+    },
+    { "type": "heading", "text": "Pravidla a bezpečnost" },
+    {
+      "type": "text",
+      "text": "Celý poloostrov leží v Přímořském krajinném parku a část Puckého zálivu je chráněná. Pravidla se mohou sezónu od sezóny měnit, takže se seznam s těmi, která platí na tvém spotu, než půjdeš na vodu."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Startuj a přistávej jen tam, kde je to povolené, a dál od míst ke koupání.",
+        "Nešlapej po rákosí a dunách a na pláž choď po vyznačených cestách.",
+        "Na Mewia Rewa buď opatrný a respektuj přírodu: neplaš ptáky, drž se od nich dál a řiď se značením na místě.",
+        "Drž se dál od rybářských sítí, plavebních drah a přístavů.",
+        "Neskákej na mělčině blízko břehu: voda po kolena pád neztlumí.",
+        "Ulož si číslo polské vodní záchranné služby: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Časté dotazy" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kde se dá na poloostrově Hel naučit kitesurfing?",
+          "answer": "Na straně Puckého zálivu, v [Chałupách](/spot/chalupy-6), [Kuźnici](/spot/kuznica) nebo [Jastarnii](/spot/jastarnia). Voda je tam mělká a hladká a škol je hodně. Město Hel a strana k moři se na první lekce nehodí."
+        },
+        {
+          "question": "Jaký vítr je nejlepší pro poloostrov Hel?",
+          "answer": "Pro záliv západní a jihozápadní. Severní a severovýchodní vítr fouká na zálivu od břehu a při východním je lepší jet do Pucku nebo do Rewy."
+        },
+        {
+          "question": "Chałupy, nebo Jastarnia?",
+          "answer": "Chałupy, pokud chceš bydlet v kempu u vody mezi ostatními kitery. Jastarnia, pokud máš radši pokoj a restaurace a obchody po ruce. Podmínky na straně zálivu jsou podobné."
+        },
+        {
+          "question": "Dá se jezdit na kitu i na straně k moři?",
+          "answer": "Ano, ale je to místo pro pokročilé. Jsou tu vlny, shorebreak a proudy a v létě jsou pláže plné lidí, kteří se koupou. Nechoď na vodu, když fouká od břehu."
+        },
+        {
+          "question": "Kdy je na poloostrově Hel kitesurfingová sezóna?",
+          "answer": "Od května do října. Mimo letní prázdniny obvykle víc fouká a je tu méně lidí a v září je voda ještě teplá."
+        },
+        {
+          "question": "Dá se na poloostrov Hel dostat bez auta?",
+          "answer": "Ano. Vlak zastavuje v každém městě a vesnici, kde je spot, a vybavení si půjčíš ve školách. V létě se tak vyhneš kolonám."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Hledáš další místa? Podívej se na [nejlepší kitespoty v Polsku](/article/best-kitesurfing-spots-in-poland) nebo na [jezera ve vnitrozemí](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfing on the Hel Peninsula: spots, wind and getting there",
+  "description": "Where to kitesurf on the Hel Peninsula in Poland: Chałupy, Kuźnica, Jastarnia, Jurata and Hel. Wind directions on the bay and the sea, a map, a 3D view and rules.",
+  "imageAlt": "Kites over Puck Bay in Kuźnica on the Hel Peninsula, with fishing boats on the water",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "On the Hel Peninsula in Poland you can kitesurf in **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** and **Hel**. Most of it happens on the Puck Bay side: the water there is shallow and flat, and the best wind is westerly or south-westerly. On the other side of the narrow strip of land is the open Baltic with its waves."
+    },
+    {
+      "type": "text",
+      "text": "Beginners learn here and experts train here, often at the same campsite. Below you will find seven spots, from the base of the peninsula to its tip, and where to go when the wind does not suit the bay. There is also Mewia Rewa, a shoal in the middle of the bay."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Bay or sea: how to read the wind" },
+    {
+      "type": "text",
+      "text": "The peninsula is long and narrow, and runs from north-west to south-east. In many places you can walk from the bay to the sea beach in a few minutes. That is why the same wind pushes you to the shore on one side and away from it on the other."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**West and south-west:** the classic wind for the bay. All the spots from Chałupy to Jastarnia work.",
+        "**North-west:** it blows more or less along the peninsula. It can be gusty on the bay, as there are trees and buildings on its way, and it builds waves on the sea.",
+        "**North and north-east:** it is offshore on the bay, so give it a miss. Advanced riders go to the sea side, and for flat water it is better to drive to [Rewa](/spot/rewa) or [Rzucewo](/spot/rzucewo).",
+        "**East:** go to the other side of the bay, to [Puck](/spot/puck) or [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "On sunny days the wind near the shore may differ from the forecast. Before you lay out your kite, check the live wind and look at the water. Read more in our guide on [how to read a wind forecast](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy and Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "The first spot when you come from Władysławowo. The campsite is right on the bay, the water is shallow for a long way out and there are schools on site. A good place for a few days without moving the car."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Another campsite in Chałupy and the heart of the local kite scene. In summer it is lively on the shore and tight on the water, so get away from the school groups before you start jumping. Mornings and evenings are quieter."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "A fishing village in the narrowest part of the peninsula, smaller and calmer than Chałupy. You launch from grass and a small beach, and the bay is shallow. Watch out for fishing nets and keep clear of them."
+    },
+    { "type": "heading", "text": "Jastarnia and Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "A campsite just before Jastarnia, close to both the bay and the sea. There is a school with rental on site. The beach on the bay side is small, so before you launch look around for the bunker, the tents and the swimmers."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "The most convenient base if you do not want to camp: there are shops, restaurants and a railway station, as well as schools and the shallow bay. On the other side of the town a wide beach on the open sea is waiting."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "A quiet resort in the forest. On the bay side the launch is small and made of concrete, so this is a spot for riders who launch and land with confidence. When there are waves, go to the wide beach on the sea side."
+    },
+    { "type": "heading", "text": "Hel: deep water at the end of the peninsula" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "The bay is deep here, so you cannot stand on the bottom as you can in Chałupy. You have to ride upwind with confidence. Keep away from the harbour, the ferry route and the marked military zones, and at the tip stay clear of the place where the seals rest."
+    },
+    { "type": "heading", "text": "Mewia Rewa: a shoal in the middle of the bay" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "A long shoal that runs across the bay from Kuźnica to the Rewa headland. The water is flat and in places only knee-deep. You do not launch from the shore here: you get there by boat, usually with a school from Rewa or Chałupy. Watch out for the current in the Głębinka channel and remember that the shore is far away."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Comparison" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "When to go and what to bring" },
+    {
+      "type": "list",
+      "items": [
+        "**May and June:** good wind and fewer people, but the water is still cool. A 4/3 or 5/4 mm wetsuit.",
+        "**July and August:** the warmest water, the biggest crowds and lighter wind. Bring a big kite or a foil.",
+        "**September:** the water is still warm, there is more wind and the campsites empty out. Many kitesurfers come right then.",
+        "**October:** strong wind and empty spots. A thicker wetsuit and boots help.",
+        "**Kites:** for a rider of about 75 kg, a 9 and a 12 m² are enough for most days. Work it out in our guide on [what size kite you need](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Getting there and where to stay" },
+    {
+      "type": "list",
+      "items": [
+        "**Car:** there is a single road to the peninsula and it jams in summer. Come early in the morning or outside the weekend.",
+        "**Train:** it stops in Chałupy, Kuźnica, Jastarnia, Jurata and Hel. In season it is often faster than a car, and handy for moving between the spots.",
+        "**Places to stay:** the campsites in Chałupy and before Jastarnia are right on the water. For July and August, book well ahead.",
+        "**Bike:** a cycle path runs along the peninsula, so you do not need a car once you are there."
+      ]
+    },
+    { "type": "heading", "text": "Rules and safety" },
+    {
+      "type": "text",
+      "text": "The whole peninsula lies in the Coastal Landscape Park, and part of Puck Bay is protected. The rules may change from season to season, so get to know the ones of your spot before you go out."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Launch and land only where it is allowed, away from the bathing areas.",
+        "Do not trample the reeds and dunes, and use the marked paths to the beach.",
+        "At Mewia Rewa be careful and respect nature: do not scare the birds, keep your distance from them and follow the signs on site.",
+        "Keep clear of fishing nets, shipping lanes and harbours.",
+        "Do not jump close to the shore in the shallows: knee-deep water will not cushion a fall.",
+        "Save the Polish water rescue number: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Frequently asked questions" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Where can you learn kitesurfing on the Hel Peninsula?",
+          "answer": "On the Puck Bay side, in [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) or [Jastarnia](/spot/jastarnia). The water there is shallow and flat, and there are many schools. The town of Hel and the sea side are not suitable for first lessons."
+        },
+        {
+          "question": "What wind is best for the Hel Peninsula?",
+          "answer": "For the bay, west and south-west. In a northerly or north-easterly the wind is offshore on the bay, and in an easterly it is better to go to Puck or Rewa."
+        },
+        {
+          "question": "Chałupy or Jastarnia?",
+          "answer": "Chałupy if you want to stay at a campsite on the water, among other kitesurfers. Jastarnia if you prefer a room, with restaurants and shops at hand. The conditions on the bay side are similar."
+        },
+        {
+          "question": "Can you kitesurf on the sea side?",
+          "answer": "Yes, but it is a place for advanced riders. There are waves, shorebreak and currents, and in summer the beaches are full of swimmers. Do not go in when the wind is offshore."
+        },
+        {
+          "question": "When is the kitesurfing season on the Hel Peninsula?",
+          "answer": "From May to October. There is usually more wind and fewer people outside the summer holidays, and in September the water is still warm."
+        },
+        {
+          "question": "Can you get to the Hel Peninsula without a car?",
+          "answer": "Yes. The train stops in every town and village with a spot, and you can rent equipment at the schools. In summer you avoid the traffic jams this way."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Looking for other places? See [the best kitesurfing spots in Poland](/article/best-kitesurfing-spots-in-poland) or [the inland lakes](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

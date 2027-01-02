@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfing på Helhalvön: spots, vind och hur du tar dig dit",
+  "description": "Här kan du kitesurfa på Helhalvön i Polen: Chałupy, Kuźnica, Jastarnia, Jurata och Hel. Vindriktningar för bukten och havet, karta, 3D-vy och regler.",
+  "imageAlt": "Kitar över Puckbukten vid Kuźnica på Helhalvön, med fiskebåtar på vattnet",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "På Helhalvön i Polen kan du kitesurfa i **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** och **Hel**. Det mesta händer på sidan mot Puckbukten: där är vattnet grunt och platt, och den bästa vinden är västlig eller sydvästlig. På andra sidan den smala landremsan ligger öppna Östersjön med sina vågor."
+    },
+    {
+      "type": "text",
+      "text": "Här lär sig nybörjare och här tränar experter, ofta på samma camping. Nedan hittar du sju spots, från halvöns början till spetsen, och vart du ska åka när vinden inte passar bukten. Dessutom finns Mewia Rewa, en sandbank mitt i bukten."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Bukten eller havet: så läser du vinden" },
+    {
+      "type": "text",
+      "text": "Halvön är lång och smal och sträcker sig från nordväst till sydost. På många ställen går du från bukten till havsstranden på några minuter. Därför trycker samma vind dig mot land på ena sidan och bort från land på den andra."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Väst och sydväst:** den klassiska vinden för bukten. Alla spots från Chałupy till Jastarnia funkar.",
+        "**Nordväst:** blåser mer eller mindre längs halvön. Den kan vara byig på bukten, eftersom träd och hus står i vägen, och den bygger upp vågor på havet.",
+        "**Nord och nordost:** här blåser det frånlands på bukten, så låt bli. Vana åkare tar sig till havssidan, och vill du ha flatvatten är det bättre att köra till [Rewa](/spot/rewa) eller [Rzucewo](/spot/rzucewo).",
+        "**Ost:** åk till andra sidan bukten, till [Puck](/spot/puck) eller [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Soliga dagar kan vinden nära land skilja sig från prognosen. Kolla livevinden och titta på vattnet innan du lägger ut kiten. Läs mer i vår guide om [hur du läser en vindprognos](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy och Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Den första spotten när du kommer från Władysławowo. Campingen ligger precis vid bukten, vattnet är grunt långt ut och det finns skolor på plats. Ett bra ställe för några dagar då bilen får stå."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Ännu en camping i Chałupy och hjärtat i den lokala kitescenen. På sommaren är det liv på stranden och trångt på vattnet, så ta dig bort från skolgrupperna innan du börjar hoppa. Morgnar och kvällar är lugnare."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "En fiskeby på halvöns smalaste del, mindre och lugnare än Chałupy. Du startar från gräs och en liten strand, och bukten är grund. Se upp för fiskenät och håll avstånd till dem."
+    },
+    { "type": "heading", "text": "Jastarnia och Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "En camping strax före Jastarnia, nära både bukten och havet. Det finns en skola med uthyrning på plats. Stranden på buktsidan är liten, så håll utkik efter bunkern, tälten och de badande innan du startar."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Den bekvämaste basen om du inte vill campa: här finns affärer, restauranger och en tågstation, och dessutom skolor och den grunda bukten. På andra sidan samhället väntar en bred strand mot öppna havet."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "En lugn semesterort i skogen. På buktsidan är startplatsen liten och av betong, så det här är en spot för dig som är säker på att starta och landa. När det finns vågor går du till den breda stranden på havssidan."
+    },
+    { "type": "heading", "text": "Hel: djupt vatten längst ut på halvön" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Bukten är djup här, så du bottnar inte som i Chałupy. Du måste kunna kryssa upp mot vinden utan problem. Håll dig borta från hamnen, färjelinjen och de markerade militärområdena, och håll vid spetsen avstånd till platsen där sälarna vilar."
+    },
+    { "type": "heading", "text": "Mewia Rewa: en sandbank mitt i bukten" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "En lång sandbank som sträcker sig tvärs över bukten från Kuźnica till udden vid Rewa. Vattnet är platt och på sina ställen bara knädjupt. Man startar inte från land här: man tar sig dit med båt, oftast med en skola från Rewa eller Chałupy. Se upp för strömmen i rännan Głębinka och kom ihåg att det är långt till land."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Jämförelse" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "När ska du åka och vad ska du ta med?" },
+    {
+      "type": "list",
+      "items": [
+        "**Maj och juni:** bra vind och mindre folk, men vattnet är fortfarande svalt. Våtdräkt på 4/3 eller 5/4 mm.",
+        "**Juli och augusti:** varmast vatten, mest folk och svagare vind. Ta med en stor kite eller en foil.",
+        "**September:** vattnet är fortfarande varmt, det blåser mer och campingarna töms. Många kitesurfare kommer just då.",
+        "**Oktober:** stark vind och tomma spots. En tjockare våtdräkt och skor hjälper.",
+        "**Kitar:** väger du runt 75 kg räcker en 9 och en 12 m² de flesta dagar. Räkna ut det i vår guide om [vilken storlek på kite du behöver](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Hur du tar dig dit och var du bor" },
+    {
+      "type": "list",
+      "items": [
+        "**Bil:** det går bara en väg till halvön och på sommaren blir det kö på den. Kom tidigt på morgonen eller på en vardag.",
+        "**Tåg:** det stannar i Chałupy, Kuźnica, Jastarnia, Jurata och Hel. Under säsongen är det ofta snabbare än bilen, och smidigt när du vill byta spot.",
+        "**Boende:** campingarna i Chałupy och före Jastarnia ligger precis vid vattnet. Boka i god tid för juli och augusti.",
+        "**Cykel:** det går en cykelväg längs halvön, så du behöver ingen bil när du väl är där."
+      ]
+    },
+    { "type": "heading", "text": "Regler och säkerhet" },
+    {
+      "type": "text",
+      "text": "Hela halvön ligger i Kustlandskapsparken och en del av Puckbukten är skyddad. Reglerna kan ändras från säsong till säsong, så ta reda på vad som gäller på din spot innan du går ut."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Starta och landa bara där det är tillåtet, en bit från badplatserna.",
+        "Trampa inte ner vassen och sanddynerna, och använd de markerade stigarna till stranden.",
+        "Var försiktig vid Mewia Rewa och respektera naturen: skräm inte fåglarna, håll avstånd till dem och följ skyltningen på plats.",
+        "Håll avstånd till fiskenät, farleder och hamnar.",
+        "Hoppa inte nära land där det är grunt: knädjupt vatten dämpar inte ett fall.",
+        "Spara numret till den polska sjöräddningen: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Vanliga frågor" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Var kan man lära sig kitesurfa på Helhalvön?",
+          "answer": "På sidan mot Puckbukten, i [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) eller [Jastarnia](/spot/jastarnia). Vattnet är grunt och platt där och det finns många skolor. Orten Hel och havssidan passar inte för de första lektionerna."
+        },
+        {
+          "question": "Vilken vind är bäst på Helhalvön?",
+          "answer": "För bukten är det väst och sydväst. I nordlig eller nordostlig vind blåser det frånlands på bukten, och i ostlig vind är det bättre att åka till Puck eller Rewa."
+        },
+        {
+          "question": "Chałupy eller Jastarnia?",
+          "answer": "Chałupy om du vill bo på en camping vid vattnet, bland andra kitesurfare. Jastarnia om du hellre vill ha ett rum, med restauranger och affärer nära till hands. Förhållandena på buktsidan är likartade."
+        },
+        {
+          "question": "Kan man kitesurfa på havssidan?",
+          "answer": "Ja, men det är ett ställe för vana åkare. Där finns vågor, shorebreak och strömmar, och på sommaren är stränderna fulla av badande. Gå inte ut när det blåser frånlands."
+        },
+        {
+          "question": "När är det säsong för kitesurfing på Helhalvön?",
+          "answer": "Från maj till oktober. Det brukar blåsa mer och vara mindre folk utanför sommarlovet, och i september är vattnet fortfarande varmt."
+        },
+        {
+          "question": "Kan man ta sig till Helhalvön utan bil?",
+          "answer": "Ja. Tåget stannar i alla orter och byar med en spot, och du kan hyra utrustning på skolorna. På sommaren slipper du bilköerna på det sättet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Letar du efter andra ställen? Se [de bästa spotsen för kitesurfing i Polen](/article/best-kitesurfing-spots-in-poland) eller [sjöarna i inlandet](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

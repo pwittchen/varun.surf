@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfing na poluotoku Hel: spotovi, vjetar i dolazak",
+  "description": "Gdje kitati na poluotoku Hel u Poljskoj: Chałupy, Kuźnica, Jastarnia, Jurata i Hel. Smjerovi vjetra za zaljev i more, karta, 3D prikaz, dolazak i pravila.",
+  "imageAlt": "Kiteovi iznad Puckog zaljeva u Kuźnici na poluotoku Hel, s ribarskim brodovima na vodi",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Na poluotoku Hel u Poljskoj možeš kitati na ovim mjestima: **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** i **Hel**. Većina se toga događa na strani Puckog zaljeva: voda je ondje plitka i ravna, a najbolji je zapadni ili jugozapadni vjetar. S druge strane uskog pojasa kopna je otvoreni Baltik s valovima."
+    },
+    {
+      "type": "text",
+      "text": "Početnici ovdje uče, a stručnjaci treniraju, često u istom kampu. U nastavku je sedam spotova, od početka poluotoka do njegova vrha, i mjesta na koja možeš otići kad vjetar ne odgovara zaljevu. Tu je i Mewia Rewa, sprud usred zaljeva."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Zaljev ili more: kako čitati vjetar" },
+    {
+      "type": "text",
+      "text": "Poluotok je dug i uzak, a pruža se od sjeverozapada prema jugoistoku. Na mnogim mjestima od zaljeva do morske plaže dođeš pješice za nekoliko minuta. Zato te isti vjetar na jednoj strani gura prema obali, a na drugoj od nje."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Zapad i jugozapad:** klasičan vjetar za zaljev. Rade svi spotovi od mjesta Chałupy do Jastarnije.",
+        "**Sjeverozapad:** puše manje-više uzduž poluotoka. U zaljevu zna biti mahovit jer su mu na putu drveće i zgrade, a na moru diže valove.",
+        "**Sjever i sjeveroistok:** u zaljevu puše s kopna, pa ga ondje preskoči. Napredni vozači idu na morsku stranu, a za ravnu vodu bolje je odvesti se na spot [Rewa](/spot/rewa) ili [Rzucewo](/spot/rzucewo).",
+        "**Istok:** idi na drugu stranu zaljeva, u [Puck](/spot/puck) ili [Rewu](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Za sunčanih dana vjetar uz obalu može se razlikovati od prognoze. Prije nego što raširiš kite, provjeri vjetar uživo i pogledaj vodu. Više pročitaj u našem vodiču [kako čitati prognozu vjetra](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy i Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Prvi spot kad dolaziš iz Władysławowa. Kamp je uz sam zaljev, voda je plitka daleko od obale, a škole su na licu mjesta. Dobro mjesto za nekoliko dana bez pomicanja auta."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Još jedan kamp u mjestu Chałupy i srce lokalne kite scene. Ljeti je na obali živo, a na vodi tijesno, pa se odmakni od grupa iz škola prije nego što počneš skakati. Ujutro i navečer je mirnije."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Ribarsko selo na najužem dijelu poluotoka, manje i mirnije od mjesta Chałupy. Starta se s trave i male plaže, a zaljev je plitak. Pazi na ribarske mreže i drži se podalje od njih."
+    },
+    { "type": "heading", "text": "Jastarnia i Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kamp neposredno prije Jastarnije, blizu i zaljeva i mora. Na licu mjesta je škola s najmom opreme. Plaža na strani zaljeva je mala, pa prije starta pogledaj gdje su bunker, šatori i kupači."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najpraktičnija baza ako ne želiš kampirati: tu su trgovine, restorani i željeznička stanica, a uz njih škole i plitki zaljev. S druge strane mjesta čeka široka plaža na otvorenom moru."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Mirno ljetovalište u šumi. Na strani zaljeva mjesto za start je malo i betonsko, pa je ovo spot za one koji sigurno startaju i slijeću. Kad ima valova, idi na široku plažu na morskoj strani."
+    },
+    { "type": "heading", "text": "Hel: duboka voda na kraju poluotoka" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Zaljev je ovdje dubok, pa ne možeš stati na dno kao na spotu Chałupy. Moraš sigurno voziti uz vjetar. Drži se podalje od luke, trajektne linije i označenih vojnih zona, a na vrhu poluotoka zaobiđi mjesto na kojem se odmaraju tuljani."
+    },
+    { "type": "heading", "text": "Mewia Rewa: sprud usred zaljeva" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Dugačak sprud koji se proteže preko zaljeva od mjesta Kuźnica do rta kod mjesta Rewa. Voda je ravna i mjestimice seže samo do koljena. Ovdje se ne starta s obale: dolazi se brodom, obično sa školom iz mjesta Rewa ili Chałupy. Pazi na struju u kanalu Głębinka i imaj na umu da je obala daleko."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Usporedba" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada doći i što ponijeti" },
+    {
+      "type": "list",
+      "items": [
+        "**Svibanj i lipanj:** dobar vjetar i manje ljudi, ali voda je još prohladna. Neoprensko odijelo 4/3 ili 5/4 mm.",
+        "**Srpanj i kolovoz:** najtoplija voda, najveća gužva i slabiji vjetar. Ponesi velik kite ili foil.",
+        "**Rujan:** voda je još topla, vjetra je više, a kampovi se prazne. Mnogi kiteri dolaze baš tada.",
+        "**Listopad:** jak vjetar i prazni spotovi. Dobro dođu deblje odijelo i čizmice.",
+        "**Kiteovi:** vozaču od oko 75 kg za većinu dana dovoljni su kiteovi od 9 i 12 m². Izračunaj svoje u našem vodiču [koja ti veličina kitea treba](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Kako doći i gdje odsjesti" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** na poluotok vodi samo jedna cesta i ljeti se na njoj stvaraju gužve. Dođi rano ujutro ili izvan vikenda.",
+        "**Vlak:** staje na postajama Chałupy, Kuźnica, Jastarnia, Jurata i Hel. U sezoni je često brži od auta, a praktičan je i za kretanje među spotovima.",
+        "**Smještaj:** kampovi u mjestu Chałupy i prije Jastarnije su uz samu vodu. Za srpanj i kolovoz rezerviraj dosta unaprijed.",
+        "**Bicikl:** uzduž poluotoka vodi biciklistička staza, pa ti auto nakon dolaska ne treba."
+      ]
+    },
+    { "type": "heading", "text": "Pravila i sigurnost" },
+    {
+      "type": "text",
+      "text": "Cijeli poluotok leži u Primorskom parku krajobraza, a dio Puckog zaljeva je zaštićen. Pravila se mogu mijenjati iz sezone u sezonu, pa se prije izlaska na vodu upoznaj s onima koja vrijede na tvom spotu."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Startaj i slijeći samo ondje gdje je dopušteno, podalje od kupališta.",
+        "Ne gazi trsku i dine, a do plaže idi označenim stazama.",
+        "Na spotu Mewia Rewa budi oprezan i poštuj prirodu: ne plaši ptice, drži se podalje od njih i poštuj oznake na mjestu.",
+        "Drži se podalje od ribarskih mreža, plovnih putova i luka.",
+        "Ne skači u plićaku blizu obale: voda do koljena neće ublažiti pad.",
+        "Spremi broj poljske službe za spašavanje na vodi: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Česta pitanja" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdje se na poluotoku Hel može naučiti kitesurfing?",
+          "answer": "Na strani Puckog zaljeva, u mjestima [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) ili [Jastarnia](/spot/jastarnia). Voda je ondje plitka i ravna, a škola ima mnogo. Grad Hel i morska strana nisu prikladni za prve satove."
+        },
+        {
+          "question": "Koji je vjetar najbolji za poluotok Hel?",
+          "answer": "Za zaljev zapadni i jugozapadni. Sjeverni i sjeveroistočni vjetar u zaljevu puše s kopna, a po istočnom je bolje otići u Puck ili Rewu."
+        },
+        {
+          "question": "Chałupy ili Jastarnia?",
+          "answer": "Chałupy ako želiš boraviti u kampu uz vodu, među drugim kiterima. Jastarnia ako ti je draža soba, uz restorane i trgovine pri ruci. Uvjeti na strani zaljeva su slični."
+        },
+        {
+          "question": "Može li se kitati na morskoj strani?",
+          "answer": "Može, ali to je mjesto za napredne vozače. Ima valova, shorebreaka i struja, a ljeti su plaže pune kupača. Ne ulazi u vodu kad vjetar puše s kopna."
+        },
+        {
+          "question": "Kada je sezona kitesurfinga na poluotoku Hel?",
+          "answer": "Od svibnja do listopada. Izvan ljetnih praznika obično ima više vjetra i manje ljudi, a u rujnu je voda još topla."
+        },
+        {
+          "question": "Može li se na poluotok Hel doći bez auta?",
+          "answer": "Može. Vlak staje u svakom gradu i selu sa spotom, a opremu možeš unajmiti u školama. Ljeti tako izbjegneš gužve na cesti."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tražiš druga mjesta? Pogledaj [najbolje kitesurfing spotove u Poljskoj](/article/best-kitesurfing-spots-in-poland) ili [jezera u unutrašnjosti](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

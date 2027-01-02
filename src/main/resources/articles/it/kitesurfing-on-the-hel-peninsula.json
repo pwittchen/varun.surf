@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurf sulla penisola di Hel: spot, vento e come arrivare",
+  "description": "Dove fare kitesurf sulla penisola di Hel, in Polonia: Chałupy, Kuźnica, Jastarnia, Jurata e Hel. Vento nella baia e sul mare, mappa, vista 3D e regole.",
+  "imageAlt": "Kite sulla baia di Puck a Kuźnica, sulla penisola di Hel, con barche da pesca in acqua",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Sulla penisola di Hel, in Polonia, si può fare kitesurf a **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** e **Hel**. Quasi tutto succede sul lato della baia di Puck: lì l'acqua è bassa e piatta, e il vento migliore è quello da ovest o da sud-ovest. Dall'altra parte della stretta striscia di terra c'è il Baltico aperto con le sue onde."
+    },
+    {
+      "type": "text",
+      "text": "Qui imparano i principianti e si allenano gli esperti, spesso nello stesso campeggio. Qui sotto trovi sette spot, dall'inizio della penisola fino alla punta, e dove andare quando il vento non è adatto alla baia. A questi si aggiunge Mewia Rewa, una secca in mezzo alla baia."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Baia o mare: come interpretare il vento" },
+    {
+      "type": "text",
+      "text": "La penisola è lunga e stretta e va da nord-ovest a sud-est. In molti punti si va a piedi dalla baia alla spiaggia sul mare in pochi minuti. Per questo lo stesso vento ti spinge verso riva da una parte e ti allontana dall'altra."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Ovest e sud-ovest:** il vento classico per la baia. Funzionano tutti gli spot da Chałupy a Jastarnia.",
+        "**Nord-ovest:** soffia più o meno lungo la penisola. Nella baia può essere rafficato, perché incontra alberi ed edifici, e sul mare alza le onde.",
+        "**Nord e nord-est:** nella baia soffia da terra, quindi lascia perdere. I rider esperti vanno sul lato del mare, mentre per l'acqua piatta è meglio andare in auto a [Rewa](/spot/rewa) o a [Rzucewo](/spot/rzucewo).",
+        "**Est:** vai dall'altra parte della baia, a [Puck](/spot/puck) o a [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Nelle giornate di sole il vento vicino a riva può essere diverso dalla previsione. Prima di stendere il kite, controlla il vento live e guarda l'acqua. Per saperne di più, leggi la nostra guida su [come leggere una previsione del vento](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy e Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Il primo spot arrivando da Władysławowo. Il campeggio è direttamente sulla baia, l'acqua resta bassa per un lungo tratto e ci sono scuole sul posto. Un buon posto per qualche giorno senza spostare l'auto."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Un altro campeggio di Chałupy e il cuore della scena kite locale. D'estate c'è movimento a riva e poco spazio in acqua, quindi allontanati dai gruppi delle scuole prima di metterti a saltare. La mattina e la sera è più tranquillo."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Un villaggio di pescatori nel punto più stretto della penisola, più piccolo e tranquillo di Chałupy. Si decolla dall'erba e da una piccola spiaggia, e la baia è bassa. Attenzione alle reti da pesca: stanne alla larga."
+    },
+    { "type": "heading", "text": "Jastarnia e Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Un campeggio subito prima di Jastarnia, vicino sia alla baia sia al mare. Sul posto c'è una scuola con noleggio. La spiaggia sul lato della baia è piccola, quindi prima di decollare guardati intorno: ci sono il bunker, le tende e i bagnanti."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "La base più comoda se non vuoi stare in campeggio: ci sono negozi, ristoranti e la stazione ferroviaria, oltre alle scuole e alla baia bassa. Dall'altra parte della cittadina ti aspetta un'ampia spiaggia sul mare aperto."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Una tranquilla località di villeggiatura nel bosco. Sul lato della baia la zona di decollo è piccola e in cemento, quindi è uno spot per chi decolla e atterra con sicurezza. Quando ci sono onde, vai sull'ampia spiaggia dal lato del mare."
+    },
+    { "type": "heading", "text": "Hel: acqua profonda in fondo alla penisola" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Qui la baia è profonda, quindi non si tocca come a Chałupy. Devi bolinare con sicurezza. Stai lontano dal porto, dalla rotta del traghetto e dalle zone militari segnalate, e sulla punta tieniti alla larga dal punto in cui riposano le foche."
+    },
+    { "type": "heading", "text": "Mewia Rewa: una secca in mezzo alla baia" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Una lunga secca che attraversa la baia da Kuźnica fino al promontorio di Rewa. L'acqua è piatta e in alcuni punti arriva solo al ginocchio. Qui non si parte da riva: ci si arriva in barca, di solito con una scuola di Rewa o Chałupy. Attenzione alla corrente nel canale Głębinka e ricorda che la riva è lontana."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Confronto" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quando venire e cosa portare" },
+    {
+      "type": "list",
+      "items": [
+        "**Maggio e giugno:** buon vento e meno gente, ma l'acqua è ancora fresca. Muta 4/3 o 5/4 mm.",
+        "**Luglio e agosto:** l'acqua più calda, la folla più grande e vento più leggero. Porta un kite grande o un foil.",
+        "**Settembre:** l'acqua è ancora calda, c'è più vento e i campeggi si svuotano. Molti kiter vengono proprio in questo periodo.",
+        "**Ottobre:** vento forte e spot vuoti. Una muta più spessa e i calzari aiutano.",
+        "**Kite:** per un rider di circa 75 kg, un 9 e un 12 m² bastano per la maggior parte delle giornate. Fai il calcolo nella nostra guida su [che misura di kite ti serve](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Come arrivare e dove dormire" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** per la penisola c'è una sola strada e d'estate si intasa. Arriva la mattina presto o fuori dal fine settimana.",
+        "**Treno:** ferma a Chałupy, Kuźnica, Jastarnia, Jurata e Hel. In stagione è spesso più veloce dell'auto, ed è comodo per spostarsi tra gli spot.",
+        "**Alloggio:** i campeggi di Chałupy e quello prima di Jastarnia sono direttamente sull'acqua. Per luglio e agosto prenota con largo anticipo.",
+        "**Bici:** una pista ciclabile percorre la penisola, quindi una volta sul posto l'auto non serve."
+      ]
+    },
+    { "type": "heading", "text": "Regole e sicurezza" },
+    {
+      "type": "text",
+      "text": "Tutta la penisola si trova nel Parco paesaggistico costiero e una parte della baia di Puck è protetta. Le regole possono cambiare da una stagione all'altra, quindi informati su quelle del tuo spot prima di uscire."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Decolla e atterra solo dove è permesso, lontano dalle zone di balneazione.",
+        "Non calpestare i canneti e le dune, e usa i sentieri segnalati per la spiaggia.",
+        "A Mewia Rewa fai attenzione e rispetta la natura: non spaventare gli uccelli, tieniti a distanza e segui la segnaletica sul posto.",
+        "Stai lontano dalle reti da pesca, dalle rotte di navigazione e dai porti.",
+        "Non saltare vicino a riva nell'acqua bassa: l'acqua al ginocchio non attutisce una caduta.",
+        "Salva il numero del soccorso acquatico polacco: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Domande frequenti" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Dove si può imparare il kitesurf sulla penisola di Hel?",
+          "answer": "Sul lato della baia di Puck, a [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) o [Jastarnia](/spot/jastarnia). Lì l'acqua è bassa e piatta, e ci sono molte scuole. La cittadina di Hel e il lato del mare non sono adatti alle prime lezioni."
+        },
+        {
+          "question": "Qual è il vento migliore per la penisola di Hel?",
+          "answer": "Per la baia, ovest e sud-ovest. Con vento da nord o nord-est nella baia soffia da terra, e con vento da est conviene andare a Puck o a Rewa."
+        },
+        {
+          "question": "Chałupy o Jastarnia?",
+          "answer": "Chałupy se vuoi stare in un campeggio sull'acqua, in mezzo ad altri kiter. Jastarnia se preferisci una camera, con ristoranti e negozi a portata di mano. Le condizioni sul lato della baia sono simili."
+        },
+        {
+          "question": "Si può fare kitesurf sul lato del mare?",
+          "answer": "Sì, ma è un posto per rider esperti. Ci sono onde, shorebreak e correnti, e d'estate le spiagge sono piene di bagnanti. Non entrare quando il vento soffia da terra."
+        },
+        {
+          "question": "Quando è la stagione del kitesurf sulla penisola di Hel?",
+          "answer": "Da maggio a ottobre. Fuori dalle vacanze estive di solito c'è più vento e meno gente, e a settembre l'acqua è ancora calda."
+        },
+        {
+          "question": "Si può raggiungere la penisola di Hel senza auto?",
+          "answer": "Sì. Il treno ferma in tutte le località che hanno uno spot e puoi noleggiare l'attrezzatura nelle scuole. D'estate così eviti gli ingorghi."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Cerchi altri posti? Guarda [i migliori spot di kitesurf in Polonia](/article/best-kitesurfing-spots-in-poland) o [i laghi dell'entroterra](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

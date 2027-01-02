@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfen auf der Halbinsel Hel: Spots, Wind und Anreise",
+  "description": "Kitesurfen auf der Halbinsel Hel in Polen: Chałupy, Kuźnica, Jastarnia, Jurata und Hel. Windrichtungen für Bucht und Meer, Karte, 3D-Ansicht und Regeln.",
+  "imageAlt": "Kites über der Putziger Bucht in Kuźnica auf der Halbinsel Hel, auf dem Wasser liegen Fischerboote",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Auf der Halbinsel Hel in Polen kannst du in **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** und **Hel** kitesurfen. Gekitet wird vor allem auf der Seite der Putziger Bucht: Dort ist das Wasser flach und glatt, und am besten passt Wind aus West oder Südwest. Auf der anderen Seite des schmalen Landstreifens liegt die offene Ostsee mit ihren Wellen."
+    },
+    {
+      "type": "text",
+      "text": "Anfänger lernen hier und Profis trainieren hier, oft auf demselben Campingplatz. Hier findest du sieben Spots, vom Ansatz der Halbinsel bis zu ihrer Spitze, und erfährst, wohin du fährst, wenn der Wind nicht zur Bucht passt. Dazu kommt Mewia Rewa, eine Sandbank mitten in der Bucht."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Bucht oder Meer: So liest du den Wind" },
+    {
+      "type": "text",
+      "text": "Die Halbinsel ist lang und schmal und verläuft von Nordwest nach Südost. An vielen Stellen bist du zu Fuß in ein paar Minuten von der Bucht am Ostseestrand. Deshalb drückt dich derselbe Wind auf der einen Seite zum Ufer und auf der anderen vom Ufer weg."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**West und Südwest:** der klassische Wind für die Bucht. Alle Spots von Chałupy bis Jastarnia funktionieren.",
+        "**Nordwest:** Er weht mehr oder weniger längs der Halbinsel. Auf der Bucht kann er böig sein, weil ihm Bäume und Häuser im Weg stehen, und auf dem Meer baut er Wellen auf.",
+        "**Nord und Nordost:** Auf der Bucht ist er ablandig, also lass es dort bleiben. Fortgeschrittene gehen auf die Meerseite, und für Flachwasser fährst du besser nach [Rewa](/spot/rewa) oder [Rzucewo](/spot/rzucewo).",
+        "**Ost:** Fahr auf die andere Seite der Bucht, nach [Puck](/spot/puck) oder [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "An sonnigen Tagen kann der Wind in Ufernähe von der Vorhersage abweichen. Schau dir den Live-Wind und das Wasser an, bevor du den Kite auslegst. Mehr dazu in unserem Ratgeber, [wie du eine Windvorhersage liest](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy und Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Der erste Spot, wenn du aus Władysławowo kommst. Der Campingplatz liegt direkt an der Bucht, das Wasser ist bis weit hinaus flach und Schulen gibt es vor Ort. Ein guter Platz für ein paar Tage, an denen das Auto stehen bleibt."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Ein weiterer Campingplatz in Chałupy und das Herz der hiesigen Kiteszene. Im Sommer ist am Ufer viel los und auf dem Wasser wird es eng, also halte Abstand zu den Schulungsgruppen, bevor du mit dem Springen anfängst. Morgens und abends ist es ruhiger."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Ein Fischerdorf an der schmalsten Stelle der Halbinsel, kleiner und ruhiger als Chałupy. Gestartet wird von einer Wiese und einem kleinen Strand, und die Bucht ist flach. Achte auf Fischernetze und halte Abstand zu ihnen."
+    },
+    { "type": "heading", "text": "Jastarnia und Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Ein Campingplatz kurz vor Jastarnia, nah an der Bucht und am Meer. Eine Schule mit Verleih ist vor Ort. Der Strand an der Bucht ist klein, also achte vor dem Start auf den Bunker, die Zelte und die Badegäste."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Die bequemste Basis, wenn du nicht campen willst: Es gibt Läden, Restaurants und einen Bahnhof, dazu Schulen und die flache Bucht. Auf der anderen Seite des Ortes wartet ein breiter Strand an der offenen See."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Ein ruhiger Ferienort im Wald. Auf der Buchtseite ist der Startplatz klein und betoniert, der Spot ist also etwas für Kiter, die sicher starten und landen. Wenn Wellen da sind, geh an den breiten Strand auf der Meerseite."
+    },
+    { "type": "heading", "text": "Hel: tiefes Wasser am Ende der Halbinsel" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Die Bucht ist hier tief, du kannst also nicht stehen wie in Chałupy. Du musst sicher Höhe laufen können. Halte Abstand zum Hafen, zur Fährroute und zu den markierten Militärzonen, und an der Spitze auch zu der Stelle, an der die Robben ruhen."
+    },
+    { "type": "heading", "text": "Mewia Rewa: eine Sandbank mitten in der Bucht" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Eine lange Sandbank, die sich von Kuźnica bis zur Landspitze von Rewa durch die Bucht zieht. Das Wasser ist flach und stellenweise nur knietief. Vom Ufer startest du hier nicht: Man kommt mit dem Boot hin, meist mit einer Schule aus Rewa oder Chałupy. Achte auf die Strömung in der Fahrrinne Głębinka und denk daran, dass das Ufer weit weg ist."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Die Spots im Vergleich" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Beste Reisezeit und was du mitbringen solltest" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai und Juni:** guter Wind und weniger Leute, aber das Wasser ist noch kühl. Neoprenanzug in 4/3 oder 5/4 mm.",
+        "**Juli und August:** das wärmste Wasser, der größte Andrang und schwächerer Wind. Nimm einen großen Kite oder ein Foil mit.",
+        "**September:** Das Wasser ist noch warm, es gibt mehr Wind und die Campingplätze leeren sich. Viele Kiter kommen genau dann.",
+        "**Oktober:** starker Wind und leere Spots. Ein dickerer Neo und Schuhe helfen.",
+        "**Kites:** Mit etwa 75 kg reichen dir für die meisten Tage ein 9er und ein 12er (m²). Rechne es in unserem Ratgeber aus, [welche Kitegröße du brauchst](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Anreise und Unterkunft" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** Auf die Halbinsel führt nur eine Straße, und im Sommer staut es sich dort. Komm früh am Morgen oder nicht am Wochenende.",
+        "**Zug:** Er hält in Chałupy, Kuźnica, Jastarnia, Jurata und Hel. In der Saison ist er oft schneller als das Auto und praktisch, um zwischen den Spots zu wechseln.",
+        "**Unterkunft:** Die Campingplätze in Chałupy und vor Jastarnia liegen direkt am Wasser. Für Juli und August solltest du lange im Voraus buchen.",
+        "**Fahrrad:** Ein Radweg führt die Halbinsel entlang, vor Ort brauchst du also kein Auto."
+      ]
+    },
+    { "type": "heading", "text": "Regeln und Sicherheit" },
+    {
+      "type": "text",
+      "text": "Die ganze Halbinsel liegt im Küstenlandschaftspark, und ein Teil der Putziger Bucht steht unter Schutz. Die Regeln können sich von Saison zu Saison ändern, also informiere dich über die an deinem Spot, bevor du aufs Wasser gehst."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Starte und lande nur dort, wo es erlaubt ist, und abseits der Badebereiche.",
+        "Zertritt kein Schilf und keine Dünen und nimm die markierten Wege zum Strand.",
+        "Sei auf Mewia Rewa vorsichtig und nimm Rücksicht auf die Natur: Scheuch die Vögel nicht auf, halte Abstand zu ihnen und beachte die Markierungen vor Ort.",
+        "Halte Abstand zu Fischernetzen, Fahrrinnen und Häfen.",
+        "Spring nicht in Ufernähe im Flachen: Knietiefes Wasser fängt keinen Sturz ab.",
+        "Speichere die Nummer der polnischen Wasserrettung: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Häufige Fragen" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Wo kann man auf der Halbinsel Hel Kitesurfen lernen?",
+          "answer": "Auf der Seite der Putziger Bucht, in [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) oder [Jastarnia](/spot/jastarnia). Das Wasser ist dort flach und glatt, und es gibt viele Schulen. Der Ort Hel und die Meerseite eignen sich nicht für die ersten Stunden."
+        },
+        {
+          "question": "Welcher Wind ist für die Halbinsel Hel am besten?",
+          "answer": "Für die Bucht West und Südwest. Bei Nord- oder Nordostwind ist der Wind auf der Bucht ablandig, und bei Ostwind fährst du besser nach Puck oder Rewa."
+        },
+        {
+          "question": "Chałupy oder Jastarnia?",
+          "answer": "Chałupy, wenn du auf einem Campingplatz am Wasser wohnen willst, mitten unter anderen Kitern. Jastarnia, wenn du lieber ein Zimmer hast und Restaurants und Läden in der Nähe. Die Bedingungen auf der Buchtseite sind ähnlich."
+        },
+        {
+          "question": "Kann man auf der Meerseite kiten?",
+          "answer": "Ja, aber das ist etwas für Fortgeschrittene. Es gibt Wellen, Shorebreak und Strömungen, und im Sommer sind die Strände voller Badegäste. Geh bei ablandigem Wind nicht aufs Wasser."
+        },
+        {
+          "question": "Wann ist auf der Halbinsel Hel Kitesaison?",
+          "answer": "Von Mai bis Oktober. Außerhalb der Sommerferien gibt es meist mehr Wind und weniger Leute, und im September ist das Wasser noch warm."
+        },
+        {
+          "question": "Kommt man ohne Auto auf die Halbinsel Hel?",
+          "answer": "Ja. Der Zug hält in jedem Ort mit einem Spot, und Material kannst du in den Schulen leihen. Im Sommer umgehst du so die Staus."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Du suchst andere Orte? Schau dir [die besten Kitespots in Polen](/article/best-kitesurfing-spots-in-poland) oder [die Seen im Binnenland](/article/kitesurfing-on-lakes-in-poland) an."
+    }
+  ]
+}

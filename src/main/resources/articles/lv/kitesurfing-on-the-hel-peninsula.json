@@ -1,0 +1,154 @@
+{
+  "title": "Kaitbords Helas pussalā: spoti, vējš un kā nokļūt",
+  "description": "Kur kaitot Helas pussalā Polijā: Chałupy, Kuźnica, Jastarnia, Jurata un Hela. Vēja virzieni līcī un jūrā, karte, 3D skats, ceļš uz turieni un noteikumi.",
+  "imageAlt": "Kaiti virs Puckas līča Kuźnica spotā Helas pussalā, ūdenī zvejas laivas",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Helas pussalā Polijā var kaitot šādās vietās: **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** un **Hela**. Pārsvarā brauc Puckas līča pusē: tur ūdens ir sekls un gluds, un labākais vējš ir rietumu vai dienvidrietumu. Šaurās zemes strēles otrā pusē ir atklātā Baltijas jūra ar viļņiem."
+    },
+    {
+      "type": "text",
+      "text": "Te mācās iesācēji un trenējas profesionāļi, bieži vien vienā un tajā pašā kempingā. Zemāk atradīsi septiņus spotus no pussalas sākuma līdz pašam galam un uzzināsi, kurp braukt, kad vējš līcim neder. Vēl ir Mewia Rewa, sēklis līča vidū."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Līcis vai jūra: kā saprast vēju" },
+    {
+      "type": "text",
+      "text": "Pussala ir gara un šaura un stiepjas no ziemeļrietumiem uz dienvidaustrumiem. Daudzviet no līča līdz jūras pludmalei var aiziet dažās minūtēs. Tāpēc viens un tas pats vējš vienā pusē spiež tevi uz krastu, bet otrā – prom no tā."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Rietumu un dienvidrietumu:** klasiskais līča vējš. Strādā visi spoti no Chałupy līdz Jastarnia.",
+        "**Ziemeļrietumu:** pūš aptuveni gar pussalu. Līcī tas var būt brāzmains, jo ceļā ir koki un ēkas, bet jūrā saceļ viļņus.",
+        "**Ziemeļu un ziemeļaustrumu:** līcī tas pūš no krasta, tāpēc labāk izlaid. Pieredzējuši braucēji dodas uz jūras pusi, bet pēc gluda ūdens labāk brauc uz [Rewa](/spot/rewa) vai [Rzucewo](/spot/rzucewo) spotu.",
+        "**Austrumu:** brauc uz līča otru pusi, uz [Puck](/spot/puck) vai [Rewa](/spot/rewa) spotu."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Saulainās dienās vējš pie krasta var atšķirties no prognozes. Pirms izklāj kaitu, apskaties vēju reāllaikā un paskaties uz ūdeni. Vairāk lasi mūsu ceļvedī par to, [kā lasīt vēja prognozi](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy un Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Pirmais spots, braucot no Władysławowo puses. Kempings ir pie paša līča, ūdens ir sekls tālu no krasta, un skolas ir turpat. Laba vieta dažām dienām, neizkustinot auto."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Vēl viens Chałupy kempings un vietējās kaitborda dzīves sirds. Vasarā krastā ir rosība un uz ūdens šaurība, tāpēc pirms lēkšanas aizbrauc tālāk no skolu grupām. No rītiem un vakaros ir mierīgāk."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Zvejnieku ciemats pussalas šaurākajā vietā, mazāks un mierīgāks par Chałupy. Starts ir no zāles un nelielas pludmales, līcis ir sekls. Uzmanies no zvejas tīkliem un turies no tiem pa gabalu."
+    },
+    { "type": "heading", "text": "Jastarnia un Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kempings tieši pirms Jastarnia, tuvu gan līcim, gan jūrai. Uz vietas ir skola ar inventāra nomu. Pludmale līča pusē ir maza, tāpēc pirms starta paskaties, kur ir bunkurs, teltis un peldētāji."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Ērtākā bāze, ja negribi dzīvot kempingā: te ir veikali, restorāni un dzelzceļa stacija, kā arī skolas un seklais līcis. Pilsētiņas otrā pusē gaida plata pludmale pie atklātās jūras."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Kluss kūrorts mežā. Līča pusē starta vieta ir maza un betonēta, tāpēc šis spots ir tiem, kas droši paceļ un nolaiž kaitu. Kad ir viļņi, ej uz plato pludmali jūras pusē."
+    },
+    { "type": "heading", "text": "Hela: dziļš ūdens pussalas galā" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Līcis te ir dziļš, tāpēc kājas pamatu nesasniedz, kā tas ir Chałupy spotā. Jāprot droši braukt pret vēju. Turies tālāk no ostas, prāmja maršruta un iezīmētajām militārajām zonām, bet pašā galā – arī no vietas, kur atpūšas roņi."
+    },
+    { "type": "heading", "text": "Mewia Rewa: sēklis līča vidū" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Garš sēklis, kas stiepjas pāri līcim no Kuźnica līdz Rewa zemesragam. Ūdens ir gluds un vietām sniedzas tikai līdz ceļiem. No krasta te nestartē: turp dodas ar laivu, parasti kopā ar skolu no Rewa vai Chałupy. Uzmanies no straumes Głębinka kanālā un atceries, ka krasts ir tālu."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Salīdzinājums" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kad braukt un ko ņemt līdzi" },
+    {
+      "type": "list",
+      "items": [
+        "**Maijs un jūnijs:** labs vējš un mazāk cilvēku, bet ūdens vēl ir vēss. Hidrotērps 4/3 vai 5/4 mm.",
+        "**Jūlijs un augusts:** siltākais ūdens, lielākie pūļi un vājāks vējš. Ņem lielu kaitu vai foilu.",
+        "**Septembris:** ūdens vēl ir silts, vēja ir vairāk, un kempingi kļūst tukšāki. Daudzi kaitotāji brauc tieši tad.",
+        "**Oktobris:** stiprs vējš un tukši spoti. Noder biezāks hidrotērps un zābaki.",
+        "**Kaiti:** apmēram 75 kg smagam braucējam vairumam dienu pietiek ar 9 un 12 m². Aprēķini savu mūsu ceļvedī par to, [kāda izmēra kaitu tev vajag](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Kā nokļūt un kur palikt" },
+    {
+      "type": "list",
+      "items": [
+        "**Auto:** uz pussalu ved viens ceļš, un vasarā tur ir sastrēgumi. Brauc agri no rīta vai ārpus nedēļas nogales.",
+        "**Vilciens:** pietur Chałupy, Kuźnica, Jastarnia, Jurata un Helas stacijā. Sezonā tas bieži ir ātrāks par auto un ērts, lai pārvietotos starp spotiem.",
+        "**Naktsmītnes:** kempingi Chałupy un pirms Jastarnia ir pie paša ūdens. Jūlijam un augustam rezervē krietni iepriekš.",
+        "**Velosipēds:** gar pussalu iet veloceliņš, tāpēc uz vietas auto nav vajadzīgs."
+      ]
+    },
+    { "type": "heading", "text": "Noteikumi un drošība" },
+    {
+      "type": "text",
+      "text": "Visa pussala atrodas Piejūras ainavu parkā, un daļa Puckas līča ir aizsargājama. Noteikumi katru sezonu var mainīties, tāpēc pirms došanās ūdenī iepazīsties ar tiem, kas ir spēkā tavā spotā."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Startē un nolaid kaitu tikai tur, kur tas ir atļauts, tālāk no peldvietām.",
+        "Nemīdi niedres un kāpas un uz pludmali ej pa iezīmētajām takām.",
+        "Pie Mewia Rewa esi uzmanīgs un cieni dabu: nebiedē putnus, turies no tiem atstatus un ievēro norādes uz vietas.",
+        "Turies tālāk no zvejas tīkliem, kuģu ceļiem un ostām.",
+        "Nelec seklumā krasta tuvumā: ūdens līdz ceļiem kritienu nemīkstinās.",
+        "Saglabā Polijas ūdens glābēju numuru: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Biežāk uzdotie jautājumi" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Helas pussalā var mācīties kaitbordu?",
+          "answer": "Puckas līča pusē: [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) vai [Jastarnia](/spot/jastarnia) spotā. Tur ūdens ir sekls un gluds, un skolu ir daudz. Helas pilsēta un jūras puse pirmajām nodarbībām neder."
+        },
+        {
+          "question": "Kāds vējš ir vislabākais Helas pussalai?",
+          "answer": "Līcim – rietumu un dienvidrietumu. Ziemeļu vai ziemeļaustrumu vējš līcī pūš no krasta, bet austrumu vējā labāk brauc uz Puck vai Rewa spotu."
+        },
+        {
+          "question": "Chałupy vai Jastarnia?",
+          "answer": "Chałupy, ja gribi dzīvot kempingā pie ūdens, starp citiem kaitotājiem. Jastarnia, ja labāk patīk istaba un restorāni un veikali tepat blakus. Apstākļi līča pusē ir līdzīgi."
+        },
+        {
+          "question": "Vai var kaitot jūras pusē?",
+          "answer": "Jā, bet tā ir vieta pieredzējušiem braucējiem. Tur ir viļņi, kas lūst pie paša krasta, un straumes, un vasarā pludmales ir pilnas ar peldētājiem. Nedodies ūdenī, kad vējš pūš no krasta."
+        },
+        {
+          "question": "Kad Helas pussalā ir kaitborda sezona?",
+          "answer": "No maija līdz oktobrim. Ārpus vasaras brīvlaika parasti ir vairāk vēja un mazāk cilvēku, un septembrī ūdens vēl ir silts."
+        },
+        {
+          "question": "Vai uz Helas pussalu var nokļūt bez auto?",
+          "answer": "Jā. Vilciens pietur katrā pilsētā un ciematā, kur ir spots, un inventāru var iznomāt skolās. Tā vasarā izvairīsies arī no sastrēgumiem."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Meklē citas vietas? Apskati [labākās kaitborda vietas Polijā](/article/best-kitesurfing-spots-in-poland) vai [ezerus iekšzemē](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

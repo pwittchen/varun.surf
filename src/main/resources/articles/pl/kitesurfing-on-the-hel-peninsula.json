@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurfing na Półwyspie Helskim: spoty, wiatr i dojazd",
+  "description": "Gdzie pływać na kajcie na Półwyspie Helskim: Chałupy, Kuźnica, Jastarnia, Jurata i Hel. Kierunki wiatru na zatoce i na morzu, mapa, widok 3D, dojazd i zasady.",
+  "imageAlt": "Latawce nad Zatoką Pucką w Kuźnicy na Półwyspie Helskim, na wodzie łodzie rybackie",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Na Półwyspie Helskim pływa się na kajcie w **Chałupach**, **Kuźnicy**, **Jastarni**, **Juracie** i **Helu**. Najwięcej dzieje się od strony Zatoki Puckiej: woda jest tam płytka i płaska, a najlepiej wieje z zachodu i południowego zachodu. Po drugiej stronie wąskiego pasa lądu masz otwarty Bałtyk z falami."
+    },
+    {
+      "type": "text",
+      "text": "Uczą się tu początkujący i trenują zaawansowani, często na tym samym kempingu. Poniżej znajdziesz siedem spotów, od nasady półwyspu aż po cypel, oraz podpowiedź, gdzie jechać, gdy wiatr nie pasuje do zatoki. Do tego dochodzi Mewia Rewa, mielizna pośrodku zatoki."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Zatoka czy morze: jak czytać wiatr" },
+    {
+      "type": "text",
+      "text": "Półwysep jest długi, wąski i biegnie z północnego zachodu na południowy wschód. W wielu miejscach z zatoki na plażę od strony morza dojdziesz w kilka minut. Dlatego ten sam wiatr po jednej stronie dopycha do brzegu, a po drugiej wypycha w głąb."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Zachód i południowy zachód:** klasyczny wiatr na zatokę. Działają wszystkie spoty od Chałup po Jastarnię.",
+        "**Północny zachód:** wieje mniej więcej wzdłuż półwyspu. Na zatoce bywa szarpany, bo po drodze są drzewa i zabudowania, a na morzu robią się fale.",
+        "**Północ i północny wschód:** na zatoce wieje od brzegu, więc odpuść. Zaawansowani idą na stronę morską, a na płaską wodę lepiej pojechać do [Rewy](/spot/rewa) albo [Rzucewa](/spot/rzucewo).",
+        "**Wschód:** jedź na drugą stronę zatoki, do [Pucka](/spot/puck) albo [Rewy](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "W słoneczne dni wiatr przy brzegu może różnić się od prognozy. Zanim rozłożysz latawiec, sprawdź wiatr na żywo i popatrz na wodę. Więcej w poradniku [jak czytać prognozę wiatru](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy i Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Pierwszy spot, gdy jedziesz od Władysławowa. Kemping leży nad samą zatoką, woda jest płytka daleko od brzegu, a szkoły działają na miejscu. Dobre miejsce na kilka dni bez ruszania samochodu."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Kolejny kemping w Chałupach i serce tutejszej sceny kite'owej. Latem jest gwarno na brzegu i ciasno na wodzie, więc zanim zaczniesz skakać, odpłyń od grup ze szkółek. Rano i wieczorem robi się luźniej."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Rybacka wieś w najwęższej części półwyspu, mniejsza i spokojniejsza niż Chałupy. Startuje się z trawy i małej plaży, a zatoka jest płytka. Uważaj na sieci rybackie i nie podpływaj do nich."
+    },
+    { "type": "heading", "text": "Jastarnia i Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kemping przed Jastarnią, z którego masz blisko i na zatokę, i na morze. Na miejscu jest szkoła z wypożyczalnią. Plaża od strony zatoki jest mała, więc przed startem rozejrzyj się za bunkrem, namiotami i kąpiącymi się."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Najwygodniejsza baza, jeśli nie chcesz mieszkać na kempingu: są sklepy, restauracje i stacja kolejowa, a do tego szkoły i płytka zatoka. Po drugiej stronie miasta czeka szeroka plaża nad otwartym morzem."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Spokojny kurort w lesie. Od strony zatoki miejsca do startu jest mało i jest ono betonowe, dlatego to spot dla osób, które pewnie startują i lądują. Przy falach idź na szeroką plażę od strony morza."
+    },
+    { "type": "heading", "text": "Hel: głęboka woda na końcu półwyspu" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Tu zatoka jest już głęboka, więc nie staniesz na dnie tak jak w Chałupach. Musisz pewnie pływać pod wiatr. Trzymaj się z dala od portu, trasy promów i oznaczonych stref wojskowych, a na cyplu omijaj miejsce, w którym odpoczywają foki."
+    },
+    { "type": "heading", "text": "Mewia Rewa: mielizna pośrodku zatoki" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Długa mielizna, która ciągnie się przez zatokę od Kuźnicy do Cypla Rewskiego. Woda jest płaska, a miejscami sięga tylko do kolan. Nie startuje się tu z brzegu: dopływa się łodzią, zwykle ze szkołą z Rewy albo Chałup. Uważaj na prąd w przekopie Głębinka i pamiętaj, że do brzegu jest daleko."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Porównanie spotów" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kiedy jechać i co zabrać" },
+    {
+      "type": "list",
+      "items": [
+        "**Maj i czerwiec:** dobry wiatr i mniej ludzi, ale woda jest jeszcze chłodna. Pianka 4/3 albo 5/4 mm.",
+        "**Lipiec i sierpień:** najcieplejsza woda, największy tłok i słabszy wiatr. Zabierz duży latawiec albo foil.",
+        "**Wrzesień:** woda wciąż ciepła, wiatru więcej, a na kempingach robi się luźno. Wielu kitesurferów przyjeżdża właśnie wtedy.",
+        "**Październik:** mocny wiatr i puste spoty. Przyda się grubsza pianka i buty.",
+        "**Latawce:** przy wadze około 75 kg zestaw 9 i 12 m² wystarczy na większość dni. Dokładniej policzysz to w poradniku [jaki rozmiar latawca wybrać](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Dojazd i nocleg" },
+    {
+      "type": "list",
+      "items": [
+        "**Samochód:** na półwysep prowadzi jedna droga, która latem się korkuje. Przyjedź wcześnie rano albo poza weekendem.",
+        "**Pociąg:** zatrzymuje się w Chałupach, Kuźnicy, Jastarni, Juracie i Helu. W sezonie to często szybszy sposób niż samochód, a między spotami można nim wygodnie krążyć.",
+        "**Nocleg:** kempingi w Chałupach i przed Jastarnią leżą nad samą wodą. W lipcu i sierpniu rezerwuj miejsce z dużym wyprzedzeniem.",
+        "**Rower:** wzdłuż półwyspu biegnie ścieżka rowerowa, więc na miejscu samochód nie jest potrzebny."
+      ]
+    },
+    { "type": "heading", "text": "Zasady i bezpieczeństwo" },
+    {
+      "type": "text",
+      "text": "Cały półwysep leży w Nadmorskim Parku Krajobrazowym, a część Zatoki Puckiej jest pod ochroną. Zasady mogą się zmieniać z sezonu na sezon, dlatego przed wejściem na wodę zapoznaj się z tymi, które obowiązują na spocie."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Startuj i ląduj tylko tam, gdzie wolno, z dala od kąpielisk.",
+        "Nie deptaj trzcin i wydm, wchodź na plażę wyznaczonymi przejściami.",
+        "Na Mewiej Rewie bądź ostrożny i szanuj przyrodę: nie płosz ptaków, zachowaj od nich odstęp i przestrzegaj oznakowania na miejscu.",
+        "Omijaj sieci rybackie, tory wodne i porty.",
+        "Na płyciznach nie skacz blisko brzegu: woda po kolana nie zamortyzuje upadku.",
+        "Zapisz numer ratunkowy nad wodą: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Najczęstsze pytania" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Gdzie na Półwyspie Helskim uczyć się kitesurfingu?",
+          "answer": "Od strony Zatoki Puckiej, w [Chałupach](/spot/chalupy-6), [Kuźnicy](/spot/kuznica) albo [Jastarni](/spot/jastarnia). Woda jest tam płytka i płaska, a szkół jest dużo. Hel i strona morska nie nadają się na pierwsze lekcje."
+        },
+        {
+          "question": "Jaki wiatr jest najlepszy na Półwysep Helski?",
+          "answer": "Na zatokę zachodni i południowo-zachodni. Przy północnym i północno-wschodnim na zatoce wieje od brzegu, a przy wschodnim lepiej pojechać do Pucka albo Rewy."
+        },
+        {
+          "question": "Chałupy czy Jastarnia?",
+          "answer": "Chałupy, jeśli chcesz mieszkać na kempingu nad wodą, wśród innych kitesurferów. Jastarnia, jeśli wolisz pokój, restauracje i sklepy pod ręką. Od strony zatoki warunki są podobne."
+        },
+        {
+          "question": "Czy można pływać na kajcie od strony morza?",
+          "answer": "Tak, ale to miejsce dla zaawansowanych. Są tam fale, przybój i prądy, a latem na plażach kąpie się dużo ludzi. Nie wchodź, gdy wiatr wieje od brzegu."
+        },
+        {
+          "question": "Kiedy jest sezon na kitesurfing na Helu?",
+          "answer": "Od maja do października. Najwięcej wiatru i najmniej ludzi jest zwykle poza wakacjami, a we wrześniu woda jest jeszcze ciepła."
+        },
+        {
+          "question": "Czy na Hel da się pojechać bez samochodu?",
+          "answer": "Tak. Pociąg zatrzymuje się w każdej miejscowości ze spotami, a sprzęt wypożyczysz w szkołach. Latem omijasz w ten sposób korki."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Szukasz innych miejsc? Zobacz [najlepsze spoty kitesurfingowe w Polsce](/article/best-kitesurfing-spots-in-poland) albo [jeziora na śródlądziu](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

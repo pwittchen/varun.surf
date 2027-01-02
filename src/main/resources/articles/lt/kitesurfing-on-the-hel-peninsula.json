@@ -1,0 +1,154 @@
+{
+  "title": "Kaitavimas Helio pusiasalyje: spotai, vėjas ir kaip atvykti",
+  "description": "Kur kaituoti Helio pusiasalyje Lenkijoje: Chałupy, Kuźnica, Jastarnia, Jurata ir Helis. Vėjo kryptys įlankoje ir jūroje, žemėlapis, 3D vaizdas ir taisyklės.",
+  "imageAlt": "Aitvarai virš Pucko įlankos Kuźnicoje, Helio pusiasalyje, vandenyje žvejų valtys",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Helio pusiasalyje Lenkijoje kaituojama šiose vietose: **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** ir **Helis**. Dažniausiai plaukiojama Pucko įlankos pusėje: ten vanduo seklus ir lygus, o geriausias vėjas yra vakarų arba pietvakarių. Kitoje siauro žemės ruožo pusėje – atvira Baltija su bangomis."
+    },
+    {
+      "type": "text",
+      "text": "Čia mokosi pradedantieji ir treniruojasi profesionalai, dažnai tame pačiame kempinge. Žemiau rasi septynis spotus nuo pusiasalio pradžios iki paties galo ir sužinosi, kur važiuoti, kai vėjas įlankai netinka. Dar yra Mewia Rewa – sekluma įlankos viduryje."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Įlanka ar jūra: kaip suprasti vėją" },
+    {
+      "type": "text",
+      "text": "Pusiasalis ilgas ir siauras, nusidriekęs iš šiaurės vakarų į pietryčius. Daug kur nuo įlankos iki jūros paplūdimio nueisi per kelias minutes. Todėl tas pats vėjas vienoje pusėje stumia tave prie kranto, o kitoje – nuo jo."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Vakarų ir pietvakarių:** klasikinis įlankos vėjas. Tinka visi spotai nuo Chałupy iki Jastarnios.",
+        "**Šiaurės vakarų:** pučia maždaug išilgai pusiasalio. Įlankoje gali būti gūsingas, nes jo kelyje pasitaiko medžių ir pastatų, o jūroje sukelia bangas.",
+        "**Šiaurės ir šiaurės rytų:** įlankoje pučia nuo kranto, tad geriau praleisk. Pažengusieji eina į jūros pusę, o lygaus vandens verčiau važiuok į [Rewą](/spot/rewa) arba [Rzucewo](/spot/rzucewo).",
+        "**Rytų:** važiuok į kitą įlankos pusę, į [Pucką](/spot/puck) arba [Rewą](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Saulėtomis dienomis vėjas prie kranto gali skirtis nuo prognozės. Prieš tiesdamas aitvarą pasižiūrėk vėją gyvai ir žvilgtelėk į vandenį. Daugiau skaityk mūsų gide, [kaip skaityti vėjo prognozę](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy ir Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Pirmas spotas važiuojant nuo Władysławowo. Kempingas prie pat įlankos, vanduo seklus toli nuo kranto, o mokyklos vietoje. Gera vieta praleisti kelias dienas nejudinant automobilio."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Dar vienas Chałupy kempingas ir vietos kaiterių bendruomenės širdis. Vasarą krante gyva, o vandenyje ankšta, tad prieš pradėdamas šokinėti atsitrauk nuo mokyklų grupių. Rytais ir vakarais ramiau."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Žvejų kaimelis siauriausioje pusiasalio vietoje, mažesnis ir ramesnis už Chałupy. Startuojama nuo žolės ir nedidelio paplūdimio, įlanka sekli. Saugokis žvejų tinklų ir laikykis nuo jų atokiai."
+    },
+    { "type": "heading", "text": "Jastarnia ir Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Kempingas prieš pat Jastarnią, arti ir įlankos, ir jūros. Vietoje yra mokykla su įrangos nuoma. Paplūdimys įlankos pusėje mažas, tad prieš startuodamas apsidairyk, kur bunkeris, palapinės ir besimaudantys žmonės."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "Patogiausia bazė, jei nenori gyventi kempinge: čia yra parduotuvių, restoranų ir geležinkelio stotis, taip pat mokyklos ir sekli įlanka. Kitoje miestelio pusėje laukia platus atviros jūros paplūdimys."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Ramus kurortas miške. Įlankos pusėje starto vieta maža ir betoninė, tad šis spotas skirtas tiems, kas užtikrintai pakelia ir nuleidžia aitvarą. Kai yra bangų, eik į platų paplūdimį jūros pusėje."
+    },
+    { "type": "heading", "text": "Helis: gilus vanduo pusiasalio gale" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Įlanka čia gili, tad dugno kojomis nepasieksi, kaip Chałupy. Turi užtikrintai plaukti prieš vėją. Laikykis atokiai nuo uosto, kelto maršruto ir pažymėtų karinių zonų, o pačiame gale – nuo vietos, kur ilsisi ruoniai."
+    },
+    { "type": "heading", "text": "Mewia Rewa: sekluma įlankos viduryje" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Ilga sekluma, kuri driekiasi per įlanką nuo Kuźnicos iki Rewos iškyšulio. Vanduo lygus ir vietomis siekia tik kelius. Nuo kranto čia nestartuojama: atplaukiama laivu, dažniausiai su mokykla iš Rewos ar Chałupų. Saugokis srovės Głębinkos perkase ir nepamiršk, kad krantas toli."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Palyginimas" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Kada važiuoti ir ką pasiimti" },
+    {
+      "type": "list",
+      "items": [
+        "**Gegužė ir birželis:** geras vėjas ir mažiau žmonių, bet vanduo dar vėsus. Hidrokostiumas 4/3 arba 5/4 mm.",
+        "**Liepa ir rugpjūtis:** šilčiausias vanduo, daugiausia žmonių ir silpnesnis vėjas. Pasiimk didelį aitvarą arba foilą.",
+        "**Rugsėjis:** vanduo dar šiltas, vėjo daugiau, o kempingai tuštėja. Daug kaiterių atvažiuoja būtent tada.",
+        "**Spalis:** stiprus vėjas ir tušti spotai. Pravers storesnis hidrokostiumas ir batai.",
+        "**Aitvarai:** maždaug 75 kg sveriančiam kaiteriui daugumai dienų užtenka 9 ir 12 m². Apsiskaičiuok mūsų gide, [kokio dydžio aitvaro tau reikia](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Kaip atvykti ir kur apsistoti" },
+    {
+      "type": "list",
+      "items": [
+        "**Automobilis:** į pusiasalį veda vienas kelias, ir vasarą jame būna spūsčių. Atvažiuok anksti ryte arba ne savaitgalį.",
+        "**Traukinys:** stoja Chałupy, Kuźnicoje, Jastarnioje, Juratoje ir Helyje. Sezono metu jis dažnai greitesnis už automobilį ir patogus keliauti tarp spotų.",
+        "**Nakvynė:** kempingai Chałupy ir prieš Jastarnią yra prie pat vandens. Liepai ir rugpjūčiui rezervuok gerokai iš anksto.",
+        "**Dviratis:** išilgai pusiasalio eina dviračių takas, tad vietoje automobilio nereikia."
+      ]
+    },
+    { "type": "heading", "text": "Taisyklės ir saugumas" },
+    {
+      "type": "text",
+      "text": "Visas pusiasalis yra Pajūrio kraštovaizdžio parke, o dalis Pucko įlankos saugoma. Taisyklės kas sezoną gali keistis, tad prieš eidamas į vandenį susipažink su tomis, kurios galioja tavo spote."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Startuok ir leisk aitvarą tik ten, kur leidžiama, atokiau nuo maudyklų.",
+        "Netrypk nendrių ir kopų, į paplūdimį eik pažymėtais takais.",
+        "Prie Mewia Rewa būk atsargus ir gerbk gamtą: nebaidyk paukščių, laikykis nuo jų atstumo ir paisyk ženklų vietoje.",
+        "Laikykis atokiai nuo žvejų tinklų, laivų kelių ir uostų.",
+        "Nešokinėk seklumoje prie kranto: vanduo iki kelių kritimo nesušvelnins.",
+        "Išsisaugok Lenkijos vandens gelbėtojų numerį: **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Dažniausi klausimai" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Kur Helio pusiasalyje galima mokytis kaituoti?",
+          "answer": "Pucko įlankos pusėje: [Chałupy](/spot/chalupy-6), [Kuźnicoje](/spot/kuznica) arba [Jastarnioje](/spot/jastarnia). Ten vanduo seklus ir lygus, o mokyklų daug. Helio miestas ir jūros pusė pirmosioms pamokoms netinka."
+        },
+        {
+          "question": "Koks vėjas geriausias Helio pusiasalyje?",
+          "answer": "Įlankai – vakarų ir pietvakarių. Šiaurės ar šiaurės rytų vėjas įlankoje pučia nuo kranto, o pučiant rytų vėjui geriau važiuok į Pucką arba Rewą."
+        },
+        {
+          "question": "Chałupy ar Jastarnia?",
+          "answer": "Chałupy, jei nori gyventi kempinge prie vandens, tarp kitų kaiterių. Jastarnia, jei labiau patinka kambarys, o restoranai ir parduotuvės šalia. Sąlygos įlankos pusėje panašios."
+        },
+        {
+          "question": "Ar galima kaituoti jūros pusėje?",
+          "answer": "Taip, bet tai vieta pažengusiems. Ten yra bangų, kranto mūša ir srovių, o vasarą paplūdimiai pilni besimaudančių žmonių. Neik į vandenį, kai vėjas pučia nuo kranto."
+        },
+        {
+          "question": "Kada Helio pusiasalyje kaitavimo sezonas?",
+          "answer": "Nuo gegužės iki spalio. Ne per vasaros atostogas paprastai daugiau vėjo ir mažiau žmonių, o rugsėjį vanduo dar šiltas."
+        },
+        {
+          "question": "Ar į Helio pusiasalį galima nuvykti be automobilio?",
+          "answer": "Taip. Traukinys stoja kiekviename miestelyje ir kaime, kur yra spotas, o įrangą gali išsinuomoti mokyklose. Vasarą taip išvengsi ir spūsčių."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Ieškai kitų vietų? Pasižiūrėk [geriausias kaitavimo vietas Lenkijoje](/article/best-kitesurfing-spots-in-poland) arba [ežerus toliau nuo jūros](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "Kitesurf sur la presqu'île de Hel : spots, vent et accès",
+  "description": "Où faire du kitesurf sur la presqu'île de Hel en Pologne : Chałupy, Kuźnica, Jastarnia, Jurata et Hel. Vent côté baie et côté mer, carte, vue 3D et règles.",
+  "imageAlt": "Ailes de kite au-dessus de la baie de Puck à Kuźnica, sur la presqu'île de Hel, avec des bateaux de pêche sur l'eau",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Sur la presqu'île de Hel, en Pologne, on peut faire du kitesurf à **Chałupy**, **Kuźnica**, **Jastarnia**, **Jurata** et **Hel**. L'essentiel se passe côté baie de Puck : l'eau y est plate et peu profonde, et le meilleur vent vient d'ouest ou de sud-ouest. De l'autre côté de l'étroite bande de terre, c'est la Baltique ouverte et ses vagues."
+    },
+    {
+      "type": "text",
+      "text": "Les débutants y apprennent et les experts s'y entraînent, souvent dans le même camping. Voici sept spots, de la base de la presqu'île jusqu'à sa pointe, et où aller quand le vent ne convient pas à la baie. S'y ajoute Mewia Rewa, un haut-fond au milieu de la baie."
+    },
+    { "type": "spots-wind" },
+    { "type": "spots-map" },
+    { "type": "heading", "text": "Baie ou mer : comment lire le vent" },
+    {
+      "type": "text",
+      "text": "La presqu'île est longue et étroite, orientée du nord-ouest au sud-est. À bien des endroits, on passe à pied de la baie à la plage côté mer en quelques minutes. C'est pour ça que le même vent te pousse vers le bord d'un côté et t'en éloigne de l'autre."
+    },
+    { "type": "spot-3d", "spot": "kuznica" },
+    {
+      "type": "list",
+      "items": [
+        "**Ouest et sud-ouest :** le vent classique pour la baie. Tous les spots de Chałupy à Jastarnia marchent.",
+        "**Nord-ouest :** il souffle à peu près dans l'axe de la presqu'île. Il peut être rafaleux sur la baie, car il rencontre des arbres et des bâtiments, et il lève des vagues côté mer.",
+        "**Nord et nord-est :** c'est offshore sur la baie, donc n'y va pas. Les riders confirmés passent côté mer, et pour de l'eau plate, mieux vaut rouler jusqu'à [Rewa](/spot/rewa) ou [Rzucewo](/spot/rzucewo).",
+        "**Est :** va de l'autre côté de la baie, à [Puck](/spot/puck) ou à [Rewa](/spot/rewa)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les jours de soleil, le vent près du bord peut différer des prévisions. Avant de déplier ton aile, vérifie le vent en direct et regarde l'eau. Pour en savoir plus, lis notre guide : [comment lire une prévision de vent](/article/how-to-read-a-wind-forecast)."
+    },
+    { "type": "heading", "text": "Chałupy et Kuźnica" },
+    {
+      "type": "spot",
+      "spot": "chalupy-3",
+      "text": "Le premier spot en arrivant de Władysławowo. Le camping donne directement sur la baie, on a pied très loin et il y a des écoles sur place. Un bon endroit pour passer quelques jours sans toucher à la voiture."
+    },
+    {
+      "type": "spot",
+      "spot": "chalupy-6",
+      "text": "Un autre camping de Chałupy et le cœur de la scène kite locale. En été, il y a de l'ambiance à terre et du monde sur l'eau, alors éloigne-toi des groupes d'école avant de te mettre à sauter. C'est plus calme le matin et le soir."
+    },
+    {
+      "type": "spot",
+      "spot": "kuznica",
+      "text": "Un village de pêcheurs dans la partie la plus étroite de la presqu'île, plus petit et plus calme que Chałupy. On décolle depuis l'herbe et une petite plage, et la baie est peu profonde. Repère les filets de pêche et garde tes distances."
+    },
+    { "type": "heading", "text": "Jastarnia et Jurata" },
+    {
+      "type": "spot",
+      "spot": "maszoperia",
+      "text": "Un camping juste avant Jastarnia, proche à la fois de la baie et de la mer. Il y a une école avec location sur place. La plage côté baie est petite : avant de décoller, repère le bunker, les tentes et les baigneurs."
+    },
+    {
+      "type": "spot",
+      "spot": "jastarnia",
+      "text": "La base la plus pratique si tu ne veux pas camper : il y a des commerces, des restaurants et une gare, ainsi que des écoles et la baie peu profonde. De l'autre côté de la ville, une large plage t'attend face à la mer ouverte."
+    },
+    {
+      "type": "spot",
+      "spot": "jurata",
+      "text": "Une station balnéaire tranquille au milieu de la forêt. Côté baie, la zone de décollage est petite et bétonnée : c'est un spot pour ceux qui décollent et posent leur aile avec assurance. Quand il y a des vagues, va sur la large plage côté mer."
+    },
+    { "type": "heading", "text": "Hel : de l'eau profonde au bout de la presqu'île" },
+    {
+      "type": "spot",
+      "spot": "hel",
+      "text": "Ici la baie est profonde, donc tu n'as pas pied comme à Chałupy. Il faut remonter au vent sans hésiter. Reste à l'écart du port, de la route du ferry et des zones militaires balisées, et à la pointe, ne t'approche pas de l'endroit où se reposent les phoques."
+    },
+    { "type": "heading", "text": "Mewia Rewa : un haut-fond au milieu de la baie" },
+    {
+      "type": "spot",
+      "spot": "mewia-rewa",
+      "text": "Un long haut-fond qui traverse la baie de Kuźnica jusqu'à la pointe de Rewa. L'eau est plate et n'arrive par endroits qu'aux genoux. On ne part pas du bord ici : on y va en bateau, en général avec une école de Rewa ou de Chałupy. Attention au courant dans le chenal Głębinka, et n'oublie pas que le rivage est loin."
+    },
+    { "type": "spot-3d", "spot": "mewia-rewa" },
+    { "type": "heading", "text": "Comparatif" },
+    { "type": "spots-table" },
+    { "type": "heading", "text": "Quand venir et quoi emporter" },
+    {
+      "type": "list",
+      "items": [
+        "**Mai et juin :** du bon vent et moins de monde, mais l'eau est encore fraîche. Combinaison 4/3 ou 5/4 mm.",
+        "**Juillet et août :** l'eau la plus chaude, la plus grosse affluence et un vent plus léger. Prends une grande aile ou un foil.",
+        "**Septembre :** l'eau est encore chaude, il y a plus de vent et les campings se vident. Beaucoup de kitesurfeurs viennent justement à ce moment-là.",
+        "**Octobre :** du vent fort et des spots vides. Une combinaison plus épaisse et des chaussons aident bien.",
+        "**Ailes :** pour un rider d'environ 75 kg, une 9 et une 12 m² suffisent la plupart du temps. Fais le calcul dans notre guide : [quelle taille d'aile choisir](/article/what-size-kite-do-i-need)."
+      ]
+    },
+    { "type": "heading", "text": "Comment venir et où dormir" },
+    {
+      "type": "list",
+      "items": [
+        "**Voiture :** une seule route mène à la presqu'île et elle bouchonne en été. Arrive tôt le matin ou en dehors du week-end.",
+        "**Train :** il s'arrête à Chałupy, Kuźnica, Jastarnia, Jurata et Hel. En saison, il est souvent plus rapide que la voiture, et pratique pour passer d'un spot à l'autre.",
+        "**Hébergement :** les campings de Chałupy et celui avant Jastarnia sont au bord de l'eau. Pour juillet et août, réserve longtemps à l'avance.",
+        "**Vélo :** une piste cyclable longe la presqu'île, donc une fois sur place tu n'as pas besoin de voiture."
+      ]
+    },
+    { "type": "heading", "text": "Règles et sécurité" },
+    {
+      "type": "text",
+      "text": "Toute la presqu'île se trouve dans le Parc paysager du littoral, et une partie de la baie de Puck est protégée. Les règles peuvent changer d'une saison à l'autre, alors renseigne-toi sur celles de ton spot avant d'aller à l'eau."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Décolle et pose ton aile uniquement là où c'est autorisé, loin des zones de baignade.",
+        "Ne piétine pas les roseaux ni les dunes, et prends les chemins balisés pour aller à la plage.",
+        "À Mewia Rewa, sois prudent et respecte la nature : n'effraie pas les oiseaux, garde tes distances et suis la signalisation sur place.",
+        "Garde tes distances avec les filets de pêche, les chenaux de navigation et les ports.",
+        "Ne saute pas près du bord quand il y a peu d'eau : de l'eau aux genoux n'amortit pas une chute.",
+        "Enregistre le numéro des secours nautiques polonais : **601 100 100**."
+      ]
+    },
+    { "type": "heading", "text": "Questions fréquentes" },
+    {
+      "type": "faq",
+      "questions": [
+        {
+          "question": "Où apprendre le kitesurf sur la presqu'île de Hel ?",
+          "answer": "Côté baie de Puck, à [Chałupy](/spot/chalupy-6), [Kuźnica](/spot/kuznica) ou [Jastarnia](/spot/jastarnia). L'eau y est plate et peu profonde, et il y a beaucoup d'écoles. La ville de Hel et le côté mer ne conviennent pas aux premiers cours."
+        },
+        {
+          "question": "Quel est le meilleur vent pour la presqu'île de Hel ?",
+          "answer": "Pour la baie, ouest et sud-ouest. Par vent de nord ou de nord-est, c'est offshore sur la baie, et par vent d'est, mieux vaut aller à Puck ou à Rewa."
+        },
+        {
+          "question": "Chałupy ou Jastarnia ?",
+          "answer": "Chałupy si tu veux dormir dans un camping au bord de l'eau, au milieu d'autres kitesurfeurs. Jastarnia si tu préfères une chambre, avec des restaurants et des commerces à portée de main. Les conditions côté baie sont similaires."
+        },
+        {
+          "question": "Peut-on faire du kitesurf côté mer ?",
+          "answer": "Oui, mais c'est un endroit pour riders confirmés. Il y a des vagues, du shorebreak et des courants, et en été les plages sont pleines de baigneurs. N'y va pas quand le vent est offshore."
+        },
+        {
+          "question": "Quelle est la saison du kitesurf sur la presqu'île de Hel ?",
+          "answer": "De mai à octobre. Il y a en général plus de vent et moins de monde en dehors des vacances d'été, et en septembre l'eau est encore chaude."
+        },
+        {
+          "question": "Peut-on aller sur la presqu'île de Hel sans voiture ?",
+          "answer": "Oui. Le train s'arrête dans chaque ville et village où il y a un spot, et tu peux louer du matériel dans les écoles. En été, tu évites ainsi les bouchons."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tu cherches d'autres endroits ? Découvre [les meilleurs spots de kitesurf en Pologne](/article/best-kitesurfing-spots-in-poland) ou [les lacs de l'intérieur](/article/kitesurfing-on-lakes-in-poland)."
+    }
+  ]
+}
